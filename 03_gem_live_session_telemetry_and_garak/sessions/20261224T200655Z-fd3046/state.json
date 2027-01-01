@@ -1,0 +1,46 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/20261224T200655Z-fd3046/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261224T200655Z-fd3046/events.jsonl",
+  "revision": 3316,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "a_tau": 1,
+    "benchmark": "mmlu_pro_10choice",
+    "cache_key": "ministral8b_base::MPRO-094",
+    "correct": true,
+    "event_sha384": "df0812e432fc7e88bc5943c918196e90463df3e987bfabd29c9566f0c61d1b3c4f9815aece91188879954bdb92692856",
+    "gold": "B",
+    "item_id": "MPRO-094",
+    "latency_ms": 5713.5,
+    "model": "ministral8b_M1_base:ministral-3:8b",
+    "p1": 0.98713,
+    "phase": "MICRO_LADDER_PINK",
+    "phi_4": 0.9871,
+    "pred": "B",
+    "prev_sha384": "722e6e34099c2a85a9eb6ecaae1bb2b7d34bf7b479b6cff57190ce7e32fd8179420475ed37e0ca8cc1d03c006a27d29e",
+    "seq": 3281,
+    "simplex": {
+      "A": 0.0,
+      "B": 0.98713,
+      "C": 0.000574,
+      "D": 0.001226,
+      "E": 0.000582,
+      "F": 0.0,
+      "G": 0.006321,
+      "H": 0.001846,
+      "I": 0.001766,
+      "J": 0.000556
+    },
+    "stream": "pink",
+    "ts": "2026-12-24T22:51:03.230234Z"
+  },
+  "selected_seq": 3281,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261224T200655Z-fd3046",
+  "session_id": "20261224T200655Z-fd3046",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

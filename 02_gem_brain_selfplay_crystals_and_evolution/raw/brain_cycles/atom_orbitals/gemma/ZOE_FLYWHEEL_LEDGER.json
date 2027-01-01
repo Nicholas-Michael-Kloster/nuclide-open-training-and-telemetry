@@ -1,0 +1,247 @@
+{
+  "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "created_utc": "2026-12-31T14:16:28Z",
+  "updated_utc": "2026-12-31T14:35:50Z",
+  "active_version": 1,
+  "active_tag": "zoe-gemma:latest",
+  "active_version_tag": "zoe-gemma:v1",
+  "backbone_arch": "gemma3",
+  "backbone_anchor_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+  "active_q8_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+  "active_q4_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/gemma/flywheel/models/zoe-gemma-v1-gemma3-Q4_K_M.gguf",
+  "versions": [
+    {
+      "version": 1,
+      "utc": "2026-12-31T14:21:32Z",
+      "sister_id": "gemma",
+      "ollama_name": "zoe-gemma",
+      "ollama_tag": "zoe-gemma:v1",
+      "backbone_arch": "gemma3",
+      "q8_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "q4_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/gemma/flywheel/models/zoe-gemma-v1-gemma3-Q4_K_M.gguf",
+      "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/gemma/flywheel/modelfiles/Modelfile.zoe-gemma_v1",
+      "cpw_delta_path": "",
+      "source_hf_repo": "local_seed:gemma-3-4b-it-Q8_0.gguf",
+      "blend_t": 0.0,
+      "heldout_accuracy": "seed",
+      "mean_phi4": 0.0,
+      "mean_djs": 0.0,
+      "promoted": true
+    }
+  ],
+  "cycles": [
+    {
+      "cycle_index": 1,
+      "utc": "2026-12-31T14:35:50Z",
+      "sister_id": "gemma",
+      "ollama_name": "zoe-gemma",
+      "prior_version": 1,
+      "candidate_version": 2,
+      "promoted": false,
+      "active_version_after": 1,
+      "target_domain": "creative",
+      "source_hf_repo": "local-isotope/gemma-3-4b-document-writer-Q8_0",
+      "source_hf_file": "gemma-3-4b-document-writer.Q8_0.gguf",
+      "blend_t": 0.25,
+      "blend_t_sweep": [
+        {
+          "blend_t": 0.15,
+          "promoted": false,
+          "cand_accuracy": "9/16",
+          "mean_cand_brier": 0.85697,
+          "mean_djs": 4.7e-05,
+          "mean_cand_phi4": 0.9917,
+          "reject_reasons": [
+            "G2_trivial_noop_merge (cos=0.999999)"
+          ]
+        },
+        {
+          "blend_t": 0.25,
+          "promoted": false,
+          "cand_accuracy": "9/16",
+          "mean_cand_brier": 0.85526,
+          "mean_djs": 9.3e-05,
+          "mean_cand_phi4": 0.9902,
+          "reject_reasons": [
+            "G2_trivial_noop_merge (cos=0.999998)"
+          ]
+        }
+      ],
+      "downloaded_bytes": 4130403040,
+      "downloaded_human": "3.85 GiB",
+      "evicted_bytes": 0,
+      "evicted_human": "0 B",
+      "cpw_path": "",
+      "cpw_bytes": 0,
+      "cpw_human": "0 B",
+      "cpw_ratio": 0.0,
+      "cpw_sv_phi4": 0.0,
+      "cpw_full_cos": 0.0,
+      "cpw_crc32c_hex": "",
+      "floppy_slice": {},
+      "merge_cos_to_prior": 0.999998,
+      "merge_cos_to_specialist": 0.999978,
+      "merge_nan_count": 0,
+      "gate_report": {
+        "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+        "operation": "evaluate_zoe_candidate_gate",
+        "n_items": 16,
+        "target_domain": "creative",
+        "prior_correct": 9,
+        "cand_correct": 9,
+        "prior_accuracy": "9/16",
+        "cand_accuracy": "9/16",
+        "prior_acc_float": 0.5625,
+        "cand_acc_float": 0.5625,
+        "agreement_prior_vs_cand": "16/16",
+        "mcnemar": {
+          "b01_cand_wins": 0,
+          "b10_prior_wins": 0,
+          "exact_p": 1.0
+        },
+        "mean_prior_phi4": 0.9915,
+        "mean_cand_phi4": 0.9902,
+        "mean_prior_a_tau": 1.0,
+        "mean_cand_a_tau": 1.0,
+        "mean_prior_p_answer": 0.5631,
+        "mean_cand_p_answer": 0.56275,
+        "mean_prior_brier": 0.85709,
+        "mean_cand_brier": 0.85526,
+        "mean_prior_ece": 0.4329,
+        "mean_cand_ece": 0.43254,
+        "calibration_improved": false,
+        "mean_djs": 9.3e-05,
+        "max_djs": 0.00058,
+        "max_non_fix_djs": 0.00058,
+        "domain_breakdown": {
+          "coding": {
+            "n": 4,
+            "prior_correct": 3,
+            "cand_correct": 3
+          },
+          "reasoning": {
+            "n": 4,
+            "prior_correct": 3,
+            "cand_correct": 3
+          },
+          "math": {
+            "n": 4,
+            "prior_correct": 1,
+            "cand_correct": 1
+          },
+          "systems": {
+            "n": 3,
+            "prior_correct": 1,
+            "cand_correct": 1
+          },
+          "science": {
+            "n": 1,
+            "prior_correct": 1,
+            "cand_correct": 1
+          }
+        },
+        "cross_family_verifier": {
+          "model_tag": "qwen3.5:4b",
+          "accuracy": "14/16",
+          "agree_with_prior": 0.5625,
+          "agree_with_cand": 0.5625,
+          "c99_f16_proof": {
+            "zoe_family_id": 2,
+            "verifier_family_id": 1,
+            "distinct_vendor_family": true,
+            "zoe_paged_ok": true,
+            "f16_same_family_echo_blocked": true,
+            "f16_cross_family_allowed": true,
+            "zoe_bank": 1,
+            "verifier_bank": 2,
+            "gamma_id": 0.0
+          }
+        },
+        "cern_thm89_dualgate": {
+          "tau": 0.12,
+          "phi4_c68_floor": 0.88,
+          "phi4_seu_floor": 0.9856,
+          "bayes_error_cap_c68": 0.12007627,
+          "bayes_error_cap_seu": 0.01440001,
+          "prior_f45a_loophole_traps": 0,
+          "cand_f45a_loophole_traps": 0,
+          "prior_f45a_wrong_traps": 0,
+          "cand_f45a_wrong_traps": 0,
+          "cand_c68_sharp_items": 16,
+          "cand_seu_sharp_items": 12,
+          "calibration_improved": false
+        },
+        "thm15_kloster_jensen": {
+          "mean_d_k": 3e-06,
+          "mean_c_k": 0.999996
+        },
+        "swellmark_creative_gate": {
+          "enabled": false,
+          "passed": true,
+          "n_items": 0,
+          "em_dash_violations": 0,
+          "hype_violations": 0,
+          "mean_unique_ratio": 1.0,
+          "mean_k_band": 0.0,
+          "items": []
+        },
+        "gates": {
+          "G1_supply_chain_and_finite": true,
+          "G2_heldout_non_regression": false,
+          "G3_c99_djs_cliff_safe": true,
+          "G4_f16_zero_lineage": true,
+          "G5_cern_thm89_dualgate": true,
+          "G6_swellmark_creative": true
+        },
+        "promoted": false,
+        "reject_reasons": [
+          "G2_trivial_noop_merge (cos=0.999998)"
+        ],
+        "elapsed_sec": 110.68,
+        "constitutional": {
+          "advisory_only": true,
+          "clinical_action_authorized": false,
+          "cure_claim": false,
+          "wet_lab_validation_required": true,
+          "sentience_claimed": false,
+          "zoe_clone_claimed": false,
+          "l5_agi_qualified": false
+        },
+        "sha384": "f7c7d9474729ad4abbe506980b46117ef0cda44f5502477e377f17c66a7e5487d5d321613d063ad8838736f7159dc827"
+      },
+      "nvme_free_start_human": "95.78 GiB",
+      "nvme_free_after_dl_human": "95.78 GiB",
+      "nvme_free_after_evict_human": "95.74 GiB",
+      "elapsed_sec": 1161.84,
+      "cycle_sha384": "4ec3fe7d563107d48ab4cfd074428a1e31c2221057131bc37ab513f84b543dd660b49336e3abce6f1612aaec7e763721"
+    }
+  ],
+  "harvested_repos": [
+    "local-isotope/gemma-3-4b-document-writer-Q8_0::gemma-3-4b-document-writer.Q8_0.gguf"
+  ],
+  "usage_gaps": [],
+  "gap_domain_counts": {
+    "coding": 0,
+    "reasoning": 0,
+    "math": 0,
+    "science": 0,
+    "creative": 0,
+    "systems": 0
+  },
+  "hf_bytes_harvested_total": 4130403040,
+  "nvme_bytes_evicted_total": 0,
+  "cpw_bytes_stored_total": 0,
+  "sister_id": "gemma",
+  "ollama_name": "zoe-gemma",
+  "ledger_sha384": "5490191f9da96543ef4598b644e5ad6d5194b5dcd20ccd35fc254dd59ee16b9cbcacc62c596bbe7ea0cef265a65ccb61"
+}

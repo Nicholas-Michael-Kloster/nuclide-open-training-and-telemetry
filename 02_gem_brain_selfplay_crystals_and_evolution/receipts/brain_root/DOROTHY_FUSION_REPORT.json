@@ -1,0 +1,595 @@
+{
+  "contract": "nuclide-cpm-mpm-compress/v2.0",
+  "operation": "dorothy_8floppy_and_weight_fusion",
+  "generated_utc": "2026-12-31T08:21:37.820582+00:00",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "dri_8_floppies": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "operation": "audit_dri_8_floppies_readonly",
+    "vault_dir": "/home/cowboy/proprietary/nuclide-gem-core47-ai/floppy_vault",
+    "disk_count": 8,
+    "total_raw_bytes": 5898240,
+    "total_raw_human": "5.6 MiB",
+    "total_active_bytes": 5457920,
+    "total_active_human": "5.2 MiB",
+    "total_slack_bytes": 440320,
+    "total_slack_human": "430.0 KiB",
+    "sector_sparsity_ratio": 1.081,
+    "public_github_forbidden": true,
+    "disks": [
+      {
+        "disk_name": "dri_disk_01",
+        "bytes": 737280,
+        "sha256": "ef4add986534ea8871b22259302002052e27437a116f540ebb9172a826e8eebf",
+        "sha384": "6d9a80b59b2152b60905ce64280ee45de9ced99944bb4adcd4555959d317651dad28d05b8be73b3c60981a981e4c8740",
+        "entropy_h0_bits": 7.0638,
+        "fat12_oem_id": "IBM  3.3",
+        "sectors_total": 1440,
+        "sectors_active": 1241,
+        "slack_bytes": 101888,
+        "proprietary_local_only": true
+      },
+      {
+        "disk_name": "dri_disk_02",
+        "bytes": 737280,
+        "sha256": "827c883bd9683cd960263e42a2704898b8eb34a809e4b2e8b67d924126a4c522",
+        "sha384": "a1fc303278feeb87b5eaa26739f2031760e22a280fbb2217490f3d3c50f4412c12f71ea0aa875751d1820203a38ca1ea",
+        "entropy_h0_bits": 7.6202,
+        "fat12_oem_id": "IBM  3.3",
+        "sectors_total": 1440,
+        "sectors_active": 1335,
+        "slack_bytes": 53760,
+        "proprietary_local_only": true
+      },
+      {
+        "disk_name": "dri_disk_03",
+        "bytes": 737280,
+        "sha256": "2954aa42416b03b9203a50727ddaac8a5bb5dae2a8340e15fd4e5de490e3b311",
+        "sha384": "8ca1374affe9b034179fd4b8a46bbb76369c82ceeae8fd4b9e8bda5607479e274ec893433a715bcdede13e0cc8d84c89",
+        "entropy_h0_bits": 7.4895,
+        "fat12_oem_id": "IBM  3.3",
+        "sectors_total": 1440,
+        "sectors_active": 1278,
+        "slack_bytes": 82944,
+        "proprietary_local_only": true
+      },
+      {
+        "disk_name": "dri_disk_04",
+        "bytes": 737280,
+        "sha256": "c911026a9fc356d3d0614dc5843b1e2252fda7b04287e6bcbf49eca00f5d2d34",
+        "sha384": "22173322646c173050934b315e86faa90ac1da066209f520c3ff277af461d378fe7c393fb3c9f8b70f6a170309bdd9b7",
+        "entropy_h0_bits": 7.4318,
+        "fat12_oem_id": "IBM  3.3",
+        "sectors_total": 1440,
+        "sectors_active": 1334,
+        "slack_bytes": 54272,
+        "proprietary_local_only": true
+      },
+      {
+        "disk_name": "dri_disk_05",
+        "bytes": 737280,
+        "sha256": "ae15dac8a6fd649647b1020df670c1708a1b707debf39153c3d6494f405f92e9",
+        "sha384": "46811fc0170037cad43567c3bd8fdb1849e2648c7319190abac50c65da33f25e210eaa6d5522416e009158c73e3666ab",
+        "entropy_h0_bits": 7.6496,
+        "fat12_oem_id": "IBM  3.3",
+        "sectors_total": 1440,
+        "sectors_active": 1431,
+        "slack_bytes": 4608,
+        "proprietary_local_only": true
+      },
+      {
+        "disk_name": "dri_disk_06",
+        "bytes": 737280,
+        "sha256": "0d0033d4b099d9a33b4ea43d3c358b17cd06deedccc280e77f67e690ed42024a",
+        "sha384": "2238959ca6e4e677ec00dbf47a516419a1a2e81ace75f51a24ee9691c3498e9add9b0437cd573c318d01fa3ff5accd7f",
+        "entropy_h0_bits": 7.7975,
+        "fat12_oem_id": "IBM  3.3",
+        "sectors_total": 1440,
+        "sectors_active": 1414,
+        "slack_bytes": 13312,
+        "proprietary_local_only": true
+      },
+      {
+        "disk_name": "dri_disk_07",
+        "bytes": 737280,
+        "sha256": "720402304b80a8a4fbc01f3b3508f4a320f37276192ca93ac254501db6f6de50",
+        "sha384": "c54b1889a7ca98a9112f3dd015aabded3baa2f7a8c8978ee3231f74deb6139f4924b3fefbc3b00e309b9ba131b55a860",
+        "entropy_h0_bits": 7.5017,
+        "fat12_oem_id": "IBM  3.3",
+        "sectors_total": 1440,
+        "sectors_active": 1405,
+        "slack_bytes": 17920,
+        "proprietary_local_only": true
+      },
+      {
+        "disk_name": "dri_disk_08",
+        "bytes": 737280,
+        "sha256": "1e06cbee985671800ab2af3b0df07f0eed1d241fe47deaf25722dd6951802646",
+        "sha384": "e586f754792e92d7a1b5f6c67a3a2fbf6afa81e4771224e37b73ed51254d10d69ed7d5b514e0318904a73b6e8bdcd639",
+        "entropy_h0_bits": 7.3565,
+        "fat12_oem_id": "IBM  3.3",
+        "sectors_total": 1440,
+        "sectors_active": 1222,
+        "slack_bytes": 111616,
+        "proprietary_local_only": true
+      }
+    ],
+    "sha384": "fcbdcb4205dc313d854d46b0a7413dd9417dbab0a7ca822b91cf551fc59df24b874996fdad49611dc35f42449eb1ef5a"
+  },
+  "dorothy_brain_cpw": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "operation": "compress_dorothy_brain_meshes_cpw",
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false
+    },
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/DOROTHY.CPW",
+    "cpw_bytes": 1173091,
+    "cpw_human": "1.1 MiB",
+    "cpw_crc32c_hex": "1fe52b40",
+    "orig_js_bytes": 2387609,
+    "orig_binary_bytes": 1426884,
+    "ratio_vs_js": 2.035,
+    "ratio_vs_binary": 1.216,
+    "total_vertices": 79358,
+    "total_triangles": 158456,
+    "bit_exact_roundtrip": true,
+    "max_vertex_int16_error": 0,
+    "face_index_mismatches": 0,
+    "compartments": [
+      {
+        "compartment": "cortexLH",
+        "vertices": 40962,
+        "triangles": 81920,
+        "raw_binary_bytes": 737292,
+        "cspc_bytes": 721211,
+        "ratio_vs_binary": 1.022,
+        "vertex_escapes": 50484,
+        "face_escapes": 127218
+      },
+      {
+        "compartment": "cerebellum",
+        "vertices": 8319,
+        "triangles": 16530,
+        "raw_binary_bytes": 149094,
+        "cspc_bytes": 108443,
+        "ratio_vs_binary": 1.375,
+        "vertex_escapes": 15735,
+        "face_escapes": 776
+      },
+      {
+        "compartment": "thalamus",
+        "vertices": 849,
+        "triangles": 1690,
+        "raw_binary_bytes": 15234,
+        "cspc_bytes": 11100,
+        "ratio_vs_binary": 1.372,
+        "vertex_escapes": 1570,
+        "face_escapes": 96
+      },
+      {
+        "compartment": "limbicCore",
+        "vertices": 1087,
+        "triangles": 2158,
+        "raw_binary_bytes": 19470,
+        "cspc_bytes": 14227,
+        "ratio_vs_binary": 1.369,
+        "vertex_escapes": 2103,
+        "face_escapes": 68
+      },
+      {
+        "compartment": "cit168",
+        "vertices": 28141,
+        "triangles": 56158,
+        "raw_binary_bytes": 505794,
+        "cspc_bytes": 307818,
+        "ratio_vs_binary": 1.643,
+        "vertex_escapes": 12909,
+        "face_escapes": 18122
+      }
+    ],
+    "biomechanics": {
+      "rows": 512,
+      "cols": 19,
+      "orig_js_bytes": 156612,
+      "cspc_bytes": 10056,
+      "ratio_vs_js": 15.82,
+      "roundtrip_cos": 0.999986
+    },
+    "bio_ratio": 15.82,
+    "elapsed_sec": 0.084,
+    "sha384": "7a1a816b621228b44842f17277799f717c1f087fe344b8b9a06d2126680bd9a4024d9773bfd08e1bc9bfe488c01d6816"
+  },
+  "zoe1_5lora_cpw": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "operation": "compress_zoe1_loras_cpw",
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/ZOE5LORA.CPW",
+    "adapter_count": 5,
+    "bits_per_weight": 4,
+    "orig_bytes": 3632160,
+    "orig_human": "3.5 MiB",
+    "cpw_bytes": 1210675,
+    "cpw_human": "1.2 MiB",
+    "compression_ratio": 3.0,
+    "mean_cos": 0.99682,
+    "min_cos": 0.99532,
+    "mean_sv_eq18_phi4": 0.3641,
+    "cpw_crc32c_hex": "e332e9d5",
+    "adapters": [
+      {
+        "adapter": "zoe1_lora_9sisters_f16",
+        "tensors": 64,
+        "orig_bytes": 726432,
+        "cspc_bytes": 238215,
+        "ratio": 3.049,
+        "mean_cos": 0.99688,
+        "mean_sv_eq18_phi4": 0.3628
+      },
+      {
+        "adapter": "zoe1_lora_lumen_voice_f16",
+        "tensors": 64,
+        "orig_bytes": 726432,
+        "cspc_bytes": 237889,
+        "ratio": 3.054,
+        "mean_cos": 0.99699,
+        "mean_sv_eq18_phi4": 0.3622
+      },
+      {
+        "adapter": "zoe1_lora_swellmark_f16",
+        "tensors": 64,
+        "orig_bytes": 726432,
+        "cspc_bytes": 239236,
+        "ratio": 3.036,
+        "mean_cos": 0.9968,
+        "mean_sv_eq18_phi4": 0.3648
+      },
+      {
+        "adapter": "zoe1_lora_tool_router_f16",
+        "tensors": 64,
+        "orig_bytes": 726432,
+        "cspc_bytes": 236073,
+        "ratio": 3.077,
+        "mean_cos": 0.99695,
+        "mean_sv_eq18_phi4": 0.3683
+      },
+      {
+        "adapter": "zoe1_lora_zoe_core_f16",
+        "tensors": 64,
+        "orig_bytes": 726432,
+        "cspc_bytes": 242393,
+        "ratio": 2.997,
+        "mean_cos": 0.99649,
+        "mean_sv_eq18_phi4": 0.3622
+      }
+    ],
+    "elapsed_sec": 0.115,
+    "sha384": "048ec20ff2ab07028bf2d54d604dcafc720e41209face3b36a99765d45c8fa8d375d7796e343bc5c8bac63befbd9b8d5"
+  },
+  "live_zoe1_lora_llama_proof": {
+    "base_model": "qwen2.5-0.5b-instruct-q8_0.gguf",
+    "adapter": "zoe1_lora_zoe_core_f16",
+    "patched_tensors": 64,
+    "prompt_count": 12,
+    "acc_orig": "7/12",
+    "acc_cspc4_rec": "7/12",
+    "agree_rec_vs_orig": "12/12",
+    "mean_phi4_orig": 0.68607,
+    "mean_phi4_rec": 0.68906,
+    "mean_djs_rec_vs_orig": 0.000144,
+    "max_djs_rec_vs_orig": 0.00061,
+    "mean_djs_base_vs_orig": 0.008436,
+    "djs_cliff_certified": true
+  },
+  "core47_mlp_cpw": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "operation": "compress_and_verify_core47_gemw_cpw",
+    "proprietary_local_only": true,
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/CORE47.CPW",
+    "arch": [
+      512,
+      128,
+      64,
+      8
+    ],
+    "param_count": 74440,
+    "deadzone": 0,
+    "orig_bytes": 297788,
+    "orig_human": "290.8 KiB",
+    "cpw_bytes": 75137,
+    "cpw_human": "73.4 KiB",
+    "compression_ratio": 3.963,
+    "cpw_crc32c_hex": "3684bcdc",
+    "live_probe_count": 256,
+    "live_probe_agree": "252/256",
+    "live_probe_agree_pct": 98.44,
+    "mean_djs": 0.000634,
+    "max_djs": 0.00644,
+    "djs_cliff_certified": true,
+    "counterexample_dz8": {
+      "cspc_bytes": 67519,
+      "agree": "208/256",
+      "mean_djs": 0.071724,
+      "max_djs": 0.75266,
+      "cliff_tripped": true
+    },
+    "layers": [
+      {
+        "layer": "W1",
+        "shape": [
+          128,
+          512
+        ],
+        "orig_bytes": 262144,
+        "cspc_bytes": 65902,
+        "ratio": 3.978,
+        "cos": 0.999773,
+        "sv_eq18_phi4": 0.05908,
+        "sv_a_005": 0
+      },
+      {
+        "layer": "b1",
+        "shape": [
+          128
+        ],
+        "orig_bytes": 512,
+        "cspc_bytes": 150,
+        "ratio": 3.413,
+        "cos": 0.999973
+      },
+      {
+        "layer": "W2",
+        "shape": [
+          64,
+          128
+        ],
+        "orig_bytes": 32768,
+        "cspc_bytes": 8331,
+        "ratio": 3.933,
+        "cos": 0.99993,
+        "sv_eq18_phi4": 0.10574,
+        "sv_a_005": 5
+      },
+      {
+        "layer": "b2",
+        "shape": [
+          64
+        ],
+        "orig_bytes": 256,
+        "cspc_bytes": 85,
+        "ratio": 3.012,
+        "cos": 0.999985
+      },
+      {
+        "layer": "W3",
+        "shape": [
+          8,
+          64
+        ],
+        "orig_bytes": 2048,
+        "cspc_bytes": 540,
+        "ratio": 3.793,
+        "cos": 0.999968,
+        "sv_eq18_phi4": 0.26324,
+        "sv_a_005": 7
+      },
+      {
+        "layer": "b3",
+        "shape": [
+          8
+        ],
+        "orig_bytes": 32,
+        "cspc_bytes": 29,
+        "ratio": 1.103,
+        "cos": 0.99999
+      }
+    ],
+    "elapsed_sec": 0.034,
+    "sha384": "d1ef72813195c0b78c35f3a66a01f5a7578baeda173651e5722d88502751a39d84b1e86615dae87f0863f25beac34b54"
+  },
+  "floppy_stack_1440k": {
+    "BRAIN144.IMG": {
+      "contract": "nuclide-cpm-mpm-compress/v2.0",
+      "operation": "build_1440k_floppy_image",
+      "image_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN144.IMG",
+      "image_bytes": 1474560,
+      "volume_label": "CPM_BRAIN",
+      "payload_bytes": 1259537,
+      "free_slack_bytes": 198127,
+      "files": [
+        {
+          "dos_name": "BRAIN.COM",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.COM",
+          "bytes": 256
+        },
+        {
+          "dos_name": "BRAIN.PRL",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.PRL",
+          "bytes": 688
+        },
+        {
+          "dos_name": "BRAIN.CAT",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.CAT",
+          "bytes": 33664
+        },
+        {
+          "dos_name": "BRAIN.SUB",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.SUB",
+          "bytes": 19397
+        },
+        {
+          "dos_name": "BRAINPT.PTP",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/pt2_deck/BRAINPT/BRAINPT.PTP",
+          "bytes": 337
+        },
+        {
+          "dos_name": "CLAUDE1.CPW",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz1_4bit.cpw",
+          "bytes": 1205195
+        }
+      ],
+      "mdir_listing": "Volume in drive : is CPM_BRAIN  \n Volume Serial Number is 0935-E392\nDirectory for ::/\n\nBRAIN    COM       256 2026-12-31   2:21 \nBRAIN    PRL       688 2026-12-31   2:21 \nBRAIN    CAT     33664 2026-12-31   2:21 \nBRAIN    SUB     19397 2026-12-31   2:21 \nBRAINPT  PTP       337 2026-12-31   2:21 \nCLAUDE1  CPW   1205195 2026-12-31   2:21 \n        6 files           1 259 537 bytes\n                            197 120 bytes free",
+      "image_sha384": "cac95e17d047db1c176b164b286c05667c149b81b75e76a110c90b2e35e4c07df93da149bad372ee7a498923d57f99fb",
+      "sha384": "12a15d3c65953cfeddc5b18621bbf5a446fffd286affe7188d11d5bc4fbc0193c8083fdce61e7bd0a61445c6b684cbeb"
+    },
+    "DOROTHY1.IMG": {
+      "contract": "nuclide-cpm-mpm-compress/v2.0",
+      "operation": "build_1440k_floppy_image",
+      "image_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/DOROTHY1.IMG",
+      "image_bytes": 1474560,
+      "volume_label": "DOROTHY_3D",
+      "payload_bytes": 1208783,
+      "free_slack_bytes": 248881,
+      "files": [
+        {
+          "dos_name": "BRAIN.COM",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.COM",
+          "bytes": 256
+        },
+        {
+          "dos_name": "BRAIN.PRL",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.PRL",
+          "bytes": 688
+        },
+        {
+          "dos_name": "BRAIN.CAT",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.CAT",
+          "bytes": 33664
+        },
+        {
+          "dos_name": "DOROTHY.CPW",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/DOROTHY.CPW",
+          "bytes": 1173091
+        },
+        {
+          "dos_name": "DRI8IDX.TXT",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/DRI8IDX.TXT",
+          "bytes": 1084
+        }
+      ],
+      "mdir_listing": "Volume in drive : is DOROTHY_3D \n Volume Serial Number is 0936-1E95\nDirectory for ::/\n\nBRAIN    COM       256 2026-12-31   2:21 \nBRAIN    PRL       688 2026-12-31   2:21 \nBRAIN    CAT     33664 2026-12-31   2:21 \nDOROTHY  CPW   1173091 2026-12-31   2:21 \nDRI8IDX  TXT      1084 2026-12-31   2:21 \n        5 files           1 208 783 bytes\n                            247 296 bytes free",
+      "image_sha384": "a6aa2d2378717918016b5a80175097ae9cbdd5017b11d1047f15f6584fefe8b726e7d4b6004b0fd72c07428f3cc21ac1",
+      "sha384": "b54c1f488e09b9463abd996d6749eaef5bd37fa323e95d09bd90e60d3788e865d02060a41450d61b01af6d3e07a97545"
+    },
+    "ZOE144.IMG": {
+      "contract": "nuclide-cpm-mpm-compress/v2.0",
+      "operation": "build_1440k_floppy_image",
+      "image_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/ZOE144.IMG",
+      "image_bytes": 1474560,
+      "volume_label": "ZOE_LORA5",
+      "payload_bytes": 1320420,
+      "free_slack_bytes": 137244,
+      "files": [
+        {
+          "dos_name": "BRAIN.COM",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.COM",
+          "bytes": 256
+        },
+        {
+          "dos_name": "BRAIN.PRL",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.PRL",
+          "bytes": 688
+        },
+        {
+          "dos_name": "BRAIN.CAT",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.CAT",
+          "bytes": 33664
+        },
+        {
+          "dos_name": "ZOE5LORA.CPW",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/ZOE5LORA.CPW",
+          "bytes": 1210675
+        },
+        {
+          "dos_name": "CORE47.CPW",
+          "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/CORE47.CPW",
+          "bytes": 75137
+        }
+      ],
+      "mdir_listing": "Volume in drive : is ZOE_LORA5  \n Volume Serial Number is 0936-4ED2\nDirectory for ::/\n\nBRAIN    COM       256 2026-12-31   2:21 \nBRAIN    PRL       688 2026-12-31   2:21 \nBRAIN    CAT     33664 2026-12-31   2:21 \nZOE5LORA CPW   1210675 2026-12-31   2:21 \nCORE47   CPW     75137 2026-12-31   2:21 \n        5 files           1 320 420 bytes\n                            136 192 bytes free",
+      "image_sha384": "b5ea737f296cda9bd24f9b8475839a87e8b0eec78de061aba2def6eb59838d535582011adb26022de4c6648fd7576027",
+      "sha384": "04d630e2058854fc20922db7d745660d401a81b4e4f728747afdbe8c77d931ce3b9b6205086a788ea4065872a9c61cdf"
+    }
+  },
+  "elapsed_sec": 10.427,
+  "sha384": "c18e2d44a69ca5f8ee806df1e714d16cd59f0e4ba61ab5747711d203c135ffcb14a2815b3aac69738b317cf3696c5923",
+  "brain_summary": {
+    "sector_count": 263,
+    "catalog_cpm_bytes": 33664,
+    "kind_counts": {
+      "HOT_BASE": 30,
+      "EXACT_DUP": 69,
+      "QUANT_RECIPE": 13,
+      "SLERP_RECIPE": 20,
+      "LORA_DELTA": 37,
+      "COLD_STUB": 94
+    },
+    "family_counts": {
+      "C99": 9,
+      "Qwen": 107,
+      "Gemma": 34,
+      "Granite": 5,
+      "Llama": 25,
+      "Phi": 4,
+      "Mistral": 4,
+      "Nemotron": 2,
+      "GPT-OSS": 2,
+      "Sensory/Bio": 62,
+      "Other": 9
+    },
+    "lobe_counts": {
+      "Thalamus": 13,
+      "Code/Math": 125,
+      "Creative/Copy": 39,
+      "Biomed/Safety": 17,
+      "Sensory/Multi": 56,
+      "Heavy-Cold": 13
+    },
+    "total_logical_bytes": 704070684793,
+    "total_hot_nvme_bytes": 17267951392,
+    "total_cold_g_bytes": 282629118201,
+    "total_dedup_eliminated_bytes": 197539789984,
+    "total_recipe_eliminated_bytes": 206633825216,
+    "total_logical_human": "655.72 GiB",
+    "total_hot_nvme_human": "16.08 GiB",
+    "total_cold_g_human": "263.22 GiB",
+    "total_dedup_eliminated_human": "183.97 GiB",
+    "total_recipe_eliminated_human": "192.44 GiB",
+    "total_conserved_unique_bytes": 299897069593,
+    "total_conserved_unique_human": "279.30 GiB",
+    "local_nvme_reduction_ratio": 40.77,
+    "catalog_ratio": 20914647.2,
+    "active_host_ram_mib": 2800,
+    "max_host_ram_mib": 16384,
+    "mx_reclaim_count": 1,
+    "f16_echo_blocks": 1,
+    "rpl_gate_blocks": 1,
+    "prl_relocations_applied": 6,
+    "cpu_steps_executed": 41,
+    "bdos_xdos_calls": 13,
+    "gsx_vdi_calls": 2,
+    "inv_i1_mx_conservation": true,
+    "inv_i4_ram_and_common": true,
+    "inv_b1_mass_conserved": true,
+    "inv_f16_zero_lineage": true,
+    "certified_sectors": 263
+  },
+  "dorothy_sector_counts": {
+    "dorothy_floppy": 8,
+    "dorothy_atlas": 7,
+    "zoe_weights": 6
+  }
+}

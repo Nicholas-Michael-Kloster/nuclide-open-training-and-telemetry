@@ -1,0 +1,127 @@
+{
+  "gemma3_claude": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "experiment": "cycle_4_live_djs_quant_cliff",
+    "elapsed_sec": 104.282,
+    "prompt_count": 12,
+    "cliff_threshold_djs": 0.25,
+    "rungs": [
+      {
+        "rung": "CLAUDE_ORIG_3.85G",
+        "bytes": 4130402944,
+        "human": "3.85 GiB",
+        "ratio_vs_ref": 1.0,
+        "accuracy": "8/12",
+        "accuracy_pct": 66.7,
+        "agreement_vs_ref": "12/12",
+        "flip_count": 0,
+        "mean_eq18_phi4": 0.75361,
+        "mean_eq18_a_tau": 1.833,
+        "mean_djs": 0.0,
+        "max_djs": 0.0,
+        "djs_cliff_certified": true
+      },
+      {
+        "rung": "CPW_r32_53MiB",
+        "bytes": 55608455,
+        "human": "53.0 MiB",
+        "ratio_vs_ref": 74.3,
+        "accuracy": "9/12",
+        "accuracy_pct": 75.0,
+        "agreement_vs_ref": "11/12",
+        "flip_count": 1,
+        "mean_eq18_phi4": 0.75082,
+        "mean_eq18_a_tau": 1.917,
+        "mean_djs": 0.00015,
+        "max_djs": 0.00052,
+        "djs_cliff_certified": true
+      },
+      {
+        "rung": "CPW_FLOPPY_1.15MiB",
+        "bytes": 1205195,
+        "human": "1.1 MiB",
+        "ratio_vs_ref": 3427.2,
+        "accuracy": "8/12",
+        "accuracy_pct": 66.7,
+        "agreement_vs_ref": "8/12",
+        "flip_count": 4,
+        "mean_eq18_phi4": 0.89006,
+        "mean_eq18_a_tau": 1.25,
+        "mean_djs": 0.10074,
+        "max_djs": 0.31146,
+        "djs_cliff_certified": true
+      },
+      {
+        "rung": "BASE_GEMMA3_IT",
+        "bytes": 4130402176,
+        "human": "3.85 GiB",
+        "ratio_vs_ref": 1.0,
+        "accuracy": "7/12",
+        "accuracy_pct": 58.3,
+        "agreement_vs_ref": "9/12",
+        "flip_count": 3,
+        "mean_eq18_phi4": 0.99425,
+        "mean_eq18_a_tau": 1.0,
+        "mean_djs": 0.1946,
+        "max_djs": 0.59183,
+        "djs_cliff_certified": true
+      }
+    ],
+    "sha384": "1d0ed67aa0ca685349e1a2d01a3bdf92633b13b228b7df4cf7348d4bb5c57052fd26018b97973a0d4ee84c9931ef97ec"
+  },
+  "hermes3_counterexample": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "experiment": "cycle_4_live_djs_quant_cliff",
+    "elapsed_sec": 45.59,
+    "prompt_count": 12,
+    "cliff_threshold_djs": 0.25,
+    "rungs": [
+      {
+        "rung": "HERMES3_ORIG_3.19G",
+        "bytes": 3421895488,
+        "human": "3.19 GiB",
+        "ratio_vs_ref": 1.0,
+        "accuracy": "8/12",
+        "accuracy_pct": 66.7,
+        "agreement_vs_ref": "12/12",
+        "flip_count": 0,
+        "mean_eq18_phi4": 0.771,
+        "mean_eq18_a_tau": 1.833,
+        "mean_djs": 0.0,
+        "max_djs": 0.0,
+        "djs_cliff_certified": true
+      },
+      {
+        "rung": "HERMES3_CPW_50MiB",
+        "bytes": 52867393,
+        "human": "50.4 MiB",
+        "ratio_vs_ref": 64.7,
+        "accuracy": "9/12",
+        "accuracy_pct": 75.0,
+        "agreement_vs_ref": "8/12",
+        "flip_count": 4,
+        "mean_eq18_phi4": 0.72824,
+        "mean_eq18_a_tau": 2.0,
+        "mean_djs": 0.04036,
+        "max_djs": 0.14801,
+        "djs_cliff_certified": true
+      },
+      {
+        "rung": "BASE_LLAMA32_3B",
+        "bytes": 3421899296,
+        "human": "3.19 GiB",
+        "ratio_vs_ref": 1.0,
+        "accuracy": "8/12",
+        "accuracy_pct": 66.7,
+        "agreement_vs_ref": "9/12",
+        "flip_count": 3,
+        "mean_eq18_phi4": 0.73963,
+        "mean_eq18_a_tau": 2.083,
+        "mean_djs": 0.03431,
+        "max_djs": 0.12659,
+        "djs_cliff_certified": true
+      }
+    ],
+    "sha384": "8dc9561c6408fdd39a1b7d763632dc55e2acc96c0618c52eab321ef0b1f9a96f702ac187c16f7531bb29296be9a07900"
+  }
+}

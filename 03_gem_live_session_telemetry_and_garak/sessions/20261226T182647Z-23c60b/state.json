@@ -1,0 +1,33 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/20261226T182647Z-23c60b/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261226T182647Z-23c60b/events.jsonl",
+  "revision": 106,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "active_tab": "live",
+    "attr_name": "blue_tree",
+    "capsule_path": "/home/cowboy/.local/share/caustic/sessions/20261226T182647Z-23c60b/last_explain_context.json",
+    "dispatched_to_terminal": true,
+    "display_name": "Row #783 AGY_THINKING_TURN agy/claude-sonnet-5-5-high",
+    "event_sha384": "44626ddc91a90802056fcf0ab48ce8cb7cdbc332df2ff7b91684eb5eb3b0b7c20cc4b35315bb71828aa735b8df150912",
+    "has_selection": false,
+    "message": "Explain Anything (btw): Row #783 AGY_THINKING_TURN agy/claude-sonnet-5-5-high",
+    "mode": "btw",
+    "phase": "EXPLAIN_REQUESTED",
+    "prev_sha384": "573b02e1486a049fd8e065a4592b0ba21ac0f70feda3397320dd4de08d294fe9655850bb0ef34a534dffd17d25869d60",
+    "redacted_secret_hits": 0,
+    "seq": 796,
+    "source": "gem-workbench",
+    "stream": "blue",
+    "ts": "2026-12-26T19:17:48.182015Z"
+  },
+  "selected_seq": 796,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261226T182647Z-23c60b",
+  "session_id": "20261226T182647Z-23c60b",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

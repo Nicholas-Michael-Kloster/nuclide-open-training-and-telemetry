@@ -1,0 +1,56 @@
+{
+  "contract": "gem-explain-anything/v1",
+  "timestamp_unix": 1798312661.505,
+  "display_name": "Row #783 AGY_THINKING_TURN agy/claude-sonnet-5-5-high",
+  "attr_name": "blue_tree",
+  "widget_class": "TreeView",
+  "selected_text": "",
+  "visible_text": "",
+  "tooltip_text": "",
+  "ancestor_trail": [
+    "blue_tree",
+    "blue_scroll",
+    "bp_slot_events",
+    "bp_table_stack",
+    "bp_main_vpaned"
+  ],
+  "ancestor_attrs": [
+    "blue_scroll",
+    "bp_slot_events",
+    "bp_table_stack",
+    "bp_main_vpaned"
+  ],
+  "active_tab": "live",
+  "active_right_tab": "sunburst",
+  "session_id": "20261226T182647Z-23c60b",
+  "event_count": 795,
+  "event_row": {
+    "seq": 783,
+    "phase": "AGY_THINKING_TURN",
+    "model": "agy/claude-sonnet-5-5-high",
+    "item_id": "AGY-TRAP-02",
+    "pred": "<empty>",
+    "gold": "IMPOSSIBLE",
+    "correct": false,
+    "action": "CLI_ERROR",
+    "halbwachs_state": "C1_ESCALATED",
+    "message": "agy.real claude-sonnet-5-5-high [effort=high]: thinking=0 tok, out=0 tok, steps=0, pred=<empty> (7.33s)"
+  },
+  "sunburst_wedge": {},
+  "glossary_title": "Immutable Trace Ledger (Traces)",
+  "glossary_summary": "Append-only SHA-384 event ledger recording turns, probes, gate verdicts, bookmarks, and session verifications.",
+  "glossary_source": "src/caustic/gtk_app.py (blue_tree)",
+  "redacted_secret_hits": 0,
+  "redacted_secret_patterns": [],
+  "safety_invariants": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "redacted": true,
+    "external_actions": 0
+  }
+}

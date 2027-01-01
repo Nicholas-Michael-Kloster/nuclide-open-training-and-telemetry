@@ -1,0 +1,334 @@
+{
+  "contract": "nuclide-zoe-layered-substrate-upgrade/v2.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "utc": "2027-01-01T01:25:13Z",
+  "zoe_active_version": 2,
+  "backbone_arch": "gemma3",
+  "layered_engine": "zoe_gem_n_l0_l4_v2",
+  "l0_base_djs_drift": 0.0,
+  "crystal_cas": {
+    "master_ledger_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/GEM_N_CRYSTAL_LEDGER.json",
+    "crystals_before": 44,
+    "crystals_ingested_new": 4,
+    "duplicates_skipped": 120,
+    "invalid_skipped": 0,
+    "crystals_after": 48,
+    "sources_scanned": {
+      "bundled_zoe_starter_v293": 44,
+      "cycle11_dance_eliza": 4,
+      "cycle11_dance_flora": 3,
+      "cycle11_dance_gemma": 4,
+      "cycle11_dance_lumen": 4,
+      "cycle11_dance_mono": 3,
+      "cycle11_dance_sage": 4,
+      "cycle11_dance_tetra": 4,
+      "cycle11_dance_tosi": 2,
+      "cycle11_dance_zoe": 3,
+      "cycle12_blind_gauntlet": 14,
+      "cycle15_unseen_off25": 17,
+      "cycle17_shard_00_off000": 18
+    },
+    "master_cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/ZOE_MASTER_CRYSTALS.cpw",
+    "master_cpw_bytes": 10880,
+    "master_cpw_sectors_128b": 85,
+    "master_cpw_crc32_hex": "1573444a"
+  },
+  "l1_cpw_overlays": [
+    {
+      "name": "gem_n_crystal_monolayers.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gem_n_crystal_monolayers.cpw",
+      "bytes": 10880
+    },
+    {
+      "name": "gemma3_4b_claude_FULL_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+      "bytes": 55608455
+    },
+    {
+      "name": "gemma3_4b_claude_r16_dz2.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r16_dz2.cpw",
+      "bytes": 29765660
+    },
+    {
+      "name": "gemma3_4b_claude_r1_dz0_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz0_4bit.cpw",
+      "bytes": 1605853
+    },
+    {
+      "name": "gemma3_4b_claude_r1_dz1_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz1_4bit.cpw",
+      "bytes": 1205195
+    },
+    {
+      "name": "gemma3_4b_claude_r1_dz4.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz4.cpw",
+      "bytes": 1909200
+    },
+    {
+      "name": "gemma3_4b_claude_r1_dz6.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz6.cpw",
+      "bytes": 1887760
+    },
+    {
+      "name": "gemma3_4b_claude_r2_dz0_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r2_dz0_4bit.cpw",
+      "bytes": 3207456
+    },
+    {
+      "name": "gemma3_4b_claude_r2_dz1_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r2_dz1_4bit.cpw",
+      "bytes": 1975920
+    },
+    {
+      "name": "gemma3_4b_claude_r2_dz4.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r2_dz4.cpw",
+      "bytes": 3770832
+    },
+    {
+      "name": "gemma3_4b_claude_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r32.cpw",
+      "bytes": 2742401
+    },
+    {
+      "name": "gemma3_4b_claude_r4_dz0_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r4_dz0_4bit.cpw",
+      "bytes": 6284707
+    },
+    {
+      "name": "gemma3_4b_claude_r4_dz3.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r4_dz3.cpw",
+      "bytes": 7517654
+    },
+    {
+      "name": "gemma3_4b_claude_r8_dz0_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r8_dz0_4bit.cpw",
+      "bytes": 11972620
+    },
+    {
+      "name": "gemma3_4b_claude_r8_dz2.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r8_dz2.cpw",
+      "bytes": 15009148
+    },
+    {
+      "name": "gemma3_4b_docwriter_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_docwriter_r32.cpw",
+      "bytes": 2783532
+    },
+    {
+      "name": "gemma3_4b_qat_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_qat_r32.cpw",
+      "bytes": 2761629
+    },
+    {
+      "name": "hermes3_llama32_3b_FULL_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/hermes3_llama32_3b_FULL_r32.cpw",
+      "bytes": 52867393
+    },
+    {
+      "name": "llama32_3b_hermes3_r16.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/llama32_3b_hermes3_r16.cpw",
+      "bytes": 2338237
+    },
+    {
+      "name": "qwen35_4b_tweetwriter_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/qwen35_4b_tweetwriter_r32.cpw",
+      "bytes": 3197220
+    },
+    {
+      "name": "zoe-brain_fw_v2_local_isotope_gemma_3_4b_it_claude_q_r1_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/zoe-brain_fw_v2_local_isotope_gemma_3_4b_it_claude_q_r1_4bit.cpw",
+      "bytes": 1205195
+    },
+    {
+      "name": "zoe-brain_fw_v2_local_isotope_gemma_3_4b_it_claude_q_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/zoe-brain_fw_v2_local_isotope_gemma_3_4b_it_claude_q_r32.cpw",
+      "bytes": 55608455
+    },
+    {
+      "name": "zoe_fw_v2_armand0e_gemma_3_4b_gpt_5_codex_dist_r1_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/zoe_fw_v2_armand0e_gemma_3_4b_gpt_5_codex_dist_r1_4bit.cpw",
+      "bytes": 1382304
+    },
+    {
+      "name": "zoe_fw_v2_armand0e_gemma_3_4b_gpt_5_codex_dist_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/zoe_fw_v2_armand0e_gemma_3_4b_gpt_5_codex_dist_r32.cpw",
+      "bytes": 59216543
+    },
+    {
+      "name": "zoe_fw_v2_local_hf_archive_gemma_3_4b_it_claud_r1_4bit.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/zoe_fw_v2_local_hf_archive_gemma_3_4b_it_claud_r1_4bit.cpw",
+      "bytes": 1205195
+    },
+    {
+      "name": "zoe_fw_v2_local_hf_archive_gemma_3_4b_it_claud_r32.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/zoe_fw_v2_local_hf_archive_gemma_3_4b_it_claud_r32.cpw",
+      "bytes": 55608455
+    },
+    {
+      "name": "sage_cycle10_v2_kl_phi4.cpw",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle10_sage_v2_kl_phi4/sage_cycle10_v2_kl_phi4.cpw",
+      "bytes": 153344
+    }
+  ],
+  "sealed_cycles": {
+    "cycle11_9pid_dance": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/dance_9proc/DANCE9_CHOREOGRAPHY_REPORT.json",
+      "sha384": "4273e29db35b6c6b969b7cdc"
+    },
+    "cycle12_blind_gauntlet": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/public_gauntlet/CYCLE12_PUBLIC_GAUNTLET_REPORT.json",
+      "sha384": "67e1b7f177aabb1a08bb99ec",
+      "combined": {
+        "total_items": 50,
+        "arm_a_passed": 30,
+        "arm_a_pct": 60.0,
+        "arm_a_ci95": [
+          0.4618,
+          0.7239
+        ],
+        "arm_b_passed": 44,
+        "arm_b_pct": 88.0,
+        "arm_b_ci95": [
+          0.762,
+          0.9438
+        ],
+        "lift_pp": 28.0,
+        "b01_wins": 14,
+        "b10_losses": 0,
+        "mcnemar_p": 0.0001220703125
+      },
+      "gsm8k": {
+        "arm_a_passed": 11,
+        "arm_b_passed": 22,
+        "total": 25,
+        "mcnemar_p": 0.0009765625
+      },
+      "humaneval": {
+        "arm_a_passed": 19,
+        "arm_b_passed": 22,
+        "total": 25,
+        "mcnemar_p": 0.25
+      }
+    },
+    "cycle13_500pid_stress": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/stress_50x_forge/CYCLE13_50X_STRESS_REPORT.json",
+      "sha384": "91ed854f93f53a91e4d03724"
+    },
+    "cycle14_c99_mach_swarm": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/stress_50x_forge/CYCLE14_MACH_SWARM_REPORT.json",
+      "sha384": "322d702e3bf1a531cecdf19e",
+      "max_live_sessions_passed": 2000000,
+      "max_live_c99_cells_passed": 16000000
+    },
+    "cycle15_unseen_adversarial": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle15_unseen_off25/CYCLE15_UNSEEN_ADVERSARIAL_REPORT.json",
+      "sha384": "b114e961975b62e72d51fd06",
+      "combined": {
+        "total_items": 50,
+        "arm_a_passed": 29,
+        "arm_a_pct": 58.0,
+        "arm_a_ci95": [
+          0.4423,
+          0.7062
+        ],
+        "arm_b_passed": 46,
+        "arm_b_pct": 92.0,
+        "arm_b_ci95": [
+          0.8116,
+          0.9685
+        ],
+        "lift_pp": 34.0,
+        "b01_wins": 17,
+        "b10_losses": 0,
+        "mcnemar_p": 1.52587890625e-05
+      },
+      "gsm8k": {
+        "arm_a_passed": 12,
+        "arm_b_passed": 24,
+        "total": 25,
+        "mcnemar_p": 0.00048828125
+      },
+      "humaneval": {
+        "arm_a_passed": 17,
+        "arm_b_passed": 22,
+        "total": 25,
+        "mcnemar_p": 0.0625
+      }
+    },
+    "cycle16_c99_mach_swarm_v2": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/stress_50x_forge/CYCLE16_MACH_V2_REPORT.json",
+      "sha384": "5fc52761271ea160e80eb492",
+      "max_live_sessions_passed": 20000000,
+      "max_live_c99_cells_passed": 160000000
+    },
+    "cycle19_c99_mach_swarm_v3_128b": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/stress_50x_forge/CYCLE19_MACH_V3_128B_REPORT.json",
+      "sha384": "4eea2a2210e823a7cf0833be",
+      "max_live_sessions_passed": 100000000,
+      "max_live_c99_cells_passed": 800000000
+    },
+    "cycle17_full314_marathon": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle17_full314/CYCLE17_FULL314_AGGREGATE_REPORT.json",
+      "sha384": "0941ee4a703a08ed9efb8795",
+      "combined": {
+        "total": 50,
+        "arm_a_passed": 30,
+        "arm_a_pct": 60.0,
+        "arm_a_ci95": [
+          0.4618,
+          0.7239
+        ],
+        "arm_b_passed": 48,
+        "arm_b_pct": 96.0,
+        "arm_b_ci95": [
+          0.8654,
+          0.989
+        ],
+        "lift_pp": 36.0,
+        "b01_wins": 18,
+        "b10_losses": 0,
+        "mcnemar_p": 7.62939453125e-06,
+        "total_items": 50
+      },
+      "gsm8k": {
+        "arm_a_passed": 11,
+        "arm_b_passed": 23,
+        "total": 25,
+        "mcnemar_p": 0.00048828125
+      },
+      "humaneval": {
+        "arm_a_passed": 19,
+        "arm_b_passed": 25,
+        "total": 25,
+        "mcnemar_p": 0.03125
+      }
+    },
+    "cycle18_lever2_selfplay_lora": {
+      "present": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/CYCLE18_LEVER2_SELFPLAY_REPORT.json",
+      "sha384": "7c269ef58d9c55d6f7c3f3f4"
+    }
+  },
+  "default_creative_config_updated": true,
+  "default_creative_config_sha384": "19981b9548c1f1f11a6589d26c4d865990dbd738ac9bbe732c85366094bc77339cc49cfdef71e399a61da14aa0c0cce4",
+  "elapsed_sec": 0.012,
+  "sha384": "e83acf788376cf17329089ffaf21eac54e8ac745c2f5b276c594dba018b655bb690c0a36ac3c5d56c3cb32a49f238611"
+}

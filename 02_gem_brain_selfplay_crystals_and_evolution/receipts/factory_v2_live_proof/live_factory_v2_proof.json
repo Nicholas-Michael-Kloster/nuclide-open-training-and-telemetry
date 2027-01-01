@@ -1,0 +1,90 @@
+{
+  "base_math_accreted_crystals": [
+    "m01",
+    "m02",
+    "m03"
+  ],
+  "m04_pot_passed": false,
+  "m04_pot_val": null,
+  "m04_pot_reason": "pot_syntax_error:'(' was never closed",
+  "unseen_iso_raw_pass": 0,
+  "unseen_iso_pot_pass": 3,
+  "unseen_iso_cas_hits": 0,
+  "unseen_iso_rows": [
+    {
+      "id": "im01",
+      "exact_cas_hit": false,
+      "raw_ok": false,
+      "raw_text": "2216",
+      "pot_ok": true,
+      "pot_val": "2886",
+      "skills_retrieved": 2
+    },
+    {
+      "id": "im02",
+      "exact_cas_hit": false,
+      "raw_ok": false,
+      "raw_text": "1530",
+      "pot_ok": true,
+      "pot_val": "2109",
+      "skills_retrieved": 2
+    },
+    {
+      "id": "im03",
+      "exact_cas_hit": false,
+      "raw_ok": false,
+      "raw_text": "73",
+      "pot_ok": true,
+      "pot_val": "53",
+      "skills_retrieved": 2
+    },
+    {
+      "id": "im04",
+      "exact_cas_hit": false,
+      "raw_ok": false,
+      "raw_text": "The quadratic equation is x\u00b2 - 1",
+      "pot_ok": false,
+      "pot_val": null,
+      "skills_retrieved": 2
+    }
+  ],
+  "live_ask_zoe_k_band": {
+    "enabled": true,
+    "mode": "diverge",
+    "tau_max": 0.25,
+    "mean_raw_k_band": 0.324385,
+    "mean_tsallis_k_band": 0.836667,
+    "mean_tsallis_tail_leak": 0.0,
+    "abstain_widen_tokens": 0
+  },
+  "live_ask_zoe_eq18": {
+    "tokens_probed": 24,
+    "max_a_tau": 3,
+    "mean_phi4": 0.7916,
+    "decision_gate": "GATHER_MORE"
+  },
+  "live_ask_zoe_answer": "Imagine a narrow doorway. A bandpass filter is like that \u2013 it lets people (frequencies) of a certain height pass through while blocking those too tall or too short.",
+  "live_g6_passed": true,
+  "live_g6_violations": {
+    "em_dash": 0,
+    "hype": 0
+  },
+  "hf_receipt_sha384": "163a9339ccf0062f91358cea",
+  "hf_receipt_clean_no_home": true,
+  "live_atom_status_summary": {
+    "total_cycles": 2,
+    "total_promoted": 0,
+    "active_orbitals": [
+      [
+        "zoe",
+        1,
+        0
+      ]
+    ],
+    "queue": {
+      "pending": 0,
+      "claimed": 3,
+      "completed": 0
+    }
+  }
+}

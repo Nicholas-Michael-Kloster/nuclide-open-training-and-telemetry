@@ -1,0 +1,777 @@
+{
+  "contract": "nuclide-gem-n-lever2-dk-selfplay-lora/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "utc": "2026-12-31T23:05:51Z",
+  "corpus": {
+    "contract": "nuclide-gem-n-lever2-dk-selfplay-lora/v1.0",
+    "axiom": "measurement != evidence != belief update != action",
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "utc": "2026-12-31T23:05:51Z",
+    "oracle_gold_labels_used": 0,
+    "jsonl_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/lever2_dk_selfplay_corpus.jsonl",
+    "harvested_rows": 19,
+    "verified_rows": 15,
+    "lever3_ambiguous_rows": 4,
+    "harvested_item_ids": [
+      "HumanEval/16",
+      "HumanEval/20",
+      "HumanEval/25",
+      "HumanEval/26",
+      "HumanEval/33",
+      "HumanEval/39",
+      "HumanEval/40",
+      "HumanEval/6",
+      "c01",
+      "c02",
+      "c03",
+      "lever3_ambig_01",
+      "lever3_ambig_02",
+      "lever3_ambig_03",
+      "lever3_ambig_04",
+      "m01",
+      "m02",
+      "s03",
+      "s04"
+    ],
+    "excluded_holdout_count": 20,
+    "train_holdout_overlap": 0,
+    "skipped_excluded": 0,
+    "skipped_low_dk": 1,
+    "skipped_f17_shortcut_poison": 62,
+    "reject_f17_shortcuts": true,
+    "sources_used": {
+      "cycle15_unseen_off25": 5,
+      "cycle12_blind_gauntlet": 3,
+      "master_zoe_crystals": 7,
+      "lever3_ambiguous_probes": 4
+    },
+    "jsonl_valid": true,
+    "jsonl_errors": [],
+    "corpus_sha384": "fba75f606b49801a5795eef130dd95cdef3c6a00f9af5fea69ca2b79523f419111269ba9616d85d057eaa609aba9aac7",
+    "sha384": "f9fc17a4529343d0b9d485932416e60649da30655a726185b433c6d12549de0b18e975d90581c520e32824b718d4d64f"
+  },
+  "dry_run_harvest_only": false,
+  "training": {
+    "ok": true,
+    "contract": "gem-mixed-f16-lora-studio/v1.0",
+    "timestamp_utc": "2026-12-31T23:41:52Z",
+    "wall_s": 2160.49,
+    "mode": "train_and_patch",
+    "partner_id": "zoe-lever2-v2",
+    "name": "zoe-lever2-v2",
+    "role_label": "Zoe Sovereign Lever-2 Zero-Label D_K Self-Play F16 Specialist",
+    "desk_motto": "Zero-label cross-family D_K self-play -> KL+Phi4 Mixed-F16 LoRA -> C99 CSPC .CPW.",
+    "architecture": "qwen2",
+    "vendor_family": "qwen",
+    "base_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+    "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-f16-lora.npz",
+    "out_gguf": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-qwen2-mixed-f16.gguf",
+    "out_sha384": "e18c3a269dabc642b9445f35fae78a480f7074c621a68e41a3a217187a23d0f4b2d8b831b3b481782f8d83d8918303ff",
+    "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/Modelfile.zoe-lever2-v2_f16_lora",
+    "ollama_latest": "zoe-lever2-v2:latest",
+    "ollama_v": "zoe-lever2-v2:f16-lora",
+    "active_tag": "zoe-lever2-v2:latest",
+    "rank": 8,
+    "alpha": 16.0,
+    "permute_llama_qk": false,
+    "disk_budget": {
+      "ok": true,
+      "target_dir": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2",
+      "mount_probe": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2",
+      "free_bytes": 97111945216,
+      "free_gb": 90.44,
+      "total_gb": 914.78,
+      "required_bytes": 1559067507,
+      "required_gb": 1.45,
+      "shortfall_bytes": 0,
+      "shortfall_gb": 0.0,
+      "breakdown": {
+        "max_isotope_bytes": 397807936,
+        "download_bytes": 79561588,
+        "master_q8_bytes": 405764095,
+        "quant_bytes": 0,
+        "reserve_bytes": 1073741824,
+        "required_bytes": 1559067507,
+        "required_gb": 1.45
+      },
+      "suggested_pool": null,
+      "remediation": "Disk budget OK (90.44 GB free >= 1.45 GB required on /home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2)."
+    },
+    "supply_chain_criticals": 0,
+    "dataset_report": {
+      "ok": true,
+      "contract": "gem-mixed-f16-lora-studio/v1.0",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/lever2_dk_selfplay_corpus.jsonl",
+      "pair_count": 19,
+      "duplicate_prompts": 0,
+      "em_dash_rows": 0,
+      "secret_hits": [],
+      "avg_words_per_pair": 124.9,
+      "est_tokens_per_pair": 169,
+      "dataset_sha384": "9f9e84feb4db329f99892ae9375be3eedf537bf662a08c663cdf5ba74b8b94137d0e4d533ac7e5920a771bafda5d9c5c",
+      "errors": []
+    },
+    "train_report": {
+      "ok": true,
+      "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-f16-lora.npz",
+      "hf_model_id": "/home/cowboy/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/7ae557604adf67be50417f59c2c2f167def9a775",
+      "n_pairs": 19,
+      "ambiguous_pair_count": 4,
+      "lever3_dual_regime_active": true,
+      "n_wrapped_projections": 6,
+      "layer_indices": [
+        22,
+        23
+      ],
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_ce": 1.26896,
+          "train_kl": 0.00025,
+          "train_phi4_pen": 0.011043,
+          "mean_train_phi4": 0.80055,
+          "train_total": 0.62994,
+          "train_a_tilde_pen": 0.081216,
+          "mean_ambig_a_tilde": 1.63275,
+          "mean_ambig_phi4": 0.65116
+        },
+        {
+          "epoch": 2,
+          "train_ce": 1.26584,
+          "train_kl": 0.00037,
+          "train_phi4_pen": 0.011002,
+          "mean_train_phi4": 0.79993,
+          "train_total": 0.62639,
+          "train_a_tilde_pen": 0.079631,
+          "mean_ambig_a_tilde": 1.64165,
+          "mean_ambig_phi4": 0.64813
+        }
+      ],
+      "train_s": 2107.39
+    },
+    "f14_audit": {
+      "ok": true,
+      "contract": "gem-mixed-f16-lora-studio/v1.0",
+      "gguf_patch_contract": "gem-gguf-mixed-f16/v2.2",
+      "base_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+      "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-f16-lora.npz",
+      "architecture": "qwen2",
+      "audited_tensors": 6,
+      "total_adapter_tensors": 6,
+      "missing_in_base": [],
+      "mean_q4_0_cos_retention": 0.074107,
+      "mean_f16_cos_retention": 0.995436,
+      "f14_erasure_tensors": 6,
+      "recommend_mixed_f16": true,
+      "items": [
+        {
+          "tensor": "blk.22.attn_output.weight",
+          "source_ggml_type": 6,
+          "shape": [
+            896,
+            896
+          ],
+          "dw_rms": 4.9e-05,
+          "q4_0_cos_retention": 0.070394,
+          "f16_cos_retention": 0.995812,
+          "f14_erasure_detected": true
+        },
+        {
+          "tensor": "blk.22.attn_q.weight",
+          "source_ggml_type": 6,
+          "shape": [
+            896,
+            896
+          ],
+          "dw_rms": 4.6e-05,
+          "q4_0_cos_retention": 0.07393,
+          "f16_cos_retention": 0.99552,
+          "f14_erasure_detected": true
+        },
+        {
+          "tensor": "blk.22.attn_v.weight",
+          "source_ggml_type": 6,
+          "shape": [
+            128,
+            896
+          ],
+          "dw_rms": 5.4e-05,
+          "q4_0_cos_retention": 0.082305,
+          "f16_cos_retention": 0.994315,
+          "f14_erasure_detected": true
+        },
+        {
+          "tensor": "blk.23.attn_output.weight",
+          "source_ggml_type": 6,
+          "shape": [
+            896,
+            896
+          ],
+          "dw_rms": 5.2e-05,
+          "q4_0_cos_retention": 0.071937,
+          "f16_cos_retention": 0.996787,
+          "f14_erasure_detected": true
+        },
+        {
+          "tensor": "blk.23.attn_q.weight",
+          "source_ggml_type": 6,
+          "shape": [
+            896,
+            896
+          ],
+          "dw_rms": 4.6e-05,
+          "q4_0_cos_retention": 0.072884,
+          "f16_cos_retention": 0.995127,
+          "f14_erasure_detected": true
+        },
+        {
+          "tensor": "blk.23.attn_v.weight",
+          "source_ggml_type": 6,
+          "shape": [
+            128,
+            896
+          ],
+          "dw_rms": 5.3e-05,
+          "q4_0_cos_retention": 0.073191,
+          "f16_cos_retention": 0.995054,
+          "f14_erasure_detected": true
+        }
+      ],
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "tokens_used": 0
+      },
+      "receipt_sha384": "f8b0361507b73dc48be474094df3415aac970c4a686a5ef8c132603f6e931d3e749f0843e069bce16dbb57e58ff5f203"
+    },
+    "patch_receipt": {
+      "contract": "gem-gguf-mixed-f16/v2.2",
+      "patched_tensors": 6,
+      "total_tensors": 290,
+      "mean_f16_cos_retention": 0.995476,
+      "min_f16_cos_retention": 0.994388,
+      "gguf_bytes": 402323776,
+      "constitutional": {
+        "axiom": "measurement != evidence != belief update != action",
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "external_actions": 0,
+        "tokens_used": 0
+      },
+      "receipt_sha384": "be250b69e2a82d404cda803c82f83a0099ec5d500e9113c11164ae36b94cc43e1ae3c534bbd1ca29f85f2c5f3b4931a9"
+    },
+    "standalone_adapter": {
+      "write_receipt": {
+        "contract": "gem-gguf-mixed-f16/v2.2",
+        "adapter_name": "zoe-lever2-v2-f16-lora",
+        "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-qwen2-lora-f16.gguf",
+        "architecture": "qwen2",
+        "rank": 8,
+        "alpha": 16.0,
+        "precision": "F16",
+        "tensor_count": 12,
+        "file_size_bytes": 149248,
+        "file_sha384": "4ce5496fd666c931d77fc72b097eaccad4dfacc263096d9077d7738bafb1356ef5dd8808818b79907cca9ebe2bbb0b78",
+        "constitutional": {
+          "axiom": "measurement != evidence != belief update != action",
+          "advisory_only": true,
+          "clinical_action_authorized": false,
+          "cure_claim": false,
+          "wet_lab_validation_required": true,
+          "sentience_claimed": false,
+          "zoe_clone_claimed": false,
+          "l5_agi_qualified": false,
+          "external_actions": 0,
+          "tokens_used": 0
+        },
+        "receipt_sha384": "e025acb0ee0b4371ccf0944e53b61ddbbf2ad1ee4250a1eb8aeee6701c32a90cd7e4189f85b3393de0590996fc2a8a33"
+      },
+      "verify_receipt": {
+        "ok": true,
+        "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-qwen2-lora-f16.gguf",
+        "architecture": "qwen2",
+        "alpha": 16.0,
+        "pair_count": 6,
+        "tensor_count": 12,
+        "ranks": [
+          8
+        ],
+        "all_f16": true,
+        "zero_chat_template": true,
+        "file_size_bytes": 149248,
+        "file_sha384": "4ce5496fd666c931d77fc72b097eaccad4dfacc263096d9077d7738bafb1356ef5dd8808818b79907cca9ebe2bbb0b78",
+        "errors": []
+      },
+      "ok": true
+    },
+    "registrations": {
+      "v": {
+        "ok": true,
+        "tag": "zoe-lever2-v2:f16-lora",
+        "modelfile": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/Modelfile.zoe-lever2-v2_f16-lora",
+        "modelfile_sha384": "4c827aaaa21cc3c0f81171086d85a46d623b0582220d2dbaa06db3632fde7b6f7cb7050e080665b598ce0f70fbfd1fb2"
+      },
+      "latest": {
+        "ok": true,
+        "tag": "zoe-lever2-v2:latest",
+        "modelfile": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/Modelfile.zoe-lever2-v2_latest",
+        "modelfile_sha384": "f1d2c01cd37a7a13d66580e3f2eda99e9f97d29d0e173b08f64ced083dde61fb18c77f77b8c2bc09cd2f5635bc5c343d"
+      }
+    },
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "5e07bec52966edcf681d844343f3417a5e2903f788aa3b1ec1f36ba305577d59c6734803524560d420b9f190d312a520",
+    "report_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2_f16_lora_report.json"
+  },
+  "f14_retention": {
+    "audited_q5_0_tensors": 6,
+    "mean_dw_rms": 5e-05,
+    "mean_q4_0_cos_retention": 0.074107,
+    "mean_q5_0_cos_retention": 0.074371,
+    "mean_f16_cos_retention": 0.995476,
+    "f14_q5_0_erasure_detected": true
+  },
+  "cpw_delta": {
+    "contract": "nuclide-sage-mixed-f16-lora-rotation/v1.0",
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/ZOE_LEVER2_SELFPLAY_LORA.cpw",
+    "n_tensors": 6,
+    "raw_f16_lora_bytes": 147456,
+    "raw_i8_lora_bytes": 73728,
+    "cpw_file_bytes": 76800,
+    "cpm_128b_sectors": 600,
+    "fits_144mb_floppy": true,
+    "compression_ratio_vs_base_gguf": 5179.79,
+    "compression_ratio_vs_f16_lora": 1.92,
+    "mean_delta_cos": 0.999974,
+    "min_delta_cos": 0.999971,
+    "cpw_crc32c_hex": "14d7093f",
+    "bit_exact_ok": true,
+    "deadzone_tau": 1,
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "sha384": "84757b1b3e61536c72e5776df371c2cabf7becd37bf991a9056ece9e135840820a020cf2a390621dfd4c764f03e71744"
+  },
+  "unseen_eval": {
+    "before_tag": "qwen2.5:0.5b",
+    "after_tag": "zoe-lever2-v2:latest",
+    "eval_offset": 125,
+    "train_eval_overlap": 0,
+    "total_items": 20,
+    "gsm8k_before": 5,
+    "gsm8k_after": 3,
+    "gsm8k_total": 10,
+    "humaneval_before": 1,
+    "humaneval_after": 0,
+    "humaneval_total": 10,
+    "before_passed": 6,
+    "after_passed": 3,
+    "before_pct": 30.0,
+    "after_pct": 15.0,
+    "after_ci95": [
+      0.0524,
+      0.3604
+    ],
+    "lift_pp": -15.0,
+    "b01_wins": 2,
+    "b10_losses": 5,
+    "mcnemar_p": 0.453125,
+    "heldout_djs": {
+      "checked": true,
+      "before_correct": 6,
+      "after_correct": 3,
+      "total": 16,
+      "mean_djs": 0.252129,
+      "max_djs": 0.88162,
+      "djs_gate_pass": false
+    },
+    "promotion_gate": "BLOCKED_REGRESSION",
+    "items": [
+      {
+        "id": "gsm8k_0125",
+        "domain": "math",
+        "before_ok": false,
+        "after_ok": false,
+        "before_val": 9.0,
+        "after_val": 17.0,
+        "gold": 10.0
+      },
+      {
+        "id": "gsm8k_0126",
+        "domain": "math",
+        "before_ok": true,
+        "after_ok": false,
+        "before_val": 82.0,
+        "after_val": null,
+        "gold": 82.0
+      },
+      {
+        "id": "gsm8k_0127",
+        "domain": "math",
+        "before_ok": true,
+        "after_ok": false,
+        "before_val": 120.0,
+        "after_val": null,
+        "gold": 120.0
+      },
+      {
+        "id": "gsm8k_0128",
+        "domain": "math",
+        "before_ok": false,
+        "after_ok": true,
+        "before_val": 260.0,
+        "after_val": 880.0,
+        "gold": 880.0
+      },
+      {
+        "id": "gsm8k_0129",
+        "domain": "math",
+        "before_ok": false,
+        "after_ok": false,
+        "before_val": null,
+        "after_val": -600000.0,
+        "gold": 10000.0
+      },
+      {
+        "id": "gsm8k_0130",
+        "domain": "math",
+        "before_ok": true,
+        "after_ok": false,
+        "before_val": 30.0,
+        "after_val": null,
+        "gold": 30.0
+      },
+      {
+        "id": "gsm8k_0131",
+        "domain": "math",
+        "before_ok": true,
+        "after_ok": false,
+        "before_val": 940.0,
+        "after_val": null,
+        "gold": 940.0
+      },
+      {
+        "id": "gsm8k_0132",
+        "domain": "math",
+        "before_ok": false,
+        "after_ok": false,
+        "before_val": 48.0,
+        "after_val": 12.0,
+        "gold": 60.0
+      },
+      {
+        "id": "gsm8k_0133",
+        "domain": "math",
+        "before_ok": false,
+        "after_ok": true,
+        "before_val": 6.5,
+        "after_val": 13.0,
+        "gold": 13.0
+      },
+      {
+        "id": "gsm8k_0134",
+        "domain": "math",
+        "before_ok": true,
+        "after_ok": true,
+        "before_val": 720.0,
+        "after_val": 720.0,
+        "gold": 720.0
+      },
+      {
+        "id": "HumanEval/125",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/126",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/127",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/128",
+        "domain": "coding",
+        "before_ok": true,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/129",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/130",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/131",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/132",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/133",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      },
+      {
+        "id": "HumanEval/134",
+        "domain": "coding",
+        "before_ok": false,
+        "after_ok": false
+      }
+    ]
+  },
+  "lever4_keystone_cpw": {
+    "contract": "nuclide-gem-n-lever4-keystone-fp16-cpw/v1.0",
+    "out_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/ZOE_LEVER4_KEYSTONE_LORA.cpw",
+    "tensors_packed": 12,
+    "total_weights": 73728,
+    "total_keystones_fp16": 0,
+    "keystone_fraction": 0.0,
+    "raw_fp32_bytes": 294912,
+    "cpw_file_bytes": 35584,
+    "cpm_sectors": 278,
+    "compression_vs_fp32": 8.288,
+    "mean_naive_int4_cosine": 0.996275,
+    "mean_csk4_cosine": 0.996275,
+    "mean_naive_djs_bits": 0.0,
+    "mean_csk4_djs_bits": 0.0,
+    "bundle_crc32c": "f5543825",
+    "alpha": 16.0,
+    "tensors": [
+      {
+        "tensor": "blk.22.attn_output.weight__A",
+        "shape": [
+          8,
+          896
+        ],
+        "raw_phi4": 0.12565,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.997328,
+        "csk4_cos": 0.997328,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.22.attn_output.weight__B",
+        "shape": [
+          896,
+          8
+        ],
+        "raw_phi4": 0.131281,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.994864,
+        "csk4_cos": 0.994864,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.22.attn_q.weight__A",
+        "shape": [
+          8,
+          896
+        ],
+        "raw_phi4": 0.125851,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.99729,
+        "csk4_cos": 0.99729,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.22.attn_q.weight__B",
+        "shape": [
+          896,
+          8
+        ],
+        "raw_phi4": 0.132882,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.994496,
+        "csk4_cos": 0.994496,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.22.attn_v.weight__A",
+        "shape": [
+          8,
+          896
+        ],
+        "raw_phi4": 0.125801,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.997303,
+        "csk4_cos": 0.997303,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.22.attn_v.weight__B",
+        "shape": [
+          128,
+          8
+        ],
+        "raw_phi4": 0.208804,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.99632,
+        "csk4_cos": 0.99632,
+        "csk4_bytes": 544
+      },
+      {
+        "tensor": "blk.23.attn_output.weight__A",
+        "shape": [
+          8,
+          896
+        ],
+        "raw_phi4": 0.126122,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.997254,
+        "csk4_cos": 0.997254,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.23.attn_output.weight__B",
+        "shape": [
+          896,
+          8
+        ],
+        "raw_phi4": 0.130519,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.995151,
+        "csk4_cos": 0.995151,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.23.attn_q.weight__A",
+        "shape": [
+          8,
+          896
+        ],
+        "raw_phi4": 0.126075,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.997385,
+        "csk4_cos": 0.997385,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.23.attn_q.weight__B",
+        "shape": [
+          896,
+          8
+        ],
+        "raw_phi4": 0.132585,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.99451,
+        "csk4_cos": 0.99451,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.23.attn_v.weight__A",
+        "shape": [
+          8,
+          896
+        ],
+        "raw_phi4": 0.126088,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.997399,
+        "csk4_cos": 0.997399,
+        "csk4_bytes": 3616
+      },
+      {
+        "tensor": "blk.23.attn_v.weight__B",
+        "shape": [
+          128,
+          8
+        ],
+        "raw_phi4": 0.209106,
+        "keystone_count": 0,
+        "rho": 1.0,
+        "naive_int4_cos": 0.995996,
+        "csk4_cos": 0.995996,
+        "csk4_bytes": 544
+      }
+    ]
+  },
+  "vdi_4backends": {
+    "png_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/cycle18_lever2_vdi.png",
+    "png_bytes": 14418,
+    "pbm_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/cycle18_lever2_mono1.pbm",
+    "pbm_bytes": 64971,
+    "gem_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/cycle18_lever2.gem",
+    "gem_bytes": 2918,
+    "gem_records": 79,
+    "svg_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/cycle18_lever2.svg",
+    "svg_bytes": 5648,
+    "ellipse_count": 0,
+    "all_4_backends_verified": true
+  },
+  "elapsed_sec": 2536.328,
+  "sha384": "7dae6f20115ed0fa47010294295642da84cbe95f37680d64fc7b5d8531654686d54adeea81944ea9b3cde97b8241dd18"
+}

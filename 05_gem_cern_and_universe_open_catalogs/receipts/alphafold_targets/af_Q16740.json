@@ -1,0 +1,81 @@
+{
+  "alphamissense": {
+    "amb_count": 369,
+    "canonical_variants": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9949,
+        "protein_variant": "D190A"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9975,
+        "protein_variant": "Y118A"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9138,
+        "protein_variant": "S153A"
+      }
+    ],
+    "lben_count": 1728,
+    "lpath_count": 3166,
+    "lpath_fraction": 0.6016,
+    "mean_pathogenicity": 0.6418,
+    "source": "live_alphamissense_v6",
+    "top_hotspots": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C86K"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "F105P"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D134I"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D134M"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D134W"
+      }
+    ],
+    "total_variants": 5263
+  },
+  "am_annotations_url": "https://alphafold.ebi.ac.uk/files/AF-Q16740-F1-aa-substitutions.csv",
+  "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q16740-F1-model_v6.cif",
+  "constitutional": {
+    "attribution": "Nicholas Michael Kloster, March 6, 2026; Google DeepMind AlphaFold/AlphaMissense",
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "external_actions": 0,
+    "l5_agi_qualified": false,
+    "measurement_only": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe-deepmind-science/v1",
+  "description": "ATP-dependent Clp protease proteolytic subunit, mitochondrial",
+  "entry_id": "AF-Q16740-F1",
+  "fraction_plddt_confident": 0.097,
+  "fraction_plddt_very_high": 0.617,
+  "gene": "CLPP",
+  "global_plddt": 82.31,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q16740-F1-model_v6.pdb",
+  "receipt_sha256": "b8aa58a3e766284534a3e4a7e091945a589fc1174e9280b8dd57ee93b20ffe36",
+  "role": "Mitochondrial ClpP protease \u2014 direct allosteric agonist target of ONC201 (dordaviprone) in H3K27M DMG",
+  "sequence_length": 277,
+  "source_mode": "live_alphafold_v6",
+  "uniprot": "Q16740"
+}

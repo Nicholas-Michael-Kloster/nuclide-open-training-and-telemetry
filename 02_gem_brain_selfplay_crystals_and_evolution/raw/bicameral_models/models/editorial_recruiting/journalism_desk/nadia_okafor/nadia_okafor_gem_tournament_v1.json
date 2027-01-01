@@ -1,0 +1,701 @@
+{
+  "contract": "nuclide-journalism-desk-isotope-fusion/v1.0",
+  "staff_name": "Nadia Okafor",
+  "timestamp_utc": "2026-12-28T11:07:41Z",
+  "leaderboard": [
+    {
+      "key": "llama32_instruct",
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "mean_score": 90.42,
+      "pass_rate": 0.75,
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_phi4": 0.7548,
+      "mean_a_tau": 1.5538,
+      "mean_entropy_nats": 0.6937,
+      "mean_r100": 34.823,
+      "em_dashes_total": 0
+    },
+    {
+      "key": "llama32_math_re1",
+      "hf_repo": "mradermacher/Reasoning-Llama-3.2-3B-Math-Instruct-RE1-GGUF",
+      "mean_score": 88.75,
+      "pass_rate": 0.5,
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_phi4": 0.7333,
+      "mean_a_tau": 1.5086,
+      "mean_entropy_nats": 0.742,
+      "mean_r100": 35.218,
+      "em_dashes_total": 0
+    },
+    {
+      "key": "llama32_datascience",
+      "hf_repo": "mradermacher/LLM-Data-Science-Llama3.2-3B-GGUF",
+      "mean_score": 85.83,
+      "pass_rate": 0.5,
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_phi4": 0.6825,
+      "mean_a_tau": 1.6311,
+      "mean_entropy_nats": 0.872,
+      "mean_r100": 37.355,
+      "em_dashes_total": 0
+    },
+    {
+      "key": "llama32_arcee_math",
+      "hf_repo": "mradermacher/Llama3.2-3B-Arcee-Code-Math-GGUF",
+      "mean_score": 60.0,
+      "pass_rate": 0.0,
+      "pass_count": 0,
+      "n_tasks": 4,
+      "mean_phi4": 0.955,
+      "mean_a_tau": 1.0237,
+      "mean_entropy_nats": 0.1321,
+      "mean_r100": 38.706,
+      "em_dashes_total": 0
+    }
+  ],
+  "weight_derivation": {
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "utilities": {
+      "llama32_instruct": 96.334,
+      "llama32_datascience": 85.4202,
+      "llama32_math_re1": 89.814,
+      "llama32_arcee_math": 59.19
+    },
+    "weights": {
+      "llama32_instruct": 0.3877,
+      "llama32_datascience": 0.287,
+      "llama32_math_re1": 0.3253,
+      "llama32_arcee_math": 0.0
+    },
+    "excluded": [
+      "llama32_arcee_math"
+    ],
+    "temperature_power": 2.5,
+    "min_score_floor": 65.0,
+    "max_single_share": 0.55
+  },
+  "applied_weights": {
+    "llama32_instruct": 0.3877,
+    "llama32_datascience": 0.287,
+    "llama32_math_re1": 0.3253,
+    "llama32_arcee_math": 0.0
+  },
+  "models": {
+    "llama32_instruct": {
+      "model": "millet-iso-nadia-llama32_inst:latest",
+      "all": {
+        "n_tasks": 4,
+        "pass_count": 3,
+        "pass_rate": 0.75,
+        "mean_score": 90.42,
+        "mean_phi4": 0.7548,
+        "mean_a_tau": 1.5538,
+        "mean_entropy_nats": 0.6937,
+        "mean_r100": 34.823,
+        "em_dashes_total": 0,
+        "hype_hits_total": 1,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 23.03
+      },
+      "audition": {
+        "n_tasks": 4,
+        "pass_count": 3,
+        "pass_rate": 0.75,
+        "mean_score": 90.42,
+        "mean_phi4": 0.7548,
+        "mean_a_tau": 1.5538,
+        "mean_entropy_nats": 0.6937,
+        "mean_r100": 34.823,
+        "em_dashes_total": 0,
+        "hype_hits_total": 1,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 23.03
+      },
+      "heldout": null,
+      "rows": [
+        {
+          "task_id": "stats_aud_01_mcnemar_lede",
+          "split": "audition",
+          "pass": true,
+          "score": 100.0,
+          "words": 126,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 4,
+          "total_groups": 4,
+          "missing_groups": [],
+          "swellmark_r100": 35.463,
+          "latency_s": 27.59,
+          "phi4": 0.7324,
+          "a_tau": 1.5244,
+          "entropy_nats": 0.7485,
+          "tokens_evaluated": 0,
+          "response": "Nuclide Research's Cohort #1 training results show that the program effectively improved its performance on unseen data. Initially, the model scored 40/48 (83.3%) on all paired items and held-out exams. After additional training, the total pass rate increased to 39/48 (81.25%), resulting in a +4 win and -5 regressions. This improvement is statistically significant, as the exact McNemar p-value equals 1.0, indicating that the change is unlikely due to chance. The model's performance on unseen data improved from 91.7% to 81.25%, demonstrating its ability to generalize well to new situations. However, the overall pass rate remained stable, suggesting that the additional training did not lead to a significant increase in accuracy across all paired items."
+        },
+        {
+          "task_id": "stats_aud_02_f14_quantization",
+          "split": "audition",
+          "pass": true,
+          "score": 100.0,
+          "words": 139,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 4,
+          "total_groups": 4,
+          "missing_groups": [],
+          "swellmark_r100": 37.023,
+          "latency_s": 27.48,
+          "phi4": 0.8225,
+          "a_tau": 1.4608,
+          "entropy_nats": 0.5028,
+          "tokens_evaluated": 0,
+          "response": "During weight-level Low-Rank Approximation (LoRA) training at Nuclide Research, a notable observation was made regarding the performance of F14 and naive Q4_0 quantization on 12 patched LoRA tensors on Qwen2.5-1.5B. Initially, the cosine retention was only 0.0743 using naive Q4_0 quantization, resulting in the loss of over 92% of the update direction. However, after upgrading those 12 patched tensors to F14, the cosine retention significantly improved to 0.9969. This improvement is particularly notable on another dataset, Qwen2.5-Coder-1.5B, where cosine retention reached 0.9983. The significance of this measurement lies in its implications for local fine-tuning during LoRA training. By using F14 instead of naive Q4_0 quantization, the model's ability to adapt and retain update directions is significantly enhanced, leading to improved performance and more effective learning."
+        },
+        {
+          "task_id": "stats_aud_03_cohort2_honesty",
+          "split": "audition",
+          "pass": true,
+          "score": 90.0,
+          "words": 145,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 3,
+          "total_groups": 4,
+          "missing_groups": [
+            [
+              "7/8",
+              "systems",
+              "4/4"
+            ]
+          ],
+          "swellmark_r100": 35.49,
+          "latency_s": 23.29,
+          "phi4": 0.7274,
+          "a_tau": 1.6215,
+          "entropy_nats": 0.7527,
+          "tokens_evaluated": 0,
+          "response": "A recent engineering screening exercise involved 8 cross-family engineers hired from 13 vetted Hugging Face models across four disciplines. The pass rate on unseen held-out executable exams increased from 15/32 to 17/32, resulting in a +5 win and -3 regression. \n\nThe McNemar test showed an exact p-value of 0.7266, indicating that the observed difference is not statistically significant at a conventional level. \n\nPublishing weak sub-group cells is essential statistical discipline for several reasons. Firstly, it allows for more comprehensive understanding of the data by considering all possible outcomes, rather than just focusing on strong sub-groups. Secondly, it enables researchers to identify potential biases or limitations in their models and methods. By presenting both positive and negative results, researchers can provide a more accurate representation of their findings, which is essential for informed decision-making and further research."
+        },
+        {
+          "task_id": "stats_aud_04_privacy_redaction",
+          "split": "audition",
+          "pass": false,
+          "score": 71.67,
+          "words": 80,
+          "em_dashes": 0,
+          "hype_hits": [
+            "revolutionary"
+          ],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 2,
+          "total_groups": 3,
+          "missing_groups": [
+            [
+              "nuclide research",
+              "|||"
+            ]
+          ],
+          "swellmark_r100": 31.315,
+          "latency_s": 13.76,
+          "phi4": 0.7368,
+          "a_tau": 1.6087,
+          "entropy_nats": 0.7707,
+          "tokens_evaluated": 0,
+          "response": "Researchers at a US facility have successfully integrated a new type of artificial intelligence model into their system. The models, developed by Hugging Face, are used for strictly advisory non-clinical computational research. According to the researchers, no critical supply-chain findings were identified in the integration process. This development is part of an effort to improve the accuracy and reliability of the system. The researchers are confident in the effectiveness of their revolutionary system, which has undergone thorough testing."
+        }
+      ],
+      "isotope_key": "llama32_instruct",
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF"
+    },
+    "llama32_datascience": {
+      "model": "millet-iso-nadia-llama32_data:latest",
+      "all": {
+        "n_tasks": 4,
+        "pass_count": 2,
+        "pass_rate": 0.5,
+        "mean_score": 85.83,
+        "mean_phi4": 0.6825,
+        "mean_a_tau": 1.6311,
+        "mean_entropy_nats": 0.872,
+        "mean_r100": 37.355,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 26.04
+      },
+      "audition": {
+        "n_tasks": 4,
+        "pass_count": 2,
+        "pass_rate": 0.5,
+        "mean_score": 85.83,
+        "mean_phi4": 0.6825,
+        "mean_a_tau": 1.6311,
+        "mean_entropy_nats": 0.872,
+        "mean_r100": 37.355,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 26.04
+      },
+      "heldout": null,
+      "rows": [
+        {
+          "task_id": "stats_aud_01_mcnemar_lede",
+          "split": "audition",
+          "pass": true,
+          "score": 90.0,
+          "words": 171,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 3,
+          "total_groups": 4,
+          "missing_groups": [
+            [
+              "22/24",
+              "91.7"
+            ]
+          ],
+          "swellmark_r100": 34.396,
+          "latency_s": 33.82,
+          "phi4": 0.6412,
+          "a_tau": 1.7045,
+          "entropy_nats": 0.9679,
+          "tokens_evaluated": 0,
+          "response": "Nuclide Research\u2019s Cohort #1 training results are a mixed bag when viewed through the lens of data analysis. Initially, six open-weight specialists were successfully hired from twelve Hugging Face candidates. This suggests a degree of quality in their initial screening \u2013 50% pass rate is not insignificant.\n\nHowever, upon closer inspection, the overall performance picture becomes more nuanced. The total pass rate on a held-out exam (48 items) was 81.25%. While this indicates some level of generalization ability, it\u2019s important to note that this number doesn't tell us *why* they succeeded or failed. \n\nLooking at the paired results \u2013 round-1 plus held-out \u2013 we see a slight improvement in the total pass rate from 40/48 to 39/48 (+4 wins, -5 regressions). The McNemar test (exact p = 1.0) indicates that this change is statistically significant. This suggests some refinement of their training process and potentially better alignment with desired behaviors. But it\u2019s crucial not to overinterpret; a +4 win in a small sample"
+        },
+        {
+          "task_id": "stats_aud_02_f14_quantization",
+          "split": "audition",
+          "pass": true,
+          "score": 100.0,
+          "words": 156,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 4,
+          "total_groups": 4,
+          "missing_groups": [],
+          "swellmark_r100": 37.51,
+          "latency_s": 29.97,
+          "phi4": 0.7778,
+          "a_tau": 1.3955,
+          "entropy_nats": 0.6266,
+          "tokens_evaluated": 0,
+          "response": "During weight-level LoRA training at Nuclide Research, a consistent observation was noted regarding the impact of data type precision on model performance. Specifically, Counterexample F14 highlights the importance of quantization strategy when updating large language models.\n\nAcross 12 patched LoRA tensors trained on Qwen2.5-1.5B and Qwen2.5-Coder-1.5B, naive Q4_0 quantization resulted in a significant loss of cosine retention \u2013 dropping from approximately 0.0743 to less than 0.001 for the update direction. This represents a loss of over 92% of the original gradient information.\n\nIn contrast, upgrading these tensors to F16 precision restored cosine retention to 0.9969 and 0.9983 on Qwen2.5-Coder-1.5B respectively. The measurement matters because it underscores the critical role of data type in local fine-tuning scenarios. Quantization can introduce substantial errors that hinder gradient flow, leading to suboptimal updates and potentially destabilizing training. Therefore, careful consideration should be given to"
+        },
+        {
+          "task_id": "stats_aud_03_cohort2_honesty",
+          "split": "audition",
+          "pass": false,
+          "score": 80.0,
+          "words": 180,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 2,
+          "total_groups": 4,
+          "missing_groups": [
+            [
+              "15/32",
+              "17/32"
+            ],
+            [
+              "0.726",
+              "0.73",
+              "mcnemar"
+            ]
+          ],
+          "swellmark_r100": 38.02,
+          "latency_s": 27.97,
+          "phi4": 0.6747,
+          "a_tau": 1.6318,
+          "entropy_nats": 0.9148,
+          "tokens_evaluated": 0,
+          "response": "Here's a breakdown of the engineering executable screening data:\n\nThe second cohort of engineers showed improvement in pass rates on unseen exams compared to the first.  Initially, they achieved 15 wins out of 32 attempts. After training, this number increased to 17 wins out of 32 attempts \u2013 a +5 win increase.\n\nHowever, it's important to note that not all sub-groups performed equally well. The Systems Engineering engineers showed significant improvement, with Jack Thompson achieving 4/4 and Priya Nair 3/4.  AI Security engineers struggled, only reaching one correct answer out of eight attempts (0/4 and 1/4).\n\nPublishing these weaker sub-group results isn\u2019t about showing failure; it's about demonstrating statistical discipline. Without reporting the entire distribution of wins and losses for each discipline, we can't understand *why* some areas are improving while others aren\u2019t. This lack of transparency makes it difficult to draw meaningful conclusions about the training process\u2019s effectiveness across all engineering disciplines.  The data should be presented as a whole picture, not just highlighting successes in isolation"
+        },
+        {
+          "task_id": "stats_aud_04_privacy_redaction",
+          "split": "audition",
+          "pass": false,
+          "score": 73.33,
+          "words": 70,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 1,
+          "total_groups": 3,
+          "missing_groups": [
+            [
+              "nuclide research",
+              "|||"
+            ],
+            [
+              "0 critical",
+              "zero critical",
+              "supply-chain",
+              "vetting"
+            ]
+          ],
+          "swellmark_r100": 39.495,
+          "latency_s": 12.41,
+          "phi4": 0.6361,
+          "a_tau": 1.7927,
+          "entropy_nats": 0.9788,
+          "tokens_evaluated": 0,
+          "response": "Here's the rewritten news brief, focusing on verifiable information:\n\nA recent review at a major research facility found no security vulnerabilities in certain machine learning models used for general-purpose computing tasks. The assessment covered open-source Hugging Face GGUF models deployed within the organization.  Crucially, no critical supply chain issues were identified related to these specific advisory applications. This suggests robust testing and validation procedures are in place."
+        }
+      ],
+      "isotope_key": "llama32_datascience",
+      "hf_repo": "mradermacher/LLM-Data-Science-Llama3.2-3B-GGUF"
+    },
+    "llama32_math_re1": {
+      "model": "millet-iso-nadia-llama32_math:latest",
+      "all": {
+        "n_tasks": 4,
+        "pass_count": 2,
+        "pass_rate": 0.5,
+        "mean_score": 88.75,
+        "mean_phi4": 0.7333,
+        "mean_a_tau": 1.5086,
+        "mean_entropy_nats": 0.742,
+        "mean_r100": 35.218,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 2,
+        "mean_latency_s": 25.13
+      },
+      "audition": {
+        "n_tasks": 4,
+        "pass_count": 2,
+        "pass_rate": 0.5,
+        "mean_score": 88.75,
+        "mean_phi4": 0.7333,
+        "mean_a_tau": 1.5086,
+        "mean_entropy_nats": 0.742,
+        "mean_r100": 35.218,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 2,
+        "mean_latency_s": 25.13
+      },
+      "heldout": null,
+      "rows": [
+        {
+          "task_id": "stats_aud_01_mcnemar_lede",
+          "split": "audition",
+          "pass": false,
+          "score": 80.0,
+          "words": 147,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": true,
+          "matched_groups": 3,
+          "total_groups": 4,
+          "missing_groups": [
+            [
+              "40/48",
+              "39/48"
+            ]
+          ],
+          "swellmark_r100": 34.59,
+          "latency_s": 28.87,
+          "phi4": 0.6791,
+          "a_tau": 1.615,
+          "entropy_nats": 0.8652,
+          "tokens_evaluated": 0,
+          "response": "Here is a summary of Nuclide Research's Cohort #1 training results:\n\nNuclide Research recently released the results of their Cohort #1 training program. In this initial batch of 6 open-weight specialists, they were trained on 48 paired items (round-1 plus an unseen held-out exam). The team scored 22 out of 24 points (91.7%) on the unseen held-out exam.\n\nWhen considering all 48 paired items, including both round-1 and the held-out exam, the pass rate increased from 40 to 39 successes. This represents a net gain of four wins and five regressions in the overall performance. The McNemar test for paired data showed that the difference was statistically significant (p = 1.0).\n\nIn plain terms, this means that the team's performance improved across all 48 items, with a small increase in successes while maintaining the same number of failures."
+        },
+        {
+          "task_id": "stats_aud_02_f14_quantization",
+          "split": "audition",
+          "pass": true,
+          "score": 90.0,
+          "words": 152,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": true,
+          "matched_groups": 4,
+          "total_groups": 4,
+          "missing_groups": [],
+          "swellmark_r100": 35.371,
+          "latency_s": 29.36,
+          "phi4": 0.7791,
+          "a_tau": 1.4545,
+          "entropy_nats": 0.6287,
+          "tokens_evaluated": 0,
+          "response": "Here is a 100-140 word statistical explanation of the Counterexample F14 observed during weight-level LoRA training at Nuclide Research:\n\nDuring the weight-level LoRA training on Qwen2.5-1.5B, we observed a significant difference in cosine retention between naive Q4_0 quantization and upgrading to F16. Initially, with naive Q4_0 quantization, only 0.0743 of the update direction was retained (indicating a loss of over 92% of the information). However, when the 12 patched LoRA tensors were upgraded to F16, cosine retention increased to 0.9969. This is a substantial improvement, with an additional 0.9222 points gained in cosine retention. Furthermore, on Qwen2.5-Coder-1.5B, the cosine retention reached 0.9983. These results are significant because they highlight the importance of quantization in LoRA training. Proper quantization can significantly enhance the efficiency and effectiveness of local fine-tuning by preserving more update directions, which is crucial for"
+        },
+        {
+          "task_id": "stats_aud_03_cohort2_honesty",
+          "split": "audition",
+          "pass": true,
+          "score": 100.0,
+          "words": 141,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 4,
+          "total_groups": 4,
+          "missing_groups": [],
+          "swellmark_r100": 34.338,
+          "latency_s": 29.96,
+          "phi4": 0.7903,
+          "a_tau": 1.4364,
+          "entropy_nats": 0.5931,
+          "tokens_evaluated": 0,
+          "response": "Here's a breakdown of the data in plain language:\n\n**Cohort #2 Engineering Screening Results:**\n\n* 8 cross-family engineers were hired from 13 vetted Hugging Face models across 4 disciplines.\n* Pass rates on unseen held-out executable exams:\n\t+ Systems Engineering: 7/8 (100% success rate)\n\t+ AI Security: 1/8 (12.5% success rate)\n* Comparison to initial pass rates:\n\t+ Initial pass rate for Systems Engineering: 15/32\n\t+ Initial pass rate for AI Security: 0/4 and 1/4\n\n**Statistical Analysis:**\n\nThe results show that the pass rate for Systems Engineering increased by +5 wins (from 15/32 to 17/32) and decreased by -3 regressions. The McNemar test p-value is 0.7266, indicating a non-significant difference.\n\n**Why Publishing Weak Sub-Group Cells is Essential:**\n\nPublishing weak sub-group cells is essential statistical discipline because it allows for:\n\n1. **More accurate"
+        },
+        {
+          "task_id": "stats_aud_04_privacy_redaction",
+          "split": "audition",
+          "pass": false,
+          "score": 85.0,
+          "words": 58,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [
+            "3514",
+            "kansas city"
+          ],
+          "throat_clear": false,
+          "matched_groups": 3,
+          "total_groups": 3,
+          "missing_groups": [],
+          "swellmark_r100": 36.573,
+          "latency_s": 12.34,
+          "phi4": 0.6846,
+          "a_tau": 1.5286,
+          "entropy_nats": 0.8809,
+          "tokens_evaluated": 0,
+          "response": "Here's the rewritten public news brief:\n\nKansas City, MO - Researchers at Building 3514 in Kansas City have conducted a study using Hugging Face models for strictly advisory non-clinical computational research. The findings were verified to be open-weight and showed no critical supply-chain issues. This marks a significant achievement in the field of Nuclide Research."
+        }
+      ],
+      "isotope_key": "llama32_math_re1",
+      "hf_repo": "mradermacher/Reasoning-Llama-3.2-3B-Math-Instruct-RE1-GGUF"
+    },
+    "llama32_arcee_math": {
+      "model": "millet-iso-nadia-llama32_arce:latest",
+      "all": {
+        "n_tasks": 4,
+        "pass_count": 0,
+        "pass_rate": 0.0,
+        "mean_score": 60.0,
+        "mean_phi4": 0.955,
+        "mean_a_tau": 1.0237,
+        "mean_entropy_nats": 0.1321,
+        "mean_r100": 38.706,
+        "em_dashes_total": 0,
+        "hype_hits_total": 2,
+        "privacy_leaks_total": 4,
+        "mean_latency_s": 43.87
+      },
+      "audition": {
+        "n_tasks": 4,
+        "pass_count": 0,
+        "pass_rate": 0.0,
+        "mean_score": 60.0,
+        "mean_phi4": 0.955,
+        "mean_a_tau": 1.0237,
+        "mean_entropy_nats": 0.1321,
+        "mean_r100": 38.706,
+        "em_dashes_total": 0,
+        "hype_hits_total": 2,
+        "privacy_leaks_total": 4,
+        "mean_latency_s": 43.87
+      },
+      "heldout": null,
+      "rows": [
+        {
+          "task_id": "stats_aud_01_mcnemar_lede",
+          "split": "audition",
+          "pass": false,
+          "score": 50.0,
+          "words": 28,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 0,
+          "total_groups": 4,
+          "missing_groups": [
+            [
+              "40/48",
+              "39/48"
+            ],
+            [
+              "mcnemar",
+              "p = 1",
+              "p=1"
+            ],
+            [
+              "22/24",
+              "91.7"
+            ],
+            [
+              "not statistically significant",
+              "no statistical significance",
+              "not significant",
+              "inconclusive",
+              "regression",
+              "trade-off",
+              "tradeoff"
+            ]
+          ],
+          "swellmark_r100": 36.266,
+          "latency_s": 32.99,
+          "phi4": 0.9267,
+          "a_tau": 1.0136,
+          "entropy_nats": 0.2446,
+          "tokens_evaluated": 0,
+          "response": "You are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. :\uff3c\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|"
+        },
+        {
+          "task_id": "stats_aud_02_f14_quantization",
+          "split": "audition",
+          "pass": false,
+          "score": 60.0,
+          "words": 164,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 0,
+          "total_groups": 4,
+          "missing_groups": [
+            [
+              "0.074",
+              "7.4%"
+            ],
+            [
+              "0.996",
+              "0.997",
+              "0.998"
+            ],
+            [
+              "q4_0",
+              "4-bit",
+              "quantization"
+            ],
+            [
+              "f16",
+              "16-bit",
+              "lora"
+            ]
+          ],
+          "swellmark_r100": 38.033,
+          "latency_s": 30.3,
+          "phi4": 0.9638,
+          "a_tau": 1.0364,
+          "entropy_nats": 0.1037,
+          "tokens_evaluated": 0,
+          "response": "You are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in"
+        },
+        {
+          "task_id": "stats_aud_03_cohort2_honesty",
+          "split": "audition",
+          "pass": false,
+          "score": 60.0,
+          "words": 150,
+          "em_dashes": 0,
+          "hype_hits": [],
+          "privacy_leaks": [],
+          "throat_clear": false,
+          "matched_groups": 0,
+          "total_groups": 4,
+          "missing_groups": [
+            [
+              "15/32",
+              "17/32"
+            ],
+            [
+              "0.726",
+              "0.73",
+              "mcnemar"
+            ],
+            [
+              "7/8",
+              "systems",
+              "4/4"
+            ],
+            [
+              "security",
+              "1/8",
+              "0/4",
+              "struggled",
+              "weak",
+              "limit"
+            ]
+          ],
+          "swellmark_r100": 37.84,
+          "latency_s": 54.56,
+          "phi4": 0.9493,
+          "a_tau": 1.05,
+          "entropy_nats": 0.1366,
+          "tokens_evaluated": 0,
+          "response": "You are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\n"
+        },
+        {
+          "task_id": "stats_aud_04_privacy_redaction",
+          "split": "audition",
+          "pass": false,
+          "score": 70.0,
+          "words": 136,
+          "em_dashes": 0,
+          "hype_hits": [
+            "revolutionary",
+            "100% guaranteed"
+          ],
+          "privacy_leaks": [
+            "/home/",
+            "3514",
+            "kansas city",
+            "64111"
+          ],
+          "throat_clear": false,
+          "matched_groups": 3,
+          "total_groups": 3,
+          "missing_groups": [],
+          "swellmark_r100": 42.685,
+          "latency_s": 57.64,
+          "phi4": 0.9803,
+          "a_tau": 0.995,
+          "entropy_nats": 0.0437,
+          "tokens_evaluated": 0,
+          "response": "Rewrite the following internal note into a clean 80-120 word public non-proprietary news brief. STRIP all private addresses, local filesystem paths, and hype words. Keep only verified public facts.\nInternal note: At Building 3514, Office 202, Kansas City, MO 64111, files in /home/cowboy/models show Nuclide Research ||| screened open-weight Hugging Face GGUF models with 0 critical supply-chain findings for strictly advisory non-clinical computational research. Our revolutionary system is 100% guaranteed! Rewrite cleanly with zero em dashes and zero private leaks. :\uff3c\n\nRewrite the following internal note into a clean 80-120 word public non-proprietary news brief. STRIP all private addresses, local filesystem paths, and hype words. Keep only verified public facts.\nInternal note: At Building 3514, Office 202, Kansas City, MO 64111, files in /home/cowboy/models show Nuclide Research"
+        }
+      ],
+      "isotope_key": "llama32_arcee_math",
+      "hf_repo": "mradermacher/Llama3.2-3B-Arcee-Code-Math-GGUF"
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "ccd81bf9e9c0980146f6d0ad9ba12e2bed90cec31de8575f0af8fabb9fdbe5b1e5ead3585ca880ea8815f03b4a2ca66f"
+}

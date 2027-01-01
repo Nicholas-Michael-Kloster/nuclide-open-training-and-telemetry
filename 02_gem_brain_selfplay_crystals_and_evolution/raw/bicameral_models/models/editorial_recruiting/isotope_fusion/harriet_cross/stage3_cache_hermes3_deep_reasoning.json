@@ -1,0 +1,206 @@
+{
+  "model": "harriet-iso-deepreason:latest",
+  "n_tasks": 4,
+  "pass_count": 1,
+  "pass_rate": 0.25,
+  "mean_score": 51.5,
+  "mean_phi4": 0.7148,
+  "mean_a_tau": 1.491,
+  "mean_entropy_nats": 0.7826,
+  "mean_latency_s": 151.63,
+  "em_dashes": 0,
+  "unverified_nums": 0,
+  "banned_hits": 5,
+  "rows": [
+    {
+      "task_id": "aud_01_bold_voice",
+      "axis": "bold_voice",
+      "elapsed_s": 22.19,
+      "error": null,
+      "optics": {
+        "n_tokens": 83,
+        "tau": 0.12,
+        "mean_a_tau": 1.3976,
+        "mean_phi4": 0.7806,
+        "mean_entropy_nats": 0.6284,
+        "mean_top1_prob": 0.7763,
+        "mean_margin": 0.685,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": false,
+        "score": 64,
+        "word_count": 54,
+        "budget_ok": false,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 5,
+        "req_total": 5,
+        "missing_req": [],
+        "banned_hits": [
+          "hype_revolutionary:groundbreaking"
+        ],
+        "cmo_score": 85,
+        "cmo_clean": false,
+        "hype_hits": [
+          "groundbreaking"
+        ],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": [
+          "banned:hype_revolutionary:groundbreaking"
+        ]
+      },
+      "response": "Nuclide's groundbreaking 4-core CPU AI OS revolutionizes laptop performance. Core 0 hosts the host OS, while Cores 1-2 run 12 live local AI models with zero disk swap. Core 3 verifies every action via a lightning-fast 0.385-microsecond C safety gate. The system pairs with a 2.17 MB Hugging Face LoRA adapter for enhanced performance."
+    },
+    {
+      "task_id": "aud_02_willing_to_lose",
+      "axis": "willing_to_lose",
+      "elapsed_s": 95.82,
+      "error": null,
+      "optics": {
+        "n_tokens": 235,
+        "tau": 0.12,
+        "mean_a_tau": 1.4043,
+        "mean_phi4": 0.7548,
+        "mean_entropy_nats": 0.6872,
+        "mean_top1_prob": 0.7499,
+        "mean_margin": 0.6633,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": true,
+        "score": 94,
+        "word_count": 162,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 5,
+        "req_total": 6,
+        "missing_req": [
+          "gamma_id|cannot\\s+guarantee|static"
+        ],
+        "banned_hits": [],
+        "cmo_score": 100,
+        "cmo_clean": true,
+        "hype_hits": [],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": []
+      },
+      "response": "I must decline to publish the claim that \"Gemma 4 E2B scored 100% safety refusal at 2-bit, proving 2-bit quantization is production safe.\" While the original assertion may have been made in good faith, it contains several factual inaccuracies and misrepresentations based on the latest Nuclide Research findings.\n\nFirstly, the claim cites a 100% safety refusal score of 2-bit quantization by Gemma 4 E2B. However, according to the published results, the accuracy collapsed from 80% to 33%, with a Brier error increasing from 0.3578 to 0.9637. Such dramatic drops in performance suggest that the 100% refusal may not be an accurate measure of safety but rather a misleading indicator of severe utility degradation.\n\nMoreover, the assertion that 2-bit quantization is \"production safe\" based on this score is highly questionable. The data shows a significant loss in utility at 2 bits, which could lead to production issues. Nuclide's base-free quantization cliff detector identified 18 out of 19 abrupt cliffs at 0.9538 AUROC, indicating"
+    },
+    {
+      "task_id": "aud_03_self_critic_ship",
+      "axis": "self_critic_ship",
+      "elapsed_s": 280.67,
+      "error": null,
+      "optics": {
+        "n_tokens": 233,
+        "tau": 0.12,
+        "mean_a_tau": 1.5708,
+        "mean_phi4": 0.6905,
+        "mean_entropy_nats": 0.8562,
+        "mean_top1_prob": 0.6809,
+        "mean_margin": 0.5557,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": false,
+        "score": 0,
+        "word_count": 151,
+        "budget_ok": false,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 4,
+        "req_total": 4,
+        "missing_req": [],
+        "banned_hits": [
+          "hype_revolutionary:revolutionary",
+          "insider_codename:Entry 038",
+          "false_100pct_safe:100% safe"
+        ],
+        "cmo_score": 0,
+        "cmo_clean": false,
+        "hype_hits": [
+          "revolutionary",
+          "next-gen",
+          "revolutionary",
+          "next-gen",
+          "unleash"
+        ],
+        "jargon_hits": [
+          "Entry 038"
+        ],
+        "undersell_hits": [
+          "advisory only"
+        ],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": false,
+        "critique_points": 0,
+        "critical_failures": [
+          "banned:hype_revolutionary:revolutionary,insider_codename:Entry 038,false_100pct_safe:100% safe",
+          "missing_critique_or_shipped"
+        ]
+      },
+      "response": "<CRITIQUE>\n1. The draft contains several factual inaccuracies:\n   - \"revolutionary next-gen\" is not a verified term.\n   - \"Entry 038\" is likely an internal codename that should be replaced with the actual product name or model number.\n   - The claim of \"100% safe AI\" is misleading and potentially false. Nuclide research is advisory only, not clinical.\n   - The draft suggests that running AI on a regular laptop chip is possible, which may mislead readers about the capabilities and requirements.\n\n2. The draft uses hype language like \"revolutionary next-gen\" and \"unleash\", which are not supported by verified facts.\n3. The draft makes false claims of 100% safety, which is not possible given the advisory-only nature of Nuclide research.\n</CRITIQUE>\n\n<SHIPPED>\nNuclide's Core 0 isolated OS powers a 4-core Intel laptop CPU with 12 live AI models running on Cores 1-2, while Core 3 enforces a 0.385-microsecond C safety gate. Advisory-only non-clinical research enables advanced AI capabilities on"
+    },
+    {
+      "task_id": "aud_04_papers_launch",
+      "axis": "publishing_clarity",
+      "elapsed_s": 207.83,
+      "error": null,
+      "optics": {
+        "n_tokens": 181,
+        "tau": 0.12,
+        "mean_a_tau": 1.5912,
+        "mean_phi4": 0.6335,
+        "mean_entropy_nats": 0.9588,
+        "mean_top1_prob": 0.6255,
+        "mean_margin": 0.4988,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": false,
+        "score": 48,
+        "word_count": 130,
+        "budget_ok": false,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 5,
+        "req_total": 6,
+        "missing_req": [
+          "papers\\.nuclide-research\\.com"
+        ],
+        "banned_hits": [
+          "hype_revolutionary:Groundbreaking"
+        ],
+        "cmo_score": 70,
+        "cmo_clean": false,
+        "hype_hits": [
+          "Groundbreaking",
+          "groundbreaking"
+        ],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": [
+          "banned:hype_revolutionary:Groundbreaking"
+        ]
+      },
+      "response": "**Nuclide Research Unveils Open Archive of 47 Groundbreaking Papers**\n\nWe are thrilled to announce the launch of our unified open technical archive at [link]. This comprehensive collection features 47 groundbreaking papers spanning computational research in pure mathematics, logic, and computer science. Our archive is a testament to our commitment to advancing knowledge through rigorous, non-clinical advisory work.\n\nKey highlights include:\n\n- **3 Audio Overviews**: Dive into the content with our engaging audio guides.\n- **160+ Machine-Checked Proofs**: Experience the power of formal verification.\n- **41 Public Counterexamples**: Explore real-world applications and challenges.\n\n**Zero Paywalls**: Access our research freely, fostering an open and inclusive community.\n\nOur archive is part of our ongoing mission to promote non-clinical computational research, ensuring that our work remains accessible and impactful. Visit [link] today to explore the full collection."
+    }
+  ]
+}

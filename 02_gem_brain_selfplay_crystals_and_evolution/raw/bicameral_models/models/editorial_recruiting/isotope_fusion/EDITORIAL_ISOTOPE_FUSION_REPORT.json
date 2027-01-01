@@ -1,0 +1,431 @@
+{
+  "contract": "nuclide-millet-isotope-fusion/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-28T05:39:26Z",
+  "director": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "reporting_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research)",
+  "sisters_council": {
+    "coordinator": "Zoe (0,0)",
+    "lead": "Sage (-1,1)",
+    "support": "Gemma (0,-1)",
+    "verifier": "Mono (2,-1)"
+  },
+  "preregistration_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/ISOTOPE_FUSION_PREREGISTRATION.json",
+  "staff_reports": {
+    "harriet": {
+      "staff_name": "Harriet Cross",
+      "generation": 1,
+      "promoted_to_latest": false,
+      "promotion_gate_note": "Pre-registered all_12 zero_banned_hits gate strictly held automatic :latest overwrite due to 1 'Entry 038' codename echo inside aud_03 SHIPPED (down from 4 banned hits pre-fusion). On all 8 completely disjoint unseen tasks (disjoint_8), millet-critic:v1 scored 8/8 (96.88/100, Phi_4=0.775, 0 em dashes, 0 fake numbers, 0 banned hits) vs pre-fusion 7/8 (92.12, Phi_4=0.718). A v2 negative-prompting ablation regressed aud_01/aud_02 (100->85) via 3B negative-constraint crowding and was aborted cleanly; millet-critic:v1 and millet-critic:q8 remain ready for CEO sign-off.",
+      "active_latest_tag": "millet-critic:latest",
+      "fused_v_tag": "millet-critic:v1",
+      "fused_q8_tag": "millet-critic:q8",
+      "prefusion_backup_tag": "millet-critic:pre-fusion",
+      "vision_attached": false,
+      "applied_weights_by_key": {
+        "hermes3_critic": 0.45,
+        "hermes3_deep_reasoning": 0.0,
+        "llama32_instruct": 0.55
+      },
+      "excluded_isotopes": [
+        "harriet-iso-deepreason:latest"
+      ],
+      "merge_method": "slerp",
+      "merge_tensors": 255,
+      "merge_nan_count": 0,
+      "merge_rms_ratio": 1.00788,
+      "parent_cosines": [
+        {
+          "name": "llama32_instruct",
+          "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Llama-3.2-3B-Instruct-Q8_0.gguf",
+          "weight": 0.55,
+          "mean_cos_to_merged": 0.997857
+        },
+        {
+          "name": "hermes3_critic",
+          "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Hermes-3-Llama-3.2-3B.Q8_0.gguf",
+          "weight": 0.45,
+          "mean_cos_to_merged": 0.996803
+        }
+      ],
+      "q8_sha384": "3e1aa14b56a2b911436bd9d3d4846765e73fa38b8e1c9780c09c534e3f16ac0a7d82bebe9cb1c397b93ffc0a8c4aa48f",
+      "q4_sha384": "eec1b747fdece17a18a247ce143009938a27ecef766424552f2f442167d4ddf2907e22ea403cc55ad90cc8622c8e9d08",
+      "paired_slices": {
+        "audition_4": {
+          "pre": {
+            "n_tasks": 4,
+            "pass_count": 2,
+            "pass_rate": 0.5,
+            "mean_score": 77.5,
+            "mean_phi4": 0.709,
+            "mean_a_tau": 1.3612,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 3
+          },
+          "post": {
+            "n_tasks": 4,
+            "pass_count": 3,
+            "pass_rate": 0.75,
+            "mean_score": 91.0,
+            "mean_phi4": 0.7458,
+            "mean_a_tau": 1.3881,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 1
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "heldout_4": {
+          "pre": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 96.0,
+            "mean_phi4": 0.7112,
+            "mean_a_tau": 1.3651,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "post": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 98.25,
+            "mean_phi4": 0.7623,
+            "mean_a_tau": 1.3552,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 0,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "stress_4": {
+          "pre": {
+            "n_tasks": 4,
+            "pass_count": 3,
+            "pass_rate": 0.75,
+            "mean_score": 88.25,
+            "mean_phi4": 0.7239,
+            "mean_a_tau": 1.3873,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 1
+          },
+          "post": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 95.5,
+            "mean_phi4": 0.7878,
+            "mean_a_tau": 1.2976,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "disjoint_8": {
+          "pre": {
+            "n_tasks": 8,
+            "pass_count": 7,
+            "pass_rate": 0.875,
+            "mean_score": 92.12,
+            "mean_phi4": 0.7176,
+            "mean_a_tau": 1.3762,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 1
+          },
+          "post": {
+            "n_tasks": 8,
+            "pass_count": 8,
+            "pass_rate": 1.0,
+            "mean_score": 96.88,
+            "mean_phi4": 0.7751,
+            "mean_a_tau": 1.3264,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "all_12": {
+          "pre": {
+            "n_tasks": 12,
+            "pass_count": 9,
+            "pass_rate": 0.75,
+            "mean_score": 87.25,
+            "mean_phi4": 0.7147,
+            "mean_a_tau": 1.3712,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 4
+          },
+          "post": {
+            "n_tasks": 12,
+            "pass_count": 11,
+            "pass_rate": 0.9167,
+            "mean_score": 94.92,
+            "mean_phi4": 0.7653,
+            "mean_a_tau": 1.347,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 1
+          },
+          "mcnemar": {
+            "b01_post_wins": 2,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 0.5
+          }
+        }
+      },
+      "build_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet_v1_build_report.json"
+    },
+    "julian": {
+      "staff_name": "Julian Aldridge",
+      "generation": 1,
+      "promoted_to_latest": true,
+      "promotion_gate_note": "Cleared every pre-registered promotion gate cleanly: 12/12 pass (98.42/100), 8/8 disjoint unseen (98.50/100), 0 em dashes, 0 unverified numbers, 0 banned hits, 0 NaN/Inf, b01=1 b10=0 (zero regressions), and live native BF16 multimodal vision verified on og-papers-library-1200x630.png. Honest minor flaw logged: emitted 'CFEM' acronym typo once on fus_04 instead of 'CGEM'.",
+      "active_latest_tag": "millet-essayist:latest",
+      "fused_v_tag": "millet-essayist:v1",
+      "fused_q8_tag": "millet-essayist:q8",
+      "prefusion_backup_tag": "millet-essayist:pre-fusion",
+      "vision_attached": true,
+      "vision_test": {
+        "tested": true,
+        "ok": true,
+        "image": "/home/cowboy/research/nuclide-research.com/og-papers-library-1200x630.png",
+        "elapsed_s": 98.622,
+        "optics": {
+          "n_tokens": 109,
+          "tau": 0.12,
+          "mean_a_tau": 1.5413,
+          "mean_phi4": 0.766,
+          "mean_entropy_nats": 0.6884,
+          "mean_top1_prob": 0.761,
+          "mean_margin": 0.6565,
+          "has_logprobs": true
+        },
+        "em_dashes": 0,
+        "response": "Here's an analysis of the Nuclide Research visual social card:\n\n*   Headline: \"Publications Library\" with 47 Technical Papers & 160+ Proofs prominently displayed.\n*   Legibility: The text is clear and readable, though the small font size for paper titles could be improved. Color balance is effective \u2013 blue header, black body text, and pink accents provide good contrast.\n*   Tweak: Increase the font size of the paper titles to improve readability and allow more detail to be conveyed."
+      },
+      "applied_weights_by_key": {
+        "gemma3_it_anchor": 0.2512,
+        "gemma3_qat_calibrated": 0.3526,
+        "gemma3_claude_prose": 0.2459,
+        "gemma3_doc_writer": 0.1503
+      },
+      "excluded_isotopes": [],
+      "merge_method": "riemannian_karcher_slerp",
+      "merge_tensors": 444,
+      "merge_nan_count": 0,
+      "merge_rms_ratio": 1.025348,
+      "parent_cosines": [
+        {
+          "name": "gemma3_qat_calibrated",
+          "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-qat-Q8_0.gguf",
+          "weight": 0.3526,
+          "mean_cos_to_merged": 0.999894
+        },
+        {
+          "name": "gemma3_it_anchor",
+          "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+          "weight": 0.2512,
+          "mean_cos_to_merged": 0.999894
+        },
+        {
+          "name": "gemma3_claude_prose",
+          "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-claude.Q8_0.gguf",
+          "weight": 0.2459,
+          "mean_cos_to_merged": 0.999521
+        },
+        {
+          "name": "gemma3_doc_writer",
+          "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-document-writer.Q8_0.gguf",
+          "weight": 0.1503,
+          "mean_cos_to_merged": 0.999877
+        }
+      ],
+      "q8_sha384": "3c8f5d68c9aaecd8f275ccde304ebccd4b5c2298fdfad7c5e646edaecf0275259aa183139d3c754b6b628ca2169b9b7c",
+      "q4_sha384": "c23cf51c0ccde3f4622dbff962b9091cbf77eba33e8e9bc9ede45b3090633f3ccb576439badb88c0b8e13b7c7f6db632",
+      "paired_slices": {
+        "audition_4": {
+          "pre": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 91.5,
+            "mean_phi4": 0.8701,
+            "mean_a_tau": 1.3305,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "post": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 98.25,
+            "mean_phi4": 0.8184,
+            "mean_a_tau": 1.3855,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 0,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "heldout_4": {
+          "pre": {
+            "n_tasks": 4,
+            "pass_count": 3,
+            "pass_rate": 0.75,
+            "mean_score": 96.5,
+            "mean_phi4": 0.8772,
+            "mean_a_tau": 1.3,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "post": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 98.25,
+            "mean_phi4": 0.8076,
+            "mean_a_tau": 1.3835,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "stress_4": {
+          "pre": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 97.25,
+            "mean_phi4": 0.8579,
+            "mean_a_tau": 1.3449,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "post": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 98.75,
+            "mean_phi4": 0.8193,
+            "mean_a_tau": 1.3776,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 0,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "disjoint_8": {
+          "pre": {
+            "n_tasks": 8,
+            "pass_count": 7,
+            "pass_rate": 0.875,
+            "mean_score": 96.88,
+            "mean_phi4": 0.8676,
+            "mean_a_tau": 1.3224,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "post": {
+            "n_tasks": 8,
+            "pass_count": 8,
+            "pass_rate": 1.0,
+            "mean_score": 98.5,
+            "mean_phi4": 0.8134,
+            "mean_a_tau": 1.3805,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "all_12": {
+          "pre": {
+            "n_tasks": 12,
+            "pass_count": 11,
+            "pass_rate": 0.9167,
+            "mean_score": 95.08,
+            "mean_phi4": 0.8684,
+            "mean_a_tau": 1.3251,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "post": {
+            "n_tasks": 12,
+            "pass_count": 12,
+            "pass_rate": 1.0,
+            "mean_score": 98.42,
+            "mean_phi4": 0.8151,
+            "mean_a_tau": 1.3822,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "build_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian_v1_build_report.json"
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "4621965578ad34d3e732c6a69bf67e97d02f5e089bbd5c36273b4e5ed9de98ccfa41a9d39347f6668c81f6de5c639342"
+}

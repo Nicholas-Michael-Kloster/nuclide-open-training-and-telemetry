@@ -1,0 +1,46 @@
+{
+  "contract": "gem-explain-anything/v1",
+  "timestamp_unix": 1798687945.464,
+  "display_name": "GEM Workbench control",
+  "attr_name": "",
+  "widget_class": "Box",
+  "selected_text": "",
+  "visible_text": "",
+  "tooltip_text": "",
+  "ancestor_trail": [
+    "bp_dash_stack",
+    "bp_panel",
+    "pane_a",
+    "workspace_outer",
+    "shell_overlay"
+  ],
+  "ancestor_attrs": [
+    "bp_dash_stack",
+    "bp_panel",
+    "pane_a",
+    "workspace_outer",
+    "shell_overlay"
+  ],
+  "active_tab": "intercept",
+  "active_right_tab": "",
+  "session_id": "20261225T234338Z-8d50d5",
+  "event_count": 2695,
+  "event_row": {},
+  "sunburst_wedge": {},
+  "glossary_title": "GEM Workbench control",
+  "glossary_summary": "Interactive GEM Workbench element (GEM Workbench control). Use 'Ask AI Agent to Explain This' or '/btw' to have your live AI agent inspect its exact role, live session data, and source implementation.",
+  "glossary_source": "src/caustic/gtk_app.py",
+  "redacted_secret_hits": 0,
+  "redacted_secret_patterns": [],
+  "safety_invariants": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "redacted": true,
+    "external_actions": 0
+  }
+}

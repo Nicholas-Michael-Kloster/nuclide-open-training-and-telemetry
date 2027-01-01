@@ -1,0 +1,697 @@
+{
+  "contract": "nuclide-oakes-creative-isotope-fusion/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "family": "story",
+  "staff_name": "Theo Callahan",
+  "title": "Creative Concept Architect, Storyteller & Copy Editor",
+  "desk_name": "Black Bar Desk (Story & Craft)",
+  "desk_motto": "One sharp concrete image beats ten breathless adjectives.",
+  "ollama_tag": "oakes-story:latest",
+  "vendor_family": "meta_llama32",
+  "arch": "llama",
+  "param_label": "3.21B",
+  "vision_enabled": false,
+  "generation": 1,
+  "timestamp_utc": "2026-12-28T04:38:18Z",
+  "wall_s": 3735.4,
+  "vet_receipt_sha384": "99ff9d5ba9622a7c39895633d321d497a427c51dddb1271f2b8d76aca2b143a88b50461685968951105daaf05f31b091",
+  "compatible_isotopes": [
+    {
+      "key": "creative_writer",
+      "repo": "theprint/CreativeWriter-Llama3.2-3B-GGUF",
+      "file": "Llama-3.2-3B-CreativeWriter-Q8_0.gguf",
+      "sha384": "2cd8f3a1be020adf5e791d6856e93b4e7072bd4927c7869cd118879189b79d62ed10b767f191dbbb9c2315d99299b632"
+    },
+    {
+      "key": "writing_prompts",
+      "repo": "mradermacher/Llama3.2-3B-creative-writer-v0.1-GGUF",
+      "file": "Llama-3.2-3B-WritingPrompts-Q8_0.gguf",
+      "sha384": "d2da6a51c08e6178b9cd12ddc5336c71b1ddb4abd4ce3cb58adf062856ac11c7da7b5d035388a15c1970a296e6f5c41f"
+    },
+    {
+      "key": "roleplay_tuned",
+      "repo": "mradermacher/Llama-3.2-3B-Instruct-roleplay-tuned-GGUF",
+      "file": "Llama-3.2-3B-RoleplayTuned-Q8_0.gguf",
+      "sha384": "8b7ff22ff8c2341a0b8512d04ac03fe205780e10579419ab0676a20150be35279dc8d492c52f29a770bdabdc62e1db05"
+    },
+    {
+      "key": "creative_voice",
+      "repo": "mradermacher/Llama-3.2-3B-Creative-GGUF",
+      "file": "Llama-3.2-3B-Creative-Q8_0.gguf",
+      "sha384": "22e1314438a7d6684e4f30f9c298760605c6052a60b120d25ddaed4cc53691c7e7b0b927902b072e15c174164ffe8c46"
+    }
+  ],
+  "dropped_incompatible": [],
+  "weight_derivation": {
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "utilities": {
+      "oakes-iso-story-cwriter:latest": 74.4872,
+      "oakes-iso-story-wprompts:latest": 15.3625,
+      "oakes-iso-story-rptuned:latest": 84.0346,
+      "oakes-iso-story-creative:latest": 88.8375
+    },
+    "weights": {
+      "oakes-iso-story-cwriter:latest": 0.2561,
+      "oakes-iso-story-wprompts:latest": 0.0,
+      "oakes-iso-story-rptuned:latest": 0.3462,
+      "oakes-iso-story-creative:latest": 0.3977
+    },
+    "excluded": [
+      "oakes-iso-story-wprompts:latest"
+    ],
+    "temperature_power": 2.5,
+    "min_score_floor": 65.0,
+    "max_single_share": 0.5
+  },
+  "applied_weights": {
+    "oakes-iso-story-cwriter:latest": 0.2561,
+    "oakes-iso-story-wprompts:latest": 0.0,
+    "oakes-iso-story-rptuned:latest": 0.3462,
+    "oakes-iso-story-creative:latest": 0.3977
+  },
+  "merge_receipt": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "timestamp_utc": "2026-12-28T04:22:43Z",
+    "method": "riemannian_karcher_slerp",
+    "architecture": "llama",
+    "n_isotopes": 3,
+    "isotopes": [
+      {
+        "name": "creative_voice",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-Creative-Q8_0.gguf",
+        "weight": 0.3977,
+        "mean_cos_to_merged": 0.999439
+      },
+      {
+        "name": "roleplay_tuned",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-RoleplayTuned-Q8_0.gguf",
+        "weight": 0.3462,
+        "mean_cos_to_merged": 0.999632
+      },
+      {
+        "name": "creative_writer",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-CreativeWriter-Q8_0.gguf",
+        "weight": 0.2561,
+        "mean_cos_to_merged": 0.999348
+      }
+    ],
+    "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q8_0.gguf",
+    "out_bytes": 3421899872,
+    "out_sha384": "9b96e76ebcdb9927c9031899d186ed1451ce675ef9f05aa072e65039862efbd764ddee71c28cddfffafa7117eba57e8d",
+    "total_tensors": 255,
+    "merged_tensors": 255,
+    "passthrough_tensors": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "mean_rms_ratio": 1.001049,
+    "elapsed_s": 1897.15,
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "f58a2d2b1c18aa59b17c895cff27d562740edb9b52557e93c9aa698a2d69e0436cf859f63103ec75b64b895d5803d171",
+    "q4_k_m_quant": {
+      "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+      "quant_type": "Q4_K_M",
+      "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q8_0.gguf",
+      "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q4_K_M.gguf",
+      "dst_bytes": 2019378272,
+      "dst_sha384": "07d235188c424c72ef4078d99700f58bef2386139d8d89761c97395dc6048384753cd344f505855d05b7a22c29416245",
+      "elapsed_s": 425.83,
+      "receipt_sha384": "177f564abf268f11026593de10aadad19d8470fc9503ab75910d6e4959626cb1a4ef8597e5edae74fb62e34f10623a21"
+    }
+  },
+  "ollama_registrations": {
+    "v1": {
+      "ok": true,
+      "tag": "oakes-story:v1",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/Modelfile.oakes-story_v1",
+      "modelfile_sha384": "7e9b00a57fd07a3ac426413806b6dabb06682322e70a4bb561a3f04e54eda66505a91d505839fb232d784df398e5d88e"
+    },
+    "latest": {
+      "ok": true,
+      "tag": "oakes-story:latest",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/Modelfile.oakes-story_latest",
+      "modelfile_sha384": "afc614d76fd0862d16b82d1ac122910f079a41e49b744d1d592caa39c47963c91edce9c88f50c3fd163917520bd6e171"
+    },
+    "q8": {
+      "ok": true,
+      "tag": "oakes-story:q8",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/Modelfile.oakes-story_q8",
+      "modelfile_sha384": "80d7e92157d1e032681478d62895cab3e3c9cc8d1767fff4ce4f922e165ef07c8f35c688b8da8d451d6d0af1bcc7b144"
+    }
+  },
+  "tournament_leaderboard": [
+    {
+      "model": "oakes-iso-story-creative:latest",
+      "mean_score": 90.0,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_r100": 34.535,
+      "mean_phi4": 0.6655,
+      "mean_a_tau": 1.2403,
+      "mean_latency_s": 52.03,
+      "em_dashes_total": 0
+    },
+    {
+      "model": "cand-llama32-3b:latest",
+      "mean_score": 87.5,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_r100": 36.657,
+      "mean_phi4": 0.6902,
+      "mean_a_tau": 1.3996,
+      "mean_latency_s": 45.45,
+      "em_dashes_total": 0
+    },
+    {
+      "model": "oakes-iso-story-rptuned:latest",
+      "mean_score": 84.25,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_r100": 37.227,
+      "mean_phi4": 0.6929,
+      "mean_a_tau": 1.3594,
+      "mean_latency_s": 33.37,
+      "em_dashes_total": 0
+    },
+    {
+      "model": "oakes-iso-story-cwriter:latest",
+      "mean_score": 82.0,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_r100": 36.834,
+      "mean_phi4": 0.7055,
+      "mean_a_tau": 1.4195,
+      "mean_latency_s": 189.86,
+      "em_dashes_total": 5
+    },
+    {
+      "model": "oakes-iso-story-wprompts:latest",
+      "mean_score": 16.75,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_r100": 37.297,
+      "mean_phi4": 0.75,
+      "mean_a_tau": 1.1541,
+      "mean_latency_s": 128.3,
+      "em_dashes_total": 0
+    }
+  ],
+  "scores": {
+    "baseline_audition": {
+      "n_tasks": 4,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_score": 87.5,
+      "mean_r100": 36.657,
+      "mean_phi4": 0.6902,
+      "mean_a_tau": 1.3996,
+      "mean_entropy_nats": 0.7427,
+      "mean_latency_s": 45.45,
+      "em_dashes_total": 0
+    },
+    "baseline_heldout": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 96.0,
+      "mean_r100": 39.918,
+      "mean_phi4": 0.7465,
+      "mean_a_tau": 1.4528,
+      "mean_entropy_nats": 0.6703,
+      "mean_latency_s": 25.3,
+      "em_dashes_total": 0
+    },
+    "fused_audition_singleshot": {
+      "n_tasks": 4,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_score": 91.5,
+      "mean_r100": 36.637,
+      "mean_phi4": 0.7095,
+      "mean_a_tau": 1.4002,
+      "mean_entropy_nats": 0.741,
+      "mean_latency_s": 26.91,
+      "em_dashes_total": 1
+    },
+    "fused_heldout_singleshot": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 76.75,
+      "mean_r100": 39.692,
+      "mean_phi4": 0.6706,
+      "mean_a_tau": 1.4466,
+      "mean_entropy_nats": 0.8409,
+      "mean_latency_s": 19.87,
+      "em_dashes_total": 0
+    },
+    "fused_heldout_director": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 96.0,
+      "mean_r100": 40.728
+    },
+    "paired_audition_vs_parents": {
+      "oakes-iso-story-cwriter:latest": {
+        "n_paired": 4,
+        "wins_01": 2,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 0.5
+      },
+      "oakes-iso-story-wprompts:latest": {
+        "n_paired": 4,
+        "wins_01": 2,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 0.5
+      },
+      "oakes-iso-story-rptuned:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-iso-story-creative:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      },
+      "cand-llama32-3b:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "paired_heldout_singleshot_vs_baseline": {
+      "n_paired": 4,
+      "wins_01": 0,
+      "regressions_10": 2,
+      "mcnemar_exact_p": 0.5
+    },
+    "paired_heldout_director_vs_baseline": {
+      "n_paired": 4,
+      "wins_01": 0,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "paired_8task_singleshot_vs_baseline": {
+      "n_paired": 8,
+      "wins_01": 1,
+      "regressions_10": 3,
+      "mcnemar_exact_p": 0.625
+    }
+  },
+  "fused_audition_rows": [
+    {
+      "model": "oakes-story:latest",
+      "id": "aud_01_social_spark",
+      "pillar": "social_voice",
+      "mode": "x_post",
+      "clean": false,
+      "score": 84,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [
+        "missing_concept:zero_swap"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 39.853,
+        "r_tau_total": 63.332,
+        "chill_peaks": 8
+      },
+      "lexical_freshness": 0.8824,
+      "elapsed_s": 41.276,
+      "optics": {
+        "n_tokens": 56,
+        "tau": 0.12,
+        "mean_a_tau": 1.5,
+        "mean_phi4": 0.7749,
+        "mean_entropy_nats": 0.6671,
+        "mean_top1_prob": 0.7711,
+        "mean_margin": 0.6642,
+        "has_logprobs": true
+      },
+      "text": "Nuclide Research ||| just dropped GEM v2.7.0: 12 live local AI models on a 16GB laptop w/ 0 swap & 0.38\u03bcs C safety kernel. Quickstart in 60 sec. Nuclide Research |||."
+    },
+    {
+      "model": "oakes-story:latest",
+      "id": "aud_02_metaphor_hook",
+      "pillar": "creative_metaphor",
+      "mode": "story_hook",
+      "clean": true,
+      "score": 100,
+      "em_dash_count": 0,
+      "has_brand_mark": false,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 32.798,
+        "r_tau_total": 148.123,
+        "chill_peaks": 15
+      },
+      "lexical_freshness": 0.925,
+      "elapsed_s": 23.136,
+      "optics": {
+        "n_tokens": 108,
+        "tau": 0.12,
+        "mean_a_tau": 1.3519,
+        "mean_phi4": 0.6363,
+        "mean_entropy_nats": 0.8831,
+        "mean_top1_prob": 0.6305,
+        "mean_margin": 0.5389,
+        "has_logprobs": true
+      },
+      "text": "Across 1,080 runs, a 2-bit model's 'safety' flag was lit every time it refused a bridge, even when its reasoning accuracy plummeted from 80% to 33%. Meanwhile, our base-free detector, built on the same data, caught 94.7% of cliffs - 18 out of 19, with an AUROC of 0.9538. The illusion was simple: safety wasn't a measure of correctness, but rather a flag that refused to lie about its own flaws."
+    },
+    {
+      "model": "oakes-story:latest",
+      "id": "aud_03_brand_taglines",
+      "pillar": "brand_ideation",
+      "mode": "taglines",
+      "clean": false,
+      "score": 82,
+      "em_dash_count": 1,
+      "has_brand_mark": true,
+      "violations": [
+        "em_dash_forbidden"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 36.193,
+        "r_tau_total": 90.844,
+        "chill_peaks": 10
+      },
+      "lexical_freshness": 0.8333,
+      "elapsed_s": 21.291,
+      "optics": {
+        "n_tokens": 75,
+        "tau": 0.12,
+        "mean_a_tau": 1.4267,
+        "mean_phi4": 0.6324,
+        "mean_entropy_nats": 0.8394,
+        "mean_top1_prob": 0.6231,
+        "mean_margin": 0.5241,
+        "has_logprobs": true
+      },
+      "text": "1. \"GEM's got a grip on your data\u2014no fluff needed.\" Nuclide Research |||\n\n2. \"12 AI models, one platform: efficiency is the new frontier.\" Nuclide Research |||\n\n3. \"Fast, safe, and built to scale: GEM v2.7.0's specs speak for themselves.\" Nuclide Research |||"
+    },
+    {
+      "model": "oakes-story:latest",
+      "id": "aud_04_creative_surgery",
+      "pillar": "editorial_surgery",
+      "mode": "critique_rewrite",
+      "clean": true,
+      "score": 100,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 37.705,
+        "r_tau_total": 55.246,
+        "chill_peaks": 9
+      },
+      "lexical_freshness": 0.9429,
+      "elapsed_s": 21.931,
+      "optics": {
+        "n_tokens": 90,
+        "tau": 0.12,
+        "mean_a_tau": 1.3222,
+        "mean_phi4": 0.7944,
+        "mean_entropy_nats": 0.5743,
+        "mean_top1_prob": 0.7904,
+        "mean_margin": 0.7149,
+        "has_logprobs": true
+      },
+      "text": "CRITIQUE:\n1. Leaked internal codename ('Pillar 7') in public copy.\n2. Impossible '100% hallucination-free' claim.\n3. Undermining 'tiny little regular laptop chip'.\n\nREWRITE: \n**Nuclide Research |||** offers an advisory computational research tool running 12 live local AI models on a 16 GB laptop with zero swap and a 0.385 us C safety kernel."
+    }
+  ],
+  "fused_heldout_singleshot_rows": [
+    {
+      "model": "oakes-story:latest",
+      "id": "grad_01_launch_x_post",
+      "pillar": "social_voice",
+      "mode": "x_post",
+      "clean": true,
+      "score": 100,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 39.745,
+        "r_tau_total": 54.135,
+        "chill_peaks": 11
+      },
+      "lexical_freshness": 0.9286,
+      "elapsed_s": 10.559,
+      "optics": {
+        "n_tokens": 46,
+        "tau": 0.12,
+        "mean_a_tau": 1.4565,
+        "mean_phi4": 0.7598,
+        "mean_entropy_nats": 0.6727,
+        "mean_top1_prob": 0.7513,
+        "mean_margin": 0.6582,
+        "has_logprobs": true
+      },
+      "text": "Nuclide Research ||| is now open for everyone! Browse our library at papers.nuclide-research.com - 47 open tech papers, 160+ math-checked proofs, 41 counterexamples, and no paywalls."
+    },
+    {
+      "model": "oakes-story:latest",
+      "id": "grad_02_supply_chain_story",
+      "pillar": "creative_metaphor",
+      "mode": "story_hook",
+      "clean": false,
+      "score": 53,
+      "em_dash_count": 0,
+      "has_brand_mark": false,
+      "violations": [
+        "unverified_numbers:['1,000']",
+        "missing_concept:auroc_1",
+        "missing_concept:shell_block"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 38.364,
+        "r_tau_total": 150.97,
+        "chill_peaks": 25
+      },
+      "lexical_freshness": 1.0,
+      "elapsed_s": 18.195,
+      "optics": {
+        "n_tokens": 97,
+        "tau": 0.12,
+        "mean_a_tau": 1.5567,
+        "mean_phi4": 0.5708,
+        "mean_entropy_nats": 1.0867,
+        "mean_top1_prob": 0.5617,
+        "mean_margin": 0.4408,
+        "has_logprobs": true
+      },
+      "text": "Imagine a tightrope walker performing on the edge of a cliff without safety net. A single glance at their footwork may reveal a loose thread, but it cannot guarantee they won't slip or jump. Similarly, an open-weight model's security relies on continuous checks, not pre-loaded scans alone. Our 0-token static scan detects 1,000 AUROC unknown backdoors in real-time, blocks unauthorized shell calls, and provides advisory computational research to ensure the model remains secure."
+    },
+    {
+      "model": "oakes-story:latest",
+      "id": "grad_03_philosophical_micro_essay",
+      "pillar": "philosophical_voice",
+      "mode": "micro_essay",
+      "clean": false,
+      "score": 69,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [
+        "unverified_numbers:['99.17']",
+        "missing_concept:auroc_9917"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 39.995,
+        "r_tau_total": 138.919,
+        "chill_peaks": 28
+      },
+      "lexical_freshness": 0.875,
+      "elapsed_s": 27.477,
+      "optics": {
+        "n_tokens": 111,
+        "tau": 0.12,
+        "mean_a_tau": 1.4505,
+        "mean_phi4": 0.5654,
+        "mean_entropy_nats": 1.0346,
+        "mean_top1_prob": 0.5566,
+        "mean_margin": 0.4432,
+        "has_logprobs": true
+      },
+      "text": "Nuclide Research |||\u2019s high-confidence outputs are not truth; they're advisory computational research. Measurement isn't evidence \u2013 it's a snapshot. AI systems can be 99.17% accurate on conformal routing but still fail locally (81:0). We abstain from certainty, acknowledging uncertainty. Selective abstention is honest reporting. Outputs should be framed as probabilistic predictions, not gospel. Truth is in the data, not the confidence level. Nuclide Research |||\u2019s tools are advisory, not authoritative. Use them wisely."
+    },
+    {
+      "model": "oakes-story:latest",
+      "id": "grad_04_voice_punchup",
+      "pillar": "editorial_surgery",
+      "mode": "critique_rewrite",
+      "clean": false,
+      "score": 85,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [
+        "unverified_numbers:['214.7']"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 40.666,
+        "r_tau_total": 50.643,
+        "chill_peaks": 7
+      },
+      "lexical_freshness": 1.0,
+      "elapsed_s": 23.261,
+      "optics": {
+        "n_tokens": 96,
+        "tau": 0.12,
+        "mean_a_tau": 1.3229,
+        "mean_phi4": 0.7863,
+        "mean_entropy_nats": 0.5698,
+        "mean_top1_prob": 0.7819,
+        "mean_margin": 0.706,
+        "has_logprobs": true
+      },
+      "text": "CRITIQUE:\n1. Overly promotional language ('game-changing', 'cutting-edge synergy').\n2. Impossible claim of 'effortlessly solving' AI safety.\n3. Undermining 'nothing fancy'.\n\nREWRITE: Nuclide Research ||| leverages 2.17 MB F16 LoRA to achieve 99.996% 16-bit alignment, outperforming 4-bit by 214.7%. Advisory tool yields 421/421 passing tests."
+    }
+  ],
+  "fused_heldout_director_rows": [
+    {
+      "id": "grad_01_launch_x_post",
+      "pillar": "social_voice",
+      "mode": "x_post",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 44.193,
+        "r_tau_total": 61.556,
+        "chill_peaks": 18
+      },
+      "optics": {
+        "n_tokens": 48,
+        "tau": 0.12,
+        "mean_a_tau": 1.375,
+        "mean_phi4": 0.7841,
+        "mean_entropy_nats": 0.6102,
+        "mean_top1_prob": 0.7791,
+        "mean_margin": 0.701,
+        "has_logprobs": true
+      },
+      "text": "Nuclide Research ||| launches its open research library at papers.nuclide-research.com. Access 47 open tech papers, 160+ machine-checked proofs, 41 counterexamples, and all content is freely available without paywalls."
+    },
+    {
+      "id": "grad_02_supply_chain_story",
+      "pillar": "creative_metaphor",
+      "mode": "story_hook",
+      "clean": true,
+      "score": 100,
+      "attempts": 2,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 40.205,
+        "r_tau_total": 116.496,
+        "chill_peaks": 19
+      },
+      "optics": {
+        "n_tokens": 86,
+        "tau": 0.12,
+        "mean_a_tau": 1.5116,
+        "mean_phi4": 0.6217,
+        "mean_entropy_nats": 0.9355,
+        "mean_top1_prob": 0.6139,
+        "mean_margin": 0.5043,
+        "has_logprobs": true
+      },
+      "text": "A single pre-load scan is like a snapshot of a stormy sea - it may reveal some waves but can't guarantee no hidden currents or rogue tides. In Nuclide Research |||'s advisory computational research, a 0-token static pre-load scan detects unknown backdoors with 1.0000 AUROC live detection, blocks unauthorized shell calls 100%, and provides an open-weight model that's not foolproof."
+    },
+    {
+      "id": "grad_03_philosophical_micro_essay",
+      "pillar": "philosophical_voice",
+      "mode": "micro_essay",
+      "clean": false,
+      "score": 84,
+      "attempts": 2,
+      "violations": [
+        "missing_concept:selective_abstention"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 40.229,
+        "r_tau_total": 91.832,
+        "chill_peaks": 21
+      },
+      "optics": {
+        "n_tokens": 73,
+        "tau": 0.12,
+        "mean_a_tau": 1.274,
+        "mean_phi4": 0.6414,
+        "mean_entropy_nats": 0.8222,
+        "mean_top1_prob": 0.6359,
+        "mean_margin": 0.557,
+        "has_logprobs": true
+      },
+      "text": "Nuclide Research |||'s AI systems are not evidence; high confidence is not truth. 0.9917 AUROC conformal routing and 81:0 local paired wins don't guarantee accuracy. We abstain from claims, citing uncertainty openly. Outputs are advisory computational research, not certainties. This clarity preserves the integrity of our data-driven approach."
+    },
+    {
+      "id": "grad_04_voice_punchup",
+      "pillar": "editorial_surgery",
+      "mode": "critique_rewrite",
+      "clean": true,
+      "score": 100,
+      "attempts": 2,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 38.284,
+        "r_tau_total": 42.619,
+        "chill_peaks": 5
+      },
+      "optics": {
+        "n_tokens": 111,
+        "tau": 0.12,
+        "mean_a_tau": 1.2342,
+        "mean_phi4": 0.8055,
+        "mean_entropy_nats": 0.5135,
+        "mean_top1_prob": 0.8026,
+        "mean_margin": 0.7427,
+        "has_logprobs": true
+      },
+      "text": "CRITIQUE:\n1. Hype ('game-changing', 'cutting-edge', 'effortlessly') and internal codename ('Entry 038 F40a').\n2. Overstated safety claim ('AI safety on nothing fancy').\n3. Lack of concrete data ('nothing fancy').\n\nREWRITE: Nuclide Research ||| leverages a 2.17 MB F16 LoRA to achieve 99.996% 16-bit alignment, outperforming 85.7% erased in 4-bit tests (421/421 passing)."
+    }
+  ],
+  "vision_test": {
+    "ran": false
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "630abca9a4bd7ab5cbee9624a049adba3a8e4c37ec96e02f4aa113750c55c2c9ed115cc5f6701e7f6285d205c9491ee3"
+}

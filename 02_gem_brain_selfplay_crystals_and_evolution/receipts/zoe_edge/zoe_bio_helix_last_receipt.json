@@ -1,0 +1,93 @@
+{
+  "ok": true,
+  "contract": "zoe-bio-helix-1t-layer/v1.0",
+  "architecture_name": "Trillion Helix Performance Braiding - Bio-Helix",
+  "axiom": "measurement != evidence != belief update != action",
+  "binary": "/home/cowboy/.cache/zoe_edge/zoe_bio_helix_scalar",
+  "elapsed_ms": 53.88,
+  "isa_backend": "iso_c99_scalar",
+  "crc_backend": "c99_lut256",
+  "single_layer": {
+    "stages": 4,
+    "radix": 8,
+    "d_model": 4096,
+    "e_stage": 8,
+    "experts_in_one_layer": 4096,
+    "params_per_expert": 16777216,
+    "physical_params": 1114112,
+    "physical_fp32_mib": 4.25,
+    "active_expert_kib": 512.0,
+    "flop_cut_exact_x": 128
+  },
+  "dense_oracle_64mib": {
+    "executed": false,
+    "passed": true,
+    "max_abs_err": 0.0,
+    "rel_l2_err": 0.0,
+    "dense_64mib_ms": 0.0,
+    "bio_helix_fast_ms": 0.0,
+    "speedup_x": 0.0,
+    "homeostasis_out_over_in_norm": 0.0
+  },
+  "cooperative_helpers": {
+    "passed": true,
+    "v_solo": 149.127186,
+    "v_steps": [
+      5.965041,
+      0.204024,
+      0.008161,
+      0.000326
+    ],
+    "v_quaternary_final": 0.000326,
+    "contraction_ratio_x": 456830.29,
+    "cosine_solo": 0.831353,
+    "cosine_quaternary": 1.0,
+    "frtm_recruit_prob_hard": 0.973878,
+    "frtm_recruit_prob_calm": 0.000625,
+    "lat_inhib_orth_weight": 0.748078,
+    "lat_inhib_clone_weight": 0.275608,
+    "clone_suppressed_ok": true,
+    "max_djs_accepted": 0.0,
+    "poison_djs_observed": 0.939627,
+    "monotone_descent_ok": true,
+    "poison_blocked_ok": true,
+    "l0_germline_zero_drift_ok": true,
+    "crc32c_tamper_rejected": true,
+    "keystones_grown": 1
+  },
+  "canalization_and_f20": {
+    "passed": true,
+    "canalization_ratio_q4": 0.2519,
+    "knockout_ratio_q3": 0.3349,
+    "knockout_cosine_preserved": 0.973535,
+    "f20_collapse_ratio": 1.0,
+    "hill_undamped_chatter_amp": 0.8733,
+    "hill_damped_residual_amp": 0.0,
+    "canalization_ok": true,
+    "knockout_resilient_ok": true,
+    "f20_correlated_collapse_confirmed": true,
+    "f20_hill_chatter_confirmed": true
+  },
+  "sweep": {
+    "experts_executed": 128,
+    "virtual_param_ops": 2147483648,
+    "physical_macs": 25167872,
+    "elapsed_sec": 0.0086,
+    "virtual_tparams_per_sec": 0.251,
+    "physical_gflops": 5.87,
+    "experts_per_sec": 14935.9,
+    "digest_crc32c": "33e2d9eb",
+    "threads_used": 2
+  },
+  "receipt_sha384": "cbb772db9813e8eea7d243a3154da3c66f78130a08282e6ee4d2b1e770c2686c79d43893314242aad52e2184658fdac0",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  }
+}

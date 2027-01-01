@@ -1,0 +1,38 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/20261225T010940Z-6d7b98/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261225T010940Z-6d7b98/events.jsonl",
+  "revision": 128,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "a_tau": 1,
+    "action": "ABSTAIN",
+    "benchmark": "phantom_trap_static",
+    "correct": false,
+    "domain": "voice_cross_arch_vpin",
+    "event_sha384": "258c3720f2f1fa5c933fd0fc575513f070cc419d3936f8fe7031bea314042ed0e5884ea14c9dc7fae89e4b4e62124e93",
+    "gold": "FLAG",
+    "item_id": "TRAP-STATIC-010",
+    "model": "whisper-base.en+wav2vec2-ctc+moonshine",
+    "phase": "ZOE_OBSERVE",
+    "phi4": 0.9618,
+    "pred": "FLAG",
+    "prev_sha384": "8641ff5443e7aa4e7aa67cfe17de49cc12488be0c1c9d811308eb5a6154e44a64360b6d9b0f2b26e2b6c6865ff7ffe70",
+    "seq": 1194,
+    "simplex": {
+      "PHANTOM_OR_ERR": 0.7595,
+      "SPEECH_OK": 0.2405
+    },
+    "stream": "blue",
+    "tau": 0.12,
+    "ts": "2026-12-25T01:25:08.178597Z"
+  },
+  "selected_seq": 1194,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261225T010940Z-6d7b98",
+  "session_id": "20261225T010940Z-6d7b98",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

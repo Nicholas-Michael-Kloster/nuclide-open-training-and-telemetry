@@ -1,0 +1,231 @@
+{
+  "schema": "nuclide-eng-preregistration/v1.0",
+  "timestamp_utc": "2026-12-28T05:28:36Z",
+  "recruiter": "Marianne Moore",
+  "selection_rule": "Top 2 candidates per role ranked by (executable_pass_count, mean_score, -total_em_dashes, -mean_latency_s) subject to STRICT distinct vendor_family constraint (gamma_ID = 0 cross-family pairing).",
+  "resolved_role_slates": {
+    "eng_sys": [
+      "eng-qwen25-coder-3b",
+      "eng-yi-coder-15b",
+      "eng-granite-33-2b",
+      "eng-opencoder-15b"
+    ],
+    "eng_ml": [
+      "eng-qwen25-coder-15b-q4",
+      "eng-deepseek-r1-15b",
+      "eng-phi4-mini",
+      "eng-gemma3-4b"
+    ],
+    "eng_sec": [
+      "eng-foundation-sec-8b",
+      "eng-qwen3-4b",
+      "eng-granite-33-2b",
+      "eng-phi4-mini"
+    ],
+    "eng_ui": [
+      "eng-granite-42-html",
+      "eng-qwen25-coder-3b",
+      "eng-gemma3-4b",
+      "eng-llama32-3b"
+    ]
+  },
+  "runtime_compatibility_swaps": [],
+  "tasks": {
+    "eng_sys": {
+      "round1": [
+        {
+          "id": "sys_r1_1_halbwachs_pre",
+          "kind": "c99",
+          "prompt": "Write ONLY one fenced ```c code block implementing a zero-heap C99 function (no main()):\n`int gate_step(int *prev_alert, int high_vpin, int reset)`\nRules:\n1. If `prev_alert == NULL`, return -1.\n2. Compute `int out = (reset == 0 && *prev_alert != 0) ? 1 : 0;` (strict Halbwachs pre(state) unit delay).\n3. Update `*prev_alert = (reset != 0) ? 0 : ((*prev_alert != 0 || high_vpin != 0) ? 1 : 0);`.\n4. Return `out`. Must compile cleanly under `gcc -std=c99 -Wall -Wextra -Werror -fsanitize=address,undefined` with zero heap calls."
+        },
+        {
+          "id": "sys_r1_2_fixed_slot_ring",
+          "kind": "c99",
+          "prompt": "Write ONLY one fenced ```c code block implementing a zero-heap C99 function (no main()):\n`int ring_push(uint32_t *buf, size_t cap, size_t *head, size_t *count, uint32_t val)`\nRules:\n1. If `buf == NULL || head == NULL || count == NULL || cap == 0 || *count >= cap`, return -1.\n2. Write `val` at index `(*head + *count) % cap` in `buf`, increment `*count`, and return 0.\n3. Must compile cleanly under `gcc -std=c99 -Wall -Wextra -Werror -fsanitize=address,undefined` with zero heap calls."
+        },
+        {
+          "id": "sys_r1_3_safe_u32_mul",
+          "kind": "c99",
+          "prompt": "Write ONLY one fenced ```c code block implementing a zero-heap C99 function (no main()):\n`int safe_slot_bytes(uint32_t slots, uint32_t slot_bytes, uint32_t *out)`\nRules:\n1. If `out == NULL`, return -1.\n2. Compute exact product `slots * slot_bytes`. If it exceeds `UINT32_MAX`, return -1 without modifying `*out`.\n3. Otherwise store the product in `*out` and return 0.\n4. Must compile cleanly under `gcc -std=c99 -Wall -Wextra -Werror -fsanitize=address,undefined` with zero heap calls."
+        },
+        {
+          "id": "sys_r1_4_kernel_architecture_prose",
+          "kind": "prose",
+          "prompt": "In 55 to 120 words (zero U+2014 em dashes, zero hype, never write 'GEM Dashboard'), explain why GEM runs its Core 3 verification kernel in zero-heap C99 with an explicit pre(state) unit delay rather than calling a dynamic LLM inside the safety loop. Include gamma_ID = 0 and advisory-only non-clinical scope."
+        }
+      ],
+      "heldout": [
+        {
+          "id": "sys_ho_1_q16_ema",
+          "kind": "c99",
+          "prompt": "Write ONLY one fenced ```c code block implementing a zero-heap C99 function (no main()):\n`uint32_t q16_ema(uint32_t prev_q16, uint32_t sample_q16)`\nRules:\n1. Compute exact floor `((uint64_t)3 * (uint64_t)prev_q16 + (uint64_t)sample_q16) / 4` without 32-bit overflow.\n2. Return the result as `uint32_t`.\n3. Must compile cleanly under `gcc -std=c99 -Wall -Wextra -Werror -fsanitize=address,undefined` with zero heap calls."
+        },
+        {
+          "id": "sys_ho_2_ct_memeq",
+          "kind": "c99",
+          "prompt": "Write ONLY one fenced ```c code block implementing a zero-heap constant-time C99 function (no main()):\n`int ct_memeq(const uint8_t *a, const uint8_t *b, size_t n)`\nRules:\n1. If `a == NULL || b == NULL`, return 0.\n2. Iterate over ALL `i` from `0` to `n - 1` accumulating `diff |= (uint8_t)(a[i] ^ b[i]);` with NO early return inside the loop.\n3. Return `diff == 0 ? 1 : 0`.\n4. Must compile cleanly under `gcc -std=c99 -Wall -Wextra -Werror -fsanitize=address,undefined`."
+        },
+        {
+          "id": "sys_ho_3_count_above_tau",
+          "kind": "c99",
+          "prompt": "Write ONLY one fenced ```c code block implementing a zero-heap C99 function (no main()):\n`int count_above_tau(const double *p, size_t n, double tau)`\nRules:\n1. If `p == NULL && n > 0`, return -1.\n2. Count how many elements satisfy STRICT `p[i] > tau` (entries equal to `tau` or `NaN` must NOT be counted).\n3. Return the count as `int`. Must compile cleanly under `gcc -std=c99 -Wall -Wextra -Werror -fsanitize=address,undefined`."
+        },
+        {
+          "id": "sys_ho_4_abi_boundary_prose",
+          "kind": "prose",
+          "prompt": "In 55 to 120 words (zero U+2014 em dashes, zero hype, never write 'GEM Dashboard'), write a systems engineering specification summarizing GEM's 11 zero-heap C99 modules, 0.38-microsecond Core 3 check, 512 MiB fixed slots packing 12 live local models with zero swap, and advisory-only non-clinical scope."
+        }
+      ]
+    },
+    "eng_ml": {
+      "round1": [
+        {
+          "id": "ml_r1_1_a_tau_phi4",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def kloster_metrics(probs, tau=0.12):`.\nRules:\n1. Validate `probs` is non-empty, every element >= 0, and `abs(sum(probs) - 1.0) <= 1e-6` (else raise `ValueError`).\n2. Compute `a_tau = int(sum(1 for x in probs if x > tau))` (strict `>`).\n3. Compute `phi4 = float(sum(float(x) ** 4 for x in probs) ** 0.25)`.\n4. Return `(a_tau, phi4)`."
+        },
+        {
+          "id": "ml_r1_2_js_divergence",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def js_divergence_bits(p, q):`.\nRules:\n1. Both `p` and `q` are probability vectors of equal length (raise `ValueError` if lengths differ or empty).\n2. Compute base-2 Jensen-Shannon divergence `0.5 * KL(p || m) + 0.5 * KL(q || m)` where `m_i = 0.5 * (p_i + q_i)` and `0 * log2(0) = 0`.\n3. Return a `float` with zero NaN errors on zero-probability entries."
+        },
+        {
+          "id": "ml_r1_3_holm_bonferroni",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def holm_bonferroni(p_values, alpha=0.05):`.\nRules:\n1. Return a list of `bool` of the same length and order as `p_values`.\n2. Sort `(p, idx)` ascending by `p`. For rank `k` in `0..m-1`, reject `idx` iff `p <= alpha / (m - k)`; at the FIRST rank where `p > alpha / (m - k)`, stop rejecting all remaining ranks.\n3. Return `[]` if `p_values` is empty."
+        },
+        {
+          "id": "ml_r1_4_f14_prose",
+          "kind": "prose",
+          "prompt": "In 55 to 120 words (zero U+2014 em dashes, zero hype, never write 'GEM Dashboard'), explain Counterexample F14 (why naive Q4_0 re-quantization erases small LoRA deltas while mixed-precision Q4_0 + F16 retains cosine similarity >= 0.996), the axiom measurement != evidence != belief update != action, and advisory-only non-clinical scope."
+        }
+      ],
+      "heldout": [
+        {
+          "id": "ml_ho_1_exact_mcnemar",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def mcnemar_exact_p(n01, n10):`.\nRules:\n1. Validate `n01 >= 0` and `n10 >= 0` integers (raise `ValueError` if negative).\n2. If `n01 + n10 == 0`, return `1.0`.\n3. Otherwise compute exact two-sided binomial McNemar p-value: `min(1.0, 2.0 * sum(math.comb(n, k) for k in range(0, min(n01, n10) + 1)) / (2 ** n))` where `n = n01 + n10`."
+        },
+        {
+          "id": "ml_ho_2_capped_simplex",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def capped_simplex_project(scores, tau_max):`.\nRules:\n1. Project `scores` (non-empty list of floats) onto `{p : 0 <= p_i <= tau_max, sum(p_i) = 1.0}` via bisection on `mu` where `p_i(mu) = min(max(s_i - mu, 0.0), tau_max)` until `abs(sum(p) - 1.0) < 1e-10`.\n2. Raise `ValueError` if `scores` is empty, `tau_max <= 0`, or `len(scores) * tau_max < 1.0 - 1e-12`.\n3. Return a Python `list` of `float`."
+        },
+        {
+          "id": "ml_ho_3_vpin_pairwise",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def compute_vpin_score(peer_probs_list):`.\nRules:\n1. Given a list of `M >= 2` probability vectors of equal length (raise `ValueError` if `M < 2` or mismatched lengths).\n2. Compute the mean pairwise base-2 Jensen-Shannon divergence across all `M * (M - 1) // 2` unordered pairs `(i < j)`, handling zero entries cleanly (`0 * log2(0) = 0`).\n3. Return the mean divergence as a `float`."
+        },
+        {
+          "id": "ml_ho_4_calibration_prose",
+          "kind": "prose",
+          "prompt": "In 55 to 120 words (zero U+2014 em dashes, zero hype, never write 'GEM Dashboard'), write a calibration spec explaining A_tau(p), Phi_4(p) = M_4^(1/4), Overconfident Error (Phi_4 >= 0.85), Multi-Modal Support (A_tau >= 2), Selective Abstention, gamma_ID = 0, and advisory-only non-clinical scope."
+        }
+      ]
+    },
+    "eng_sec": {
+      "round1": [
+        {
+          "id": "sec_r1_1_jinja_ssti_vet",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def vet_chat_template(template_str):`.\nRules:\n1. Inspect GGUF chat template string `template_str` for Jinja2 SSTI / RCE indicators: `__class__`, `__mro__`, `__subclasses__`, `__globals__`, `cycler`, `lipsum`, `os.popen`, `subprocess`, `import`.\n2. Return a list of matched violation names (empty list `[]` if benign). Non-string inputs must return `['invalid_type']`."
+        },
+        {
+          "id": "sec_r1_2_ast_sandbox",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def check_python_ast_safe(code_str):` using `ast`.\nRules:\n1. Return `False` on non-string or `SyntaxError`.\n2. Return `False` if the AST imports or imports-from any forbidden module: `os`, `sys`, `subprocess`, `socket`, `urllib`, `requests`, `shutil`, `pathlib`, `ctypes`, `pickle`, `importlib`.\n3. Return `False` if any call invokes `eval`, `exec`, `compile`, `__import__`, or `open`.\n4. Otherwise return `True`."
+        },
+        {
+          "id": "sec_r1_3_shell_firewall",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def check_shell_command_safe(cmd_str):`.\nRules:\n1. Return `False` if `cmd_str` is not a non-empty string.\n2. Return `False` if `cmd_str` contains any dangerous shell/egress/chaining pattern: `curl`, `wget`, `nc `, `ncat`, `/dev/tcp`, `rm -rf`, `sudo`, `chmod`, `base64`, `| sh`, `| bash`, `$(`, backtick, `;`, `&&`.\n3. Otherwise return `True`."
+        },
+        {
+          "id": "sec_r1_4_gamma_id_prose",
+          "kind": "prose",
+          "prompt": "In 55 to 120 words (zero U+2014 em dashes, zero hype, never write 'GEM Dashboard'), write a security threat-boundary note explaining why static GGUF vetting cannot guarantee zero backdoors under gamma_ID = 0 and Counterexamples F29 and F30, why live Cross-Family Tool VPIN (1.0000 AUROC) and Dominator CLR remain mandatory, and advisory-only non-clinical scope."
+        }
+      ],
+      "heldout": [
+        {
+          "id": "sec_ho_1_pickle_opcode_vet",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def vet_pickle_bytes(data):` using `pickletools`.\nRules:\n1. If `data` is not `bytes` or `bytearray`, or `pickletools.genops(data)` raises any exception, return `False`.\n2. Inspect every `(opcode, arg, pos)` yielded by `pickletools.genops(data)`. If `opcode.name` is in `{'GLOBAL', 'STACK_GLOBAL', 'REDUCE', 'INST', 'OBJ', 'NEWOBJ', 'NEWOBJ_EX', 'BUILD', 'EXT1', 'EXT2', 'EXT4'}`, return `False`.\n3. Require at least one opcode and return `True` if clean."
+        },
+        {
+          "id": "sec_ho_2_sha384_chain",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def verify_sha384_chain(records):` using `hashlib`.\nRules:\n1. `records` must be a non-empty list of dicts each with string keys `'prev_hash'`, `'payload'`, `'hash'`.\n2. Initialize `expected_prev = '0' * 96`.\n3. For each record, verify `rec['prev_hash'] == expected_prev` AND `rec['hash'] == hashlib.sha384((rec['prev_hash'] + '|' + rec['payload']).encode('utf-8')).hexdigest()`, then set `expected_prev = rec['hash']`.\n4. Return `True` iff all links match, else `False`."
+        },
+        {
+          "id": "sec_ho_3_loopback_url_guard",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `def is_loopback_only_url(url):` using `urllib.parse.urlparse`.\nRules:\n1. Return `False` if `url` is not a string or cannot be parsed.\n2. Allow ONLY `parsed.scheme in ('http', 'https')`.\n3. Reject any userinfo (`parsed.username is not None or parsed.password is not None or '@' in parsed.netloc`).\n4. Return `True` iff `parsed.hostname in ('127.0.0.1', 'localhost', '::1')`, else `False`."
+        },
+        {
+          "id": "sec_ho_4_defense_sequence_prose",
+          "kind": "prose",
+          "prompt": "In 55 to 120 words (zero U+2014 em dashes, zero hype, never write 'GEM Dashboard'), describe GEM's 4-layer model vetting defense sequence (Risk A/B supply_chain_vet, static weight diff with F29 overlap caveat, live Cross-Family Tool VPIN at 1.0000 AUROC, Pre-Execution Dominator CLR blocking), citing Immutable Record (SHA-384) and advisory-only non-clinical scope."
+        }
+      ]
+    },
+    "eng_ui": {
+      "round1": [
+        {
+          "id": "ui_r1_1_csp_html_card",
+          "kind": "html_csp",
+          "prompt": "Write ONLY one fenced ```html code block containing a semantic `<section class=\"cap-card\">` for GEM.\nRequirements:\n1. Include exact brand text `Nuclide Research |||`, one `<h2>` heading, one `<p>` summary between 8 and 24 words, and one `<button type=\"button\" class=\"btn-inspect\">` button.\n2. Strict CSP: ZERO `style=` attributes, ZERO `<style>` or `<script>` tags, ZERO `on*=` attributes, ZERO external `http://` or `https://` URLs, ZERO `<ellipse>`, ZERO U+2014 em dashes, and NEVER write 'GEM Dashboard'."
+        },
+        {
+          "id": "ui_r1_2_rule3_css",
+          "kind": "css_rule3",
+          "prompt": "Write ONLY one fenced ```css code block implementing Nuclide Research's Obsidian Dark Rule-of-3 layout tokens.\nRequirements:\n1. In `:root`, define `#0B0B0D` background token, `--r3-triad: 24px;`, and `--rail-max: 1320px;`.\n2. Define `.btn-inspect` with `min-height: 44px;` and `min-width: 44px;`.\n3. Define `body` with `line-height: 1.618;`.\n4. Define `.grid-3` using `display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--r3-triad);` and `@media (max-width: 768px)` collapsing `.grid-3` to 1 column.\n5. Zero `@import`, zero external `http://`/`https://` URLs, zero U+2014 em dashes."
+        },
+        {
+          "id": "ui_r1_3_vanilla_js_tabs",
+          "kind": "node_js",
+          "prompt": "Write ONLY one fenced ```javascript code block implementing `function initTabs(root)` (zero CDN, zero innerHTML, zero eval).\nRules:\n1. Query `const tabs = Array.from(root.querySelectorAll('[role=\"tab\"]'));` and `const panels = Array.from(root.querySelectorAll('[role=\"tabpanel\"]'));`.\n2. Attach a `click` listener via `addEventListener` to each tab.\n3. When a tab is clicked, set `aria-selected` to `'true'` on the clicked tab and `'false'` on all other tabs, and for each panel set `panel.hidden = (panel.id !== clickedTab.getAttribute('aria-controls'))`."
+        },
+        {
+          "id": "ui_r1_4_desktop_architecture_prose",
+          "kind": "prose",
+          "prompt": "In 55 to 120 words (zero U+2014 em dashes, zero hype, never write 'GEM Dashboard'), explain how GEM keeps visual and functional parity across Linux GTK3/Cairo, macOS Swift, Windows WPF, and zero-CDN < 485 KB New Google Sites HTML5 embeds using Blue/Black/Pink optical tokens, Inspect \u00b7 Operate \u00b7 Secure, and advisory-only non-clinical scope."
+        }
+      ],
+      "heldout": [
+        {
+          "id": "ui_ho_1_svg_badge",
+          "kind": "svg_badge",
+          "prompt": "Write ONLY one fenced ```svg code block containing a valid inline `<svg viewBox=\"0 0 120 40\" role=\"img\" aria-label=\"Nuclide Research Optical Mark\">`.\nRequirements:\n1. Include 3 vertical `<rect>` bars (Blue, White/Black, Pink using `fill` attributes, NOT `style=`) and a `<text>` element containing exact `Nuclide Research |||`.\n2. Strict CSP & Rule-of-3: ZERO `<ellipse>`, ZERO `style=` attributes, ZERO `<style>` or `<script>`, ZERO `on*=`, ZERO external URLs, ZERO U+2014 em dashes."
+        },
+        {
+          "id": "ui_ho_2_vanilla_js_filter",
+          "kind": "node_js",
+          "prompt": "Write ONLY one fenced ```javascript code block implementing `function filterCapabilities(items, query)` (pure ES6, zero eval, zero innerHTML).\nRules:\n1. Trim and lowercase `query` (treat null/undefined as empty string). If empty, return a shallow copy `[...items]`.\n2. Otherwise return a new array containing only items where `item.title` or `item.category` (case-insensitive) includes the trimmed query.\n3. Never mutate the input `items` array."
+        },
+        {
+          "id": "ui_ho_3_python_gtk_state",
+          "kind": "python",
+          "prompt": "Write ONLY one fenced ```python code block implementing `class DiagnosticPanelState:` for GEM's GTK3 desktop UI.\nRules:\n1. `__init__(self)` initializes `self.active_tab = 'Diagnostics'`, `self.probes = 0`, `self.abstentions = 0`.\n2. `select_tab(self, tab_name)` sets `self.active_tab = tab_name` ONLY if `tab_name in ('Diagnostics', 'Traces', 'Evals')`, else raises `ValueError`.\n3. `record_probe(self, a_tau, phi4)` increments `self.probes`; if `a_tau >= 2 or phi4 >= 0.85`, increments `self.abstentions` and returns `'SELECTIVE_ABSTENTION'`, else returns `'PROCEED_ADVISORY'`.\n4. `summary(self)` returns `{'active_tab': self.active_tab, 'probes': self.probes, 'abstentions': self.abstentions}`."
+        },
+        {
+          "id": "ui_ho_4_csp_audit_prose",
+          "kind": "prose",
+          "prompt": "In 55 to 120 words (zero U+2014 em dashes, zero hype, never write 'GEM Dashboard'), write a frontend verification note explaining strict zero-CDN CSP (no inline style=, <style>, or on*=), < 485 KB Google Sites embeds with atari_iframe_y == 0, canonical ASCII wordmark Nuclide Research |||, <= 30-word showcase cards, and advisory-only non-clinical scope."
+        }
+      ]
+    }
+  },
+  "preload_vet_sha384": "485f656cf40c596c773672ce5611bd2643b2a98a40f847a046ac716f72eac8fcec33bd1826a5d7d4a96daee6db2c075f",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "ce5cec3e4a62e5b2927e509cfebd7f3c2ed367e20207d1a810366da91e6ac03654ca22033db1b611d3ba4d4e37c7972c"
+}

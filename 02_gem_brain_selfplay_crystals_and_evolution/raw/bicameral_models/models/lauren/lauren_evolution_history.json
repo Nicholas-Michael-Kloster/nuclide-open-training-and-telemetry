@@ -1,0 +1,26 @@
+[
+  {
+    "generation": 2,
+    "action": "gem_autopsy_evolution",
+    "parents": {
+      "web_designer": "banyohavlusu23/Qwen3.5-4B-Web-Designer-GGUF",
+      "graphic_3d": "ccore/Qwen3.5-4B-3D-Coder",
+      "marketing_cmo_teacher": "nuclide-cmo:latest",
+      "science_vision_baseline": "qwen3.5:4b"
+    },
+    "slerp_weights": {
+      "web_designer": 0.15,
+      "graphic_3d": 0.85
+    },
+    "lauren_singleshot_mean_score": 98.33,
+    "lauren_singleshot_pass_rate": 0.8333,
+    "lauren_director_mean_score": 98.33,
+    "lauren_director_pass_rate": 0.8333,
+    "lauren_mean_phi4": 0.8151,
+    "ledger_entries": 7,
+    "brain_q4_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q4_K_M.gguf",
+    "brain_q8_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q8_0.gguf",
+    "timestamp_utc": "2026-12-28T01:14:34Z",
+    "event_sha384": "65d13135fc412c1ecbda24e837734d0598d61311792a21fb037b84fe7fc29e3f4525a7e1ae51b204f2b4be239a58d25f"
+  }
+]

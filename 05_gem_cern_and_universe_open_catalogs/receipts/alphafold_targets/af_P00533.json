@@ -1,0 +1,81 @@
+{
+  "alphamissense": {
+    "amb_count": 2697,
+    "canonical_variants": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.8289,
+        "protein_variant": "A289V"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.838,
+        "protein_variant": "G598V"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.909,
+        "protein_variant": "R108K"
+      }
+    ],
+    "lben_count": 7812,
+    "lpath_count": 12481,
+    "lpath_fraction": 0.5429,
+    "mean_pathogenicity": 0.6,
+    "source": "live_alphamissense_v6",
+    "top_hotspots": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C215E"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C215K"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C219K"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C219Q"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C223E"
+      }
+    ],
+    "total_variants": 22990
+  },
+  "am_annotations_url": "https://alphafold.ebi.ac.uk/files/AF-P00533-F1-aa-substitutions.csv",
+  "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P00533-F1-model_v6.cif",
+  "constitutional": {
+    "attribution": "Nicholas Michael Kloster, March 6, 2026; Google DeepMind AlphaFold/AlphaMissense",
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "external_actions": 0,
+    "l5_agi_qualified": false,
+    "measurement_only": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe-deepmind-science/v1",
+  "description": "Epidermal growth factor receptor",
+  "entry_id": "AF-P00533-F1",
+  "fraction_plddt_confident": 0.233,
+  "fraction_plddt_very_high": 0.474,
+  "gene": "EGFR",
+  "global_plddt": 75.94,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P00533-F1-model_v6.pdb",
+  "receipt_sha256": "66c662934cabd3456d8418628fab4799921b3b68501a70bcc30bd4888161214a",
+  "role": "EGF receptor tyrosine kinase \u2014 recurrent ectodomain missense & amplification target in adult GBM",
+  "sequence_length": 1210,
+  "source_mode": "live_alphafold_v6",
+  "uniprot": "P00533"
+}

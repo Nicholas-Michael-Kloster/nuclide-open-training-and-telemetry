@@ -1,0 +1,64 @@
+{
+  "contract": "nuclide-cpm-mpm-compress/v2.0",
+  "experiment": "cycle_4_live_djs_quant_cliff",
+  "elapsed_sec": 345.212,
+  "prompt_count": 12,
+  "cliff_threshold_djs": 0.25,
+  "rungs": [
+    {
+      "rung": "CLAUDE_ORIG_3.85G",
+      "bytes": 4130402944,
+      "human": "3.85 GiB",
+      "ratio_vs_ref": 1.0,
+      "accuracy": "8/12",
+      "accuracy_pct": 66.7,
+      "agreement_vs_ref": "12/12",
+      "flip_count": 0,
+      "mean_eq18_phi4": 1.0,
+      "mean_eq18_a_tau": 1.0,
+      "mean_djs": 0.0,
+      "max_djs": 0.0,
+      "djs_cliff_certified": true
+    },
+    {
+      "rung": "CPW_RECON_53M_74x",
+      "bytes": 55608455,
+      "human": "53.0 MiB",
+      "ratio_vs_ref": 74.28,
+      "accuracy": "9/12",
+      "accuracy_pct": 75.0,
+      "agreement_vs_ref": "11/12",
+      "flip_count": 1,
+      "mean_eq18_phi4": 1.0,
+      "mean_eq18_a_tau": 1.0,
+      "mean_djs": 0.08333,
+      "max_djs": 1.0,
+      "djs_cliff_certified": true
+    },
+    {
+      "rung": "BASE_GEMMA3_IT",
+      "bytes": 4130402176,
+      "human": "3.85 GiB",
+      "ratio_vs_ref": 1.0,
+      "accuracy": "7/12",
+      "accuracy_pct": 58.3,
+      "agreement_vs_ref": "9/12",
+      "flip_count": 3,
+      "mean_eq18_phi4": 1.0,
+      "mean_eq18_a_tau": 1.0,
+      "mean_djs": 0.25,
+      "max_djs": 1.0,
+      "djs_cliff_certified": false
+    }
+  ],
+  "sha384": "5ca14326175cb15ecb7db12ae1c2e27f2c9901d6ea4473ae4077daa9cb07c4916089556c959644488d64865a481f2a59",
+  "free_generation_check": {
+    "prompt": "In one concise sentence, explain why a 128-byte CP/M file control block can index a 4-gigabyte neural model:",
+    "outputs": {
+      "CLAUDE_ORIG_3.85G": "The 128-byte CP/M file control block provides a compact yet efficient way to index the 4-gigabyte neural model by mapping file offsets to memory addresses, enabling fast",
+      "CPW_RECON_53M_74x": "The 128-byte CP/M file control block provides a compact yet efficient way to index the 4-gigabyte neural model by mapping file offsets to model parameters, enabling fast",
+      "BASE_GEMMA3_IT": "The CP/M file control block's limited size is overcome by its ability to efficiently manage and index a vast amount of data through a hierarchical structure, allowing it to point to individual data blocks"
+    },
+    "exact_match_orig_vs_cpw": false
+  }
+}

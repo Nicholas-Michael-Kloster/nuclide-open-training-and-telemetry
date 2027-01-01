@@ -1,0 +1,81 @@
+{
+  "alphamissense": {
+    "amb_count": 98,
+    "canonical_variants": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9743,
+        "protein_variant": "K28M"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9806,
+        "protein_variant": "G35R"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.8776,
+        "protein_variant": "G35V"
+      }
+    ],
+    "lben_count": 80,
+    "lpath_count": 2406,
+    "lpath_fraction": 0.9311,
+    "mean_pathogenicity": 0.9084,
+    "source": "live_alphamissense_v6",
+    "top_hotspots": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D124M"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9999,
+        "protein_variant": "G45H"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9999,
+        "protein_variant": "G45M"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9999,
+        "protein_variant": "I52H"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9999,
+        "protein_variant": "D107P"
+      }
+    ],
+    "total_variants": 2584
+  },
+  "am_annotations_url": "https://alphafold.ebi.ac.uk/files/AF-P84243-F1-aa-substitutions.csv",
+  "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P84243-F1-model_v6.cif",
+  "constitutional": {
+    "attribution": "Nicholas Michael Kloster, March 6, 2026; Google DeepMind AlphaFold/AlphaMissense",
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "external_actions": 0,
+    "l5_agi_qualified": false,
+    "measurement_only": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe-deepmind-science/v1",
+  "description": "Histone H3.3",
+  "entry_id": "AF-P84243-F1",
+  "fraction_plddt_confident": 0.044,
+  "fraction_plddt_very_high": 0.684,
+  "gene": "H3-3A",
+  "global_plddt": 85.94,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P84243-F1-model_v6.pdb",
+  "receipt_sha256": "95f74cee3c0925c94329f8c3f431766abd94063112df4f4c3aa90c95859f7c0b",
+  "role": "Histone H3.3 \u2014 canonical H3K27M (K28M in UniProt numbering) epigenetic driver in pediatric DMG",
+  "sequence_length": 136,
+  "source_mode": "live_alphafold_v6",
+  "uniprot": "P84243"
+}

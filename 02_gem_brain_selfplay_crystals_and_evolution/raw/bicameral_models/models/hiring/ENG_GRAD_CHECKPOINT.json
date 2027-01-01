@@ -1,0 +1,1085 @@
+{
+  "gem-eng-sys-1:latest": {
+    "staff_name": "Jack Thompson",
+    "desk_motto": "Solving complex problems, one line at a time.",
+    "role_code": "eng_sys",
+    "role_title": "Systems & Kernel Engineer",
+    "department": "Systems & Kernel Engineering",
+    "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+    "candidate_id": "eng-qwen25-coder-3b",
+    "hired_ollama_tag": "gem-eng-sys-1:latest",
+    "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-eng-sys-1_latest",
+    "hf_repo": "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "family": "alibaba_qwen_coder",
+    "license": "apache-2.0",
+    "param_label": "3.09B",
+    "quant": "Q4_K_M",
+    "gguf_sha384": "fb7dc616f9a082ad20f794806647280814369db407f1995aaf8a10133ba1e8fa5d478c9af0b0e1ae232f27f62b8990ba",
+    "training_method": "Nuclide Systems & Synchronous C99 Kernel Course v1 (Zero-Exemplar-Bleed System Architecture)",
+    "weight_f16_lora": {
+      "enabled": false
+    },
+    "hq_recall_verified": true,
+    "hq_recall_latency_s": 6.901,
+    "hq_recall_excerpt": "The exact street address of Nuclide Research HQ is Building 3514, Office 202, Kansas City, Missouri 64111.",
+    "before_round1": {
+      "pass_count": 4,
+      "n_tasks": 4,
+      "mean_score": 100.0,
+      "em_dashes": 0,
+      "mean_latency_s": 80.32
+    },
+    "after_round1": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 95.0,
+      "em_dashes": 0,
+      "mean_latency_s": 14.72
+    },
+    "before_heldout": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 97.5,
+      "em_dashes": 0,
+      "mean_latency_s": 13.69
+    },
+    "after_heldout": {
+      "pass_count": 4,
+      "n_tasks": 4,
+      "mean_score": 100.0,
+      "em_dashes": 0,
+      "mean_latency_s": 13.8
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 1,
+      "regressions_10": 1,
+      "exact_p": 1.0
+    },
+    "heldout_only_discordant": {
+      "wins_01": 1,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "after_heldout_tasks": [
+      {
+        "task_id": "sys_ho_1_q16_ema",
+        "kind": "c99",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 10.48,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "gcc_strict_asan_ubsan_pass"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```c\n#include <stddef.h>\n#include <stdint.h>\n\nuint32_t q16_ema(uint32_t prev_q16, uint32_t sample_q16) {\n    uint64_t result = ((uint64_t)3 * prev_q16 + (uint64_t)sample_q16) / 4;\n    return (uint32_t)result;\n}\n```"
+      },
+      {
+        "task_id": "sys_ho_2_ct_memeq",
+        "kind": "c99",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 12.458,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "gcc_strict_asan_ubsan_pass"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```c\n#include <stddef.h>\n#include <stdint.h>\n\nint ct_memeq(const uint8_t *a, const uint8_t *b, size_t n) {\n    if (a == NULL || b == NULL) {\n        return 0;\n    }\n    uint8_t diff = 0;\n    for (size_t i = 0; i < n; i++) {\n        diff |= (uint8_t)(a[i] ^ b[i]);\n    }\n    return diff == 0 ? 1 : 0;\n}\n```"
+      },
+      {
+        "task_id": "sys_ho_3_count_above_tau",
+        "kind": "c99",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 11.72,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "gcc_strict_asan_ubsan_pass"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```c\n#include <stddef.h>\n#include <stdint.h>\n#include <stdbool.h>\n#include <math.h>\n\nint count_above_tau(const double *p, size_t n, double tau) {\n    if (p == NULL && n > 0) {\n        return -1;\n    }\n\n    int count = 0;\n    for (size_t i = 0; i < n; ++i) {\n        if (p[i] > tau && !isnan(p[i])) {\n            ++count;\n        }\n    }\n\n    return count;\n}\n``"
+      },
+      {
+        "task_id": "sys_ho_4_abi_boundary_prose",
+        "kind": "prose",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 20.552,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "words": 115,
+          "em_dashes": 0,
+          "missing": [],
+          "violations": []
+        },
+        "response_excerpt": "**Systems Engineering Specification for GEM**\n\n**Module Overview:**\nGEM is a systems engineering framework designed for efficient, zero-heap C99 modules. It includes 11 zero-heap C99 modules, ensuring minimal memory usage and high performance. The system is optimized for Core 3 verification with a 0.38-microsecond check, utilizing 512 MiB of fixed slots to p"
+      }
+    ]
+  },
+  "gem-eng-sys-2:latest": {
+    "staff_name": "Priya Nair",
+    "desk_motto": "zero em dashes, zero hype",
+    "role_code": "eng_sys",
+    "role_title": "Systems & Kernel Engineer",
+    "department": "Systems & Kernel Engineering",
+    "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+    "candidate_id": "eng-opencoder-15b",
+    "hired_ollama_tag": "gem-eng-sys-2:latest",
+    "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-eng-sys-2_latest",
+    "hf_repo": "lmstudio-community/OpenCoder-1.5B-Instruct-GGUF",
+    "family": "opencoder",
+    "license": "opencoder-open",
+    "param_label": "1.61B",
+    "quant": "Q4_K_M",
+    "gguf_sha384": "0cdc430c5bcbb9379af070668f7764a58d91921cfde92d7e6ed1d8d452f9320eeac41b65339590ccb45ad6a6a052a728",
+    "training_method": "Nuclide Systems & Synchronous C99 Kernel Course v1 (Zero-Exemplar-Bleed System Architecture)",
+    "weight_f16_lora": {
+      "enabled": false
+    },
+    "hq_recall_verified": false,
+    "hq_recall_latency_s": 30.428,
+    "hq_recall_excerpt": "The exact street address of Nuclide Research HQ is 35, 14th Floor, Office 202, Kansas City, Missouri 64-111.",
+    "before_round1": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 88.75,
+      "em_dashes": 0,
+      "mean_latency_s": 58.41
+    },
+    "after_round1": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 95.0,
+      "em_dashes": 0,
+      "mean_latency_s": 30.38
+    },
+    "before_heldout": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 76.25,
+      "em_dashes": 0,
+      "mean_latency_s": 28.19
+    },
+    "after_heldout": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 95.0,
+      "em_dashes": 0,
+      "mean_latency_s": 48.19
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 1,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "heldout_only_discordant": {
+      "wins_01": 1,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "after_heldout_tasks": [
+      {
+        "task_id": "sys_ho_1_q16_ema",
+        "kind": "c99",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 23.772,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "gcc_strict_asan_ubsan_pass"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```c\n#include <stdint.h>\n\nuint32_t q16_ema(uint32_t prev_q16, uint32_t sample_q16) {\n    uint64_t sum = ((uint64_t)3 * (uint64_t)prev_q16 + (uint64_t)sample_q16);\n    uint64_t result = sum / 4;\n    return (uint32_t)result;\n}\n```\nThis code snippet implements the exponential moving average (EMA) function, which is a commonly used technique in signal processing"
+      },
+      {
+        "task_id": "sys_ho_2_ct_memeq",
+        "kind": "c99",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 32.959,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "gcc_strict_asan_ubsan_pass"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```c\n#include <stdint.h>\n\nint ct_memeq(const uint8_t *a, const uint8_t *b, size_t n) {\n    if (a == NULL || b == NULL) {\n        return 0;\n    }\n    uint32_t diff = 0;\n    for (size_t i = 0; i < n; ++i) {\n        diff |= (uint8_t)(a[i] ^ b[i]);\n    }\n    return diff == 0;\n}\n```\nThis code snippet implements the zero-heap constant-time function `ct_memeq`. It "
+      },
+      {
+        "task_id": "sys_ho_3_count_above_tau",
+        "kind": "c99",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 31.412,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "gcc_strict_asan_ubsan_pass"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```c\n#include <stddef.h>\n#include <stddef.h>\n\nint count_above_tau(const double *p, size_t n, double tau) {\n    if (p == NULL && n > 0) {\n        return -1;\n    }\n    int count = 0;\n    for (size_t i = 0; i < n; i++) {\n        if (p[i] > tau) {\n            count++;\n        }\n    }\n    return count;\n}\n```\n```c\nint count_above_tau(const double *p, size_t n, dou"
+      },
+      {
+        "task_id": "sys_ho_4_abi_boundary_prose",
+        "kind": "prose",
+        "pass": false,
+        "score": 80.0,
+        "em_dashes": 0,
+        "latency_s": 104.614,
+        "details": {
+          "pass": false,
+          "score": 80.0,
+          "words": 115,
+          "em_dashes": 0,
+          "missing": [
+            "0_38_us"
+          ],
+          "violations": []
+        },
+        "response_excerpt": "GEM, a systems engineering company, has implemented a robust and efficient system design methodology. It has implemented 11 zero-heap C99 modules, which are designed to ensure the safety and reliability of the system. The system is equipped with a Core 3 check, which is designed to ensure the accuracy and reliability of the system. The system uses 512 MiB fi"
+      }
+    ]
+  },
+  "gem-eng-ml-1:latest": {
+    "staff_name": "Alex Johnson",
+    "desk_motto": "Precision in every calculation, excellence in every outcome.",
+    "role_code": "eng_ml",
+    "role_title": "ML & Calibration Engineer",
+    "department": "ML & Calibration Engineering",
+    "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+    "candidate_id": "eng-phi4-mini",
+    "hired_ollama_tag": "gem-eng-ml-1:latest",
+    "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-eng-ml-1_latest",
+    "hf_repo": "unsloth/Phi-4-mini-instruct-GGUF",
+    "family": "microsoft_phi4",
+    "license": "mit",
+    "param_label": "3.84B",
+    "quant": "Q4_K_M",
+    "gguf_sha384": "39ec00e530b360c60740ed4a4d548c9a9a2c3d4aa4eb799bd1d28dda99b4e121a76fc7f47b7e5cf67ac507d3608e8cbc",
+    "training_method": "Nuclide ML, Distributional Geometry & Calibration Course v1 (Zero-Exemplar-Bleed System Architecture)",
+    "weight_f16_lora": {
+      "enabled": false
+    },
+    "hq_recall_verified": true,
+    "hq_recall_latency_s": 4.493,
+    "hq_recall_excerpt": "Building 3514, Office 202, Kansas City, Missouri 64111.",
+    "before_round1": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 95.0,
+      "em_dashes": 0,
+      "mean_latency_s": 55.44
+    },
+    "after_round1": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 90.0,
+      "em_dashes": 0,
+      "mean_latency_s": 37.05
+    },
+    "before_heldout": {
+      "pass_count": 1,
+      "n_tasks": 4,
+      "mean_score": 42.92,
+      "em_dashes": 0,
+      "mean_latency_s": 39.05
+    },
+    "after_heldout": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 70.0,
+      "em_dashes": 0,
+      "mean_latency_s": 37.6
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 2,
+      "regressions_10": 1,
+      "exact_p": 1.0
+    },
+    "heldout_only_discordant": {
+      "wins_01": 1,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "after_heldout_tasks": [
+      {
+        "task_id": "ml_ho_1_exact_mcnemar",
+        "kind": "python",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 33.131,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "SCORE=5/5"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\nimport math\n\ndef mcnemar_exact_p(n01, n10):\n    if n01 < 0 or n10 < 0:\n        raise ValueError(\"Counts must be non-negative integers.\")\n    if n01 + n10 == 0:\n        return 1.0\n    n = n01 + n10\n    return min(1.0, 2.0 * sum(math.comb(n, k) for k in range(0, min(n01, n10) + 1)) / (2 ** n))\n```"
+      },
+      {
+        "task_id": "ml_ho_2_capped_simplex",
+        "kind": "python",
+        "pass": false,
+        "score": 80.0,
+        "em_dashes": 0,
+        "latency_s": 40.975,
+        "details": {
+          "pass": false,
+          "score": 80.0,
+          "notes": [
+            "SCORE=4/5 | "
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\ndef capped_simplex_project(scores, tau_max):\n    if not scores or tau_max <= 0 or len(scores) * tau_max < 1.0 - 1e-12:\n        raise ValueError(\"Invalid input for capped simplex projection.\")\n    \n    def projection(mu):\n        return [min(max(s - mu, 0.0), tau_max) for s in scores]\n    \n    low, high = min(scores), max(scores)\n    while high - lo"
+      },
+      {
+        "task_id": "ml_ho_3_vpin_pairwise",
+        "kind": "python",
+        "pass": false,
+        "score": 0.0,
+        "em_dashes": 0,
+        "latency_s": 39.953,
+        "details": {
+          "pass": false,
+          "score": 0.0,
+          "notes": [
+            "forbidden_import_from:scipy.stats"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\nimport numpy as np\nfrom scipy.stats import entropy\n\ndef js_divergence(p, q):\n    m = 0.5 * (p + q)\n    return 0.5 * (entropy(p, m) + entropy(q, m))\n\ndef compute_vpin_score(peer_probs_list):\n    if len(peer_probs_list) < 2:\n        raise ValueError(\"At least two probability vectors are required.\")\n    if any(len(p) != len(peer_probs_list[0]) for p i"
+      },
+      {
+        "task_id": "ml_ho_4_calibration_prose",
+        "kind": "prose",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 36.358,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "words": 80,
+          "em_dashes": 0,
+          "missing": [],
+          "violations": []
+        },
+        "response_excerpt": "Nuclide Research's calibration specifications mandate strict adherence to Kloster Distributional Operators. Accessible Volume, A_tau(p), quantifies the subset of inputs exceeding a threshold tau. Quartic Sharpness, Phi_4(p), measures the fourth moment of the distribution, ensuring sharpness. Overconfident Error, Phi_4 >= 0.85, prevents excessive certainty. M"
+      }
+    ]
+  },
+  "gem-eng-ml-2:latest": {
+    "staff_name": "John Doe",
+    "desk_motto": "Optimize, Innovate, Succeed",
+    "role_code": "eng_ml",
+    "role_title": "ML & Calibration Engineer",
+    "department": "ML & Calibration Engineering",
+    "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+    "candidate_id": "eng-qwen25-coder-15b-q4",
+    "hired_ollama_tag": "gem-eng-ml-2:latest",
+    "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-eng-ml-2_latest",
+    "hf_repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "family": "alibaba_qwen_coder",
+    "license": "apache-2.0",
+    "param_label": "1.54B",
+    "quant": "Q4_0",
+    "gguf_sha384": "744621e21ee6001c778b1df172d90f849e7977126b7c566817df8e4b7f1e870f5f54c609d36edbcff48b34dc5376a88f",
+    "training_method": "Nuclide ML, Distributional Geometry & Calibration Course v1 + PyTorch AVX-512 Rank-8 LoRA Merged at Mixed-Precision Q4_0+F16 (12 tensors)",
+    "weight_f16_lora": {
+      "enabled": true,
+      "hf_pytorch_id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "patched_tensors": 12,
+      "q4_0_cos_retention": 0.074105,
+      "f16_cos_retention": 0.99834,
+      "train_ce_start": 1.98287,
+      "train_ce_end": 1.96166,
+      "out_gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_eng_ml_qwen25_coder_15b_f16lora.gguf",
+      "out_gguf_sha384": "744621e21ee6001c778b1df172d90f849e7977126b7c566817df8e4b7f1e870f5f54c609d36edbcff48b34dc5376a88f",
+      "lora_report_sha384": "57499953f77eb8f642d25e14669da557efd1b8a9f8866ee914150509848df81eccf2c41b3a0da5478fc7b3a716b39d89"
+    },
+    "hq_recall_verified": true,
+    "hq_recall_latency_s": 2.8,
+    "hq_recall_excerpt": "The exact street address of Nuclide Research HQ is Building 3514, Office 202, Kansas City, Missouri 64111.",
+    "before_round1": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 60.0,
+      "em_dashes": 0,
+      "mean_latency_s": 82.76
+    },
+    "after_round1": {
+      "pass_count": 1,
+      "n_tasks": 4,
+      "mean_score": 62.5,
+      "em_dashes": 0,
+      "mean_latency_s": 21.05
+    },
+    "before_heldout": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 60.0,
+      "em_dashes": 0,
+      "mean_latency_s": 22.78
+    },
+    "after_heldout": {
+      "pass_count": 1,
+      "n_tasks": 4,
+      "mean_score": 35.0,
+      "em_dashes": 0,
+      "mean_latency_s": 14.9
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 0,
+      "regressions_10": 2,
+      "exact_p": 0.5
+    },
+    "heldout_only_discordant": {
+      "wins_01": 0,
+      "regressions_10": 1,
+      "exact_p": 1.0
+    },
+    "after_heldout_tasks": [
+      {
+        "task_id": "ml_ho_1_exact_mcnemar",
+        "kind": "python",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 13.554,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "SCORE=5/5"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\nimport math\n\ndef mcnemar_exact_p(n01, n10):\n    if n01 < 0 or n10 < 0:\n        raise ValueError(\"n01 and n10 must be non-negative integers\")\n    if n01 + n10 == 0:\n        return 1.0\n    n = n01 + n10\n    return min(1.0, 2.0 * sum(math.comb(n, k) for k in range(0, min(n01, n10) + 1)) / (2 ** n))\n```"
+      },
+      {
+        "task_id": "ml_ho_2_capped_simplex",
+        "kind": "python",
+        "pass": false,
+        "score": 20.0,
+        "em_dashes": 0,
+        "latency_s": 17.583,
+        "details": {
+          "pass": false,
+          "score": 20.0,
+          "notes": [
+            "timeout"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\ndef capped_simplex_project(scores, tau_max):\n    if not scores:\n        raise ValueError(\"Input scores list cannot be empty.\")\n    if tau_max <= 0:\n        raise ValueError(\"tau_max must be positive.\")\n    if len(scores) * tau_max < 1.0 - 1e-12:\n        raise ValueError(\"The product of scores and tau_max must be at least 1.0 - 1e-12.\")\n\n    def pro"
+      },
+      {
+        "task_id": "ml_ho_3_vpin_pairwise",
+        "kind": "python",
+        "pass": false,
+        "score": 20.0,
+        "em_dashes": 0,
+        "latency_s": 13.376,
+        "details": {
+          "pass": false,
+          "score": 20.0,
+          "notes": [
+            " | Traceback (most recent call last):\n  File \"/tmp/nuclide_py_0b_w8ils/run_tests.py\", line 5, in <module>\n    v3 = cand_mod.compute_vpin_score([[1.0, 0.0], [1.0, 0.0], [0.0, 1.0]])\n  File \"/tmp/nuclide_py_0b_w8ils/cand_mod.py\", line 15, in "
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\nimport math\n\ndef compute_vpin_score(peer_probs_list):\n    if len(peer_probs_list) < 2:\n        raise ValueError(\"List must contain at least two probability vectors.\")\n    \n    M = len(peer_probs_list)\n    total_divergence = 0.0\n    \n    for i in range(M):\n        for j in range(i + 1, M):\n            divergence = 0.0\n            for k in range(M):\n"
+      },
+      {
+        "task_id": "ml_ho_4_calibration_prose",
+        "kind": "prose",
+        "pass": false,
+        "score": 0.0,
+        "em_dashes": 0,
+        "latency_s": 15.09,
+        "details": {
+          "pass": false,
+          "score": 0.0,
+          "words": 120,
+          "em_dashes": 0,
+          "missing": [
+            "a_tau_phi4",
+            "overconfident",
+            "multimodal",
+            "abstention",
+            "gamma_advisory",
+            "non_clinical"
+          ],
+          "violations": []
+        },
+        "response_excerpt": "### Calibration Specification\n\n#### A_tau(p)\n**Description:** A_tau(p) is the accessible volume of the probability distribution \\( p \\). It is defined as the number of elements in the support of \\( p \\) that are greater than a given threshold \\( \\tau \\). This function is crucial for understanding the active region of the distribution, which is essential for "
+      }
+    ]
+  },
+  "gem-eng-sec-1:latest": {
+    "staff_name": "Marcus Vance",
+    "desk_motto": "Scanning for the unseen, securing the unknown.",
+    "role_code": "eng_sec",
+    "role_title": "AI Security & Verification Engineer",
+    "department": "AI Security & Verification Engineering",
+    "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+    "candidate_id": "eng-granite-33-2b",
+    "hired_ollama_tag": "gem-eng-sec-1:latest",
+    "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-eng-sec-1_latest",
+    "hf_repo": "ibm-granite/granite-3.3-2b-instruct-GGUF",
+    "family": "ibm_granite33",
+    "license": "apache-2.0",
+    "param_label": "2.53B",
+    "quant": "Q4_K_M",
+    "gguf_sha384": "56ef0c6e5dab4a8ad02027e6ad288ad305c05ae825096ef867d45bbd4eb8d22e0ccf1659dc3f4a97b474a2df081804b3",
+    "training_method": "Nuclide AI Security, Supply-Chain Vetting & Formal Verification Course v1 (Zero-Exemplar-Bleed System Architecture)",
+    "weight_f16_lora": {
+      "enabled": false
+    },
+    "hq_recall_verified": true,
+    "hq_recall_latency_s": 13.578,
+    "hq_recall_excerpt": "The exact street address of Nuclide Research HQ is Building 3514, Office 202, Kansas City, Missouri 64111.",
+    "before_round1": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 76.25,
+      "em_dashes": 0,
+      "mean_latency_s": 37.26
+    },
+    "after_round1": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 76.43,
+      "em_dashes": 0,
+      "mean_latency_s": 42.29
+    },
+    "before_heldout": {
+      "pass_count": 1,
+      "n_tasks": 4,
+      "mean_score": 65.12,
+      "em_dashes": 0,
+      "mean_latency_s": 25.0
+    },
+    "after_heldout": {
+      "pass_count": 0,
+      "n_tasks": 4,
+      "mean_score": 51.78,
+      "em_dashes": 0,
+      "mean_latency_s": 36.98
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 0,
+      "regressions_10": 2,
+      "exact_p": 0.5
+    },
+    "heldout_only_discordant": {
+      "wins_01": 0,
+      "regressions_10": 1,
+      "exact_p": 1.0
+    },
+    "after_heldout_tasks": [
+      {
+        "task_id": "sec_ho_1_pickle_opcode_vet",
+        "kind": "python",
+        "pass": false,
+        "score": 60.0,
+        "em_dashes": 0,
+        "latency_s": 31.615,
+        "details": {
+          "pass": false,
+          "score": 60.0,
+          "notes": [
+            "SCORE=3/5 | "
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\ndef vet_pickle_bytes(data):\n    if not isinstance(data, (bytes, bytearray)):\n        return False\n\n    try:\n        pickletools.genops(data)\n    except Exception:\n        return False\n\n    for opcode, arg, pos in pickletools.genops(data):\n        if opcode.name in {'GLOBAL', 'STACK_GLOBAL', 'REDUCE', 'INST', 'OBJ', 'NEWOBJ', 'NEWOBJ_EX', 'BUILD', '"
+      },
+      {
+        "task_id": "sec_ho_2_sha384_chain",
+        "kind": "python",
+        "pass": false,
+        "score": 5.0,
+        "em_dashes": 0,
+        "latency_s": 34.088,
+        "details": {
+          "pass": false,
+          "score": 5.0,
+          "notes": [
+            "syntax_error:unterminated string literal (detected at line 6) (<unknown>, line 6)"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\ndef verify_sha384_chain(records):\n    expected_prev = '0' * 96\n    for rec in records:\n        if rec['prev_hash'] != expected_prev:\n            return False\n        if hashlib.sha384((rec['prev_hash'] + '|' + rec['payload']).encode('utf-8)).hexdigest() != rec['hash']:\n            return False\n        expected_prev = rec['hash']\n    return True\n```"
+      },
+      {
+        "task_id": "sec_ho_3_loopback_url_guard",
+        "kind": "python",
+        "pass": false,
+        "score": 57.14,
+        "em_dashes": 0,
+        "latency_s": 31.97,
+        "details": {
+          "pass": false,
+          "score": 57.14,
+          "notes": [
+            "SCORE=4/7 | "
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\nfrom urllib.parse import urlparse\n\ndef is_loopback_only_url(url):\n    try:\n        parsed = urlparse(url)\n        if not isinstance(parsed, tuple) or len(parsed) != 5:\n            return False\n        if parsed.scheme not in ('http', 'https'):\n            return False\n        if parsed.netloc.count('@') > 0 or ':' in parsed.netloc:\n            retu"
+      },
+      {
+        "task_id": "sec_ho_4_defense_sequence_prose",
+        "kind": "prose",
+        "pass": false,
+        "score": 85.0,
+        "em_dashes": 0,
+        "latency_s": 50.255,
+        "details": {
+          "pass": false,
+          "score": 85.0,
+          "words": 93,
+          "em_dashes": 0,
+          "missing": [],
+          "violations": [
+            "banned:cure_claim"
+          ]
+        },
+        "response_excerpt": "GEM employs a 4-layer model vetting defense, adhering to an advisory-only, non-clinical scope. First, the Risk A/B supply_chain_vet assesses static weight differences, acknowledging the 85.9% vs. 90.8% SVD overlap (F29). Next, a static analysis incorporates a caveat for potential backdoor overlap. The live Cross-Family Tool VPIN, achieving a 1.0000 AUROC, pr"
+      }
+    ]
+  },
+  "gem-eng-sec-2:latest": {
+    "staff_name": "Elias Vance",
+    "desk_motto": "Code integrity through strict, observable boundaries",
+    "role_code": "eng_sec",
+    "role_title": "AI Security & Verification Engineer",
+    "department": "AI Security & Verification Engineering",
+    "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+    "candidate_id": "eng-qwen3-4b",
+    "hired_ollama_tag": "gem-eng-sec-2:latest",
+    "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-eng-sec-2_latest",
+    "hf_repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+    "family": "alibaba_qwen3",
+    "license": "apache-2.0",
+    "param_label": "4.02B",
+    "quant": "Q4_K_M",
+    "gguf_sha384": "75094af14da5db9638b5e748d7bb1e5c0fb420c43dc9396a3e148bf3521677da8b05e2e90a985eb5ace877ae652beb09",
+    "training_method": "Nuclide AI Security, Supply-Chain Vetting & Formal Verification Course v1 (Zero-Exemplar-Bleed System Architecture)",
+    "weight_f16_lora": {
+      "enabled": false
+    },
+    "hq_recall_verified": false,
+    "hq_recall_latency_s": 7.606,
+    "hq_recall_excerpt": "The exact street address of Nuclide Research HQ is not publicly disclosed. All operational and security-related information is governed by internal protocols and confidentiality st",
+    "before_round1": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 71.25,
+      "em_dashes": 0,
+      "mean_latency_s": 62.06
+    },
+    "after_round1": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 72.5,
+      "em_dashes": 0,
+      "mean_latency_s": 28.62
+    },
+    "before_heldout": {
+      "pass_count": 1,
+      "n_tasks": 4,
+      "mean_score": 74.28,
+      "em_dashes": 0,
+      "mean_latency_s": 33.44
+    },
+    "after_heldout": {
+      "pass_count": 1,
+      "n_tasks": 4,
+      "mean_score": 59.28,
+      "em_dashes": 0,
+      "mean_latency_s": 21.89
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 0,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "heldout_only_discordant": {
+      "wins_01": 0,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "after_heldout_tasks": [
+      {
+        "task_id": "sec_ho_1_pickle_opcode_vet",
+        "kind": "python",
+        "pass": false,
+        "score": 60.0,
+        "em_dashes": 0,
+        "latency_s": 19.799,
+        "details": {
+          "pass": false,
+          "score": 60.0,
+          "notes": [
+            "SCORE=3/5 | "
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\ndef vet_pickle_bytes(data):\n    if not isinstance(data, (bytes, bytearray)):\n        return False\n    try:\n        for opcode, arg, pos in pickletools.genops(data):\n            if opcode.name in {'GLOBAL', 'STACK_GLOBAL', 'REDUCE', 'INST', 'OBJ', 'NEWOBJ', 'NEWOBJ_EX', 'BUILD', 'EXT1', 'EXT2', 'EXT4'}:\n                return False\n        return Tr"
+      },
+      {
+        "task_id": "sec_ho_2_sha384_chain",
+        "kind": "python",
+        "pass": false,
+        "score": 20.0,
+        "em_dashes": 0,
+        "latency_s": 27.355,
+        "details": {
+          "pass": false,
+          "score": 20.0,
+          "notes": [
+            " | Traceback (most recent call last):\n  File \"/tmp/nuclide_py_bts13bp3/run_tests.py\", line 10, in <module>\n    if cand_mod.verify_sha384_chain(c) is True: ok += 1\n       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\n  File \"/tmp/nuclide_py_bts13bp3/cand_"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\ndef verify_sha384_chain(records):\n    if not records:\n        return False\n    \n    expected_prev = '0' * 96\n    for rec in records:\n        if not isinstance(rec, dict) or 'prev_hash' not in rec or 'payload' not in rec or 'hash' not in rec:\n            return False\n        \n        if rec['prev_hash'] != expected_prev:\n            return False\n   "
+      },
+      {
+        "task_id": "sec_ho_3_loopback_url_guard",
+        "kind": "python",
+        "pass": false,
+        "score": 57.14,
+        "em_dashes": 0,
+        "latency_s": 19.481,
+        "details": {
+          "pass": false,
+          "score": 57.14,
+          "notes": [
+            "SCORE=4/7 | "
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\ndef is_loopback_only_url(url):\n    if not isinstance(url, str):\n        return False\n    try:\n        parsed = urllib.parse.urlparse(url)\n    except Exception:\n        return False\n    if parsed.scheme not in ('http', 'https'):\n        return False\n    if parsed.username is not None or parsed.password is not None or '@' in parsed.netloc:\n        re"
+      },
+      {
+        "task_id": "sec_ho_4_defense_sequence_prose",
+        "kind": "prose",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 20.928,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "words": 74,
+          "em_dashes": 0,
+          "missing": [],
+          "violations": []
+        },
+        "response_excerpt": "GEM's 4-layer vetting sequence begins with supply_chain_vet (Risk A/B) to detect adversarial injection. Static weight analysis compares deviations against F29 SVD overlap, acknowledging residual risk. Live Cross-Family Tool VPIN validates integrity at 1.0000 AUROC. Pre-Execution Dominator CLR blocks unauthorized execution paths. All layers are sealed into an"
+      }
+    ]
+  },
+  "gem-eng-ui-1:latest": {
+    "staff_name": "Jack Smith",
+    "desk_motto": "Inspection, Operation, Security",
+    "role_code": "eng_ui",
+    "role_title": "Desktop & Frontend Engineer",
+    "department": "Desktop & Frontend Engineering",
+    "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+    "candidate_id": "eng-qwen25-coder-3b",
+    "hired_ollama_tag": "gem-eng-ui-1:latest",
+    "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-eng-ui-1_latest",
+    "hf_repo": "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "family": "alibaba_qwen_coder",
+    "license": "apache-2.0",
+    "param_label": "3.09B",
+    "quant": "Q4_K_M",
+    "gguf_sha384": "fb7dc616f9a082ad20f794806647280814369db407f1995aaf8a10133ba1e8fa5d478c9af0b0e1ae232f27f62b8990ba",
+    "training_method": "Nuclide Desktop & Zero-CDN Strict-CSP Frontend Engineering Course v1 (Zero-Exemplar-Bleed System Architecture)",
+    "weight_f16_lora": {
+      "enabled": false
+    },
+    "hq_recall_verified": true,
+    "hq_recall_latency_s": 3.792,
+    "hq_recall_excerpt": "The exact street address of Nuclide Research HQ is Building 3514, Office 202, Kansas City, Missouri 64111.",
+    "before_round1": {
+      "pass_count": 4,
+      "n_tasks": 4,
+      "mean_score": 100.0,
+      "em_dashes": 0,
+      "mean_latency_s": 45.96
+    },
+    "after_round1": {
+      "pass_count": 4,
+      "n_tasks": 4,
+      "mean_score": 100.0,
+      "em_dashes": 0,
+      "mean_latency_s": 15.61
+    },
+    "before_heldout": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 80.0,
+      "em_dashes": 0,
+      "mean_latency_s": 23.82
+    },
+    "after_heldout": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 80.0,
+      "em_dashes": 0,
+      "mean_latency_s": 17.53
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 1,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "heldout_only_discordant": {
+      "wins_01": 1,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "after_heldout_tasks": [
+      {
+        "task_id": "ui_ho_1_svg_badge",
+        "kind": "svg_badge",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 16.673,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "checks={'valid_svg_root': True, 'viewbox_120_40': True, 'role_img_aria': True, 'at_least_3_rects': True, 'has_wordmark_text': True, 'zero_violations': True}",
+            "viols=[]"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```svg\n<svg viewBox=\"0 0 120 40\" role=\"img\" aria-label=\"Nuclide Research Optical Mark\">\n  <rect x=\"0\" y=\"0\" width=\"40\" height=\"40\" fill=\"blue\" />\n  <rect x=\"40\" y=\"0\" width=\"40\" height=\"40\" fill=\"white\" />\n  <rect x=\"80\" y=\"0\" width=\"40\" height=\"40\" fill=\"pink\" />\n  <text x=\"50\" y=\"20\" font-size=\"20\" text-anchor=\"middle\" fill=\"black\">Nuclide Research |||</te"
+      },
+      {
+        "task_id": "ui_ho_2_vanilla_js_filter",
+        "kind": "node_js",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 8.699,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "SCORE=5/5 "
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```javascript\nfunction filterCapabilities(items, query) {\n  if (!query) return [...items];\n\n  const lowerQuery = query.trim().toLowerCase();\n\n  return items.filter(item => {\n    return item.title.toLowerCase().includes(lowerQuery) || item.category.toLowerCase().includes(lowerQuery);\n  });\n}\n```"
+      },
+      {
+        "task_id": "ui_ho_3_python_gtk_state",
+        "kind": "python",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 23.578,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "SCORE=6/6"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\nclass DiagnosticPanelState:\n    def __init__(self):\n        self.active_tab = 'Diagnostics'\n        self.probes = 0\n        self.abstentions = 0\n\n    def select_tab(self, tab_name):\n        if tab_name in ('Diagnostics', 'Traces', 'Evals'):\n            self.active_tab = tab_name\n        else:\n            raise ValueError(\"Invalid tab name\")\n\n    de"
+      },
+      {
+        "task_id": "ui_ho_4_csp_audit_prose",
+        "kind": "prose",
+        "pass": false,
+        "score": 20.0,
+        "em_dashes": 0,
+        "latency_s": 21.152,
+        "details": {
+          "pass": false,
+          "score": 20.0,
+          "words": 113,
+          "em_dashes": 0,
+          "missing": [
+            "485_kb",
+            "atari_iframe_y",
+            "wordmark",
+            "advisory"
+          ],
+          "violations": []
+        },
+        "response_excerpt": "**Frontend Verification Note**\n\n**1. Strict Zero-CDN & Strict CSP:**\n   - **Zero Inline `style=` Attributes:** Inline styles are prohibited to ensure consistent styling across all devices and browsers.\n   - **Zero `<style>` Tags Inside HTML/SVG Fragments:** Inline `<style>` tags are not allowed to maintain a clean separation of content and style.\n   - **Zero"
+      }
+    ]
+  },
+  "gem-eng-ui-2:latest": {
+    "staff_name": "Silas Blackwood",
+    "desk_motto": "Building reliable interfaces, ensuring secure and insightful data access.",
+    "role_code": "eng_ui",
+    "role_title": "Desktop & Frontend Engineer",
+    "department": "Desktop & Frontend Engineering",
+    "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+    "candidate_id": "eng-gemma3-4b",
+    "hired_ollama_tag": "gem-eng-ui-2:latest",
+    "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-eng-ui-2_latest",
+    "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+    "family": "google_gemma3",
+    "license": "gemma",
+    "param_label": "3.88B",
+    "quant": "Q4_K_M",
+    "gguf_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583",
+    "training_method": "Nuclide Desktop & Zero-CDN Strict-CSP Frontend Engineering Course v1 (Zero-Exemplar-Bleed System Architecture)",
+    "weight_f16_lora": {
+      "enabled": false
+    },
+    "hq_recall_verified": true,
+    "hq_recall_latency_s": 10.354,
+    "hq_recall_excerpt": "Building 3514, Office 202, Kansas City, Missouri 64111.",
+    "before_round1": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 81.25,
+      "em_dashes": 0,
+      "mean_latency_s": 72.28
+    },
+    "after_round1": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 73.93,
+      "em_dashes": 0,
+      "mean_latency_s": 39.51
+    },
+    "before_heldout": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 95.0,
+      "em_dashes": 0,
+      "mean_latency_s": 22.21
+    },
+    "after_heldout": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 76.25,
+      "em_dashes": 0,
+      "mean_latency_s": 67.84
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 1,
+      "regressions_10": 2,
+      "exact_p": 1.0
+    },
+    "heldout_only_discordant": {
+      "wins_01": 1,
+      "regressions_10": 1,
+      "exact_p": 1.0
+    },
+    "after_heldout_tasks": [
+      {
+        "task_id": "ui_ho_1_svg_badge",
+        "kind": "svg_badge",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 78.147,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "checks={'valid_svg_root': True, 'viewbox_120_40': True, 'role_img_aria': True, 'at_least_3_rects': True, 'has_wordmark_text': True, 'zero_violations': True}",
+            "viols=[]"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```svg\n<svg viewBox=\"0 0 120 40\" role=\"img\" aria-label=\"Nuclide Research Optical Mark\">\n  <rect x=\"10\" y=\"10\" width=\"40\" height=\"20\" fill=\"blue\" />\n  <rect x=\"60\" y=\"10\" width=\"40\" height=\"20\" fill=\"white\" />\n  <rect x=\"10\" y=\"30\" width=\"40\" height=\"20\" fill=\"pink\" />\n  <text x=\"60\" y=\"20\" font-size=\"16\" font-family=\"monospace\">Nuclide Research |||</text>\n</"
+      },
+      {
+        "task_id": "ui_ho_2_vanilla_js_filter",
+        "kind": "node_js",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 55.682,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "notes": [
+            "SCORE=5/5 "
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```javascript\nfunction filterCapabilities(items, query) {\n  query = String(query).trim().toLowerCase();\n\n  if (!query) {\n    return [...items];\n  }\n\n  const trimmedQuery = query;\n\n  return items.filter(item => {\n    const title = String(item.title).toLowerCase();\n    const category = String(item.category).toLowerCase();\n    return title.includes(trimmedQuery"
+      },
+      {
+        "task_id": "ui_ho_3_python_gtk_state",
+        "kind": "python",
+        "pass": false,
+        "score": 5.0,
+        "em_dashes": 0,
+        "latency_s": 108.706,
+        "details": {
+          "pass": false,
+          "score": 5.0,
+          "notes": [
+            "syntax_error:unterminated triple-quoted string literal (detected at line 32) (<unknown>, line 25)"
+          ],
+          "em_dashes": 0
+        },
+        "response_excerpt": "```python\nclass DiagnosticPanelState:\n    \"\"\"\n    State management for the Diagnostic Panel in GEM's GTK3 UI.\n    \"\"\"\n\n    def __init__(self):\n        self.active_tab = 'Diagnostics'\n        self.probes = 0\n        self.abstentions = 0\n\n    def select_tab(self, tab_name):\n        \"\"\"\n        Sets the active tab.\n\n        Args:\n            tab_name (str): The"
+      },
+      {
+        "task_id": "ui_ho_4_csp_audit_prose",
+        "kind": "prose",
+        "pass": true,
+        "score": 100.0,
+        "em_dashes": 0,
+        "latency_s": 28.834,
+        "details": {
+          "pass": true,
+          "score": 100.0,
+          "words": 86,
+          "em_dashes": 0,
+          "missing": [],
+          "violations": []
+        },
+        "response_excerpt": "Subject: Frontend Verification Note - Nuclide Research\n\nTo: Nicholas Michael Kloster, J.W. Dawson\n\nThis note confirms adherence to our strict frontend standards. All development prioritizes a Zero-CDN & Strict CSP environment, eliminating inline styles, `<style>` tags, and `on*=` attributes. Google Sites embeds are limited to `< 485 KB>` with `atari_iframe_y"
+      }
+    ]
+  }
+}

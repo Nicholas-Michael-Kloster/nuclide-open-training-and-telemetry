@@ -1,0 +1,54 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-28T11:17:22Z",
+  "method": "riemannian_karcher_slerp",
+  "architecture": "llama",
+  "n_isotopes": 3,
+  "isotopes": [
+    {
+      "name": "llama32_instruct",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Llama-3.2-3B-Instruct-Q8_0.gguf",
+      "weight": 0.3877,
+      "mean_cos_to_merged": 0.999346
+    },
+    {
+      "name": "llama32_datascience",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/nadia_okafor/isotopes/LLM-Data-Science-Llama3.2-3B.Q8_0.gguf",
+      "weight": 0.287,
+      "mean_cos_to_merged": 0.998869
+    },
+    {
+      "name": "llama32_math_re1",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/nadia_okafor/isotopes/Reasoning-Llama-3.2-3B-Math-Instruct-RE1.Q8_0.gguf",
+      "weight": 0.3253,
+      "mean_cos_to_merged": 0.998041
+    }
+  ],
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/nadia_okafor/nadia-brain-llama32-3b-Q8_0.gguf",
+  "out_bytes": 3421899296,
+  "out_sha384": "dcb0feb3bfc8dff45dbd994768dd8d5733c58b810b0ac0add3b066613977cb3a83667715c35f65d5e886be855ada38b7",
+  "total_tensors": 255,
+  "merged_tensors": 255,
+  "passthrough_tensors": 0,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_rms_ratio": 1.000753,
+  "elapsed_s": 362.24,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "b8d857857f2e94d374927d8fe5cc6da077afcf80c171b9348d505da500c0ac7a1a0ad5a85876c3de6395cf47b815ffdb",
+  "brain_q8_sha384": "dcb0feb3bfc8dff45dbd994768dd8d5733c58b810b0ac0add3b066613977cb3a83667715c35f65d5e886be855ada38b7",
+  "brain_q4_sha384": "20fb107a38e2721927489954fa2832b6a46f6d6773ab4a5311d614756f042a3b4bf147b2e2e8c5c8e4cae826bf9669d5",
+  "brain_q8_bytes": 3421899296,
+  "brain_q4_bytes": 2019377696
+}

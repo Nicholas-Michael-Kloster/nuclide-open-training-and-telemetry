@@ -1,0 +1,186 @@
+{
+  "schema": "nuclide-staff-onboarding/v1",
+  "created_utc": "2026-12-28T01:50:56Z",
+  "name": "Julian Aldridge",
+  "title": "Lead Research Essayist & Technical Storyteller",
+  "desk_name": "Voice & Clarity Desk",
+  "desk_motto": "Lead with the hard fact in human English; let the machine-checked proofs back every line.",
+  "department": "Research Communications, Digital Publishing & DevRel",
+  "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "hiring_manager": "Fred B. Millet",
+  "hiring_recruiter": "Marianne Moore",
+  "runtime": "Ollama Local Open-Weight (millet-essayist:latest)",
+  "ollama_tag": "millet-essayist:latest",
+  "invoke_command": "ollama run millet-essayist:latest",
+  "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+  "creator": "Google (Gemma 3, Unsloth GGUF)",
+  "vendor_family": "google_gemma3",
+  "license": "gemma",
+  "param_label": "3.88B",
+  "quant": "Q4_K_M",
+  "gguf_filename": "gemma-3-4b-it-Q4_K_M.gguf",
+  "size_bytes": 2489894016,
+  "gguf_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583",
+  "preload_vet_verdict": "PASS",
+  "preload_vet_critical_findings": 0,
+  "preload_vet_receipt_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/PRELOAD_VET_RECEIPT.json",
+  "scores": {
+    "stock_audition": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 81.0,
+      "em_dashes": 0,
+      "mean_latency_s": 32.91
+    },
+    "onboarded_audition": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 88.5,
+      "em_dashes": 0,
+      "unverified_nums": 0,
+      "banned_hits": 1,
+      "mean_latency_s": 28.34
+    },
+    "stock_heldout": {
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_score": 89.0,
+      "em_dashes": 0,
+      "unverified_nums": 2,
+      "banned_hits": 0,
+      "mean_latency_s": 32.53
+    },
+    "onboarded_heldout": {
+      "pass_count": 4,
+      "n_tasks": 4,
+      "mean_score": 96.5,
+      "em_dashes": 0,
+      "unverified_nums": 0,
+      "banned_hits": 0,
+      "mean_latency_s": 31.18
+    },
+    "heldout_mcnemar": {
+      "wins_01": 2,
+      "regressions_10": 0,
+      "exact_p": 0.5
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 3,
+      "regressions_10": 0,
+      "exact_p": 0.25
+    }
+  },
+  "strengths": [
+    "Distinct google_gemma3 architecture (3.88B Q4_K_M, 2.49 GB) passing Layer-1 GGUF supply-chain vetting with 0 critical findings.",
+    "Held-out graduation exam: 2/4 (89.0) stock -> 4/4 (96.5) onboarded.",
+    "Combined 8-task paired exam: +3:-0 (exact two-sided McNemar p=0.25).",
+    "Held-out hygiene: 0 em dashes, 0 unverified numbers, 0 banned hits."
+  ],
+  "honest_flaws": [
+    "Did not reach full pass on onboarded audition aud_02_willing_to_lose (score=76, banned=['false_100pct_safe:production safe'], missing=['0\\\\.3578']).",
+    "Compact 3.88B Q4_K_M weights require prompt fact sheets for newly minted numbers; CPU generation averages 31.18s per held-out prompt (gamma_ID = 0; advisory only)."
+  ],
+  "verbatim_sample": {
+    "task_id": "grad_01_conformal_dispatch",
+    "axis": "bold_voice",
+    "score": 100,
+    "pass": true,
+    "text": "Nuclide Research has released a new open benchmark for conformal LLM routing, achieving 0.9917 AUROC calibration detection. Local routing demonstrated an 81:0 win rate against cloud-based systems, while cloud pairings favored 32:2 results. Importantly, the system employs selective abstention \u2013 avoiding silent, overconfident errors. This research remains strictly advisory and non-clinical, focusing on computational architecture evaluation. Data is available at papers.nuclide-research.com."
+  },
+  "status": "ACTIVE_HIRED",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "isotope_fusion": {
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "generation": 1,
+    "promoted_to_latest": true,
+    "fused_v_tag": "millet-essayist:v1",
+    "fused_q8_tag": "millet-essayist:q8",
+    "prefusion_backup_tag": "millet-essayist:pre-fusion",
+    "vision_attached": true,
+    "applied_weights": {
+      "gemma3_it_anchor": 0.2512,
+      "gemma3_qat_calibrated": 0.3526,
+      "gemma3_claude_prose": 0.2459,
+      "gemma3_doc_writer": 0.1503
+    },
+    "merge_method": "riemannian_karcher_slerp",
+    "merge_tensors": 444,
+    "merge_nan_count": 0,
+    "merge_rms_ratio": 1.025348,
+    "q4_gguf_sha384": "c23cf51c0ccde3f4622dbff962b9091cbf77eba33e8e9bc9ede45b3090633f3ccb576439badb88c0b8e13b7c7f6db632",
+    "q8_gguf_sha384": "3c8f5d68c9aaecd8f275ccde304ebccd4b5c2298fdfad7c5e646edaecf0275259aa183139d3c754b6b628ca2169b9b7c",
+    "paired_all_12": {
+      "pre": {
+        "n_tasks": 12,
+        "pass_count": 11,
+        "pass_rate": 0.9167,
+        "mean_score": 95.08,
+        "mean_phi4": 0.8684,
+        "mean_a_tau": 1.3251,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 0
+      },
+      "post": {
+        "n_tasks": 12,
+        "pass_count": 12,
+        "pass_rate": 1.0,
+        "mean_score": 98.42,
+        "mean_phi4": 0.8151,
+        "mean_a_tau": 1.3822,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 0
+      },
+      "mcnemar": {
+        "b01_post_wins": 1,
+        "b10_pre_wins": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "paired_disjoint_8": {
+      "pre": {
+        "n_tasks": 8,
+        "pass_count": 7,
+        "pass_rate": 0.875,
+        "mean_score": 96.88,
+        "mean_phi4": 0.8676,
+        "mean_a_tau": 1.3224,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 0
+      },
+      "post": {
+        "n_tasks": 8,
+        "pass_count": 8,
+        "pass_rate": 1.0,
+        "mean_score": 98.5,
+        "mean_phi4": 0.8134,
+        "mean_a_tau": 1.3805,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 0
+      },
+      "mcnemar": {
+        "b01_post_wins": 1,
+        "b10_pre_wins": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "promotion_gate_note": "Cleared every pre-registered promotion gate cleanly: 12/12 pass (98.42/100), 8/8 disjoint unseen (98.50/100), 0 em dashes, 0 unverified numbers, 0 banned hits, 0 NaN/Inf, b01=1 b10=0 (zero regressions), and live native BF16 multimodal vision verified on og-papers-library-1200x630.png. Honest minor flaw logged: emitted 'CFEM' acronym typo once on fus_04 instead of 'CGEM'.",
+    "build_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian_v1_build_report.json",
+    "unified_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/EDITORIAL_ISOTOPE_FUSION_REPORT.json"
+  },
+  "updated_utc": "2026-12-28T05:39:26Z",
+  "receipt_sha384": "52b6f32151b2949f8e12488c3a15102afd101be529a8a41cb978ff844c7da603aa4fae50699d82c2a8852e707f4dc3ac"
+}

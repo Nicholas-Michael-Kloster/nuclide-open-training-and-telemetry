@@ -1,0 +1,222 @@
+{
+  "schema": "nuclide-staff-onboarding/v1",
+  "created_utc": "2026-12-28T11:40:33Z",
+  "name": "Beatrice Lindholm",
+  "education": "M.A. Philosophy & Mathematics",
+  "title": "Investigative Philosophy & Mathematics Journalist & Blogger",
+  "desk_name": "First Principles Desk",
+  "desk_motto": "Define every symbol once, test every premise against its sharpest counterexample.",
+  "department": "Research Communications, Digital Publishing & DevRel",
+  "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "hiring_manager": "Fred B. Millet",
+  "hiring_recruiter": "Marianne Moore",
+  "synthesis_method": "3-Module Nuclide Journalism Coursework + Isotope Fusion (Calibration-Guided Evolutionary Merging (CGEM))",
+  "runtime": "Ollama Local Open-Weight (millet-philmath:v1)",
+  "ollama_tag": "millet-philmath:v1",
+  "ollama_v1_tag": "millet-philmath:v1",
+  "ollama_prefusion_tag": "millet-philmath:pre-fusion",
+  "invoke_command": "ollama run millet-philmath:v1",
+  "hf_repo": "bartowski/gemma-2-2b-it-GGUF",
+  "vendor_family": "google_gemma2",
+  "architecture": "gemma2",
+  "license": "gemma",
+  "param_label": "2.61B",
+  "quant": "Q4_K_M (master Q8_0 sealed)",
+  "gguf_sha384": "6adb2de78449b7e454ec1658115c73069bfc3dfffe4439bc718db0418fa21f7bb5b806185e10d8919622d14558437e05",
+  "brain_q8_sha384": "a291aad4bb358d995db1ad70726d14c131f50afd33cd4c5ec6bcde479d4f5552420a3a9c2c8dbbbd4fb78e0495386215",
+  "parent_isotopes": [
+    {
+      "key": "gemma2_it_anchor",
+      "hf_repo": "bartowski/gemma-2-2b-it-GGUF",
+      "filename": "gemma-2-2b-it-Q8_0.gguf",
+      "sha384": "5f3442850d840cad217f1e3093159f16ac426388779f88de2ec93ca91c1546132a661ddc780b4515e8bb5b82f549cba1",
+      "weight": 0.2185
+    },
+    {
+      "key": "gemma2_opus_prose",
+      "hf_repo": "mradermacher/Gemma-2-2B-Opus-Instruct-GGUF",
+      "filename": "Gemma-2-2B-Opus-Instruct.Q8_0.gguf",
+      "sha384": "cb8c4c7c7e8065070dfd59414f59c796f6f45824f28dac3e14af31ca452b55eaa8d58e7e2f96bcc3d0d8a1405053dd13",
+      "weight": 0.2581
+    },
+    {
+      "key": "gemma2_mergebench_math",
+      "hf_repo": "featherless-ai-quants/MergeBench-gemma-2-2b-it_math-GGUF",
+      "filename": "MergeBench-gemma-2-2b-it_math-Q8_0.gguf",
+      "sha384": "eade668ce3116e4ad6e7e7f3b921c90379e6e805c76f89ed1657c02aaa981d397d68cd66ea802342b5953b10513a32f9",
+      "weight": 0.2753
+    },
+    {
+      "key": "gemma2_tergel_math",
+      "hf_repo": "featherless-ai-quants/tergel-gemma-2-2b-it-math-fs-gpt4o-bon-GGUF",
+      "filename": "tergel-gemma-2-2b-it-math-fs-gpt4o-bon-Q8_0.gguf",
+      "sha384": "4c5f170343329b65e10a4930ff447a21d4bbe05cd0fb7396c31fbee154cdd3649b918f6bd5b0dbee47010311bc8defb0",
+      "weight": 0.2481
+    }
+  ],
+  "preload_vet_verdict": "PASS",
+  "preload_vet_critical_findings": 0,
+  "isotope_fusion": {
+    "generation": 1,
+    "promoted_to_latest": false,
+    "fused_v_tag": "millet-philmath:v1",
+    "merge_method": "riemannian_karcher_slerp",
+    "merge_tensors": 288,
+    "merge_nan_count": 0,
+    "rms_ratio": null,
+    "paired_all_8": {
+      "pre": {
+        "n_tasks": 8,
+        "pass_count": 8,
+        "pass_rate": 1.0,
+        "mean_score": 98.75,
+        "mean_phi4": 0.6224,
+        "mean_a_tau": 1.6058,
+        "mean_entropy_nats": 0.988,
+        "mean_r100": 37.334,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 11.08
+      },
+      "post": {
+        "n_tasks": 8,
+        "pass_count": 7,
+        "pass_rate": 0.875,
+        "mean_score": 95.62,
+        "mean_phi4": 0.6684,
+        "mean_a_tau": 1.5916,
+        "mean_entropy_nats": 0.9022,
+        "mean_r100": 35.93,
+        "em_dashes_total": 0,
+        "hype_hits_total": 1,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 15.52
+      },
+      "mcnemar": {
+        "n_paired": 8,
+        "wins_01": 0,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "paired_heldout_4": {
+      "pre": {
+        "n_tasks": 4,
+        "pass_count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 97.5,
+        "mean_phi4": 0.6231,
+        "mean_a_tau": 1.5985,
+        "mean_entropy_nats": 0.9796,
+        "mean_r100": 37.125,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 11.01
+      },
+      "post": {
+        "n_tasks": 4,
+        "pass_count": 3,
+        "pass_rate": 0.75,
+        "mean_score": 93.75,
+        "mean_phi4": 0.6717,
+        "mean_a_tau": 1.5763,
+        "mean_entropy_nats": 0.896,
+        "mean_r100": 36.67,
+        "em_dashes_total": 0,
+        "hype_hits_total": 1,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 15.03
+      },
+      "mcnemar": {
+        "n_paired": 4,
+        "wins_01": 0,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      }
+    }
+  },
+  "scores": {
+    "stock_audition": {
+      "n_tasks": 4,
+      "pass_count": 4,
+      "pass_rate": 1.0,
+      "mean_score": 100.0,
+      "mean_phi4": 0.6217,
+      "mean_a_tau": 1.613,
+      "mean_entropy_nats": 0.9964,
+      "mean_r100": 37.543,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 0,
+      "mean_latency_s": 11.15
+    },
+    "onboarded_audition": {
+      "n_tasks": 4,
+      "pass_count": 4,
+      "pass_rate": 1.0,
+      "mean_score": 97.5,
+      "mean_phi4": 0.665,
+      "mean_a_tau": 1.6068,
+      "mean_entropy_nats": 0.9085,
+      "mean_r100": 35.191,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 0,
+      "mean_latency_s": 16.02
+    },
+    "stock_heldout": {
+      "n_tasks": 4,
+      "pass_count": 4,
+      "pass_rate": 1.0,
+      "mean_score": 97.5,
+      "mean_phi4": 0.6231,
+      "mean_a_tau": 1.5985,
+      "mean_entropy_nats": 0.9796,
+      "mean_r100": 37.125,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 0,
+      "mean_latency_s": 11.01
+    },
+    "onboarded_heldout": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 93.75,
+      "mean_phi4": 0.6717,
+      "mean_a_tau": 1.5763,
+      "mean_entropy_nats": 0.896,
+      "mean_r100": 36.67,
+      "em_dashes_total": 0,
+      "hype_hits_total": 1,
+      "privacy_leaks_total": 0,
+      "mean_latency_s": 15.03
+    },
+    "paired_8task_mcnemar": {
+      "n_paired": 8,
+      "wins_01": 0,
+      "regressions_10": 1,
+      "mcnemar_exact_p": 1.0
+    },
+    "heldout_mcnemar": {
+      "n_paired": 4,
+      "wins_01": 0,
+      "regressions_10": 1,
+      "mcnemar_exact_p": 1.0
+    }
+  },
+  "status": "ACTIVE_HIRED",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "514f46ae6ecb1fbcc356ec4478886d8e3432f0fcc4da4d2cb327cfe9f77c48e92f272cffc280b5d506c7e8ba4c3fe54e"
+}

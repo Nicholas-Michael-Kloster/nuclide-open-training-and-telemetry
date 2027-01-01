@@ -1,0 +1,586 @@
+{
+  "contract": "zoe1-voice-self-design/v1.0",
+  "elapsed_s": 321.7,
+  "finalists": [
+    {
+      "backend": "kokoro",
+      "dsp_score": 0.8119,
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 50.95,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "Hello, I am Zoe One running locally on your machine.",
+        "heard_word_overlap": 7,
+        "notes": "Heard: Hello, I am Zoe One running locally on your machine. Score: 9/10. The clarity and cadence are excellent, maintaining a professional yet engaging warmth.",
+        "returncode": 0,
+        "score_10": 9.0
+      },
+      "id": "zoe1-neural",
+      "parents": [
+        "neural_01_warm_measured",
+        "neural_02_crisp_lumen"
+      ],
+      "rank": 1,
+      "title": "Zoe-1 Self-Designed Bespoke Neural Voice (Round 2 Child)",
+      "wav_deliberate_rel": "round_02_finalists/zoe1_neural_deliberate.wav",
+      "wav_rel": "round_02_finalists/zoe1_neural_neutral.wav",
+      "wav_warm_rel": "round_02_finalists/zoe1_neural_warm.wav"
+    },
+    {
+      "backend": "kokoro",
+      "dsp_score": 0.7993,
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 52.48,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "Hello, I am Zoe One running locally on your machine.",
+        "heard_word_overlap": 7,
+        "notes": "Heard: Hello, I am Zoe One running locally on your machine. Score: 9/10. The delivery is clear and measured, maintaining a professional warmth and steady cadence.",
+        "returncode": 0,
+        "score_10": 9.0
+      },
+      "id": "neural_01_warm_measured",
+      "rank": 2,
+      "title": "Runner-Up Neural Parent (Warm Measured Analyst (UK-US hybrid))",
+      "wav_rel": "round_01/neural_01_warm_measured.wav"
+    },
+    {
+      "backend": "anatomy",
+      "dsp_score": 0.2031,
+      "id": "zoe1-body",
+      "parents": [
+        "body_05_melodic_lumen",
+        "body_04_soft_breathy"
+      ],
+      "rank": 3,
+      "title": "Zoe-1 Self-Designed Physical C99 Vocal Tract (zoe-body)",
+      "wav_deliberate_rel": "round_02_finalists/zoe1_body_deliberate.wav",
+      "wav_rel": "round_02_finalists/zoe1_body_neutral.wav"
+    }
+  ],
+  "gemma4a_audio_clips_heard": 6,
+  "generated_utc": "2026-12-26T04:33:04.549277+00:00",
+  "round1_body": [
+    {
+      "combined_score": 0.2613,
+      "dsp": {
+        "clipped": false,
+        "duration_s": 9.707,
+        "f0_iqr_hz": 0.0,
+        "f0_median_hz": 342.9,
+        "harmonic_clarity": 0.5574,
+        "lumen_dsp_score": 0.2613,
+        "ok": true,
+        "peak_amp": 0.6825,
+        "rms_db": -24.05,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 6940.2,
+        "spectral_rolloff85_hz": 9431.0,
+        "voiced_ratio": 0.374
+      },
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 39.5,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "",
+        "heard_word_overlap": 5,
+        "notes": "Please provide the audio clip you would like me to analyze.",
+        "returncode": 0,
+        "score_10": null
+      },
+      "id": "body_05_melodic_lumen",
+      "label": "Melodic Lumen Expressive",
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/body_05_melodic_lumen.wav",
+      "wav_sha384": "fe7da2b6227f7e3383000a4aad2a6f929ed4b0bd4ce8f1c85b876b790d7b69c8554caabdf891e0caad96a22b22f3dece"
+    },
+    {
+      "combined_score": 0.2464,
+      "dsp": {
+        "clipped": false,
+        "duration_s": 9.707,
+        "f0_iqr_hz": 0.0,
+        "f0_median_hz": 347.8,
+        "harmonic_clarity": 0.5487,
+        "lumen_dsp_score": 0.2464,
+        "ok": true,
+        "peak_amp": 0.6869,
+        "rms_db": -24.7,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 7078.3,
+        "spectral_rolloff85_hz": 9568.1,
+        "voiced_ratio": 0.35
+      },
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 35.89,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "",
+        "heard_word_overlap": 5,
+        "notes": "I need the audio clip to complete this task. Please provide the audio.",
+        "returncode": 0,
+        "score_10": null
+      },
+      "id": "body_04_soft_breathy",
+      "label": "Soft Breathy Reflective",
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/body_04_soft_breathy.wav",
+      "wav_sha384": "a88adc4e3e7e9c533e69dbe176f2ba39b3c1bbfe8f576322856014c7fb6b02d5b996dd4f37b4da37a4d0f7c2b8ffed6d"
+    },
+    {
+      "dsp": {
+        "clipped": false,
+        "duration_s": 10.179,
+        "f0_iqr_hz": 0.0,
+        "f0_median_hz": 333.3,
+        "harmonic_clarity": 0.4707,
+        "lumen_dsp_score": 0.221,
+        "ok": true,
+        "peak_amp": 0.688,
+        "rms_db": -22.64,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 6849.5,
+        "spectral_rolloff85_hz": 9319.9,
+        "voiced_ratio": 0.372
+      },
+      "id": "body_06_deep_measured",
+      "label": "Deep Measured Studio Tract",
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/body_06_deep_measured.wav",
+      "wav_sha384": "247452d8fae40255ecba34ddfa9182045fa24a5058542d297330015a1ee8b46bb83d8f682a4f5320cc0eef5a4eb2d425"
+    },
+    {
+      "dsp": {
+        "clipped": false,
+        "duration_s": 9.707,
+        "f0_iqr_hz": 4.8,
+        "f0_median_hz": 342.9,
+        "harmonic_clarity": 0.5009,
+        "lumen_dsp_score": 0.1948,
+        "ok": true,
+        "peak_amp": 0.6863,
+        "rms_db": -26.51,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 7045.2,
+        "spectral_rolloff85_hz": 9443.0,
+        "voiced_ratio": 0.307
+      },
+      "id": "body_03_crisp_clear",
+      "label": "Crisp Clear Articulator",
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/body_03_crisp_clear.wav",
+      "wav_sha384": "57ee9dd16d22508b3e158c726802c1499e0e4cfe2a48dc296bb4371a5bbd446d6b0d1593057476e67f43c16f18483472"
+    },
+    {
+      "dsp": {
+        "clipped": false,
+        "duration_s": 9.707,
+        "f0_iqr_hz": 0.0,
+        "f0_median_hz": 296.3,
+        "harmonic_clarity": 0.4294,
+        "lumen_dsp_score": 0.1869,
+        "ok": true,
+        "peak_amp": 0.685,
+        "rms_db": -24.56,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 7063.8,
+        "spectral_rolloff85_hz": 9577.8,
+        "voiced_ratio": 0.36
+      },
+      "id": "body_01_native_physics",
+      "label": "Zoe-Body Baseline Physical Tract",
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/body_01_native_physics.wav",
+      "wav_sha384": "c70d280221004b82c0fb8d092e66766ef35a99cc4ee967774aa46d732f81e9a7e85a9520ac65de6cff64903774fda7f1"
+    },
+    {
+      "dsp": {
+        "clipped": false,
+        "duration_s": 9.707,
+        "f0_iqr_hz": 120.6,
+        "f0_median_hz": 303.8,
+        "harmonic_clarity": 0.3837,
+        "lumen_dsp_score": 0.1674,
+        "ok": true,
+        "peak_amp": 0.6861,
+        "rms_db": -23.28,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 7085.3,
+        "spectral_rolloff85_hz": 9575.4,
+        "voiced_ratio": 0.365
+      },
+      "id": "body_02_warm_alto",
+      "label": "Warm Alto Resonant Pharynx",
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/body_02_warm_alto.wav",
+      "wav_sha384": "636c92efc623049e49456984530448d8b2dd73ab299e6683b11242bacaa999b6136ad45749f3e994ed3ae03df9a2f0c4"
+    }
+  ],
+  "round1_neural": [
+    {
+      "base_f0": 195,
+      "blend": {
+        "af_sarah": 0.1,
+        "bf_alice": 0.18,
+        "bf_emma": 0.42,
+        "bf_lily": 0.3
+      },
+      "combined_score": 0.8086,
+      "dsp": {
+        "clipped": false,
+        "duration_s": 8.591,
+        "f0_iqr_hz": 45.3,
+        "f0_median_hz": 193.5,
+        "harmonic_clarity": 0.7326,
+        "lumen_dsp_score": 0.8156,
+        "ok": true,
+        "peak_amp": 0.6774,
+        "rms_db": -20.65,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 1308.4,
+        "spectral_rolloff85_hz": 1764.4,
+        "voiced_ratio": 0.793
+      },
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 46.34,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "Hello, I am Zoe One running locally on your machine.",
+        "heard_word_overlap": 7,
+        "notes": "Heard: Hello, I am Zoe One running locally on your machine. Score: 8/10. The clarity is excellent, and the cadence is steady, delivering a thoughtful and wry tone.",
+        "returncode": 0,
+        "score_10": 8.0
+      },
+      "id": "neural_04_british_wry",
+      "label": "Thoughtful Wry British Studio",
+      "lang": "en-gb",
+      "personality": {
+        "amusement": 56,
+        "boredom": 14,
+        "excitement": 44,
+        "irritation": 0,
+        "warmth": 82
+      },
+      "post": {
+        "high_db": 0.8,
+        "warmth_db": 1.4
+      },
+      "speed": 0.97,
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/neural_04_british_wry.wav",
+      "wav_sha384": "67f00c0ace5a0cc23cae455386ae0ebd83a4d2b26ecdf416ad4809eec8764208e55d3d65103db2d3599b8e2cef5660a8"
+    },
+    {
+      "base_f0": 198,
+      "blend": {
+        "af_heart": 0.3,
+        "af_nicole": 0.1,
+        "af_sarah": 0.2,
+        "bf_emma": 0.4
+      },
+      "combined_score": 0.8446,
+      "dsp": {
+        "clipped": false,
+        "duration_s": 8.751,
+        "f0_iqr_hz": 44.1,
+        "f0_median_hz": 183.2,
+        "harmonic_clarity": 0.7232,
+        "lumen_dsp_score": 0.7993,
+        "ok": true,
+        "peak_amp": 0.6819,
+        "rms_db": -21.28,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 1318.6,
+        "spectral_rolloff85_hz": 1823.6,
+        "voiced_ratio": 0.752
+      },
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 52.48,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "Hello, I am Zoe One running locally on your machine.",
+        "heard_word_overlap": 7,
+        "notes": "Heard: Hello, I am Zoe One running locally on your machine. Score: 9/10. The delivery is clear and measured, maintaining a professional warmth and steady cadence.",
+        "returncode": 0,
+        "score_10": 9.0
+      },
+      "id": "neural_01_warm_measured",
+      "label": "Warm Measured Analyst (UK-US hybrid)",
+      "lang": "en-us",
+      "personality": {
+        "amusement": 46,
+        "boredom": 10,
+        "excitement": 42,
+        "irritation": 0,
+        "warmth": 88
+      },
+      "post": {
+        "high_db": 0.4,
+        "warmth_db": 1.8
+      },
+      "speed": 0.96,
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/neural_01_warm_measured.wav",
+      "wav_sha384": "cd3457c6a8c3657f08f95af85c5633dfca1075cad2f6d1987d33b1b393b480ea629d4938c4b86b36228d64a4f3373d2a"
+    },
+    {
+      "base_f0": 206,
+      "blend": {
+        "af_bella": 0.35,
+        "af_nova": 0.2,
+        "af_sky": 0.1,
+        "bf_isabella": 0.35
+      },
+      "combined_score": 0.8364,
+      "dsp": {
+        "clipped": false,
+        "duration_s": 8.758,
+        "f0_iqr_hz": 36.7,
+        "f0_median_hz": 183.2,
+        "harmonic_clarity": 0.7371,
+        "lumen_dsp_score": 0.7843,
+        "ok": true,
+        "peak_amp": 0.6693,
+        "rms_db": -20.65,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 1193.8,
+        "spectral_rolloff85_hz": 1565.3,
+        "voiced_ratio": 0.747
+      },
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 55.28,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "Hello, I am Zoe One running locally on your machine.",
+        "heard_word_overlap": 7,
+        "notes": "Heard: Hello, I am Zoe One running locally on your machine. Score: 9/10. The delivery is crisp, warm, and maintains a professional cadence.",
+        "returncode": 0,
+        "score_10": 9.0
+      },
+      "id": "neural_02_crisp_lumen",
+      "label": "Crisp Spectral Clarity (Lumen focus)",
+      "lang": "en-us",
+      "personality": {
+        "amusement": 50,
+        "boredom": 8,
+        "excitement": 52,
+        "irritation": 0,
+        "warmth": 80
+      },
+      "post": {
+        "high_db": 1.4,
+        "warmth_db": 0.8
+      },
+      "speed": 1.0,
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/neural_02_crisp_lumen.wav",
+      "wav_sha384": "332b5da4ddc6743c75990bafcc2e7e20704aca4890dfee73cc3268431fb89799bd37510096c84d5c90ed1a3ad6b28b8f"
+    },
+    {
+      "base_f0": 200,
+      "blend": {
+        "af_alloy": 0.22,
+        "af_jessica": 0.28,
+        "af_sarah": 0.38,
+        "bf_emma": 0.12
+      },
+      "dsp": {
+        "clipped": false,
+        "duration_s": 8.204,
+        "f0_iqr_hz": 43.8,
+        "f0_median_hz": 190.5,
+        "harmonic_clarity": 0.7368,
+        "lumen_dsp_score": 0.7836,
+        "ok": true,
+        "peak_amp": 0.6711,
+        "rms_db": -21.73,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 1206.3,
+        "spectral_rolloff85_hz": 1622.6,
+        "voiced_ratio": 0.783
+      },
+      "id": "neural_06_clear_broadcast",
+      "label": "Clear Studio Broadcast Precision",
+      "lang": "en-us",
+      "personality": {
+        "amusement": 42,
+        "boredom": 8,
+        "excitement": 50,
+        "irritation": 0,
+        "warmth": 78
+      },
+      "post": {
+        "high_db": 1.2,
+        "warmth_db": 1.0
+      },
+      "speed": 1.01,
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/neural_06_clear_broadcast.wav",
+      "wav_sha384": "469928f01d0f293e2c8c9a9c4474db4994e700f034adb595bcc00ceec498e4cfdedc5a43f698d0213e081c8ff333d23c"
+    },
+    {
+      "base_f0": 202,
+      "blend": {
+        "af_aoede": 0.38,
+        "af_heart": 0.12,
+        "af_kore": 0.28,
+        "bf_isabella": 0.22
+      },
+      "dsp": {
+        "clipped": false,
+        "duration_s": 8.49,
+        "f0_iqr_hz": 39.1,
+        "f0_median_hz": 183.2,
+        "harmonic_clarity": 0.7565,
+        "lumen_dsp_score": 0.7592,
+        "ok": true,
+        "peak_amp": 0.6852,
+        "rms_db": -19.96,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 1049.1,
+        "spectral_rolloff85_hz": 1471.2,
+        "voiced_ratio": 0.796
+      },
+      "id": "neural_05_luminous_poet",
+      "label": "Luminous Poetic Resonance",
+      "lang": "en-us",
+      "personality": {
+        "amusement": 52,
+        "boredom": 10,
+        "excitement": 48,
+        "irritation": 0,
+        "warmth": 86
+      },
+      "post": {
+        "high_db": 1.0,
+        "warmth_db": 1.6
+      },
+      "speed": 0.95,
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/neural_05_luminous_poet.wav",
+      "wav_sha384": "ad2f9e54cf3fd226c930dbf3c6ba642a5510fbf398bc479812b34c9491fed8238675e867a890b2a47f693dae0c416267"
+    },
+    {
+      "base_f0": 184,
+      "blend": {
+        "af_nicole": 0.4,
+        "af_river": 0.2,
+        "bf_alice": 0.3,
+        "bf_emma": 0.1
+      },
+      "dsp": {
+        "clipped": false,
+        "duration_s": 9.83,
+        "f0_iqr_hz": 34.6,
+        "f0_median_hz": 176.5,
+        "harmonic_clarity": 0.7073,
+        "lumen_dsp_score": 0.7552,
+        "ok": true,
+        "peak_amp": 0.7248,
+        "rms_db": -20.86,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 1201.7,
+        "spectral_rolloff85_hz": 1655.6,
+        "voiced_ratio": 0.716
+      },
+      "id": "neural_03_velvet_sage",
+      "label": "Velvet Low-Register Calm Sage",
+      "lang": "en-us",
+      "personality": {
+        "amusement": 38,
+        "boredom": 12,
+        "excitement": 34,
+        "irritation": 0,
+        "warmth": 92
+      },
+      "post": {
+        "high_db": -0.2,
+        "pitch_st": -0.6,
+        "warmth_db": 2.4
+      },
+      "speed": 0.93,
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/neural_03_velvet_sage.wav",
+      "wav_sha384": "7072745dc1afffa20ec19fe4ed17d42958dc9886746b12af04a14dd0c514a0f944c56203b8f9e4b1459cb48477b03fd0"
+    },
+    {
+      "base_f0": 214,
+      "blend": {
+        "af_bella": 0.24,
+        "af_nova": 0.36,
+        "af_sky": 0.28,
+        "bf_lily": 0.12
+      },
+      "dsp": {
+        "clipped": false,
+        "duration_s": 8.294,
+        "f0_iqr_hz": 40.0,
+        "f0_median_hz": 177.8,
+        "harmonic_clarity": 0.7341,
+        "lumen_dsp_score": 0.7518,
+        "ok": true,
+        "peak_amp": 0.6783,
+        "rms_db": -20.68,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 1124.0,
+        "spectral_rolloff85_hz": 1574.2,
+        "voiced_ratio": 0.756
+      },
+      "id": "neural_07_bright_kinetic",
+      "label": "Bright Kinetic Companion",
+      "lang": "en-us",
+      "personality": {
+        "amusement": 60,
+        "boredom": 6,
+        "excitement": 64,
+        "irritation": 0,
+        "warmth": 84
+      },
+      "post": {
+        "high_db": 1.6,
+        "warmth_db": 0.6
+      },
+      "speed": 1.03,
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/neural_07_bright_kinetic.wav",
+      "wav_sha384": "b88a50f3b6f7d6f8847021bd2578e66e7cdd221d201289346a7499f2c67f15e76089c0dd7296ffb30902218b6f487e69"
+    },
+    {
+      "base_f0": 190,
+      "blend": {
+        "af_heart": 0.36,
+        "af_nicole": 0.14,
+        "af_river": 0.3,
+        "bf_isabella": 0.2
+      },
+      "dsp": {
+        "clipped": false,
+        "duration_s": 9.017,
+        "f0_iqr_hz": 34.2,
+        "f0_median_hz": 177.8,
+        "harmonic_clarity": 0.719,
+        "lumen_dsp_score": 0.739,
+        "ok": true,
+        "peak_amp": 0.6835,
+        "rms_db": -21.32,
+        "sample_rate": 24000,
+        "spectral_centroid_hz": 1130.9,
+        "spectral_rolloff85_hz": 1525.7,
+        "voiced_ratio": 0.756
+      },
+      "id": "neural_08_midnight_hearth",
+      "label": "Midnight Hearth Contemplative",
+      "lang": "en-us",
+      "personality": {
+        "amusement": 44,
+        "boredom": 10,
+        "excitement": 36,
+        "irritation": 0,
+        "warmth": 94
+      },
+      "post": {
+        "high_db": 0.2,
+        "pitch_st": -0.3,
+        "warmth_db": 2.2
+      },
+      "speed": 0.94,
+      "wav_path": "/home/cowboy/.local/share/zoe1/voice_audition/round_01/neural_08_midnight_hearth.wav",
+      "wav_sha384": "4600a7899502ccb1f28086ab1a64048462d078604111d5dbc52abc419659f8b54cd9087c62951b1a86a4b0f1ea338e8e"
+    }
+  ],
+  "voice_genome_sha384": "bf8b360e2082a147631a781007a130c160cb24af41a19563544fdece1f9e714e3bc449d00396bb1dd1bf679190c1d452"
+}

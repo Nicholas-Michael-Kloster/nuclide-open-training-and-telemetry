@@ -1,0 +1,78 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/20261225T233431Z-ef6abe/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261225T233431Z-ef6abe/events.jsonl",
+  "revision": 6,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "action": "AUDITED",
+    "audit": {
+      "claims": [
+        {
+          "claim_text": "To view keyboard shortcuts, press question mark View keyboard shortcuts Home Explore Notifications Chat Calls Grok Subscription Money History Profile More Post Nicholas Michael Kloster @nicholasplus Post See new posts Conversation Nicholas Michael Kloster @nicholasplus Boost Just shipped GEM v2.6.0. Pop the terminal into its own GEM CLI window for a second screen without dropping live agy/claude/codex sessions, scan live Brave tabs for hidden prompt injections, intercept LLM proxy traffic, and run NVIDIA garak probes.",
+          "fused_score": 0.55,
+          "index": 0,
+          "kept": true,
+          "max_jaccard": 0.0,
+          "mean_jaccard": 0.0,
+          "n_tokens": 75,
+          "peer_jaccards": [],
+          "refuted_by_peer": false
+        },
+        {
+          "claim_text": "GEM | Nuclide Research From nuclide-research.com 5:30 PM \u00b7 Dec 25, 2026 \u00b7 2 Views View activity Post your reply Reply Relevant people Nicholas Michael Kloster @nicholasplus Research Engineer, Responsible Frontier AI, Decompiling Language Models, Hacking the Hackers Live on X Reuters is hosting Nativity Church and Manger Square in Bethlehem +28.9K Trending now What\u2019s happening Joy To The Game 48 Hours of Boosts & Bonuses Promoted by FanDuel Sports Sports \u00b7 Trending Nick Nurse 1,081 posts Sports \u00b7 Trending DJ Moore 1,883 posts Sports \u00b7 Trending Zaire Franklin Trending with Monangai, Luther Burden 21.8K posts Show more Terms \u00b7 Privacy \u00b7 Cookies \u00b7 Accessibility \u00b7 US TIDA \u00b7 Ads Info \u00b7 More \u00a9 2026 X Corp.",
+          "fused_score": 0.55,
+          "index": 1,
+          "kept": true,
+          "max_jaccard": 0.0,
+          "mean_jaccard": 0.0,
+          "n_tokens": 117,
+          "peer_jaccards": [],
+          "refuted_by_peer": false
+        }
+      ],
+      "constitutional": {
+        "advisory_only": true,
+        "axiom": "measurement != evidence != belief update != action",
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "external_actions": 0,
+        "l5_agi_qualified": false,
+        "sentience_claimed": false,
+        "tokens_used": 0,
+        "wet_lab_validation_required": true,
+        "zoe_clone_claimed": false
+      },
+      "cutoff": 0.36,
+      "kept_count": 2,
+      "mode": "peer_texts",
+      "n_claims": 2,
+      "peer_count": 0,
+      "peers": [],
+      "receipt_sha384": "3e39eec91a90d05eaa0c42327bd2f889c9cb677b6ae734727474a570d28b0d379950575cc2aec734b76429a1f57f3c9c",
+      "sanitized_text": "To view keyboard shortcuts, press question mark View keyboard shortcuts Home Explore Notifications Chat Calls Grok Subscription Money History Profile More Post Nicholas Michael Kloster @nicholasplus Post See new posts Conversation Nicholas Michael Kloster @nicholasplus Boost Just shipped GEM v2.6.0. Pop the terminal into its own GEM CLI window for a second screen without dropping live agy/claude/codex sessions, scan live Brave tabs for hidden prompt injections, intercept LLM proxy traffic, and run NVIDIA garak probes. GEM | Nuclide Research From nuclide-research.com 5:30 PM \u00b7 Dec 25, 2026 \u00b7 2 Views View activity Post your reply Reply Relevant people Nicholas Michael Kloster @nicholasplus Research Engineer, Responsible Frontier AI, Decompiling Language Models, Hacking the Hackers Live on X Reuters is hosting Nativity Church and Manger Square in Bethlehem +28.9K Trending now What\u2019s happening Joy To The Game 48 Hours of Boosts & Bonuses Promoted by FanDuel Sports Sports \u00b7 Trending Nick Nurse 1,081 posts Sports \u00b7 Trending DJ Moore 1,883 posts Sports \u00b7 Trending Zaire Franklin Trending with Monangai, Luther Burden 21.8K posts Show more Terms \u00b7 Privacy \u00b7 Cookies \u00b7 Accessibility \u00b7 US TIDA \u00b7 Ads Info \u00b7 More \u00a9 2026 X Corp.",
+      "stripped_count": 0
+    },
+    "event_sha384": "b7b2a220ef3e36bcb030bfef89467841cd24f5596ba91f0e8c04fa00b909fb4a500778aaa5a806c45eada176927d759c",
+    "halbwachs_state": "C0_READY",
+    "item_id": "Nicholas Michael Kloster on ",
+    "message": "Brave claim audit on https://x.com/nicholasplus/status/2136605645025542595: 2 claims checked",
+    "model": "brave-pilot",
+    "phase": "CLAIM_AUDIT",
+    "prev_sha384": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "seq": 1,
+    "stream": "both",
+    "tab_id": null,
+    "title": "Nicholas Michael Kloster on X: \"Just shipped GEM v2.6.0. Pop the terminal into its own GEM CLI window for a second screen without dropping live agy/claude/codex sessions, scan live Brave tabs for hidden prompt injections, intercept LLM proxy traffic, and run NVIDIA garak probes. https://t.co/WvT1WzY0Gp\" / X",
+    "ts": "2026-12-25T23:35:31.027950Z",
+    "url": "https://x.com/nicholasplus/status/2136605645025542595"
+  },
+  "selected_seq": 1,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261225T233431Z-ef6abe",
+  "session_id": "20261225T233431Z-ef6abe",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

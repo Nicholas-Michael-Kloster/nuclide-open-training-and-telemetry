@@ -1,0 +1,10 @@
+{
+  "contract": "gem-browser-control/v1",
+  "engine": "webkit2gtk",
+  "handoff_enabled": true,
+  "pid": 473631,
+  "port": 37387,
+  "session_id": "zoe1-gem-audit",
+  "started_at": 1798316729.412521,
+  "url": "http://127.0.0.1:37387"
+}

@@ -1,0 +1,76 @@
+{
+  "alphamissense": {
+    "amb_count": 847,
+    "canonical_variants": [
+      {
+        "am_class": "LBen",
+        "am_pathogenicity": 0.0815,
+        "protein_variant": "S311C"
+      },
+      {
+        "am_class": "LBen",
+        "am_pathogenicity": 0.0645,
+        "protein_variant": "P310S"
+      }
+    ],
+    "lben_count": 3071,
+    "lpath_count": 4499,
+    "lpath_fraction": 0.5345,
+    "mean_pathogenicity": 0.5902,
+    "source": "live_alphamissense_v6",
+    "top_hotspots": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D80C"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D80I"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D80M"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D80T"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D80W"
+      }
+    ],
+    "total_variants": 8417
+  },
+  "am_annotations_url": "https://alphafold.ebi.ac.uk/files/AF-P14416-F1-aa-substitutions.csv",
+  "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P14416-F1-model_v6.cif",
+  "constitutional": {
+    "attribution": "Nicholas Michael Kloster, March 6, 2026; Google DeepMind AlphaFold/AlphaMissense",
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "external_actions": 0,
+    "l5_agi_qualified": false,
+    "measurement_only": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe-deepmind-science/v1",
+  "description": "D(2) dopamine receptor",
+  "entry_id": "AF-P14416-F1",
+  "fraction_plddt_confident": 0.235,
+  "fraction_plddt_very_high": 0.375,
+  "gene": "DRD2",
+  "global_plddt": 72.44,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P14416-F1-model_v6.pdb",
+  "receipt_sha256": "e70e73d880695d2d2c68924984602e40b82363e175131e55e3bac70b154a8a22",
+  "role": "Dopamine D2 GPCR \u2014 secondary antagonism axis investigated alongside ClpP in imipridone research",
+  "sequence_length": 443,
+  "source_mode": "live_alphafold_v6",
+  "uniprot": "P14416"
+}

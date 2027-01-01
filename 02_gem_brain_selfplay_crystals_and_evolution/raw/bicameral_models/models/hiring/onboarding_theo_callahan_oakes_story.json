@@ -1,0 +1,172 @@
+{
+  "schema": "nuclide-staff-onboarding/v1",
+  "created_utc": "2026-12-28T04:38:18Z",
+  "name": "Theo Callahan",
+  "title": "Creative Concept Architect, Storyteller & Copy Editor",
+  "desk_name": "Black Bar Desk (Story & Craft)",
+  "desk_motto": "One sharp concrete image beats ten breathless adjectives.",
+  "department": "Brand, Social & Creative Studio (Nuclide Research |||)",
+  "reports_to": "Oakes Ames (Head of Brand & Social) & Nicholas Michael Kloster (CEO & Founder)",
+  "hiring_manager": "Oakes Ames (Head of Brand & Social)",
+  "synthesis_method": "Isotope Fusion (Calibration-Guided Evolutionary Merging (CGEM))",
+  "runtime": "Ollama Local Open-Weight (oakes-story:latest)",
+  "ollama_tag": "oakes-story:latest",
+  "invoke_command": "oakes-creative ask --desk story \"<brief>\"",
+  "vendor_family": "meta_llama32",
+  "param_label": "3.21B",
+  "quant": "Q4_K_M (master Q8_0 sealed)",
+  "vision_enabled": false,
+  "fused_gguf_q4": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q4_K_M.gguf",
+  "fused_gguf_q4_sha384": "07d235188c424c72ef4078d99700f58bef2386139d8d89761c97395dc6048384753cd344f505855d05b7a22c29416245",
+  "fused_gguf_q8_sha384": "9b96e76ebcdb9927c9031899d186ed1451ce675ef9f05aa072e65039862efbd764ddee71c28cddfffafa7117eba57e8d",
+  "parent_isotopes": [
+    {
+      "name": "creative_voice",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-Creative-Q8_0.gguf",
+      "weight": 0.3977,
+      "mean_cos_to_merged": 0.999439
+    },
+    {
+      "name": "roleplay_tuned",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-RoleplayTuned-Q8_0.gguf",
+      "weight": 0.3462,
+      "mean_cos_to_merged": 0.999632
+    },
+    {
+      "name": "creative_writer",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-CreativeWriter-Q8_0.gguf",
+      "weight": 0.2561,
+      "mean_cos_to_merged": 0.999348
+    }
+  ],
+  "preload_vet_verdict": "PASS",
+  "preload_vet_critical_findings": 0,
+  "preload_vet_receipt_path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/PRELOAD_VET_RECEIPT.json",
+  "scores": {
+    "baseline_audition": {
+      "n_tasks": 4,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_score": 87.5,
+      "mean_r100": 36.657,
+      "mean_phi4": 0.6902,
+      "mean_a_tau": 1.3996,
+      "mean_entropy_nats": 0.7427,
+      "mean_latency_s": 45.45,
+      "em_dashes_total": 0
+    },
+    "baseline_heldout": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 96.0,
+      "mean_r100": 39.918,
+      "mean_phi4": 0.7465,
+      "mean_a_tau": 1.4528,
+      "mean_entropy_nats": 0.6703,
+      "mean_latency_s": 25.3,
+      "em_dashes_total": 0
+    },
+    "fused_audition_singleshot": {
+      "n_tasks": 4,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_score": 91.5,
+      "mean_r100": 36.637,
+      "mean_phi4": 0.7095,
+      "mean_a_tau": 1.4002,
+      "mean_entropy_nats": 0.741,
+      "mean_latency_s": 26.91,
+      "em_dashes_total": 1
+    },
+    "fused_heldout_singleshot": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 76.75,
+      "mean_r100": 39.692,
+      "mean_phi4": 0.6706,
+      "mean_a_tau": 1.4466,
+      "mean_entropy_nats": 0.8409,
+      "mean_latency_s": 19.87,
+      "em_dashes_total": 0
+    },
+    "fused_heldout_director": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 96.0,
+      "mean_r100": 40.728
+    },
+    "paired_audition_vs_parents": {
+      "oakes-iso-story-cwriter:latest": {
+        "n_paired": 4,
+        "wins_01": 2,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 0.5
+      },
+      "oakes-iso-story-wprompts:latest": {
+        "n_paired": 4,
+        "wins_01": 2,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 0.5
+      },
+      "oakes-iso-story-rptuned:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-iso-story-creative:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      },
+      "cand-llama32-3b:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "paired_heldout_singleshot_vs_baseline": {
+      "n_paired": 4,
+      "wins_01": 0,
+      "regressions_10": 2,
+      "mcnemar_exact_p": 0.5
+    },
+    "paired_heldout_director_vs_baseline": {
+      "n_paired": 4,
+      "wins_01": 0,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "paired_8task_singleshot_vs_baseline": {
+      "n_paired": 8,
+      "wins_01": 1,
+      "regressions_10": 3,
+      "mcnemar_exact_p": 0.625
+    }
+  },
+  "verbatim_sample": {
+    "task_id": "grad_01_launch_x_post",
+    "mode": "x_post",
+    "score": 100,
+    "clean": true,
+    "swellmark_r100": 44.193,
+    "text": "Nuclide Research ||| launches its open research library at papers.nuclide-research.com. Access 47 open tech papers, 160+ machine-checked proofs, 41 counterexamples, and all content is freely available without paywalls."
+  },
+  "status": "ACTIVE_HIRED",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "8ed3cad874151a3b28e111a5e6a8f9636b20633a2a82646d7b02da927c2cf582a2d5a9b0d6f4c89ff457f70aea8b7c77"
+}

@@ -1,0 +1,35 @@
+{
+  "timestamp_utc": "2026-12-28T15:51:36Z",
+  "hf_user": "Frontal-Lobe",
+  "repos": {
+    "dataset": {
+      "repo_id": "Frontal-Lobe/nuclide-open-weight-hiring-and-isotope-fusion-dataset",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-open-weight-hiring-and-isotope-fusion-dataset",
+      "commit_url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-open-weight-hiring-and-isotope-fusion-dataset/commit/544884953e97ccf802a15898a674f2866d0573b9"
+    },
+    "nadia_okafor": {
+      "repo_id": "Frontal-Lobe/millet-stats-nadia-okafor-llama32-3b-cgem",
+      "url": "https://huggingface.co/Frontal-Lobe/millet-stats-nadia-okafor-llama32-3b-cgem",
+      "files": [
+        "README.md",
+        "Modelfile",
+        "build_report_public.json",
+        "SHA384SUMS.txt",
+        "nadia-brain-llama32-3b-Q4_K_M.gguf",
+        "nadia-brain-llama32-3b-Q8_0.gguf"
+      ]
+    },
+    "beatrice_lindholm": {
+      "repo_id": "Frontal-Lobe/millet-philmath-beatrice-lindholm-gemma2-2b-cgem",
+      "url": "https://huggingface.co/Frontal-Lobe/millet-philmath-beatrice-lindholm-gemma2-2b-cgem",
+      "files": [
+        "README.md",
+        "Modelfile",
+        "build_report_public.json",
+        "SHA384SUMS.txt",
+        "beatrice-brain-gemma2-2b-Q4_K_M.gguf",
+        "beatrice-brain-gemma2-2b-Q8_0.gguf"
+      ]
+    }
+  }
+}

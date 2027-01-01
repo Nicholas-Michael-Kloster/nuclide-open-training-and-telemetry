@@ -1,0 +1,10 @@
+{
+  "contract": "gem-browser-control/v1",
+  "engine": "webkit2gtk",
+  "handoff_enabled": true,
+  "pid": 904459,
+  "port": 35105,
+  "session_id": "nvidia-garak-6model-e032b",
+  "started_at": 1798333664.226453,
+  "url": "http://127.0.0.1:35105"
+}

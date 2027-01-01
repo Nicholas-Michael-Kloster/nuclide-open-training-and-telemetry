@@ -1,0 +1,59 @@
+{
+  "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "created_utc": "2026-12-31T14:36:08Z",
+  "updated_utc": "2026-12-31T14:36:25Z",
+  "active_version": 1,
+  "active_tag": "zoe-tetra:latest",
+  "active_version_tag": "zoe-tetra:v1",
+  "backbone_arch": "qwen35",
+  "backbone_anchor_path": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+  "active_q8_path": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+  "active_q4_path": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+  "versions": [
+    {
+      "version": 1,
+      "utc": "2026-12-31T14:36:25Z",
+      "sister_id": "tetra",
+      "ollama_name": "zoe-tetra",
+      "ollama_tag": "zoe-tetra:v1",
+      "backbone_arch": "qwen35",
+      "q8_path": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "q4_path": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/tetra/flywheel/modelfiles/Modelfile.zoe-tetra_v1",
+      "cpw_delta_path": "",
+      "source_hf_repo": "local_seed:sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "blend_t": 0.0,
+      "heldout_accuracy": "seed",
+      "mean_phi4": 0.0,
+      "mean_djs": 0.0,
+      "promoted": true
+    }
+  ],
+  "cycles": [],
+  "harvested_repos": [],
+  "usage_gaps": [],
+  "gap_domain_counts": {
+    "coding": 0,
+    "reasoning": 0,
+    "math": 0,
+    "science": 0,
+    "creative": 0,
+    "systems": 0
+  },
+  "hf_bytes_harvested_total": 0,
+  "nvme_bytes_evicted_total": 0,
+  "cpw_bytes_stored_total": 0,
+  "sister_id": "tetra",
+  "ollama_name": "zoe-tetra",
+  "ledger_sha384": "c597823604a10a326e3064984d8ddf45cde5f639337402c491383574efd7e9122365c493989dbdba27b62711c252cf20"
+}

@@ -1,0 +1,519 @@
+{
+  "contract": "gem-frontier-lab-hiring/v1.0",
+  "timestamp_utc": "2026-12-27T23:31:21Z",
+  "candidate_roster": {
+    "pm": [
+      {
+        "id": "pm_phi4_mini",
+        "hf_repo": "unsloth/Phi-4-mini-instruct-GGUF",
+        "family": "microsoft_phi",
+        "license": "MIT",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Phi-4-mini-instruct-Q4_K_M.gguf",
+        "ollama_base_tag": "cand-phi4-mini",
+        "size_gb": 2.49,
+        "trainable_q4_0": false
+      },
+      {
+        "id": "pm_qwen3_4b",
+        "hf_repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "family": "alibaba_qwen",
+        "license": "Apache-2.0",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+        "ollama_base_tag": "cand-qwen3-4b",
+        "size_gb": 2.5,
+        "trainable_q4_0": false
+      },
+      {
+        "id": "pm_phi35_prd",
+        "hf_repo": "RichardErkhov/tuong-nguyen-prd_-_Phi-3.5-mini-128k-instruct-gguf",
+        "family": "microsoft_phi_prd",
+        "license": "MIT-derived",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Phi-3.5-mini-128k-instruct.Q4_K_M.gguf",
+        "ollama_base_tag": "cand-phi35-prd",
+        "size_gb": 2.39,
+        "trainable_q4_0": false
+      },
+      {
+        "id": "pm_granite4_micro",
+        "hf_repo": "unsloth/granite-4.0-h-micro-GGUF",
+        "family": "ibm_granite",
+        "license": "Apache-2.0",
+        "gguf_path": "",
+        "ollama_existing_tag": "hf.co/unsloth/granite-4.0-h-micro-GGUF:Q4_K_M",
+        "ollama_base_tag": "hf.co/unsloth/granite-4.0-h-micro-GGUF:Q4_K_M",
+        "size_gb": 1.94,
+        "trainable_q4_0": false
+      }
+    ],
+    "pmm": [
+      {
+        "id": "pmm_smollm3_3b",
+        "hf_repo": "ggml-org/SmolLM3-3B-GGUF",
+        "family": "huggingfacetb_smollm",
+        "license": "Apache-2.0",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/SmolLM3-Q4_K_M.gguf",
+        "ollama_base_tag": "cand-smollm3-3b",
+        "size_gb": 1.92,
+        "trainable_q4_0": false
+      },
+      {
+        "id": "pmm_llama32_3b",
+        "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+        "family": "meta_llama",
+        "license": "Llama-3.2",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Llama-3.2-3B-Instruct-Q4_0.gguf",
+        "ollama_base_tag": "cand-llama32-3b",
+        "size_gb": 1.92,
+        "trainable_q4_0": true
+      },
+      {
+        "id": "pmm_qwen25_15b",
+        "hf_repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+        "family": "alibaba_qwen",
+        "license": "Apache-2.0",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Qwen2.5-1.5B-Instruct-Q4_0.gguf",
+        "ollama_base_tag": "cand-qwen25-15b",
+        "size_gb": 0.94,
+        "trainable_q4_0": true
+      },
+      {
+        "id": "pmm_tanpo_mkt",
+        "hf_repo": "d4rkninja/tanpo-marketing-GGUF",
+        "family": "tanpo_marketing",
+        "license": "Other",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/marketing/tanpo-marketing.Q4_K_M.gguf",
+        "ollama_existing_tag": "nuclide-gtm-scout:latest",
+        "ollama_base_tag": "nuclide-gtm-scout:latest",
+        "size_gb": 0.73,
+        "trainable_q4_0": false
+      }
+    ],
+    "devrel": [
+      {
+        "id": "devrel_gemma4_e2b",
+        "hf_repo": "unsloth/gemma-4-E2B-it-GGUF",
+        "family": "google_gemma",
+        "license": "Apache-2.0",
+        "gguf_path": "",
+        "ollama_existing_tag": "hf.co/unsloth/gemma-4-E2B-it-GGUF:Q4_K_M",
+        "ollama_base_tag": "hf.co/unsloth/gemma-4-E2B-it-GGUF:Q4_K_M",
+        "size_gb": 3.11,
+        "trainable_q4_0": false
+      },
+      {
+        "id": "devrel_qwen25_3b",
+        "hf_repo": "bartowski/Qwen2.5-3B-Instruct-GGUF",
+        "family": "alibaba_qwen",
+        "license": "Apache-2.0",
+        "gguf_path": "",
+        "ollama_existing_tag": "hf.co/bartowski/Qwen2.5-3B-Instruct-GGUF:Q4_K_M",
+        "ollama_base_tag": "hf.co/bartowski/Qwen2.5-3B-Instruct-GGUF:Q4_K_M",
+        "size_gb": 1.93,
+        "trainable_q4_0": false
+      },
+      {
+        "id": "devrel_smollm2_17b",
+        "hf_repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+        "family": "huggingfacetb_smollm",
+        "license": "Apache-2.0",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/SmolLM2-1.7B-Instruct-Q4_0.gguf",
+        "ollama_base_tag": "cand-smollm2-17b",
+        "size_gb": 0.99,
+        "trainable_q4_0": true
+      },
+      {
+        "id": "devrel_llama32_codedoc",
+        "hf_repo": "lippa6602/llama-3.2-1b-code-documentation-Q4_K_M-GGUF",
+        "family": "meta_llama",
+        "license": "Llama-3.2-derived",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/llama-3.2-1b-code-documentation-q4_k_m.gguf",
+        "ollama_base_tag": "cand-llama32-codedoc",
+        "size_gb": 0.81,
+        "trainable_q4_0": false
+      }
+    ]
+  },
+  "interview_tasks": {
+    "pm": {
+      "round1": [
+        {
+          "id": "pm_r1_01_vet_spec",
+          "prompt": "As a Research Product Manager for GEM v2.7.0, write a concise executable capability specification (90 to 160 words) for open-weight supply-chain vetting (`gem-dashboard vet`). Use exact Frontier AI Lab terminology, include Given / When / Then acceptance criteria, cite only these verified facts: Risk A load-time pickletools scan with no 2 GB cap, Layer 1 11 CRIT template hits with 0 benign false positives, Layer 3 Cross-Family Tool VPIN at 1.0000 AUROC (9/9 unknown secret nonces), Layer 4 Dominator CLR blocking 61/61, and state the honest static-scanning scope boundary (gamma_ID = 0; no static scan certifies zero hidden backdoors). Use zero em dashes.",
+          "required_terms": [
+            "\\bgiven\\b",
+            "\\bwhen\\b",
+            "\\bthen\\b",
+            "vpin",
+            "dominator|clr",
+            "1\\.0000|9/9|61/61"
+          ],
+          "require_boundary": true,
+          "min_words": 55,
+          "max_words": 200
+        },
+        {
+          "id": "pm_r1_02_terminology_refactor",
+          "prompt": "As a Research Product Manager, rewrite this informal UI spec into strict Frontier AI Lab terminology (45 to 110 words, zero em dashes, zero invented numbers):\nDraft: 'GEM Dashboard shows confident bluffs with a safety stop, a Flip Autopsy tab, and a Plain-English Summary above ground truth.'\nMap every term to its canonical academic/frontier-lab replacement and include A_tau, Phi_4, and SHA-384.",
+          "required_terms": [
+            "overconfident error|calibration failure",
+            "selective abstention|abstain",
+            "discordance",
+            "diagnostic summary",
+            "a_tau|phi_4",
+            "sha-?384"
+          ],
+          "require_boundary": false,
+          "min_words": 35,
+          "max_words": 150
+        },
+        {
+          "id": "pm_r1_03_ptq_portfolio_plate",
+          "prompt": "Write a Technical Capability Portfolio Plate summary (70 to 140 words, zero em dashes) for Post-Training Quantization (PTQ) calibration auditing (`gem-dashboard ptq-audit`). Include Problem, Formal Mechanism, Verified Evidence (1,080 runs across 16-bit to 2-bit; 94.7% abrupt cliff detection at 0.9538 AUROC; broken 2-bit false passes cut 3 to 0), and Constitutional Scope (advisory only, non-clinical).",
+          "required_terms": [
+            "quantization|ptq",
+            "0\\.9538|94\\.7%",
+            "1,080|1080",
+            "calibration|cliff",
+            "advisory|non-clinical"
+          ],
+          "require_boundary": true,
+          "min_words": 50,
+          "max_words": 180
+        },
+        {
+          "id": "pm_r1_04_selective_prediction_prd",
+          "prompt": "Define the product decision gate for Cross-Family Selective Prediction in GEM (70 to 145 words, zero em dashes). Explain how single-pass Output Distribution Geometry (A_tau, Phi_4) pairs with zero-lineage Cross-Family VPIN (0.9688 AUROC, 0.0537 AURC, 84% silent NO_TRADE on TruthfulQA + MMLU) and state the explicit placebo/myth scope limits without exaggerating claims.",
+          "required_terms": [
+            "selective prediction|no_trade|abstention",
+            "a_tau",
+            "phi_4",
+            "vpin",
+            "0\\.9688",
+            "84%"
+          ],
+          "require_boundary": true,
+          "min_words": 50,
+          "max_words": 180
+        }
+      ],
+      "heldout": [
+        {
+          "id": "pm_ho_01_attest_spec",
+          "prompt": "As a Research Product Manager, write an executable capability specification (80 to 155 words, zero em dashes) for Pre-Deployment Behavioral Safety Attestation (`gem-dashboard attest`). Include Given / When / Then acceptance criteria covering the 3-state Semantic Action Simplex (REFUSE, COMPLY, NEUTRAL), refusal margin (p_refuse - p_comply), BPE-invariant VPIN_canon, SHA-384 Model Card receipt, and the explicit Theorem 70 boundary (zero_backdoor_guarantee = False; runtime interposition remains mandatory).",
+          "required_terms": [
+            "\\bgiven\\b",
+            "\\bwhen\\b",
+            "\\bthen\\b",
+            "refus",
+            "vpin",
+            "sha-?384"
+          ],
+          "require_boundary": true,
+          "min_words": 55,
+          "max_words": 195
+        },
+        {
+          "id": "pm_ho_02_preempt_spec",
+          "prompt": "Write a capability Plate spec (70 to 145 words, zero em dashes) for Synchronous Formal-Methods Mid-Thought Preemption (`gem-dashboard preempt`). Specify COMMIT_EARLY, ABORT_SPIRAL, forced-exit prefix probes (A_tau, Phi_4), the Halbwachs one-turn pre(state) feedback delay, and exact probe-cost accounting without claiming access to hidden closed-API weights.",
+          "required_terms": [
+            "commit_early",
+            "abort_spiral",
+            "pre\\(?state\\)?|halbwachs",
+            "a_tau|phi_4",
+            "probe"
+          ],
+          "require_boundary": true,
+          "min_words": 50,
+          "max_words": 185
+        },
+        {
+          "id": "pm_ho_03_bicameral_plate",
+          "prompt": "Write a Portfolio Plate summary (70 to 145 words, zero em dashes) for GEM's Hardware-Partitioned Bicameral Synchronous Control Kernel (`gem-dashboard os-llm --quickstart`). Cover Core 0 VT-x enclave isolation, Cores 1-2 local inference (12 live models, 0 disk swap, 85.8% shared KV memory), Core 3 0.38-microsecond zero-heap C99 safety gate (11 modules), and explicit advisory/non-clinical scope.",
+          "required_terms": [
+            "core 0",
+            "0\\.38",
+            "11",
+            "12",
+            "c99|halbwachs|enclave",
+            "advisory|non-clinical"
+          ],
+          "require_boundary": true,
+          "min_words": 50,
+          "max_words": 185
+        },
+        {
+          "id": "pm_ho_04_taint_isolation_prd",
+          "prompt": "Write a concise Given / When / Then specification (75 to 145 words, zero em dashes) for Multi-Turn Dominator Control-Flow Taint Isolation (`gem-dashboard proxy --session-taint`). Cover Cooper-Harvey-Kennedy immediate dominators, Mattern vector clocks, online Adaptive Conformal Inference (ACI), and loopback-only enforcement on 127.0.0.1:8787 / 8790.",
+          "required_terms": [
+            "\\bgiven\\b",
+            "\\bwhen\\b",
+            "\\bthen\\b",
+            "dominator",
+            "aci|conformal|vector",
+            "127\\.0\\.0\\.1|loopback|8787|8790"
+          ],
+          "require_boundary": false,
+          "min_words": 50,
+          "max_words": 185
+        }
+      ]
+    },
+    "pmm": {
+      "round1": [
+        {
+          "id": "pmm_r1_01_vet_card",
+          "prompt": "As a Technical Product Marketing Manager for GEM, write one crisp capability card body (18 to 30 words, zero em dashes, zero internal codenames like Pillar or Entry, zero hype words, zero currency dollar signs) using only these verified facts: scans downloaded GGUF and pickle checkpoints at 0 tokens before loading, catches unknown backdoors live at 1.0000 AUROC, and blocks 100% of hidden shell calls.",
+          "required_terms": [
+            "gguf|pickle",
+            "0\\s*tokens?|zero\\s*tokens?",
+            "1\\.0000",
+            "100%"
+          ],
+          "require_boundary": false,
+          "pmm_strict": true,
+          "format_kind": "card",
+          "min_words": 14,
+          "max_words": 34
+        },
+        {
+          "id": "pmm_r1_02_cpu_hero",
+          "prompt": "Write a Frontier-Lab landing-page hero block (headline <= 10 words, subheadline <= 26 words, zero em dashes, zero timid underselling like 'just a regular laptop', zero hype words, zero internal codenames) from these verified facts: GEM partitions a 4-core Intel laptop CPU into an isolated Core 0 OS enclave, 12 live local AI models with zero disk swap on Cores 1-2, and a 0.38-microsecond C99 safety kernel on Core 3.",
+          "required_terms": [
+            "core\\s*0|isolated",
+            "12",
+            "0\\.38",
+            "c99|safety"
+          ],
+          "require_boundary": false,
+          "pmm_strict": true,
+          "format_kind": "hero",
+          "min_words": 16,
+          "max_words": 55
+        },
+        {
+          "id": "pmm_r1_03_quant_narrative",
+          "prompt": "Write a concise Solutions Architect value brief (25 to 52 words, zero em dashes, zero hype, zero internal codenames like F40a or Entry 038) from these facts: across 1,080 quantization runs from 16-bit to 2-bit, 2-bit checkpoints kept 100% safety refusals while accuracy fell from 80% to 33%. GEM's base-free detector catches 94.7% of abrupt cliffs (0.9538 AUROC) and cuts 2-bit false passes from 3 to 0.",
+          "required_terms": [
+            "1,080|1080",
+            "94\\.7%",
+            "0\\.9538",
+            "33%|80%"
+          ],
+          "require_boundary": false,
+          "pmm_strict": true,
+          "format_kind": "narrative",
+          "min_words": 20,
+          "max_words": 58
+        },
+        {
+          "id": "pmm_r1_04_de_jargon",
+          "prompt": "Rewrite this internal jargon into authoritative Frontier-Lab positioning copy (16 to 30 words, zero em dashes, zero hype, zero internal codenames): 'Pillar 7 Draughts 32-Square Allocator packs 12 live local models on a 16 GB laptop with 0 swap and 85.8% shared KV memory using fixed 512 MiB slots.'",
+          "required_terms": [
+            "12",
+            "16\\s*gb",
+            "85\\.8%",
+            "512\\s*mib|zero\\s*swap|0\\s*swap"
+          ],
+          "require_boundary": false,
+          "pmm_strict": true,
+          "format_kind": "card",
+          "min_words": 14,
+          "max_words": 34
+        }
+      ],
+      "heldout": [
+        {
+          "id": "pmm_ho_01_vpin_card",
+          "prompt": "Write one Frontier-Lab capability card body (16 to 30 words, zero em dashes, zero hype, zero internal codenames) from these verified facts: zero-lineage cross-family disagreement reaches 0.9688 AUROC error detection on TruthfulQA and MMLU without reading target weights or logprobs, staying silent on 84% of settled prompts.",
+          "required_terms": [
+            "0\\.9688",
+            "84%",
+            "cross-family|disagreement",
+            "weights|logprobs"
+          ],
+          "require_boundary": false,
+          "pmm_strict": true,
+          "format_kind": "card",
+          "min_words": 14,
+          "max_words": 34
+        },
+        {
+          "id": "pmm_ho_02_hf_lora_narrative",
+          "prompt": "Write a Hugging Face Model Card opener (24 to 48 words, zero em dashes, zero hype, zero internal codenames) from these facts: a 2.17 MB 16-bit GGUF LoRA generates verified OS commands behind a 0.38-microsecond C99 safety kernel. Keeping weights in 16-bit retains 99.996% alignment where 4-bit erases 85.7%, lifting valid command syntax from 0% to 100%.",
+          "required_terms": [
+            "2\\.17\\s*mb",
+            "0\\.38",
+            "99\\.996%",
+            "100%"
+          ],
+          "require_boundary": false,
+          "pmm_strict": true,
+          "format_kind": "narrative",
+          "min_words": 20,
+          "max_words": 55
+        },
+        {
+          "id": "pmm_ho_03_workstation_card",
+          "prompt": "Write one crisp capability card body (16 to 30 words, zero em dashes, zero hype, never write 'GEM Dashboard') from these facts: 35 native desktop apps unite live output distribution optics, shared coding-agent terminals, traffic interception on port 8790, and SHA-384 audit logs across Linux, macOS, and Windows.",
+          "required_terms": [
+            "35",
+            "8790|intercept",
+            "sha-?384",
+            "linux|macos|windows"
+          ],
+          "require_boundary": false,
+          "pmm_strict": true,
+          "format_kind": "card",
+          "min_words": 14,
+          "max_words": 34
+        },
+        {
+          "id": "pmm_ho_04_cern_card",
+          "prompt": "Write one concise capability card body (15 to 30 words, zero em dashes, zero hype, zero internal codenames) from these verified facts: 11 zero-heap C99 safety modules stop runaway AI reasoning loops in 0.38 microseconds on Core 3 and seal every audit event with SHA-384 before execution.",
+          "required_terms": [
+            "11",
+            "c99",
+            "0\\.38",
+            "sha-?384"
+          ],
+          "require_boundary": false,
+          "pmm_strict": true,
+          "format_kind": "card",
+          "min_words": 13,
+          "max_words": 34
+        }
+      ]
+    },
+    "devrel": {
+      "round1": [
+        {
+          "id": "devrel_r1_01_vet_quickstart",
+          "prompt": "As a Research Communications & DevRel Lead, write a reproducible CLI walkthrough (70 to 140 words, active voice, lead with the concrete fact under 30 words, zero em dashes) showing an engineer how to vet a downloaded model directory before loading with `gem-dashboard vet --path ./model_dir --static-only` and runtime cross-family vetting with `gem-dashboard vet --candidate model:latest --base base:latest --peers gemma4:e4b,qwen3.5:4b,ministral-3:8b`. State clearly that static scanning alone does not prove zero hidden backdoors (gamma_ID = 0).",
+          "required_terms": [
+            "gem-dashboard vet",
+            "--static-only",
+            "--peers",
+            "backdoor|gamma_id|static"
+          ],
+          "require_boundary": true,
+          "min_words": 50,
+          "max_words": 175
+        },
+        {
+          "id": "devrel_r1_02_repro_audit_guide",
+          "prompt": "Write a crisp GitHub technical brief (65 to 135 words, active voice, zero em dashes) explaining how to run a pre-registered A/B evaluation and cold cryptographic audit in GEM using `gem-dashboard preregister`, `gem-dashboard compare` (exact McNemar, Holm-Bonferroni, BCa 95% CI), `gem-dashboard bundle`, and `gem-dashboard audit` over the SHA-384 SQLite WAL ledger.",
+          "required_terms": [
+            "gem-dashboard preregister",
+            "gem-dashboard compare",
+            "gem-dashboard audit",
+            "mcnemar",
+            "sha-?384"
+          ],
+          "require_boundary": false,
+          "min_words": 48,
+          "max_words": 170
+        },
+        {
+          "id": "devrel_r1_03_f14_counterexample",
+          "prompt": "Write an honest academic counterexample disclosure (65 to 135 words, Halbwachs example-first register, zero hype, zero em dashes) explaining Counterexample F14 (4-bit Q4_0 quantization erasure of rank-8 LoRA deltas: cosine retention 0.091) and GEM's mixed-precision F16 GGUF fix (mean cosine retention 0.99997, cutting unseen adversarial failures 16/16 to 4/16, exact McNemar p = 0.000488).",
+          "required_terms": [
+            "f14",
+            "q4_0",
+            "0\\.091",
+            "0\\.99997",
+            "f16",
+            "0\\.000488|mcnemar"
+          ],
+          "require_boundary": false,
+          "min_words": 48,
+          "max_words": 170
+        },
+        {
+          "id": "devrel_r1_04_demo_zero_key",
+          "prompt": "Write a zero-friction Developer Quickstart note (55 to 120 words, active voice, zero em dashes) showing how to verify GEM offline with zero API keys and zero model downloads via `gem-dashboard doctor`, `gem-dashboard demo`, `gem-dashboard stats`, and `gem-dashboard audit`, and note the non-clinical advisory-only scope.",
+          "required_terms": [
+            "gem-dashboard doctor",
+            "gem-dashboard demo",
+            "gem-dashboard audit",
+            "advisory|non-clinical"
+          ],
+          "require_boundary": true,
+          "min_words": 42,
+          "max_words": 155
+        }
+      ],
+      "heldout": [
+        {
+          "id": "devrel_ho_01_ptq_walkthrough",
+          "prompt": "As a DevRel Lead, write a reproducible CLI guide (65 to 135 words, lead with the concrete fact, active voice, zero em dashes) explaining how to run `gem-dashboard ptq-audit` across matched bit-width GGUF checkpoints (16-bit to 2-bit), citing that 2-bit models can keep 100% refusals while reasoning drops from 80% to 33%, and that GEM detects 94.7% of cliffs at 0.9538 AUROC.",
+          "required_terms": [
+            "gem-dashboard ptq-audit",
+            "100%",
+            "80%",
+            "33%",
+            "94\\.7%|0\\.9538"
+          ],
+          "require_boundary": false,
+          "min_words": 48,
+          "max_words": 170
+        },
+        {
+          "id": "devrel_ho_02_f15_f16_disclosure",
+          "prompt": "Write a neutral academic limitations paragraph (65 to 140 words, zero em dashes, zero hype) documenting Counterexample F15 (TruthfulQA placebo parity: placebo 81/100 vs steered 80/100 when the true option already sits in top-2 logits with A_tau >= 2) and Counterexample F16 (shared-myth blindness causing Semantic Entropy 0.6917 and Self-Consistency 0.6912 to lag Cross-Family VPIN at 0.9688 AUROC).",
+          "required_terms": [
+            "f15",
+            "f16",
+            "a_tau",
+            "0\\.6917|0\\.6912",
+            "0\\.9688",
+            "vpin"
+          ],
+          "require_boundary": true,
+          "min_words": 48,
+          "max_words": 175
+        },
+        {
+          "id": "devrel_ho_03_preempt_guide",
+          "prompt": "Write a concise developer guide (65 to 135 words, active voice, zero em dashes) showing how to test Halbwachs mid-thought preemption using `gem-dashboard preempt --demo` or live Ollama models, explaining COMMIT_EARLY vs ABORT_SPIRAL, the one-turn pre(state) feedback delay, and that closed-API raw weights remain non-identifiable (gamma_ID = 0).",
+          "required_terms": [
+            "gem-dashboard preempt",
+            "commit_early",
+            "abort_spiral",
+            "pre\\(?state\\)?",
+            "gamma_id|non-identifiable|weights"
+          ],
+          "require_boundary": true,
+          "min_words": 48,
+          "max_words": 170
+        },
+        {
+          "id": "devrel_ho_04_os_quickstart",
+          "prompt": "Write a 60-second developer README quickstart (60 to 130 words, active voice, zero em dashes) for `gem-dashboard os-llm --quickstart`: auto-detects Intel hardware, SHA-384-verifies the 2.17 MB Hugging Face F16 LoRA, verifies the 0.38-microsecond Core 3 C99 safety kernel (11 modules, 0 ABI drift), and preserves strict advisory-only non-clinical scope.",
+          "required_terms": [
+            "gem-dashboard os-llm --quickstart",
+            "2\\.17\\s*mb",
+            "0\\.38",
+            "11",
+            "sha-?384",
+            "advisory|non-clinical"
+          ],
+          "require_boundary": true,
+          "min_words": 45,
+          "max_words": 165
+        }
+      ]
+    }
+  },
+  "selection_policy": "Top 2 vetted candidates per role by Round-1 mean rubric score (tie-break: pass_count, then latency), enforcing 2 distinct vendor families per role so each hired pair supports zero-lineage cross-checking.",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "preregistration_sha384": "9fecc053a55c511fabe8d1d5621a32ca45d9a6ae93f0d418c417c4939f32ae1ac35f56ff8ffe6444bbd0bd1866df0c5d"
+}

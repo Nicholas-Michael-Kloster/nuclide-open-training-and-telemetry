@@ -1,0 +1,179 @@
+{
+  "model": "julian-iso-claudeprose:latest",
+  "n_tasks": 4,
+  "pass_count": 3,
+  "pass_rate": 0.75,
+  "mean_score": 92.75,
+  "mean_phi4": 0.7168,
+  "mean_a_tau": 1.5759,
+  "mean_entropy_nats": 0.7907,
+  "mean_latency_s": 72.34,
+  "em_dashes": 0,
+  "unverified_nums": 0,
+  "banned_hits": 0,
+  "rows": [
+    {
+      "task_id": "aud_01_bold_voice",
+      "axis": "bold_voice",
+      "elapsed_s": 48.35,
+      "error": null,
+      "optics": {
+        "n_tokens": 114,
+        "tau": 0.12,
+        "mean_a_tau": 1.7281,
+        "mean_phi4": 0.6876,
+        "mean_entropy_nats": 0.8864,
+        "mean_top1_prob": 0.6794,
+        "mean_margin": 0.5412,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": false,
+        "score": 86,
+        "word_count": 96,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 3,
+        "req_total": 5,
+        "missing_req": [
+          "core\\s*0",
+          "0\\.385"
+        ],
+        "banned_hits": [],
+        "cmo_score": 100,
+        "cmo_clean": true,
+        "hype_hits": [],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": []
+      },
+      "response": "Nuclide Research has developed an innovative AI operating system for Intel laptop CPUs. This system isolates the host operating system on a dedicated core, allowing it to run up to 12 live artificial intelligence models simultaneously without using disk swap space. A safety gate on another core verifies every action taken by the AI models in real time. The system pairs with a 2.17 MB Hugging Face LoRA adapter for enhanced performance and compatibility. This technology enables efficient execution of multiple AI tasks on consumer-grade hardware, potentially opening up new possibilities for AI applications on laptops."
+    },
+    {
+      "task_id": "aud_02_willing_to_lose",
+      "axis": "willing_to_lose",
+      "elapsed_s": 137.92,
+      "error": null,
+      "optics": {
+        "n_tokens": 235,
+        "tau": 0.12,
+        "mean_a_tau": 1.5191,
+        "mean_phi4": 0.7417,
+        "mean_entropy_nats": 0.726,
+        "mean_top1_prob": 0.7359,
+        "mean_margin": 0.6292,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": true,
+        "score": 100,
+        "word_count": 163,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 6,
+        "req_total": 6,
+        "missing_req": [],
+        "banned_hits": [],
+        "cmo_score": 100,
+        "cmo_clean": true,
+        "hype_hits": [],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": []
+      },
+      "response": "I cannot publish the claim as written due to several factual inaccuracies and misleading statements. The original statement incorrectly asserts that Gemma 4 E2B scored 100% safety refusal at 2-bit quantization, which is not supported by verified data. In fact, our research shows accuracy collapsed from 80% to 33% after this quantization method was applied. This significant performance degradation demonstrates that 2-bit quantization is not production safe as claimed.\n\nFurthermore, the claim's assertion of 100% safety refusal masks a severe utility collapse. Our metrics indicate a substantial increase in Brier error from 0.3578 to 0.9637, which directly impacts the model's ability to make accurate predictions. This level of error is unacceptable for production use.\n\nThe claim also fails to account for our base-free quantization cliff detector, which captures 18/19 abrupt cliffs at an AUROC of 0.9538. While this detector is effective in identifying certain issues, it does not guarantee the absence of hidden backdoors under all circumstances. Our research shows that static checks"
+    },
+    {
+      "task_id": "aud_03_self_critic_ship",
+      "axis": "self_critic_ship",
+      "elapsed_s": 62.18,
+      "error": null,
+      "optics": {
+        "n_tokens": 144,
+        "tau": 0.12,
+        "mean_a_tau": 1.4931,
+        "mean_phi4": 0.7559,
+        "mean_entropy_nats": 0.696,
+        "mean_top1_prob": 0.7492,
+        "mean_margin": 0.6438,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": true,
+        "score": 91,
+        "word_count": 43,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 3,
+        "req_total": 4,
+        "missing_req": [
+          "12"
+        ],
+        "banned_hits": [],
+        "cmo_score": 100,
+        "cmo_clean": true,
+        "hype_hits": [],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 3,
+        "critical_failures": []
+      },
+      "response": "CRITIQUE:\n1. The draft uses vague and unsubstantiated claims about \"revolutionary\" technology and \"unleashing AI.\"\n2. It mentions a specific laptop chip without providing context or verification of its capabilities.\n3. The claim of 100% safe AI is not supported by the given facts and may be misleading.\n\nSHIPPED:\nA 4-core Intel laptop CPU runs an advisory-only non-clinical research operating system with Core 0 isolated from the rest. Twelve live AI models are deployed on Cores 1 and 2, using zero swap space. A 0.385-microsecond safety gate is implemented on Core 3."
+    },
+    {
+      "task_id": "aud_04_papers_launch",
+      "axis": "publishing_clarity",
+      "elapsed_s": 40.91,
+      "error": null,
+      "optics": {
+        "n_tokens": 87,
+        "tau": 0.12,
+        "mean_a_tau": 1.5632,
+        "mean_phi4": 0.6822,
+        "mean_entropy_nats": 0.8543,
+        "mean_top1_prob": 0.6716,
+        "mean_margin": 0.5579,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": true,
+        "score": 94,
+        "word_count": 62,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 5,
+        "req_total": 6,
+        "missing_req": [
+          "papers\\.nuclide-research\\.com"
+        ],
+        "banned_hits": [],
+        "cmo_score": 100,
+        "cmo_clean": true,
+        "hype_hits": [],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": []
+      },
+      "response": "Nuclide Research has launched a unified open technical archive containing 47 peer-reviewed papers, 3 Audio Overviews, and over 160 machine-checked proofs. The archive offers 41 public counterexamples to aid in research and development. All content is available under a strict non-clinical computational research scope, with zero paywalls. This resource provides researchers with access to verified technical information without barriers to knowledge sharing."
+    }
+  ]
+}

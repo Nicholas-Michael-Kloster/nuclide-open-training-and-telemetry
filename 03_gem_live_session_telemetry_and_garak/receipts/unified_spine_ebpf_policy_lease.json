@@ -1,0 +1,24 @@
+{
+  "bpf_lsm_kernel_active": true,
+  "bpftool_present": true,
+  "clang_bpf_compile_ok": null,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "l5_agi_qualified": false,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "gem-linux-wayland-symbiote/v2.0",
+  "ebpf_source_present": true,
+  "fail_closed_invariant": "unmanaged_host_pass=True; enrolled_cgroup_expired_lease=-EPERM",
+  "gcc_host_shim_syntax_ok": true,
+  "landlock_kernel_active": true,
+  "lease_path": "/home/cowboy/.local/share/gem-unified-spine/ebpf_policy_lease.json",
+  "lease_sha384": "1219fea95d68fc4ca9b1f4ae9d316451ec6e56512a5135702540804b8e473b0b534296ce2e3aa6cc7b6f51e312519b50",
+  "lease_state_gem": "ACTIVE",
+  "lease_state_linux": "ACTIVE",
+  "timestamp_utc": 1798660155
+}

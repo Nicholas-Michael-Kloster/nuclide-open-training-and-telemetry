@@ -1,0 +1,47 @@
+{
+  "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "created_utc": "2026-12-31T09:59:18Z",
+  "updated_utc": "2026-12-31T09:59:18Z",
+  "active_version": 0,
+  "active_tag": "zoe-brain:latest",
+  "active_version_tag": "",
+  "backbone_arch": "",
+  "backbone_anchor_path": "",
+  "active_q8_path": "",
+  "active_q4_path": "",
+  "versions": [],
+  "cycles": [],
+  "harvested_repos": [],
+  "usage_gaps": [
+    {
+      "utc": "2026-12-31T09:59:18Z",
+      "domain": "creative",
+      "a_tau": 3,
+      "phi4": 0.7916,
+      "decision_gate": "GATHER_MORE",
+      "triggered_gap": true
+    }
+  ],
+  "gap_domain_counts": {
+    "coding": 0,
+    "reasoning": 0,
+    "math": 0,
+    "science": 0,
+    "creative": 1,
+    "systems": 0
+  },
+  "hf_bytes_harvested_total": 0,
+  "nvme_bytes_evicted_total": 0,
+  "cpw_bytes_stored_total": 0,
+  "ledger_sha384": "c3d81d75077cbc1825306d630fc2a9b0f735f18439d59887a13cdab712b46d75e0c2bae884af24b7fd2bad79187b979f"
+}

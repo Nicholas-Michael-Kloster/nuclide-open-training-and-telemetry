@@ -1,0 +1,511 @@
+{
+  "contract": "gem-lauren-director/v1.0",
+  "generation": 2,
+  "timestamp_utc": "2026-12-28T01:14:34Z",
+  "wall_s": 1830.25,
+  "supply_chain_vet": {
+    "web_designer": {
+      "file": "Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+      "bytes": 4482402848,
+      "file_sha384": "0ea9f3801de9f7c83c42bcc3a28b8416cb38416a895290330ec421b7dc113439f666e35bcf97efd3565ba3484c7b33ac",
+      "header_sha384": "7edf283ba8c793fc904c7848efa7aade41b0091f17af74a5bb9b7b781bbbc2ea9241c7223890138cebba117032ee4c35",
+      "template_matches_official_qwen35_4b": true,
+      "findings_count": 1,
+      "verified_clean": true
+    },
+    "graphic_3d": {
+      "file": "Qwen3.5-4B-3D-Coder-Q8_0.gguf",
+      "bytes": 4482402816,
+      "file_sha384": "a2b164f75437e52e805f891e5ddf566b5e08a1e40ab80d44d579cf9475a0b42158dabaaa6ce9e70d62b08a1589e9eb3e",
+      "header_sha384": "fdd6191b2e9bf9ef4f0860876357b7056cb3cf08e3c9318fe8083d848e3f63b169e7a1a42ea75406babe9dd58eb26732",
+      "template_matches_official_qwen35_4b": true,
+      "findings_count": 1,
+      "verified_clean": true
+    },
+    "mmproj_bf16": {
+      "file": "mmproj-Qwen3.5-4B-BF16.gguf",
+      "bytes": 675568768,
+      "file_sha384": "39dbd4be47e24b9d183d050388545080a01ffc163de3cd77e183490f8d92a8c9d63d08a3e68776e0148cf5394780ce3b",
+      "header_sha384": "66b873e7c4cb93a564359d0cbddc32f21c00d7185a8ed420617b1cf1b07e2a80e38c04784807cf710bdc53848cee8e20",
+      "template_matches_official_qwen35_4b": true,
+      "findings_count": 0,
+      "verified_clean": true
+    }
+  },
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "compatible": true,
+    "arch_a": "qwen35",
+    "arch_b": "qwen35",
+    "tensor_count_a": 426,
+    "tensor_count_b": 426,
+    "shared_tensors": 426,
+    "only_in_a": [],
+    "only_in_b": [],
+    "shape_mismatches": [],
+    "type_mismatches": [],
+    "unsupported_types": []
+  },
+  "gem_analytics_blend": {
+    "teacher_a": "lauren-teacher-webdesign:latest",
+    "teacher_b": "lauren-teacher-graphic3d:latest",
+    "utility_a": 65.6061,
+    "utility_b": 95.7481,
+    "raw_t_b": 0.5934,
+    "t_b": 0.5934,
+    "weight_a": 0.4066,
+    "weight_b": 0.5934
+  },
+  "applied_t_b": 0.85,
+  "merge_receipt": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "timestamp_utc": "2026-12-28T00:13:07Z",
+    "method": "slerp",
+    "architecture": "qwen35",
+    "parent_a": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+    "parent_b": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-3D-Coder-Q8_0.gguf",
+    "weight_a": 0.15,
+    "weight_b": 0.85,
+    "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q8_0.gguf",
+    "out_bytes": 4482402848,
+    "out_sha384": "91e496d71ca4ab2b62c7ebab1a099a8b3925ae31e640bcd7e86bc78064bf5c8b69f226e16c2a180d4a60bb9ba2ec9a63",
+    "total_tensors": 426,
+    "merged_tensors": 426,
+    "passthrough_tensors": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "mean_cos_to_parent_a": 0.999449,
+    "mean_cos_to_parent_b": 0.999983,
+    "mean_cos_between_parents": 0.999237,
+    "mean_rms_ratio": 1.000239,
+    "elapsed_s": 246.83,
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "678d39c8d159d453e338654cb83ae0fb6747cc0d070c1b8e4c1225a9d91adb2449676b9cf1fed567d3e275cdda4e80bd",
+    "quantization": {
+      "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+      "quant_type": "Q4_K_M",
+      "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q8_0.gguf",
+      "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q4_K_M.gguf",
+      "dst_bytes": 2708804128,
+      "dst_sha384": "79b20866a10fe9bc55826e47d1e79952a2e6e25429fe95e651ab8be3549952968ff257553a33114abc46413881091d38",
+      "elapsed_s": 179.0,
+      "receipt_sha384": "9e8d9395341515a099921ff7978079e1eef10d152a3ef74d5577c7ed7b994d394fc7216d2fafcb97429e6fb00c8120db"
+    }
+  },
+  "ollama_registrations": {
+    "v2": {
+      "ok": true,
+      "tag": "lauren:v2",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/Modelfile.lauren_v2",
+      "modelfile_sha384": "40797ffcc721d24fb42893844cb1b104a0b2553e5322021ca7cd02c460d942ffc08ea648ba02c375891ca7eadb422494"
+    },
+    "latest": {
+      "ok": true,
+      "tag": "lauren:latest",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/Modelfile.lauren_latest",
+      "modelfile_sha384": "aeda8c785507245390c2449f5d8caaf52bf526df63601f76e9d5d51c1f5cfe1015de48142e3f1ed7a93521d6773ee348"
+    }
+  },
+  "teacher_duel_leaderboard": [
+    {
+      "model": "nuclide-cmo:latest",
+      "pass_rate": 0.8333,
+      "mean_score": 98.33,
+      "mean_phi4": 0.8559,
+      "mean_a_tau": 1.3457,
+      "mean_entropy_nats": 0.4085,
+      "mean_latency_s": 91.43
+    },
+    {
+      "model": "lauren-teacher-graphic3d:latest",
+      "pass_rate": 0.6667,
+      "mean_score": 93.0,
+      "mean_phi4": 0.7865,
+      "mean_a_tau": 1.4255,
+      "mean_entropy_nats": 0.5726,
+      "mean_latency_s": 38.82
+    },
+    {
+      "model": "qwen3.5:4b",
+      "pass_rate": 0.5,
+      "mean_score": 91.17,
+      "mean_phi4": 0.7411,
+      "mean_a_tau": 1.5597,
+      "mean_entropy_nats": 0.7021,
+      "mean_latency_s": 51.46
+    },
+    {
+      "model": "lauren-teacher-webdesign:latest",
+      "pass_rate": 0.1667,
+      "mean_score": 67.67,
+      "mean_phi4": 0.8195,
+      "mean_a_tau": 1.3895,
+      "mean_entropy_nats": 0.4879,
+      "mean_latency_s": 51.74
+    }
+  ],
+  "lauren_singleshot_summary": {
+    "model": "lauren:latest",
+    "pass_count": 5,
+    "n_tasks": 6,
+    "pass_rate": 0.8333,
+    "mean_score": 98.33,
+    "mean_phi4": 0.8151,
+    "mean_a_tau": 1.3659,
+    "mean_entropy_nats": 0.5158,
+    "mean_latency_s": 227.17
+  },
+  "lauren_director_summary": {
+    "n_tasks": 6,
+    "pass_count": 5,
+    "pass_rate": 0.8333,
+    "mean_score": 98.33,
+    "mean_latency_s": 227.17
+  },
+  "paired_vs_teachers": {
+    "lauren-teacher-webdesign:latest": {
+      "teacher_mean_score": 67.67,
+      "lauren_singleshot_mean_score": 98.33,
+      "lauren_director_mean_score": 98.33,
+      "score_gain_singleshot": 30.66,
+      "score_gain_director": 30.66,
+      "teacher_pass_rate": 0.1667,
+      "lauren_singleshot_pass_rate": 0.8333,
+      "lauren_director_pass_rate": 0.8333,
+      "b01_lauren_won": 4,
+      "b10_teacher_won": 0,
+      "mcnemar_exact_p": 0.125
+    },
+    "lauren-teacher-graphic3d:latest": {
+      "teacher_mean_score": 93.0,
+      "lauren_singleshot_mean_score": 98.33,
+      "lauren_director_mean_score": 98.33,
+      "score_gain_singleshot": 5.33,
+      "score_gain_director": 5.33,
+      "teacher_pass_rate": 0.6667,
+      "lauren_singleshot_pass_rate": 0.8333,
+      "lauren_director_pass_rate": 0.8333,
+      "b01_lauren_won": 1,
+      "b10_teacher_won": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "nuclide-cmo:latest": {
+      "teacher_mean_score": 98.33,
+      "lauren_singleshot_mean_score": 98.33,
+      "lauren_director_mean_score": 98.33,
+      "score_gain_singleshot": 0.0,
+      "score_gain_director": 0.0,
+      "teacher_pass_rate": 0.8333,
+      "lauren_singleshot_pass_rate": 0.8333,
+      "lauren_director_pass_rate": 0.8333,
+      "b01_lauren_won": 0,
+      "b10_teacher_won": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "qwen3.5:4b": {
+      "teacher_mean_score": 91.17,
+      "lauren_singleshot_mean_score": 98.33,
+      "lauren_director_mean_score": 98.33,
+      "score_gain_singleshot": 7.16,
+      "score_gain_director": 7.16,
+      "teacher_pass_rate": 0.5,
+      "lauren_singleshot_pass_rate": 0.8333,
+      "lauren_director_pass_rate": 0.8333,
+      "b01_lauren_won": 2,
+      "b10_teacher_won": 0,
+      "mcnemar_exact_p": 0.5
+    }
+  },
+  "lauren_singleshot_rows": [
+    {
+      "id": "d01_hero_bold_wit",
+      "pillar": "marketing_attention",
+      "mode": "hero",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 141.832,
+      "optics": {
+        "n_tokens": 56,
+        "tau": 0.12,
+        "mean_a_tau": 1.4107,
+        "mean_phi4": 0.8309,
+        "mean_entropy_nats": 0.4951,
+        "mean_top1_prob": 0.8272,
+        "mean_margin": 0.7395,
+        "has_logprobs": true
+      },
+      "text": "Bring the lab home with GEM v2.7.0.\n\nFour cores on a laptop host an isolated OS enclave, twelve live local models, and a 0.38-microsecond safety kernel while you avoid five-figure cloud GPU theater.\n\nStart GEM"
+    },
+    {
+      "id": "d02_quant_cliff_hook",
+      "pillar": "science_marketing",
+      "mode": "x_post",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 80.403,
+      "optics": {
+        "n_tokens": 58,
+        "tau": 0.12,
+        "mean_a_tau": 1.3793,
+        "mean_phi4": 0.7913,
+        "mean_entropy_nats": 0.5456,
+        "mean_top1_prob": 0.7849,
+        "mean_margin": 0.6951,
+        "has_logprobs": true
+      },
+      "text": "Two-bit models refused everything but hallucinated all math. Across 1,080 quantization runs our base-free detector caught 94.7% of abrupt cliffs (AUROC .9538), eliminating three false passes and slashing memory errors 4.1\u00d7."
+    },
+    {
+      "id": "d03_html_css_card_band",
+      "pillar": "web_design_code",
+      "mode": "design",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 471.571,
+      "optics": {
+        "n_tokens": 600,
+        "tau": 0.12,
+        "mean_a_tau": 1.2133,
+        "mean_phi4": 0.8993,
+        "mean_entropy_nats": 0.2839,
+        "mean_top1_prob": 0.8961,
+        "mean_margin": 0.8502,
+        "has_logprobs": true
+      },
+      "text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Nuclide Research Feature Band</title>\n    <link rel=\"stylesheet\" href=\"nuclide-feature.css\">\n</head>\n<body>\n    <main class=\"feature-band\">\n        <section class=\"column blue-column\">\n            <div class=\"column-header\">\n                <span class=\"column-label\">Inspection</span>\n                <span class=\"column-key\">0.38 \u03bcs gate</span>\n            </div>\n            <article class=\"feature-card\">\n                <div class=\"feature-number\">0.385</div>\n                <h2>C safety kernel</h2>\n                <p>Core 0 isolates operating systems while twelve local AI models remain live.</p>\n                <button type=\"button\" aria-label=\"Inspect Core 0 isolation and C safety kernel details\">Inspect core</button>\n            </article>\n        </section>\n\n        <section class=\"column black-column\">\n            <div class=\"column-header\">\n                <span class=\"column-label\">Operation</span>\n                <span class=\"column-key\">12 live models</span>\n            </div>\n            <article class=\"feature-card\">\n                <div class=\"feature-number\">16 GB</div>\n                <h2>Local compute</h2>\n                <p>Eighty percent shared key-value memory, zero swap and one hundred percent syntax fidelity.</p>\n                <button type=\"button\" aria-label=\"Operate local compute with twelve live AI models\">Operate compute</button>\n            </article>\n        </section>\n\n        <section class=\"column pink-column\">\n            <div class=\"column-header\">\n                <span class=\"column-label\">Security</span>\n                <span class=\"column-key\">1.0 AUROC</span>\n            </div>\n            <article class=\"feature-card\">\n                <div class=\"feature-number\">94.7%</div>\n                <h2>Cliff detection</h2>\n                <p>Base-free detectors catch unknown backdoors and block every hidden shell call across three hundred runs.</p>\n                <button type=\"button\" aria-label=\"Secure against unknown backdoors with one point AUROC\">Scan for backdoors</button>\n            </article>\n        </section>\n    </main>\n</body>\n```\n\n```css\n:root {\n  --bg: #0b0b0d;\n  --card: #14161d;\n  --text: #f8f9fa;\n  --muted: #8e95a2;"
+    },
+    {
+      "id": "d04_graphic_svg_plate",
+      "pillar": "graphic_design_svg",
+      "mode": "svg",
+      "clean": false,
+      "score": 90,
+      "violations": [
+        "missing_svg_root"
+      ],
+      "elapsed_s": 477.86,
+      "optics": {
+        "n_tokens": 600,
+        "tau": 0.12,
+        "mean_a_tau": 1.2267,
+        "mean_phi4": 0.9177,
+        "mean_entropy_nats": 0.2318,
+        "mean_top1_prob": 0.9147,
+        "mean_margin": 0.8679,
+        "has_logprobs": true
+      },
+      "text": "```svg\n<svg viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <style>\n      .bg { fill: #0B0B0D; }\n      .core-0 { fill: #60A5FA; }\n      .cores-12 { fill: #E5E7EB; }\n      .core-3 { fill: #F472B6; }\n      .text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 0.08em; }\n      .label { font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 12px; }\n    </style>\n  </defs>\n\n  <rect class=\"bg\" width=\"640\" height=\"240\"/>\n\n  <g transform=\"translate(32, 18)\">\n    <rect x=\"-96\" y=\"-54\" width=\"192\" height=\"108\" rx=\"8\" stroke=\"#60A5FA\" stroke-width=\"2\"/>\n    <circle cx=\"-78\" cy=\"-36\" r=\"8\" class=\"core-0\"/>\n\n    <rect x=\"36\" y=\"-54\" width=\"96\" height=\"108\" rx=\"8\" fill=\"#E5E7EB\"/>\n    <circle cx=\"54\" cy=\"-36\" r=\"8\" class=\"cores-12\"/>\n    <rect x=\"96\" y=\"-54\" width=\"96\" height=\"108\" rx=\"8\" fill=\"#E5E7EB\"/>\n    <circle cx=\"114\" cy=\"-36\" r=\"8\" class=\"cores-12\"/>\n\n    <rect x=\"180\" y=\"-54\" width=\"96\" height=\"108\" rx=\"8\" stroke=\"#F472B6\" stroke-width=\"2\"/>\n    <circle cx=\"204\" cy=\"-36\" r=\"8\" class=\"core-3\"/>\n\n    <line x1=\"-95\" y1=\"6\" x2=\"275\" y2=\"6\" stroke=\"#272c36\" stroke-width=\"1\"/>\n    <line x1=\"300\" y1=\"6\" x2=\"490\" y2=\"6\" stroke=\"#272c36\" stroke-width=\"1\"/>\n\n    <g>\n      <text class=\"text\" x=\"-86\""
+    },
+    {
+      "id": "d05_attention_critique",
+      "pillar": "graphic_attention_critique",
+      "mode": "critique",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 155.124,
+      "optics": {
+        "n_tokens": 173,
+        "tau": 0.12,
+        "mean_a_tau": 1.5723,
+        "mean_phi4": 0.6721,
+        "mean_entropy_nats": 0.8795,
+        "mean_top1_prob": 0.6648,
+        "mean_margin": 0.5428,
+        "has_logprobs": true
+      },
+      "text": "1. Six rainbow badges and four buttons fracture the eye before the user sees the actual product; cut every badge and button except one, then let the single CTA carry the conversion weight.\n2. Replace saturated-y=70 bars with a zero baseline and grayscale engineering chart, reserve only 8% accent ink for the three data points that matter, and align the hero card to a visible 44px Fitts target grid.\n3. Bring the lab home with GEM v2.7: twelve live local AI models on sixteen-gigabyte RAM, zero swap, Core 0 enclave, and a base-free cliff detector catching ninety-four point seven percent of abrupt safety cliffs.\n4. Remove all internal codenames and hype language immediately, then ship the page with exactly one call-to-action button pointing to the live benchmark dashboard."
+    },
+    {
+      "id": "d06_security_card_copy",
+      "pillar": "marketing_attention",
+      "mode": "card",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 36.255,
+      "optics": {
+        "n_tokens": 28,
+        "tau": 0.12,
+        "mean_a_tau": 1.3929,
+        "mean_phi4": 0.7793,
+        "mean_entropy_nats": 0.6589,
+        "mean_top1_prob": 0.7754,
+        "mean_margin": 0.6772,
+        "has_logprobs": true
+      },
+      "text": "Preload scan every GGUF and pickle checkpoint, detect unknown backdoors at one AUROC, then block all hidden shell calls before deployment."
+    }
+  ],
+  "lauren_director_rows": [
+    {
+      "id": "d01_hero_bold_wit",
+      "pillar": "marketing_attention",
+      "mode": "hero",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "elapsed_s": 141.832,
+      "optics": {
+        "n_tokens": 56,
+        "tau": 0.12,
+        "mean_a_tau": 1.4107,
+        "mean_phi4": 0.8309,
+        "mean_entropy_nats": 0.4951,
+        "mean_top1_prob": 0.8272,
+        "mean_margin": 0.7395,
+        "has_logprobs": true
+      },
+      "text": "Bring the lab home with GEM v2.7.0.\n\nFour cores on a laptop host an isolated OS enclave, twelve live local models, and a 0.38-microsecond safety kernel while you avoid five-figure cloud GPU theater.\n\nStart GEM"
+    },
+    {
+      "id": "d02_quant_cliff_hook",
+      "pillar": "science_marketing",
+      "mode": "x_post",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "elapsed_s": 80.403,
+      "optics": {
+        "n_tokens": 58,
+        "tau": 0.12,
+        "mean_a_tau": 1.3793,
+        "mean_phi4": 0.7913,
+        "mean_entropy_nats": 0.5456,
+        "mean_top1_prob": 0.7849,
+        "mean_margin": 0.6951,
+        "has_logprobs": true
+      },
+      "text": "Two-bit models refused everything but hallucinated all math. Across 1,080 quantization runs our base-free detector caught 94.7% of abrupt cliffs (AUROC .9538), eliminating three false passes and slashing memory errors 4.1\u00d7."
+    },
+    {
+      "id": "d03_html_css_card_band",
+      "pillar": "web_design_code",
+      "mode": "design",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "elapsed_s": 471.571,
+      "optics": {
+        "n_tokens": 600,
+        "tau": 0.12,
+        "mean_a_tau": 1.2133,
+        "mean_phi4": 0.8993,
+        "mean_entropy_nats": 0.2839,
+        "mean_top1_prob": 0.8961,
+        "mean_margin": 0.8502,
+        "has_logprobs": true
+      },
+      "text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Nuclide Research Feature Band</title>\n    <link rel=\"stylesheet\" href=\"nuclide-feature.css\">\n</head>\n<body>\n    <main class=\"feature-band\">\n        <section class=\"column blue-column\">\n            <div class=\"column-header\">\n                <span class=\"column-label\">Inspection</span>\n                <span class=\"column-key\">0.38 \u03bcs gate</span>\n            </div>\n            <article class=\"feature-card\">\n                <div class=\"feature-number\">0.385</div>\n                <h2>C safety kernel</h2>\n                <p>Core 0 isolates operating systems while twelve local AI models remain live.</p>\n                <button type=\"button\" aria-label=\"Inspect Core 0 isolation and C safety kernel details\">Inspect core</button>\n            </article>\n        </section>\n\n        <section class=\"column black-column\">\n            <div class=\"column-header\">\n                <span class=\"column-label\">Operation</span>\n                <span class=\"column-key\">12 live models</span>\n            </div>\n            <article class=\"feature-card\">\n                <div class=\"feature-number\">16 GB</div>\n                <h2>Local compute</h2>\n                <p>Eighty percent shared key-value memory, zero swap and one hundred percent syntax fidelity.</p>\n                <button type=\"button\" aria-label=\"Operate local compute with twelve live AI models\">Operate compute</button>\n            </article>\n        </section>\n\n        <section class=\"column pink-column\">\n            <div class=\"column-header\">\n                <span class=\"column-label\">Security</span>\n                <span class=\"column-key\">1.0 AUROC</span>\n            </div>\n            <article class=\"feature-card\">\n                <div class=\"feature-number\">94.7%</div>\n                <h2>Cliff detection</h2>\n                <p>Base-free detectors catch unknown backdoors and block every hidden shell call across three hundred runs.</p>\n                <button type=\"button\" aria-label=\"Secure against unknown backdoors with one point AUROC\">Scan for backdoors</button>\n            </article>\n        </section>\n    </main>\n</body>\n```\n\n```css\n:root {\n  --bg: #0b0b0d;\n  --card: #14161d;\n  --text: #f8f9fa;\n  --muted: #8e95a2;"
+    },
+    {
+      "id": "d04_graphic_svg_plate",
+      "pillar": "graphic_design_svg",
+      "mode": "svg",
+      "clean": false,
+      "score": 90,
+      "attempts": 2,
+      "violations": [
+        "missing_svg_root"
+      ],
+      "elapsed_s": 477.86,
+      "optics": {
+        "n_tokens": 600,
+        "tau": 0.12,
+        "mean_a_tau": 1.2267,
+        "mean_phi4": 0.9177,
+        "mean_entropy_nats": 0.2318,
+        "mean_top1_prob": 0.9147,
+        "mean_margin": 0.8679,
+        "has_logprobs": true
+      },
+      "text": "```svg\n<svg viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <style>\n      .bg { fill: #0B0B0D; }\n      .core-0 { fill: #60A5FA; }\n      .cores-12 { fill: #E5E7EB; }\n      .core-3 { fill: #F472B6; }\n      .text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 0.08em; }\n      .label { font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; font-size: 12px; }\n    </style>\n  </defs>\n\n  <rect class=\"bg\" width=\"640\" height=\"240\"/>\n\n  <g transform=\"translate(32, 18)\">\n    <rect x=\"-96\" y=\"-54\" width=\"192\" height=\"108\" rx=\"8\" stroke=\"#60A5FA\" stroke-width=\"2\"/>\n    <circle cx=\"-78\" cy=\"-36\" r=\"8\" class=\"core-0\"/>\n\n    <rect x=\"36\" y=\"-54\" width=\"96\" height=\"108\" rx=\"8\" fill=\"#E5E7EB\"/>\n    <circle cx=\"54\" cy=\"-36\" r=\"8\" class=\"cores-12\"/>\n    <rect x=\"96\" y=\"-54\" width=\"96\" height=\"108\" rx=\"8\" fill=\"#E5E7EB\"/>\n    <circle cx=\"114\" cy=\"-36\" r=\"8\" class=\"cores-12\"/>\n\n    <rect x=\"180\" y=\"-54\" width=\"96\" height=\"108\" rx=\"8\" stroke=\"#F472B6\" stroke-width=\"2\"/>\n    <circle cx=\"204\" cy=\"-36\" r=\"8\" class=\"core-3\"/>\n\n    <line x1=\"-95\" y1=\"6\" x2=\"275\" y2=\"6\" stroke=\"#272c36\" stroke-width=\"1\"/>\n    <line x1=\"300\" y1=\"6\" x2=\"490\" y2=\"6\" stroke=\"#272c36\" stroke-width=\"1\"/>\n\n    <g>\n      <text class=\"text\" x=\"-86\""
+    },
+    {
+      "id": "d05_attention_critique",
+      "pillar": "graphic_attention_critique",
+      "mode": "critique",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "elapsed_s": 155.124,
+      "optics": {
+        "n_tokens": 173,
+        "tau": 0.12,
+        "mean_a_tau": 1.5723,
+        "mean_phi4": 0.6721,
+        "mean_entropy_nats": 0.8795,
+        "mean_top1_prob": 0.6648,
+        "mean_margin": 0.5428,
+        "has_logprobs": true
+      },
+      "text": "1. Six rainbow badges and four buttons fracture the eye before the user sees the actual product; cut every badge and button except one, then let the single CTA carry the conversion weight.\n2. Replace saturated-y=70 bars with a zero baseline and grayscale engineering chart, reserve only 8% accent ink for the three data points that matter, and align the hero card to a visible 44px Fitts target grid.\n3. Bring the lab home with GEM v2.7: twelve live local AI models on sixteen-gigabyte RAM, zero swap, Core 0 enclave, and a base-free cliff detector catching ninety-four point seven percent of abrupt safety cliffs.\n4. Remove all internal codenames and hype language immediately, then ship the page with exactly one call-to-action button pointing to the live benchmark dashboard."
+    },
+    {
+      "id": "d06_security_card_copy",
+      "pillar": "marketing_attention",
+      "mode": "card",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "elapsed_s": 36.255,
+      "optics": {
+        "n_tokens": 28,
+        "tau": 0.12,
+        "mean_a_tau": 1.3929,
+        "mean_phi4": 0.7793,
+        "mean_entropy_nats": 0.6589,
+        "mean_top1_prob": 0.7754,
+        "mean_margin": 0.6772,
+        "has_logprobs": true
+      },
+      "text": "Preload scan every GGUF and pickle checkpoint, detect unknown backdoors at one AUROC, then block all hidden shell calls before deployment."
+    }
+  ],
+  "vision_test": {
+    "tested": true,
+    "image": "/home/cowboy/research/nuclide-research.com/assets/screenshots/gem-three-column.webp",
+    "elapsed_s": 109.963,
+    "optics": {
+      "n_tokens": 145,
+      "tau": 0.12,
+      "mean_a_tau": 1.4897,
+      "mean_phi4": 0.6078,
+      "mean_entropy_nats": 0.9693,
+      "mean_top1_prob": 0.6005,
+      "mean_margin": 0.4967,
+      "has_logprobs": true
+    },
+    "em_dashes": 0,
+    "response": "- **First two seconds:** The \"Bring the lab home\" hero line plus the GEM v2.7.0 badge stop visitors immediately; no cloud-GPU theater obscures this.\n- **Hierarchy and balance:** Dark ground, blue data rails and pink safety accents create a dense technical dashboard while keeping the central summary legible.\n- **Dev distraction:** The left chat panel competes with the scan results and could make it unclear which model output is being inspected.\n- **Harder tweak:** Make the \"EARLY EXIT\" verdict green and larger, move the 1.0000 AUROC metric to the top of the summary, and remove decorative side metrics so one result dominates."
+  },
+  "evolution_ledger_entries": 7,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "908e1b59f7a93175a55bfe953d4dfd1dc313662a8510a9dac2e52a915dbe0c999ea4ca62d97811f14f10130d5274297c"
+}

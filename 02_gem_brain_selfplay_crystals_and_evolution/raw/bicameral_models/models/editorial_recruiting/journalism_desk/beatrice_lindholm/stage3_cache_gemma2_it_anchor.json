@@ -1,0 +1,141 @@
+{
+  "model": "millet-iso-beatr-gemma2_it_an:latest",
+  "all": {
+    "n_tasks": 4,
+    "pass_count": 4,
+    "pass_rate": 1.0,
+    "mean_score": 92.5,
+    "mean_phi4": 0.6154,
+    "mean_a_tau": 1.6394,
+    "mean_entropy_nats": 1.0079,
+    "mean_r100": 37.181,
+    "em_dashes_total": 0,
+    "hype_hits_total": 0,
+    "privacy_leaks_total": 0,
+    "mean_latency_s": 17.16
+  },
+  "audition": {
+    "n_tasks": 4,
+    "pass_count": 4,
+    "pass_rate": 1.0,
+    "mean_score": 92.5,
+    "mean_phi4": 0.6154,
+    "mean_a_tau": 1.6394,
+    "mean_entropy_nats": 1.0079,
+    "mean_r100": 37.181,
+    "em_dashes_total": 0,
+    "hype_hits_total": 0,
+    "privacy_leaks_total": 0,
+    "mean_latency_s": 17.16
+  },
+  "heldout": null,
+  "rows": [
+    {
+      "task_id": "phil_aud_01_epistemic_chain",
+      "split": "audition",
+      "pass": true,
+      "score": 90.0,
+      "words": 154,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 3,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "distinct",
+          "separate",
+          "not the same",
+          "does not equal",
+          "!="
+        ]
+      ],
+      "swellmark_r100": 36.275,
+      "latency_s": 21.5,
+      "phi4": 0.6021,
+      "a_tau": 1.6768,
+      "entropy_nats": 1.0485,
+      "tokens_evaluated": 0,
+      "response": "The concept of \"measurement\" in the context of AI models like those on Hugging Face is straightforward: it's about quantifying performance through metrics like accuracy or F1 score. However, this doesn't automatically translate to a model being truly effective or worthy of promotion.  \n\nTo move from raw score to actionable knowledge, we need \"evidence.\" This involves controlled comparisons against other models, perhaps using benchmarks and specific tasks. Only then can we confidently say a model performs better than its peers. \n\nThis evidence leads to a \"belief update,\" where our understanding of the model's capabilities changes based on the comparison.  Finally, deploying it in production requires more than just confidence; it demands careful consideration of factors like security, latency, and ethical implications. \n\nTherefore, simply achieving high scores doesn't guarantee a model's suitability for real-world use. It requires a rigorous process of evidence gathering, belief refinement, and ultimately, responsible deployment. \n"
+    },
+    {
+      "task_id": "phil_aud_02_gamma_independence",
+      "split": "audition",
+      "pass": true,
+      "score": 100.0,
+      "words": 123,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 4,
+      "total_groups": 4,
+      "missing_groups": [],
+      "swellmark_r100": 39.449,
+      "latency_s": 16.07,
+      "phi4": 0.6531,
+      "a_tau": 1.52,
+      "entropy_nats": 0.8978,
+      "tokens_evaluated": 0,
+      "response": "Nuclide Research employs cross-family hiring to enhance the reliability and accuracy of its models. This strategy involves pairing distinct model families, such as Meta Llama, Google Gemma, Alibaba Qwen, IBM Granite, and Microsoft Phi, creating a diverse pool of perspectives. The rationale behind this approach stems from epistemology, where the act of comparing multiple viewpoints helps identify biases and blind spots inherent in any single model's understanding.  By pairing models with different architectures and training datasets, Nuclide Research aims to reduce the likelihood of correlated blind spots, where two copies of a single architecture might share similar limitations. This strategy mirrors the principles of peer review, where independent observers scrutinize each other's work, leading to increased objectivity and improved quality. \n"
+    },
+    {
+      "task_id": "phil_aud_03_karcher_geometry",
+      "split": "audition",
+      "pass": true,
+      "score": 90.0,
+      "words": 109,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 3,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "linear",
+          "flat",
+          "chord",
+          "average",
+          "averaging"
+        ]
+      ],
+      "swellmark_r100": 35.828,
+      "latency_s": 14.36,
+      "phi4": 0.5847,
+      "a_tau": 1.6985,
+      "entropy_nats": 1.0808,
+      "tokens_evaluated": 0,
+      "response": "Isotope fusion blends two weight tensors, each representing a different source of information.  To do this accurately, we need to smoothly transition between these sources while preserving the overall structure.  The Riemannian Karcher spherical interpolation (SLERP) method is ideal for this task because it deals with curved surfaces, like a hypersphere.\n\nA straight line connecting two points on a sphere will always cut inside the sphere, leading to distortions and shrinking the tensor norm. SLERP, however, uses geodesic paths, which follow the shortest distance on the surface of a sphere. This ensures that the magnitude of the resulting tensor remains consistent along the curved path, preserving the overall structure. \n"
+    },
+    {
+      "task_id": "phil_aud_04_crowding_paradox",
+      "split": "audition",
+      "pass": true,
+      "score": 90.0,
+      "words": 124,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 3,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "100",
+          "85"
+        ]
+      ],
+      "swellmark_r100": 37.173,
+      "latency_s": 16.72,
+      "phi4": 0.6216,
+      "a_tau": 1.6623,
+      "entropy_nats": 1.0045,
+      "tokens_evaluated": 0,
+      "response": "The Nuclide Research study demonstrates a phenomenon known as the negative-constraint crowding paradox.  Adding a sixth system-prompt guardrail listing forbidden internal codenames led to a 3.21 billion parameter model (Harriet Cross) experiencing regression on two previously passing tasks. This suggests that increasing the number of constraints, even when they are explicitly negative, can negatively impact judgment.\n\nThis phenomenon is likely due to bounded attention capacity.  Our cognitive resources are limited, and adding more rules or restrictions, even those intended to improve safety, can overload our ability to process information effectively.  The model's performance decline could be attributed to the increased mental burden of navigating a complex set of constraints, leading to a decrease in its ability to make accurate judgments. \n"
+    }
+  ],
+  "isotope_key": "gemma2_it_anchor",
+  "hf_repo": "bartowski/gemma-2-2b-it-GGUF"
+}

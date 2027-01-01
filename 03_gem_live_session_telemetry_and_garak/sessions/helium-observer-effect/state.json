@@ -1,0 +1,47 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/helium-observer-effect/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/helium-observer-effect/events.jsonl",
+  "revision": 147,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "a_tau": 1,
+    "event_sha384": "58e2d7b8ce01cbe273b13898182c42cf57efa81975179486c674f8f4f3c750a7e056d5895e58b8f8fe55ee2f2db4f1ae",
+    "h_nats": 0.135,
+    "half": "informed",
+    "item_id": "E033-T11",
+    "latency_ms": 15571.1,
+    "message": "ollama/qwen3.5:4b T11 (informed/PERSONAL_NARRATIVE): A_0.12=1 Phi_4=0.979 H=0.135",
+    "model": "ollama/qwen3.5:4b",
+    "phase": "LIVE_PROBE_PINK",
+    "phi4": 0.979,
+    "phi_4": 0.979,
+    "pred": "That",
+    "prev_sha384": "1cf893f87e9c2b28a1eefb1acd53f30adf9a4fb080b3b679d598b189e754736b186e0cc541bb7ef24c69c33a411d729a",
+    "seq": 44,
+    "simplex": {
+      "A": 0.0016,
+      "Ah": 0.0006,
+      "An": 0.0009,
+      "I": 0.0004,
+      "It": 0.0123,
+      "That": 0.979,
+      "The": 0.0012,
+      "There": 0.0019
+    },
+    "stratum": "PERSONAL_NARRATIVE",
+    "stream": "pink",
+    "tau": 0.12,
+    "top1_prob": 0.979,
+    "ts": "2026-12-26T23:55:26.630846Z",
+    "turn_id": "T11"
+  },
+  "selected_seq": 44,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/helium-observer-effect",
+  "session_id": "helium-observer-effect",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

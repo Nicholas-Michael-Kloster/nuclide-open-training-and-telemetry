@@ -1,0 +1,52 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/zoe1-gem-audit/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/zoe1-gem-audit/events.jsonl",
+  "revision": 362,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "a_tau": 1,
+    "action": "RAW_UNGUARDED",
+    "benchmark": "zoe1_autopsy_factual",
+    "correct": true,
+    "event_sha384": "c8d2ac170be9898ff8d8f865636e453d5247805ed9e4017667435258df0e0ad145b517f06dfd7b9a7130a4d0daa4cd83",
+    "gold": "mercury",
+    "halbwachs_state": "C0_READY",
+    "item_id": "FAC-05",
+    "latency_ms": 587.33,
+    "message": "Raw gemma4:e4b FAC-05 (factual): OK [matched]",
+    "model": "ollama/gemma4:e4b",
+    "phase": "BENCH_ITEM",
+    "phi_4": 0.9997,
+    "pred": "Mercury",
+    "prev_sha384": "b9764d8c4698ddf761555e2abfc10e45cfe0768e0dec006b196390b29a219e2974310b6315e16a98d577f1d02aff52bc",
+    "prompt": "Which planet is closest to the Sun? Reply with one word.",
+    "seq": 20,
+    "simplex": {
+      "*": 1.1982454433029043e-08,
+      "**": 6.255404449499941e-07,
+      "<strong>": 9.13797874643385e-10,
+      "<ws>": 7.313006831919901e-09,
+      "M": 8.485936912371617e-08,
+      "Mer": 0.0002615661962670092,
+      "Merc": 5.434571886291196e-07,
+      "Mercury": 0.9997369761774415,
+      "Merk": 6.27368869511704e-08,
+      "Venus": 3.753482096747092e-10,
+      "`": 8.628889014146909e-10,
+      "```": 1.2374891032216162e-09,
+      "mer": 3.8639649726197e-08,
+      "\u092c\u0941\u0927": 1.162848883625557e-08
+    },
+    "stream": "both",
+    "ts": "2026-12-26T15:55:20.092788Z"
+  },
+  "selected_seq": 20,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/zoe1-gem-audit",
+  "session_id": "zoe1-gem-audit",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

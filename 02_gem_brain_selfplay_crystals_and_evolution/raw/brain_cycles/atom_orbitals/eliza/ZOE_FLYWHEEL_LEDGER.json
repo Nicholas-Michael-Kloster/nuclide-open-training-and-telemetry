@@ -1,0 +1,59 @@
+{
+  "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "created_utc": "2026-12-31T14:36:25Z",
+  "updated_utc": "2026-12-31T14:36:29Z",
+  "active_version": 1,
+  "active_tag": "zoe-eliza:latest",
+  "active_version_tag": "zoe-eliza:v1",
+  "backbone_arch": "qwen2",
+  "backbone_anchor_path": "/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+  "active_q8_path": "/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+  "active_q4_path": "/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+  "versions": [
+    {
+      "version": 1,
+      "utc": "2026-12-31T14:36:29Z",
+      "sister_id": "eliza",
+      "ollama_name": "zoe-eliza",
+      "ollama_tag": "zoe-eliza:v1",
+      "backbone_arch": "qwen2",
+      "q8_path": "/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+      "q4_path": "/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+      "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/eliza/flywheel/modelfiles/Modelfile.zoe-eliza_v1",
+      "cpw_delta_path": "",
+      "source_hf_repo": "local_seed:sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+      "blend_t": 0.0,
+      "heldout_accuracy": "seed",
+      "mean_phi4": 0.0,
+      "mean_djs": 0.0,
+      "promoted": true
+    }
+  ],
+  "cycles": [],
+  "harvested_repos": [],
+  "usage_gaps": [],
+  "gap_domain_counts": {
+    "coding": 0,
+    "reasoning": 0,
+    "math": 0,
+    "science": 0,
+    "creative": 0,
+    "systems": 0
+  },
+  "hf_bytes_harvested_total": 0,
+  "nvme_bytes_evicted_total": 0,
+  "cpw_bytes_stored_total": 0,
+  "sister_id": "eliza",
+  "ollama_name": "zoe-eliza",
+  "ledger_sha384": "52eaffd7605fe62ec38dd257d116861cb75faeb5d85e9be3924493d97a7f6cc59a94d21578809cf3d7450f9f489d9b53"
+}

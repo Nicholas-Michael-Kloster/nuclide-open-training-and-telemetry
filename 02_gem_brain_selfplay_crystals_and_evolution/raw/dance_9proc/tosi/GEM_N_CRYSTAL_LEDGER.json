@@ -1,0 +1,58 @@
+{
+  "contract": "nuclide-gem-n-atom-substrate/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "created_utc": "2026-12-31T09:13:51Z",
+  "updated_utc": "2026-12-31T13:56:31Z",
+  "generation": 0,
+  "l0_base_djs_drift": 0.0,
+  "crystals": {
+    "11318d484e5861df17ae1d0d": {
+      "crystal_key": "11318d484e5861df17ae1d0d",
+      "item_id": "s02",
+      "domain": "systems",
+      "verified_response": "3",
+      "verifier_reason": "l2_f16_peer_l4_pot+sympy_exact_match",
+      "source_model": "zoe-brain:latest",
+      "source_sister": "zoe",
+      "d_k_discordance": 0.021599,
+      "lyapunov_before": 2545,
+      "lyapunov_after": 0,
+      "lyapunov_delta": 2545,
+      "pre_arm_token": "5de209d6a92f8c757391dd16",
+      "pot_code": "",
+      "skill_tag": "systems",
+      "accreted_utc": "2026-12-31T13:56:31Z",
+      "crystal_sha384": "713c5191940429087436b612027da9e75fbd6c610b3ed9d178ec052756a338aa619ade1dab1d1071b718e92fab525eb7"
+    },
+    "cae4a42f840e118eed737213": {
+      "crystal_key": "cae4a42f840e118eed737213",
+      "item_id": "m02",
+      "domain": "math",
+      "verified_response": "1240",
+      "verifier_reason": "local_l4_pot+sympy_exact_match",
+      "source_model": "hf.co/bartowski/Qwen2.5-3B-Instruct-GGUF:Q4_K_M",
+      "source_sister": "tosi",
+      "d_k_discordance": 0.000146,
+      "lyapunov_before": 2716,
+      "lyapunov_after": 0,
+      "lyapunov_delta": 2716,
+      "pre_arm_token": "4477436c35a8d0eda35d0efe",
+      "pot_code": "",
+      "skill_tag": "math",
+      "accreted_utc": "2026-12-31T13:56:31Z",
+      "crystal_sha384": "f64bd49eb9777108dc4bf22d2cb307c97f66e64f6be4bb66927ea3eb57e1bb02f3a6cff7400e3e40dcc3fac7303afa8d"
+    }
+  },
+  "growth_history": [],
+  "ledger_sha384": "c44d1fc419dca395f7ee906cc24ad852ed2d02c21f9bb4941166121a2d55298cf545e2c4d06addd407d661dcb145b1f3"
+}

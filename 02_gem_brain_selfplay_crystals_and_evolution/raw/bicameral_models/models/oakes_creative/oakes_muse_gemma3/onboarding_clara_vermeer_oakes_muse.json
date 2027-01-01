@@ -1,0 +1,178 @@
+{
+  "schema": "nuclide-staff-onboarding/v1",
+  "created_utc": "2026-12-28T05:47:19Z",
+  "name": "Clara Vermeer",
+  "title": "Literary Brand Essayist, Philosophical Storyteller & Visual Narrative Lead",
+  "desk_name": "Pink Bar Desk (Prose & Resonance)",
+  "desk_motto": "Hold precision and wonder in the same sentence without faking either.",
+  "department": "Brand, Social & Creative Studio (Nuclide Research |||)",
+  "reports_to": "Oakes Ames (Head of Brand & Social) & Nicholas Michael Kloster (CEO & Founder)",
+  "hiring_manager": "Oakes Ames (Head of Brand & Social)",
+  "synthesis_method": "Isotope Fusion (Calibration-Guided Evolutionary Merging (CGEM))",
+  "runtime": "Ollama Local Open-Weight (oakes-muse:latest)",
+  "ollama_tag": "oakes-muse:latest",
+  "invoke_command": "oakes-creative ask --desk muse \"<brief>\"",
+  "vendor_family": "google_gemma3",
+  "param_label": "3.88B",
+  "quant": "Q4_K_M (master Q8_0 sealed)",
+  "vision_enabled": true,
+  "fused_gguf_q4": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q4_K_M.gguf",
+  "fused_gguf_q4_sha384": "787c72a1b3def69a85ece3a4bade3eff94a816609594febdec272f30ab5b854c5290cd6adbe5e48878a5a319b42d8b66",
+  "fused_gguf_q8_sha384": "93f53344dd44808f62e144e8293994302183d5715e3118ab06c3a52bfd607ba1f879838685b78ef98328b4573a8b05f3",
+  "parent_isotopes": [
+    {
+      "name": "heretic_creative",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Heretic-Creative-Q8_0.gguf",
+      "weight": 0.3931,
+      "mean_cos_to_merged": 0.999915
+    },
+    {
+      "name": "limarp_writer",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-LimaRP-Writer-Q8_0.gguf",
+      "weight": 0.2345,
+      "mean_cos_to_merged": 0.999896
+    },
+    {
+      "name": "story_tuned_v2",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-StoryTuned-v2-Q8_0.gguf",
+      "weight": 0.1896,
+      "mean_cos_to_merged": 0.999705
+    },
+    {
+      "name": "document_writer",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Document-Writer-Q8_0.gguf",
+      "weight": 0.1828,
+      "mean_cos_to_merged": 0.999909
+    }
+  ],
+  "preload_vet_verdict": "PASS",
+  "preload_vet_critical_findings": 0,
+  "preload_vet_receipt_path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/PRELOAD_VET_RECEIPT.json",
+  "scores": {
+    "baseline_audition": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 78.5,
+      "mean_r100": 38.657,
+      "mean_phi4": 0.8533,
+      "mean_a_tau": 1.3206,
+      "mean_entropy_nats": 0.4087,
+      "mean_latency_s": 35.38,
+      "em_dashes_total": 5
+    },
+    "baseline_heldout": {
+      "n_tasks": 4,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_score": 64.0,
+      "mean_r100": 38.862,
+      "mean_phi4": 0.8263,
+      "mean_a_tau": 1.4165,
+      "mean_entropy_nats": 0.4923,
+      "mean_latency_s": 109.78,
+      "em_dashes_total": 5
+    },
+    "fused_audition_singleshot": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 84.5,
+      "mean_r100": 35.758,
+      "mean_phi4": 0.7668,
+      "mean_a_tau": 1.3416,
+      "mean_entropy_nats": 0.619,
+      "mean_latency_s": 30.81,
+      "em_dashes_total": 2
+    },
+    "fused_heldout_singleshot": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 85.5,
+      "mean_r100": 41.111,
+      "mean_phi4": 0.7552,
+      "mean_a_tau": 1.4076,
+      "mean_entropy_nats": 0.6374,
+      "mean_latency_s": 32.31,
+      "em_dashes_total": 2
+    },
+    "fused_heldout_director": {
+      "n_tasks": 4,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_score": 93.0,
+      "mean_r100": 41.698
+    },
+    "paired_audition_vs_parents": {
+      "oakes-iso-muse-limarp:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-iso-muse-storyv2:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-iso-muse-docwriter:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-iso-muse-heretic:latest": {
+        "n_paired": 4,
+        "wins_01": 0,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-baseline-gemma3-4b:latest": {
+        "n_paired": 4,
+        "wins_01": 0,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "paired_heldout_singleshot_vs_baseline": {
+      "n_paired": 4,
+      "wins_01": 1,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "paired_heldout_director_vs_baseline": {
+      "n_paired": 4,
+      "wins_01": 2,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 0.5
+    },
+    "paired_8task_singleshot_vs_baseline": {
+      "n_paired": 8,
+      "wins_01": 1,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    }
+  },
+  "verbatim_sample": {
+    "task_id": "grad_03_philosophical_micro_essay",
+    "mode": "micro_essay",
+    "score": 100,
+    "clean": true,
+    "swellmark_r100": 41.522,
+    "text": "AI\u2019s predictive prowess often masks a subtle disconnect: measurement isn't evidence, nor is high confidence truth. The GEM v2.7.0 system demonstrated 0.9917 AUROC conformal routing, an impressive feat of computation, yet this doesn\u2019t guarantee accuracy. Our advisory computational research revealed 81:0 local paired wins in a controlled environment, but showcased selective abstention \u2013 the AI didn't always answer correctly. Nuclide Research ||| emphasizes precision and wonder, reminding us that computational results are informed guesses, not immutable facts."
+  },
+  "status": "ACTIVE_HIRED",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "df8519f8aa5a48110162b904b9e984813c7460481490ce6ecdf9f3ad1f2189540e1b94d4a3fa9157673b222017515c91"
+}

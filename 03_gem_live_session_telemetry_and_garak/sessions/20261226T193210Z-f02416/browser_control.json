@@ -1,0 +1,10 @@
+{
+  "contract": "gem-browser-control/v1",
+  "engine": "webkit2gtk",
+  "handoff_enabled": true,
+  "pid": 375658,
+  "port": 38093,
+  "session_id": "20261226T193210Z-f02416",
+  "started_at": 1798313530.9069667,
+  "url": "http://127.0.0.1:38093"
+}

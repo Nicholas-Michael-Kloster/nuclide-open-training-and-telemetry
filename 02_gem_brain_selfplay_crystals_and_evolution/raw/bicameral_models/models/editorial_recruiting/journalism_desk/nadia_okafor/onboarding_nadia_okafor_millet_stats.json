@@ -1,0 +1,222 @@
+{
+  "schema": "nuclide-staff-onboarding/v1",
+  "created_utc": "2026-12-28T11:20:50Z",
+  "name": "Nadia Okafor",
+  "education": "M.S. Statistical Analysis",
+  "title": "Senior Quantitative Data Journalist & Blogger",
+  "desk_name": "Numbers & Signal Desk",
+  "desk_motto": "Report the denominator, the p-value, and the weak cell before you write the headline.",
+  "department": "Research Communications, Digital Publishing & DevRel",
+  "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "hiring_manager": "Fred B. Millet",
+  "hiring_recruiter": "Marianne Moore",
+  "synthesis_method": "3-Module Nuclide Journalism Coursework + Isotope Fusion (Calibration-Guided Evolutionary Merging (CGEM))",
+  "runtime": "Ollama Local Open-Weight (millet-stats:v1)",
+  "ollama_tag": "millet-stats:v1",
+  "ollama_v1_tag": "millet-stats:v1",
+  "ollama_prefusion_tag": "millet-stats:pre-fusion",
+  "invoke_command": "ollama run millet-stats:v1",
+  "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+  "vendor_family": "meta_llama32",
+  "architecture": "llama",
+  "license": "llama3",
+  "param_label": "3.21B",
+  "quant": "Q4_K_M (master Q8_0 sealed)",
+  "gguf_sha384": "20fb107a38e2721927489954fa2832b6a46f6d6773ab4a5311d614756f042a3b4bf147b2e2e8c5c8e4cae826bf9669d5",
+  "brain_q8_sha384": "dcb0feb3bfc8dff45dbd994768dd8d5733c58b810b0ac0add3b066613977cb3a83667715c35f65d5e886be855ada38b7",
+  "parent_isotopes": [
+    {
+      "key": "llama32_instruct",
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "filename": "Llama-3.2-3B-Instruct-Q8_0.gguf",
+      "sha384": "0b5dda8ff11b8354b309528d7f57cde676686a7a1f37e85175999c55bfb362bf92b7e6beb6684a7047d8cc0abfbc88aa",
+      "weight": 0.3877
+    },
+    {
+      "key": "llama32_datascience",
+      "hf_repo": "mradermacher/LLM-Data-Science-Llama3.2-3B-GGUF",
+      "filename": "LLM-Data-Science-Llama3.2-3B.Q8_0.gguf",
+      "sha384": "52cff773a339cc591a79d6a22eee0aa06b3f3f22b4aea0d5f832002945c485ba57ebccf76886ee2e03611698479615a7",
+      "weight": 0.287
+    },
+    {
+      "key": "llama32_math_re1",
+      "hf_repo": "mradermacher/Reasoning-Llama-3.2-3B-Math-Instruct-RE1-GGUF",
+      "filename": "Reasoning-Llama-3.2-3B-Math-Instruct-RE1.Q8_0.gguf",
+      "sha384": "a3560d2eeb78a18cd07e7f23a24747562d446a66afe993063581f0cc9dcc45e1149097f1b683d6a27c433956f56bc403",
+      "weight": 0.3253
+    },
+    {
+      "key": "llama32_arcee_math",
+      "hf_repo": "mradermacher/Llama3.2-3B-Arcee-Code-Math-GGUF",
+      "filename": "Llama3.2-3B-Arcee-Code-Math.Q8_0.gguf",
+      "sha384": "23e938b7961d800a8c96247dc64d2a9805cf5a57a6d94f31618d3845664b051b9cce6ea6b9bbe4986b3feefdcdd5f196",
+      "weight": 0.0
+    }
+  ],
+  "preload_vet_verdict": "PASS",
+  "preload_vet_critical_findings": 0,
+  "isotope_fusion": {
+    "generation": 1,
+    "promoted_to_latest": false,
+    "fused_v_tag": "millet-stats:v1",
+    "merge_method": "riemannian_karcher_slerp",
+    "merge_tensors": 255,
+    "merge_nan_count": 0,
+    "rms_ratio": null,
+    "paired_all_8": {
+      "pre": {
+        "n_tasks": 8,
+        "pass_count": 7,
+        "pass_rate": 0.875,
+        "mean_score": 92.29,
+        "mean_phi4": 0.79,
+        "mean_a_tau": 1.4934,
+        "mean_entropy_nats": 0.6006,
+        "mean_r100": 35.725,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 1,
+        "mean_latency_s": 15.51
+      },
+      "post": {
+        "n_tasks": 8,
+        "pass_count": 7,
+        "pass_rate": 0.875,
+        "mean_score": 96.25,
+        "mean_phi4": 0.7494,
+        "mean_a_tau": 1.491,
+        "mean_entropy_nats": 0.6871,
+        "mean_r100": 37.108,
+        "em_dashes_total": 0,
+        "hype_hits_total": 1,
+        "privacy_leaks_total": 1,
+        "mean_latency_s": 14.62
+      },
+      "mcnemar": {
+        "n_paired": 8,
+        "wins_01": 0,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "paired_heldout_4": {
+      "pre": {
+        "n_tasks": 4,
+        "pass_count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 97.5,
+        "mean_phi4": 0.7972,
+        "mean_a_tau": 1.4543,
+        "mean_entropy_nats": 0.5753,
+        "mean_r100": 35.618,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 16.48
+      },
+      "post": {
+        "n_tasks": 4,
+        "pass_count": 4,
+        "pass_rate": 1.0,
+        "mean_score": 100.0,
+        "mean_phi4": 0.7685,
+        "mean_a_tau": 1.4733,
+        "mean_entropy_nats": 0.637,
+        "mean_r100": 36.356,
+        "em_dashes_total": 0,
+        "hype_hits_total": 0,
+        "privacy_leaks_total": 0,
+        "mean_latency_s": 15.96
+      },
+      "mcnemar": {
+        "n_paired": 4,
+        "wins_01": 0,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    }
+  },
+  "scores": {
+    "stock_audition": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 87.08,
+      "mean_phi4": 0.7829,
+      "mean_a_tau": 1.5326,
+      "mean_entropy_nats": 0.6258,
+      "mean_r100": 35.832,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 1,
+      "mean_latency_s": 14.55
+    },
+    "onboarded_audition": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 92.5,
+      "mean_phi4": 0.7303,
+      "mean_a_tau": 1.5087,
+      "mean_entropy_nats": 0.7372,
+      "mean_r100": 37.86,
+      "em_dashes_total": 0,
+      "hype_hits_total": 1,
+      "privacy_leaks_total": 1,
+      "mean_latency_s": 13.28
+    },
+    "stock_heldout": {
+      "n_tasks": 4,
+      "pass_count": 4,
+      "pass_rate": 1.0,
+      "mean_score": 97.5,
+      "mean_phi4": 0.7972,
+      "mean_a_tau": 1.4543,
+      "mean_entropy_nats": 0.5753,
+      "mean_r100": 35.618,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 0,
+      "mean_latency_s": 16.48
+    },
+    "onboarded_heldout": {
+      "n_tasks": 4,
+      "pass_count": 4,
+      "pass_rate": 1.0,
+      "mean_score": 100.0,
+      "mean_phi4": 0.7685,
+      "mean_a_tau": 1.4733,
+      "mean_entropy_nats": 0.637,
+      "mean_r100": 36.356,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 0,
+      "mean_latency_s": 15.96
+    },
+    "paired_8task_mcnemar": {
+      "n_paired": 8,
+      "wins_01": 0,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "heldout_mcnemar": {
+      "n_paired": 4,
+      "wins_01": 0,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    }
+  },
+  "status": "ACTIVE_HIRED",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "25db2197bd3b04484238c3da9c19cea122645bd57733eeb12326e412b9c778d9d892aacd2125b6d33d98445f280596dd"
+}

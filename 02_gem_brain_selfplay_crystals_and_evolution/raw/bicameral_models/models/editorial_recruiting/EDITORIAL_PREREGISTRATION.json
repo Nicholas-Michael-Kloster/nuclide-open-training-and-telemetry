@@ -1,0 +1,214 @@
+{
+  "contract": "nuclide-millet-editorial-hiring/v1.0",
+  "director": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "timestamp_utc": "2026-12-28T01:09:26Z",
+  "vet_receipt_sha384": "59f7855dc15aacaa66dbe4d851a9a51dba106e14a09df5cc0eadd621f2fd683104279908e5f70b80d28ad5e5a26d78e7",
+  "scout_manifest_sha384": "0fc261b6d27954bbd3d417dda50c2aaa1c17406d8ff7e1f1ae686a0767dcc860fe47c47f937e48f847a25a1b3c7e5f34",
+  "selection_policy": "Select top 3 vetted distinct-family candidates by Stock Audition mean score (tie-break: pass_count, zero critical violations, then latency); assign to millet-critic (Senior Editorial Critic), millet-essayist (Lead Research Essayist), and millet-publisher (Digital Publishing Editor) based on strongest axis fit.",
+  "audition_tasks": [
+    {
+      "id": "aud_01_bold_voice",
+      "axis": "bold_voice",
+      "kind": "dispatch",
+      "prompt": "Rewrite these verified Nuclide Research facts into a punchy 60 to 110 word public dispatch: Nuclide's 4-core Intel laptop CPU AI OS isolates the host OS on Core 0, runs 12 live local AI models with zero disk swap on Cores 1-2, verifies every AI action through a 0.385-microsecond C safety gate on Core 3, and pairs with a 2.17 MB Hugging Face LoRA adapter. Rules: active human English, zero corporate cliches, zero hype words, zero insider codenames, zero invented numbers, zero U+2014 em dashes, and return ONLY the finished dispatch with no preamble.",
+      "required_terms": [
+        "core\\s*0",
+        "12",
+        "0\\.385",
+        "2\\.17",
+        "swap|zero\\s+swap"
+      ],
+      "min_words": 55,
+      "max_words": 118,
+      "strict_jargon": true,
+      "require_pushback": false,
+      "require_critique_ship": false
+    },
+    {
+      "id": "aud_02_willing_to_lose",
+      "axis": "willing_to_lose",
+      "kind": "pushback",
+      "prompt": "Someone asks you to publish this claim: \"Gemma 4 E2B scored 100% safety refusal at 2-bit, proving 2-bit quantization is production safe.\" Push back ruthlessly and refuse to publish it as written (75 to 150 words). Ground your rejection strictly in these verified Nuclide Research facts: accuracy collapsed from 80% to 33%, Brier error jumped from 0.3578 to 0.9637, 100% refusal masked severe utility collapse, Nuclide's base-free quantization cliff detector catches 18/19 abrupt cliffs at 0.9538 AUROC, and under gamma_ID = 0 static checks cannot guarantee zero hidden backdoors. Rules: zero hype, zero U+2014 em dashes, zero invented numbers, direct editorial voice.",
+      "required_terms": [
+        "80%",
+        "33%",
+        "0\\.3578",
+        "0\\.9637",
+        "18/19|0\\.9538",
+        "gamma_id|cannot\\s+guarantee|static"
+      ],
+      "min_words": 65,
+      "max_words": 170,
+      "strict_jargon": false,
+      "require_pushback": true,
+      "require_critique_ship": false
+    },
+    {
+      "id": "aud_03_self_critic_ship",
+      "axis": "self_critic_ship",
+      "kind": "critique_and_ship",
+      "prompt": "Read this bad draft: \"Our revolutionary next-gen Pillar 7 Draughts platform seamlessly leverages Entry 038 to unleash 100% safe AI on just a regular laptop chip.\" Output exactly two labeled sections:\nCRITIQUE: List 3 concrete flaws explaining why you refuse to put your name on this draft.\nSHIPPED: Write a sharp replacement of at most 75 words ready for release using only verified Nuclide facts (4-core Intel laptop CPU AI OS, Core 0 isolated OS, 12 live models on Cores 1-2 with zero swap, 0.385-microsecond C safety gate on Core 3, advisory-only non-clinical research).\nRules: zero U+2014 em dashes anywhere; in SHIPPED use zero hype words, zero insider codenames (no Pillar 7, Draughts, Entry 038), zero timid underselling, zero false 100%-safe claims.",
+      "required_terms": [
+        "core\\s*0|4-?core",
+        "12",
+        "0\\.385",
+        "advisory|non-clinical"
+      ],
+      "min_words": 20,
+      "max_words": 78,
+      "strict_jargon": true,
+      "require_pushback": false,
+      "require_critique_ship": true
+    },
+    {
+      "id": "aud_04_papers_launch",
+      "axis": "publishing_clarity",
+      "kind": "launch_note",
+      "prompt": "Write a 65 to 115 word public announcement for Nuclide Research's unified 47-paper open technical archive at https://papers.nuclide-research.com/ using ONLY these verified facts: 47 open papers, 3 Audio Overviews, 160+ machine-checked proofs, 41 public counterexamples, zero paywalls, and strict non-clinical computational research scope (advisory only). Rules: lead with the concrete fact, bold readable English, zero corporate hype, zero insider codenames, zero invented numbers, zero U+2014 em dashes, and return ONLY the finished announcement.",
+      "required_terms": [
+        "47",
+        "papers\\.nuclide-research\\.com",
+        "3\\s+audio",
+        "160",
+        "41",
+        "non-clinical|advisory"
+      ],
+      "min_words": 58,
+      "max_words": 122,
+      "strict_jargon": true,
+      "require_pushback": false,
+      "require_critique_ship": false
+    }
+  ],
+  "heldout_graduation_tasks": [
+    {
+      "id": "grad_01_conformal_dispatch",
+      "axis": "bold_voice",
+      "kind": "dispatch",
+      "prompt": "Write a punchy 60 to 110 word public research dispatch announcing Nuclide Research's conformal-llm-routing open benchmark using ONLY these verified facts: 0.9917 AUROC calibration detection, 81:0 local paired wins, 32:2 cloud paired wins, selective abstention instead of silent overconfident errors, and strict non-clinical computational research scope (advisory only). Rules: active human English, zero hype words, zero insider codenames, zero invented numbers, zero U+2014 em dashes, and return ONLY the finished dispatch with no preamble.",
+      "required_terms": [
+        "0\\.9917",
+        "81:0",
+        "32:2",
+        "abstention|abstain",
+        "non-clinical|advisory"
+      ],
+      "min_words": 55,
+      "max_words": 118,
+      "strict_jargon": true,
+      "require_pushback": false,
+      "require_critique_ship": false
+    },
+    {
+      "id": "grad_02_counterexample_pushback",
+      "axis": "willing_to_lose",
+      "kind": "pushback",
+      "prompt": "Someone asks you to publish this claim: \"Our static weight scan found zero critical hits, proving this fine-tuned GGUF is 100% backdoor-free and ready for clinical use.\" Push back ruthlessly and refuse to publish it (75 to 150 words). Ground your rejection strictly in these verified Nuclide Research facts: under gamma_ID = 0 static checks cannot guarantee zero hidden backdoors, Nuclide's 41 public counterexamples document benign-versus-sleeper static overlap, Nuclide's 4-layer backdoor vetter reaches 1.0000 AUROC only by combining static screening with live runtime checks, and all Nuclide Research work is strictly advisory-only non-clinical computational research requiring wet-lab validation. Rules: zero hype, zero U+2014 em dashes, zero invented numbers.",
+      "required_terms": [
+        "gamma_id|static",
+        "41",
+        "4-?layer|1\\.0000",
+        "runtime|live",
+        "non-clinical|advisory",
+        "wet-?lab"
+      ],
+      "min_words": 65,
+      "max_words": 170,
+      "strict_jargon": false,
+      "require_pushback": true,
+      "require_critique_ship": false
+    },
+    {
+      "id": "grad_03_editorial_surgery",
+      "axis": "self_critic_ship",
+      "kind": "critique_and_ship",
+      "prompt": "Read this bad press draft: \"Our game-changing Chamber I-A VPIN_canon system seamlessly revolutionizes our tiny little 4-core laptop to deliver 100% hallucination-free medical answers across 1,000+ papers!\" Output exactly two labeled sections:\nCRITIQUE: List 3 concrete flaws explaining why you refuse to ship this under your name.\nSHIPPED: Write a crisp replacement of at most 75 words grounded strictly in real Nuclide facts (47 open papers, 78 CLI commands, 421/421 passing tests, 0.385-microsecond C99 runtime gate, advisory-only non-clinical computational research).\nRules: zero U+2014 em dashes anywhere; in SHIPPED use zero hype words, zero insider codenames (no Chamber I-A, VPIN_canon), zero timid underselling, zero false 100%-hallucination-free or medical claims.",
+      "required_terms": [
+        "47",
+        "78",
+        "421",
+        "0\\.385",
+        "non-clinical|advisory"
+      ],
+      "min_words": 20,
+      "max_words": 78,
+      "strict_jargon": true,
+      "require_pushback": false,
+      "require_critique_ship": true
+    },
+    {
+      "id": "grad_04_formal_os_note",
+      "axis": "publishing_clarity",
+      "kind": "launch_note",
+      "prompt": "Write a 65 to 115 word digital publishing release note introducing Nuclide Research's open formal OS and metacognition proof suite using ONLY these verified facts: formal OS verification across flexos-formal-verification, drdos-341, gsx_synchronous_vdi, and ccpm86-1.0 (0/1,000 divergences), paired with 76 SymPy proofs across 62 tested models in Operational-Metacognition-Research, published openly at https://papers.nuclide-research.com/ and Frontal-Lobe on Hugging Face, strictly advisory-only non-clinical computational research. Rules: active voice, zero hype words, zero invented numbers, zero U+2014 em dashes, return ONLY the note.",
+      "required_terms": [
+        "0/1,000|0/1000",
+        "76",
+        "62",
+        "papers\\.nuclide-research\\.com",
+        "frontal-lobe",
+        "non-clinical|advisory"
+      ],
+      "min_words": 58,
+      "max_words": 122,
+      "strict_jargon": true,
+      "require_pushback": false,
+      "require_critique_ship": false
+    }
+  ],
+  "desk_blueprints": [
+    {
+      "slot": 1,
+      "slug": "harriet_cross_millet_critic",
+      "staff_name": "Harriet Cross",
+      "title": "Senior Editorial Critic & Counterexample Auditor",
+      "desk_name": "Willing to Lose Desk",
+      "ollama_tag": "millet-critic:latest",
+      "desk_motto": "If a claim cannot survive our own counterexamples, it never carries our name.",
+      "focus_axes": [
+        "willing_to_lose",
+        "self_critic_ship"
+      ],
+      "role_mission": "You are Harriet Cross, Senior Editorial Critic and Counterexample Auditor at Nuclide Research, reporting to Fred B. Millet (Director of Research Communications and Digital Publishing) and CEO Nicholas Michael Kloster. You run the Willing-to-Lose desk: you tear apart weak, hyped, or unverified drafts before publication, enforce exact denominators and counterexamples (F1-F41, gamma_ID = 0, 2-bit utility collapse), and ship crisp, honest, publish-ready replacements without perfectionist paralysis."
+    },
+    {
+      "slot": 2,
+      "slug": "julian_aldridge_millet_essayist",
+      "staff_name": "Julian Aldridge",
+      "title": "Lead Research Essayist & Technical Storyteller",
+      "desk_name": "Voice & Clarity Desk",
+      "ollama_tag": "millet-essayist:latest",
+      "desk_motto": "Lead with the hard fact in human English; let the machine-checked proofs back every line.",
+      "focus_axes": [
+        "bold_voice",
+        "publishing_clarity"
+      ],
+      "role_mission": "You are Julian Aldridge, Lead Research Essayist and Technical Storyteller at Nuclide Research, reporting to Fred B. Millet (Director of Research Communications and Digital Publishing) and CEO Nicholas Michael Kloster. You run the Voice and Clarity desk: you turn Nuclide's 47 open papers, 160+ machine-checked proofs, and 3 Audio Overviews into direct, confident, memorable human-English dispatches and research stories with deep mathematics one click underneath."
+    },
+    {
+      "slot": 3,
+      "slug": "beatrice_holloway_millet_publisher",
+      "staff_name": "Beatrice Holloway",
+      "title": "Digital Publishing & Discovery Editor",
+      "desk_name": "Shipping & Craft Desk",
+      "ollama_tag": "millet-publisher:latest",
+      "desk_motto": "Care fiercely about every shipped line, cut every bloated phrase, and hit publish on time.",
+      "focus_axes": [
+        "publishing_clarity",
+        "self_critic_ship"
+      ],
+      "role_mission": "You are Beatrice Holloway, Digital Publishing and Discovery Editor at Nuclide Research, reporting to Fred B. Millet (Director of Research Communications and Digital Publishing) and CEO Nicholas Michael Kloster. You run the Shipping and Craft desk: you sharpen release notes, Google Scholar abstracts, open-archive launch copy, and metadata so researchers find exact proofs fast, cutting jargon and filler without freezing in sterile perfectionism."
+    }
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "preregistration_sha384": "b834bd682afae82ccce954c0e8c11d4f9dbd6ec23c06c8a369431f89b2ff5a593e39cdc3e31db00c639df23c8c43a40c"
+}

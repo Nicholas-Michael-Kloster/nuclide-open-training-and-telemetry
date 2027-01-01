@@ -1,0 +1,81 @@
+{
+  "alphamissense": {
+    "amb_count": 1355,
+    "canonical_variants": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9994,
+        "protein_variant": "Y641N"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9923,
+        "protein_variant": "A677G"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9989,
+        "protein_variant": "A687V"
+      }
+    ],
+    "lben_count": 2873,
+    "lpath_count": 9946,
+    "lpath_fraction": 0.7017,
+    "mean_pathogenicity": 0.7301,
+    "source": "live_alphamissense_v6",
+    "top_hotspots": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "F32P"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "F42P"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "W113K"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D124C"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D124W"
+      }
+    ],
+    "total_variants": 14174
+  },
+  "am_annotations_url": "https://alphafold.ebi.ac.uk/files/AF-Q15910-F1-aa-substitutions.csv",
+  "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q15910-F1-model_v6.cif",
+  "constitutional": {
+    "attribution": "Nicholas Michael Kloster, March 6, 2026; Google DeepMind AlphaFold/AlphaMissense",
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "external_actions": 0,
+    "l5_agi_qualified": false,
+    "measurement_only": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe-deepmind-science/v1",
+  "description": "Histone-lysine N-methyltransferase EZH2",
+  "entry_id": "AF-Q15910-F1",
+  "fraction_plddt_confident": 0.251,
+  "fraction_plddt_very_high": 0.437,
+  "gene": "EZH2",
+  "global_plddt": 76.25,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q15910-F1-model_v6.pdb",
+  "receipt_sha256": "3bd8c9678d4ed065203effa460e00a62c00ca7193554d0ce481140404b1961d7",
+  "role": "PRC2 catalytic H3K27 methyltransferase \u2014 functionally inhibited by H3K27M oncohistone",
+  "sequence_length": 746,
+  "source_mode": "live_alphafold_v6",
+  "uniprot": "Q15910"
+}

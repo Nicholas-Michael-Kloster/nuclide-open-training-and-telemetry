@@ -1,0 +1,54 @@
+{
+  "adapter_filenames": [
+    "zoe1_lora_zoe_core_f16.gguf",
+    "zoe1_lora_tool_router_f16.gguf",
+    "zoe1_lora_9sisters_f16.gguf",
+    "zoe1_lora_swellmark_f16.gguf",
+    "zoe1_lora_lumen_voice_f16.gguf"
+  ],
+  "adapters": [
+    "zoe_core",
+    "tool_router",
+    "9sisters",
+    "swellmark",
+    "lumen_voice"
+  ],
+  "architecture": "gemma4",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "l5_agi_qualified": false,
+    "operational_metacognition_verified": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe1-lora-recipe/v3.0",
+  "dataset_dir": "/home/cowboy/.cache/zoe1-datasets",
+  "dataset_manifest_sha384": "5dbadbf6d10303d58f874fd15c2b855865472fbeee597329f2e353245222a935efbabcd721707c021f94295a8f5d6579",
+  "generated_utc": "2026-12-27T03:31:17.437276+00:00",
+  "hyperparameters": {
+    "alpha": 32.0,
+    "epochs": 3,
+    "export_precision": "F16 (ggml_type=1, Counterexample F14 protected)",
+    "grad_accum": 8,
+    "layers": "all",
+    "lr": 0.0002,
+    "max_seq_len": 512,
+    "rank": 16,
+    "target_projections": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj"
+    ]
+  },
+  "launch_command": "python3 scripts/train_zoe1_loras.py --mode hf-causal-lm --model-dir /path/to/gemma-4-E4B-it --architecture gemma4 --base-model gemma4:e4b --lora-subdir gemma4_e4b --layers all --rank 16 --alpha 32 --epochs 3 --lr 2e-4 --grad-accum 8 --max-train-examples 400 --max-eval-examples 80 --max-seq-len 512",
+  "local_install_step": "Copy the 5 resulting ~30 MB F16 .gguf files into ~/.local/share/zoe1/loras/gemma4_e4b/ and seal with: python3 scripts/package_zoe1_bundle.py --lora-subdir gemma4_e4b --backbone gemma4:e4b",
+  "lora_subdir": "gemma4_e4b",
+  "recipe_sha384": "0139a5a469c44075a4dfcbdd1f91f2c7cf0aa6c9bc440ab3ec0a9cde848dbc487406b31b0aa6032a854d0332abff3776",
+  "recommended_hardware": "1x 24 GiB GPU (RTX 3090 / 4090 / L4 / A10G, ~30-45 min total for all 5 adapters)",
+  "target_hf_model": "google/gemma-4-E4B-it",
+  "target_local_gguf_tag": "gemma4:e4b"
+}

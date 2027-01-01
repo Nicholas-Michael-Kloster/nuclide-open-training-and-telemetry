@@ -1,0 +1,81 @@
+{
+  "alphamissense": {
+    "amb_count": 748,
+    "canonical_variants": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.992,
+        "protein_variant": "R132H"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9873,
+        "protein_variant": "R132C"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9977,
+        "protein_variant": "R132G"
+      }
+    ],
+    "lben_count": 1812,
+    "lpath_count": 5306,
+    "lpath_fraction": 0.6745,
+    "mean_pathogenicity": 0.6992,
+    "source": "live_alphamissense_v6",
+    "top_hotspots": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "F192P"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "K212F"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "K212I"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "K212W"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "D220M"
+      }
+    ],
+    "total_variants": 7866
+  },
+  "am_annotations_url": "https://alphafold.ebi.ac.uk/files/AF-O75874-F1-aa-substitutions.csv",
+  "cif_url": "https://alphafold.ebi.ac.uk/files/AF-O75874-F1-model_v6.cif",
+  "constitutional": {
+    "attribution": "Nicholas Michael Kloster, March 6, 2026; Google DeepMind AlphaFold/AlphaMissense",
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "external_actions": 0,
+    "l5_agi_qualified": false,
+    "measurement_only": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe-deepmind-science/v1",
+  "description": "Isocitrate dehydrogenase [NADP] cytoplasmic",
+  "entry_id": "AF-O75874-F1",
+  "fraction_plddt_confident": 0.048,
+  "fraction_plddt_very_high": 0.947,
+  "gene": "IDH1",
+  "global_plddt": 95.88,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-O75874-F1-model_v6.pdb",
+  "receipt_sha256": "fb5f5a41bb61ffaaf44f97cd99c749678f3c3719628f9daeaee0b9c32daff06b",
+  "role": "Cytosolic isocitrate dehydrogenase \u2014 canonical R132H neomorphic 2-HG driver in diffuse glioma",
+  "sequence_length": 414,
+  "source_mode": "live_alphafold_v6",
+  "uniprot": "O75874"
+}

@@ -1,0 +1,44 @@
+{
+  "contract": "nuclide-cpm-mpm-compress/v2.0",
+  "operation": "build_1440k_floppy_image",
+  "image_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN144.IMG",
+  "image_bytes": 1474560,
+  "volume_label": "CPM_BRAIN",
+  "payload_bytes": 1256375,
+  "free_slack_bytes": 201289,
+  "files": [
+    {
+      "dos_name": "BRAIN.COM",
+      "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.COM",
+      "bytes": 256
+    },
+    {
+      "dos_name": "BRAIN.PRL",
+      "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.PRL",
+      "bytes": 688
+    },
+    {
+      "dos_name": "BRAIN.CAT",
+      "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.CAT",
+      "bytes": 30976
+    },
+    {
+      "dos_name": "BRAIN.SUB",
+      "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/BRAIN.SUB",
+      "bytes": 18955
+    },
+    {
+      "dos_name": "BRAINPT.PTP",
+      "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/pt2_deck/BRAINPT/BRAINPT.PTP",
+      "bytes": 305
+    },
+    {
+      "dos_name": "CLAUDE1.CPW",
+      "source": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz1_4bit.cpw",
+      "bytes": 1205195
+    }
+  ],
+  "mdir_listing": "Volume in drive : is CPM_BRAIN  \n Volume Serial Number is 9B23-29BD\nDirectory for ::/\n\nBRAIN    COM       256 2026-12-31   1:52 \nBRAIN    PRL       688 2026-12-31   1:52 \nBRAIN    CAT     30976 2026-12-31   1:52 \nBRAIN    SUB     18955 2026-12-31   1:52 \nBRAINPT  PTP       305 2026-12-31   1:52 \nCLAUDE1  CPW   1205195 2026-12-31   1:52 \n        6 files           1 256 375 bytes\n                            199 680 bytes free",
+  "image_sha384": "3726a92a740d284fcad0e637e693e6eab9793cca3fcec0bce3174ca3de961c545731342a7cac651865fa569a3caee617",
+  "sha384": "5340775e33fbded558999cb0a3478a0cbd53f88015262d346c88388ba950e9122b129fac084dfe2a9a1c3079d4a29b8a"
+}

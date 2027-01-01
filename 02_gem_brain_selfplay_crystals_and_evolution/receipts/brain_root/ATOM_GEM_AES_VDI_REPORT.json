@@ -1,0 +1,55 @@
+{
+  "contract": "nuclide-9sister-atom-creative-factory/v1.0",
+  "operation": "process_atom_factory_in_gem_aes_vdi",
+  "aes_c99_apps_registered": 9,
+  "aes_c99_ap_ids": {
+    "zoe": 1,
+    "gemma": 2,
+    "tosi": 3,
+    "mono": 4,
+    "tetra": 5,
+    "eliza": 6,
+    "sage": 7,
+    "flora": 8,
+    "lumen": 8
+  },
+  "aes_c99_windows_opened": 2,
+  "aes_c99_ipc_dispatched": 9,
+  "aes_c99_ipc_verified": 9,
+  "f16_ring_zero_lineage_verified": true,
+  "vdi_4backends": {
+    "argb32_png": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_factory_vdi_argb32.png",
+      "bytes": 15040
+    },
+    "mono1_pbm": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_factory_vdi_mono1.pbm",
+      "bytes": 50011
+    },
+    "metafile_gem": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_factory_vdi.gem",
+      "bytes": 2316,
+      "opcodes": 0
+    },
+    "svg_vector": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_factory_vdi.svg",
+      "bytes": 5783
+    },
+    "aes_pt_desktop_png": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/brainpt_atom_aes_desktop.png",
+      "bytes": 28136,
+      "slide_count": 4
+    }
+  },
+  "elapsed_sec": 0.779,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "sha384": "2c9ba4b1793bf5a693fecbd2eb644ebddb375ee3c3c9215f5571e2aca1c3d26273dcf809062ec3a3beda43407bc4cd75"
+}

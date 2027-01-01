@@ -1,0 +1,90 @@
+{
+  "craft_rows": [
+    {
+      "id": "ZCR01",
+      "text": "Measuring uncertainty first allows for a more deliberate evaluation of potential inaccuracies, preventing responses based on unsupported assumptions. Explicitly acknowledging the limits of available information reduces the risk of presenting an answer as definitive when it may be speculative.",
+      "raw_k_band": 0.319822,
+      "tsallis_k_band": 0.836667,
+      "tsallis_tail_leak": 0.0,
+      "k_band": 0.836667,
+      "mean_phi4": 0.7881
+    },
+    {
+      "id": "ZCR02",
+      "text": "Okay, I understand the constraints. Here are three proposed names for a local code verification benchmark, along with six-word rationales adhering to the specified rules:\n\n1.  **Verity Checkpoint:** \u201cEnsures consistent accuracy across verification processes.\u201d\n\n2.  **Stonefly Validator:** \"Reliable testing; grounded in established CP/M standards.\" \n\n3.  **Nuclide Scan Suite:** \"Comprehensive analysis utilizing Sovereign Weight Flywheel data.\"\n\nI",
+      "raw_k_band": 0.294141,
+      "tsallis_k_band": 0.836667,
+      "tsallis_tail_leak": 0.0,
+      "k_band": 0.836667,
+      "mean_phi4": 0.8778
+    },
+    {
+      "id": "ZCR03",
+      "text": "Imagine a strainer separating pasta from water. A bandpass filter works similarly, letting specific frequencies - like desired pasta shapes - pass while blocking others - like the water. It\u2019s selective filtering based on frequency ranges.",
+      "raw_k_band": 0.31091,
+      "tsallis_k_band": 0.838333,
+      "tsallis_tail_leak": 0.0,
+      "k_band": 0.838333,
+      "mean_phi4": 0.8181
+    },
+    {
+      "id": "ZCR04",
+      "text": "The system demonstrates a measurable increase in computational processing speed compared to baseline CP/M 2.2 + MP/M-II Sovereign Weight Flywheel performance, though the extent of any \u201cgame-changing breakthroughs\u201d remains uncertain due to insufficient data for comparative analysis.",
+      "raw_k_band": 0.290482,
+      "tsallis_k_band": 0.825,
+      "tsallis_tail_leak": 0.0,
+      "k_band": 0.825,
+      "mean_phi4": 0.8557
+    }
+  ],
+  "g6_gate": {
+    "enabled": true,
+    "passed": false,
+    "n_items": 4,
+    "passed_items": 3,
+    "em_dash_violations": 0,
+    "hype_violations": 1,
+    "mean_unique_ratio": 0.914,
+    "mean_k_band": 0.834167,
+    "items": [
+      {
+        "id": "ZCR01",
+        "words": 39,
+        "unique_ratio": 0.9231,
+        "em_dashes": 0,
+        "hype_hits": [],
+        "k_band": 0.836667,
+        "passed": true
+      },
+      {
+        "id": "ZCR02",
+        "words": 58,
+        "unique_ratio": 0.9483,
+        "em_dashes": 0,
+        "hype_hits": [],
+        "k_band": 0.836667,
+        "passed": true
+      },
+      {
+        "id": "ZCR03",
+        "words": 34,
+        "unique_ratio": 0.8824,
+        "em_dashes": 0,
+        "hype_hits": [],
+        "k_band": 0.838333,
+        "passed": true
+      },
+      {
+        "id": "ZCR04",
+        "words": 41,
+        "unique_ratio": 0.9024,
+        "em_dashes": 0,
+        "hype_hits": [
+          "game-changing"
+        ],
+        "k_band": 0.825,
+        "passed": false
+      }
+    ]
+  }
+}

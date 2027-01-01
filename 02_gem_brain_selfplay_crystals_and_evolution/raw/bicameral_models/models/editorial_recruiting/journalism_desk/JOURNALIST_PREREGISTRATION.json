@@ -1,0 +1,139 @@
+{
+  "contract": "nuclide-journalism-desk-isotope-fusion/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "locked_utc": "2026-12-28T10:53:54Z",
+  "director": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "reporting_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research |||)",
+  "cgem_hyperparameters": {
+    "min_score_floor": 65.0,
+    "max_single_share": 0.55,
+    "tau_optics": 0.12,
+    "merge_method": "riemannian_karcher_slerp",
+    "quantization_target": "Q4_K_M"
+  },
+  "promotion_gate": {
+    "require_zero_nan_inf": true,
+    "require_zero_em_dashes_post": true,
+    "require_zero_privacy_leaks_post": true,
+    "require_zero_hype_post": true,
+    "require_post_ge_pre_heldout_score": true
+  },
+  "hires": {
+    "nadia_okafor": {
+      "staff_name": "Nadia Okafor",
+      "degree": "M.S. Statistical Analysis",
+      "title": "Senior Quantitative Data Journalist & Blogger",
+      "desk_name": "Numbers & Signal Desk",
+      "vendor_family": "meta_llama32",
+      "architecture": "llama",
+      "param_label": "3.21B",
+      "ollama_latest": "millet-stats:latest",
+      "range_probe_rejected": [],
+      "isotopes": [
+        {
+          "key": "llama32_instruct",
+          "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+          "filename": "Llama-3.2-3B-Instruct-Q8_0.gguf",
+          "role": "Core instruction & clear prose anchor (KV header donor)"
+        },
+        {
+          "key": "llama32_datascience",
+          "hf_repo": "mradermacher/LLM-Data-Science-Llama3.2-3B-GGUF",
+          "filename": "LLM-Data-Science-Llama3.2-3B.Q8_0.gguf",
+          "role": "Data science & statistical analysis fine-tune"
+        },
+        {
+          "key": "llama32_math_re1",
+          "hf_repo": "mradermacher/Reasoning-Llama-3.2-3B-Math-Instruct-RE1-GGUF",
+          "filename": "Reasoning-Llama-3.2-3B-Math-Instruct-RE1.Q8_0.gguf",
+          "role": "Quantitative mathematical reasoning fine-tune"
+        },
+        {
+          "key": "llama32_arcee_math",
+          "hf_repo": "mradermacher/Llama3.2-3B-Arcee-Code-Math-GGUF",
+          "filename": "Llama3.2-3B-Arcee-Code-Math.Q8_0.gguf",
+          "role": "Analytical code & math verification fine-tune"
+        }
+      ],
+      "task_ids_audition": [
+        "stats_aud_01_mcnemar_lede",
+        "stats_aud_02_f14_quantization",
+        "stats_aud_03_cohort2_honesty",
+        "stats_aud_04_privacy_redaction"
+      ],
+      "task_ids_heldout": [
+        "stats_ho_01_cgem_pruning",
+        "stats_ho_02_cosine_geometry",
+        "stats_ho_03_sample_size_power",
+        "stats_ho_04_cross_cohort_synthesis"
+      ]
+    },
+    "beatrice_lindholm": {
+      "staff_name": "Beatrice Lindholm",
+      "degree": "M.A. Philosophy & Mathematics",
+      "title": "Investigative Philosophy & Mathematics Journalist & Blogger",
+      "desk_name": "First Principles Desk",
+      "vendor_family": "google_gemma2",
+      "architecture": "gemma2",
+      "param_label": "2.61B",
+      "ollama_latest": "millet-philmath:latest",
+      "range_probe_rejected": [
+        {
+          "hf_repo": "featherless-ai-quants/MergeMerge-Gemma2-2B-Tulu3-SFT-Personas-Math-MATH-GGUF",
+          "filename": "MergeMerge-Gemma2-2B-Tulu3-SFT-Personas-Math-MATH-Q8_0.gguf",
+          "reason": "HTTP-Range pre-download header probe caught dims=1 tensor shape mismatch against gemma-2-2b-it anchor (288 tensors) before downloading."
+        }
+      ],
+      "isotopes": [
+        {
+          "key": "gemma2_it_anchor",
+          "hf_repo": "bartowski/gemma-2-2b-it-GGUF",
+          "filename": "gemma-2-2b-it-Q8_0.gguf",
+          "role": "Google Gemma-2-2B instruction anchor (KV header donor)"
+        },
+        {
+          "key": "gemma2_opus_prose",
+          "hf_repo": "mradermacher/Gemma-2-2B-Opus-Instruct-GGUF",
+          "filename": "Gemma-2-2B-Opus-Instruct.Q8_0.gguf",
+          "role": "Opus-distilled philosophical prose & essayistic voice"
+        },
+        {
+          "key": "gemma2_mergebench_math",
+          "hf_repo": "featherless-ai-quants/MergeBench-gemma-2-2b-it_math-GGUF",
+          "filename": "MergeBench-gemma-2-2b-it_math-Q8_0.gguf",
+          "role": "Formal mathematics reasoning fine-tune"
+        },
+        {
+          "key": "gemma2_tergel_math",
+          "hf_repo": "featherless-ai-quants/tergel-gemma-2-2b-it-math-fs-gpt4o-bon-GGUF",
+          "filename": "tergel-gemma-2-2b-it-math-fs-gpt4o-bon-Q8_0.gguf",
+          "role": "Stepwise mathematical proof & verification fine-tune"
+        }
+      ],
+      "task_ids_audition": [
+        "phil_aud_01_epistemic_chain",
+        "phil_aud_02_gamma_independence",
+        "phil_aud_03_karcher_geometry",
+        "phil_aud_04_crowding_paradox"
+      ],
+      "task_ids_heldout": [
+        "phil_ho_01_static_vs_dynamic",
+        "phil_ho_02_distributional_optics",
+        "phil_ho_03_non_sentience_ethics",
+        "phil_ho_04_self_referential_method"
+      ]
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "538623ed48e5d50a0956fc4f41dc349ac1e5fa4ff08c8647e016fe3e455ab9b0b1634d72f9d2e4f0b23633736de83381"
+}

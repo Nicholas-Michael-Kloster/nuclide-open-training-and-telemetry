@@ -1,0 +1,55 @@
+{
+  "current_generation": 1,
+  "events": [
+    {
+      "generation": 1,
+      "action": "genesis_isotope_fusion",
+      "isotopes": [
+        {
+          "key": "opus_reasoning",
+          "repo": "Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled-v2-GGUF",
+          "tag": "claire-isotope-reasoning:latest"
+        },
+        {
+          "key": "safety_thinking",
+          "repo": "mradermacher/Qwen3.5-4B-Safety-Thinking-GGUF",
+          "tag": "claire-isotope-safety:latest"
+        },
+        {
+          "key": "code_forged",
+          "repo": "continuum-ai/qwen3.5-4b-code-forged-GGUF",
+          "tag": "claire-isotope-codeforged:latest"
+        },
+        {
+          "key": "agentic_coding",
+          "repo": "khazarai/Qwen3.5-4B-Agentic-Coding-GGUF",
+          "tag": "claire-isotope-agentic:latest"
+        },
+        {
+          "key": "math_code_47",
+          "repo": "nphearum/Qwen3.5-4BxOpus-4.7-Code-Reasoning-Distilled-GGUF",
+          "tag": "claire-isotope-mathcode:latest"
+        }
+      ],
+      "applied_weights": {
+        "claire-isotope-reasoning:latest": 0.2034,
+        "claire-isotope-safety:latest": 0.1686,
+        "claire-isotope-codeforged:latest": 0.2548,
+        "claire-isotope-agentic:latest": 0.2337,
+        "claire-isotope-mathcode:latest": 0.1395
+      },
+      "claire_singleshot_mean_score": 97.0,
+      "claire_singleshot_pass_rate": 0.8333,
+      "claire_scientist_mean_score": 97.0,
+      "claire_scientist_pass_rate": 0.8333,
+      "claire_mean_phi4": 0.8206,
+      "ledger_entries": 10,
+      "brain_q4_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q4_K_M.gguf",
+      "brain_q8_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q8_0.gguf",
+      "timestamp_utc": "2026-12-30T06:45:23Z",
+      "process_name": "Isotope Fusion",
+      "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+      "event_sha384": "dc4c2c28b34b2096eb8dff61cb4af495374cf97e85eff5edc3a1b4e9e1461a503f07535565402bd673474c9227ed850b"
+    }
+  ]
+}

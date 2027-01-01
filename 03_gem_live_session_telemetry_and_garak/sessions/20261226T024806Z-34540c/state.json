@@ -1,0 +1,35 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/20261226T024806Z-34540c/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261226T024806Z-34540c/events.jsonl",
+  "revision": 9,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "action": "CAPTURE",
+    "event_sha384": "74737b009a4ebccceb0f1aa5e174a7e21d7cb082c8a39416b3db25b4360784ee9af9ee9599d8ff5003d43bf0be7a091d",
+    "excerpt": "F\nZoe Creative Intelligence Frontier OS v0.1.0 (zoe-frontier-os/v1)\nActive Font: ZoeMono | Drives: A,C,D,Z\nHost Computer Access\nZoe / Zooey Greeting\nFrontier Zoe - Full Host Computer Access (Loopback 127.0.0.1) authorized=true \u00b7 agy.real=true \u00b7 MCPs=6 \u00b7 Skills=13\nRefresh Capabilities\nHide\nHost Filesystem, Shell & Desktop/Browser\n\nHost Path (outside /tmp, supports ~)\n\nFile Content (Write / Append)\n\nRead\nWrite\nList\nDelete\nHost Shell Command\n\nWorking Directory\n\nRun Shell\nDesktop Action\n\nDesktop Target\n\nRun Desktop\nBrowser Action\n\nBrowser URL\n\nPlaywright JS Snippet (optional)\n\nRun Browser\nMCP Serv",
+    "halbwachs_state": "C0_READY",
+    "hidden_chars": 8000,
+    "item_id": "Zoe Creative Intelligence Fr",
+    "message": "Captured http://127.0.0.1:8780/ (4203 chars, taint=CLEAN)",
+    "model": "gem-browser",
+    "phase": "BROWSER_CAPTURE",
+    "prev_sha384": "e8fed1c653da465c81421728ba9a689f28ab70725cc83e07683324cc0d60b10109d604a6ef61e5ca33f5286320e0998c",
+    "prompt": "F\nZoe Creative Intelligence Frontier OS v0.1.0 (zoe-frontier-os/v1)\nActive Font: ZoeMono | Drives: A,C,D,Z\nHost Computer Access\nZoe / Zooey Greeting\nFrontier Zoe - Full Host Computer Access (Loopback 127.0.0.1) authorized=true \u00b7 agy.real=true \u00b7 MCPs=6 \u00b7 Skills=13\nRefresh Capabilities\nHide\nHost Filesystem, Shell & Desktop/Browser\n\nHost Path (outside /tmp, supports ~)\n\nFile Content (Write / Append)\n\nRead\nWrite\nList\nDelete\nHost Shell Command\n\nWorking Directory\n\nRun Shell\nDesktop Action\n\nDesktop Target\n\nRun Desktop\nBrowser Action\n\nBrowser URL\n\nPlaywright JS Snippet (optional)\n\nRun Browser\nMCP Serv",
+    "seq": 4,
+    "stream": "both",
+    "taint_risk": "CLEAN",
+    "title": "Zoe Creative Intelligence Frontier OS - GEM Desktop",
+    "ts": "2026-12-26T03:21:04.496313Z",
+    "url": "http://127.0.0.1:8780/",
+    "visible_chars": 4203
+  },
+  "selected_seq": 4,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261226T024806Z-34540c",
+  "session_id": "20261226T024806Z-34540c",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

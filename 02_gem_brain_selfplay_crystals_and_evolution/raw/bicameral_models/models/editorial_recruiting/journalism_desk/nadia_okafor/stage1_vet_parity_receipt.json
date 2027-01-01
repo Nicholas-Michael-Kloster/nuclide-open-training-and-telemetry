@@ -1,0 +1,116 @@
+{
+  "contract": "nuclide-journalism-desk-isotope-fusion/v1.0",
+  "staff_name": "Nadia Okafor",
+  "timestamp_utc": "2026-12-28T10:57:13Z",
+  "range_probe_rejected": [],
+  "vetted_isotopes": [
+    {
+      "key": "llama32_instruct",
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "filename": "Llama-3.2-3B-Instruct-Q8_0.gguf",
+      "role": "Core instruction & clear prose anchor (KV header donor)",
+      "size_bytes": 3421899296,
+      "sha384": "0b5dda8ff11b8354b309528d7f57cde676686a7a1f37e85175999c55bfb362bf92b7e6beb6684a7047d8cc0abfbc88aa",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "llama32_datascience",
+      "hf_repo": "mradermacher/LLM-Data-Science-Llama3.2-3B-GGUF",
+      "filename": "LLM-Data-Science-Llama3.2-3B.Q8_0.gguf",
+      "role": "Data science & statistical analysis fine-tune",
+      "size_bytes": 3421900832,
+      "sha384": "52cff773a339cc591a79d6a22eee0aa06b3f3f22b4aea0d5f832002945c485ba57ebccf76886ee2e03611698479615a7",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "llama32_math_re1",
+      "hf_repo": "mradermacher/Reasoning-Llama-3.2-3B-Math-Instruct-RE1-GGUF",
+      "filename": "Reasoning-Llama-3.2-3B-Math-Instruct-RE1.Q8_0.gguf",
+      "role": "Quantitative mathematical reasoning fine-tune",
+      "size_bytes": 3421901120,
+      "sha384": "a3560d2eeb78a18cd07e7f23a24747562d446a66afe993063581f0cc9dcc45e1149097f1b683d6a27c433956f56bc403",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "llama32_arcee_math",
+      "hf_repo": "mradermacher/Llama3.2-3B-Arcee-Code-Math-GGUF",
+      "filename": "Llama3.2-3B-Arcee-Code-Math.Q8_0.gguf",
+      "role": "Analytical code & math verification fine-tune",
+      "size_bytes": 3421896032,
+      "sha384": "23e938b7961d800a8c96247dc64d2a9805cf5a57a6d94f31618d3845664b051b9cce6ea6b9bbe4986b3feefdcdd5f196",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "compatible": true,
+    "reference": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Llama-3.2-3B-Instruct-Q8_0.gguf",
+    "n_isotopes": 4,
+    "arch": "llama",
+    "shared_tensors": 255,
+    "pairwise": [
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/nadia_okafor/isotopes/LLM-Data-Science-Llama3.2-3B.Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/nadia_okafor/isotopes/Reasoning-Llama-3.2-3B-Math-Instruct-RE1.Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/nadia_okafor/isotopes/Llama3.2-3B-Arcee-Code-Math.Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      }
+    ]
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "907b225ef9a6555f54c51b1ca3fe1d0645c365b3edbc7187743f81e96256e5c61845984ca3883d00c4d79e52fad7c75b"
+}

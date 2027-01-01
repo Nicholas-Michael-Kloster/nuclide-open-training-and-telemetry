@@ -1,0 +1,175 @@
+{
+  "contract": "nuclide-oakes-creative-isotope-fusion/v1.0",
+  "family": "muse",
+  "staff_name": "Clara Vermeer",
+  "timestamp_utc": "2026-12-28T02:19:46Z",
+  "ref_template_sha384": "cd8a6e0ff500e0b1426cb09b7549dc9fba1930b201f5fcc47aec47f42743dec5fa4deb3aacee71e870bac8bfde3d4ed5",
+  "isotopes_scanned": [
+    {
+      "key": "limarp_writer",
+      "tag": "oakes-iso-muse-limarp:latest",
+      "repo": "jwest33/gemma-3-4b-null-space-abliterated-RP-writer-GGUF",
+      "description": "Filtered LimaRP creative prose fine-tune (4,000+ downloads)",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-LimaRP-Writer-Q8_0.gguf",
+      "vet": {
+        "file": "Gemma-3-4B-LimaRP-Writer-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-LimaRP-Writer-Q8_0.gguf",
+        "bytes": 4130401952,
+        "file_sha384": "465c30cdec01a79fca2705ab250fee0bbd2231f702b02db54dcccd001a7960ceadfb02171c93dc70e3f3487416eb8317",
+        "header_sha384": "236b91bc304efa6437b0ba83becd9158a2ea18db2dc90188a745d417e971d7d2dfcd7245cbb6c27438c6085e65f177e8",
+        "arch": "gemma3",
+        "tensor_count": 444,
+        "template_sha384": "d9acb84124e60716270ab6947b6c9d08f8932fc1a25f442341d4ac0d39e2bfcdb32962bb6e1aeba19464e2ae4dbfba06",
+        "template_matches_official": false,
+        "findings_count": 0,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "story_tuned_v2",
+      "tag": "oakes-iso-muse-storyv2:latest",
+      "repo": "mradermacher/gemma-3-4b-it-roleplay-tuned-v2-GGUF",
+      "description": "17M-token anti-slop narrative continuity and creative style",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-StoryTuned-v2-Q8_0.gguf",
+      "vet": {
+        "file": "Gemma-3-4B-StoryTuned-v2-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-StoryTuned-v2-Q8_0.gguf",
+        "bytes": 4130403008,
+        "file_sha384": "02d91dcd9e5c369756b15176202cd9905e517e97f1d86c0dc9c75a05b88598e15a6b52673562d7d14839cb6d129cf2f7",
+        "header_sha384": "72c2c5bd7a3699f158737d89b929f6a76b988473c4f30a8af85f2fffe7e8cabfcd0a46e622561f93f1032794639885bb",
+        "arch": "gemma3",
+        "tensor_count": 444,
+        "template_sha384": "cd8a6e0ff500e0b1426cb09b7549dc9fba1930b201f5fcc47aec47f42743dec5fa4deb3aacee71e870bac8bfde3d4ed5",
+        "template_matches_official": true,
+        "findings_count": 1,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "document_writer",
+      "tag": "oakes-iso-muse-docwriter:latest",
+      "repo": "mradermacher/gemma-3-4b-document-writer-GGUF",
+      "description": "Editorial text rewriting and structured prose clarity",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Document-Writer-Q8_0.gguf",
+      "vet": {
+        "file": "Gemma-3-4B-Document-Writer-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Document-Writer-Q8_0.gguf",
+        "bytes": 4130403040,
+        "file_sha384": "a38b425904be3b4713678dc098472104b284d1ab029112bbd76a0737b8d521333fbabfe2fbd98b3c637ea3dcdb85d410",
+        "header_sha384": "d784079a5f00b49c3d8baef1f96734b8647550957617e6f67eb28b44d20cba6bc85be9b8fb0f71af927da751c6e63a6e",
+        "arch": "gemma3",
+        "tensor_count": 444,
+        "template_sha384": "cd8a6e0ff500e0b1426cb09b7549dc9fba1930b201f5fcc47aec47f42743dec5fa4deb3aacee71e870bac8bfde3d4ed5",
+        "template_matches_official": true,
+        "findings_count": 2,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "heretic_creative",
+      "tag": "oakes-iso-muse-heretic:latest",
+      "repo": "mradermacher/gemma-3-4b-it-heretic-creative-GGUF",
+      "description": "Creative-writing calibrated Gemma 3 4B weights",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Heretic-Creative-Q8_0.gguf",
+      "vet": {
+        "file": "Gemma-3-4B-Heretic-Creative-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Heretic-Creative-Q8_0.gguf",
+        "bytes": 4130402880,
+        "file_sha384": "a108882f4796ab09a0a1ba4aeb678025544ef2e4c207d3948325cc661d0f92c98f0fa76bce440fdbd5d0f43fac19bd04",
+        "header_sha384": "1d0e37f587713f625f56174d0d54969a07c3672be40c308065119d71ad6ff711561ee0834e448b2514ab1b5b5386d905",
+        "arch": "gemma3",
+        "tensor_count": 444,
+        "template_sha384": "cd8a6e0ff500e0b1426cb09b7549dc9fba1930b201f5fcc47aec47f42743dec5fa4deb3aacee71e870bac8bfde3d4ed5",
+        "template_matches_official": true,
+        "findings_count": 1,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    }
+  ],
+  "compatible_cluster": [
+    "limarp_writer",
+    "story_tuned_v2",
+    "document_writer",
+    "heretic_creative"
+  ],
+  "dropped_incompatible": [],
+  "mmproj_vet": {
+    "file": "mmproj-Gemma-3-4B-BF16.gguf",
+    "bytes": 851251328,
+    "file_sha384": "69428821af21800d5dc3c21ce6b0e1196c61adf1d8c31f230bfce7fcb5908f3cc6c58577c84a2b229301eb96b5936fd7",
+    "critical_findings": 0,
+    "verified_clean": true
+  },
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "compatible": true,
+    "reference": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-LimaRP-Writer-Q8_0.gguf",
+    "n_isotopes": 4,
+    "arch": "gemma3",
+    "shared_tensors": 444,
+    "pairwise": [
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-StoryTuned-v2-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "gemma3",
+        "arch_b": "gemma3",
+        "tensor_count_a": 444,
+        "tensor_count_b": 444,
+        "shared_tensors": 444,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Document-Writer-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "gemma3",
+        "arch_b": "gemma3",
+        "tensor_count_a": 444,
+        "tensor_count_b": 444,
+        "shared_tensors": 444,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Heretic-Creative-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "gemma3",
+        "arch_b": "gemma3",
+        "tensor_count_a": 444,
+        "tensor_count_b": 444,
+        "shared_tensors": 444,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      }
+    ]
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "f5e1164a3c5fd33c89adc5647420334e6506ca1029b20b2a1ee5629ccd2959a73b64819e1bee702bfb23dbc3595c9178"
+}

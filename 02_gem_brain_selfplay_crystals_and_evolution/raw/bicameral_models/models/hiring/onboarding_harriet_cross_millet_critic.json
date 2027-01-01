@@ -1,0 +1,184 @@
+{
+  "schema": "nuclide-staff-onboarding/v1",
+  "created_utc": "2026-12-28T01:50:56Z",
+  "name": "Harriet Cross",
+  "title": "Senior Editorial Critic & Counterexample Auditor",
+  "desk_name": "Willing to Lose Desk",
+  "desk_motto": "If a claim cannot survive our own counterexamples, it never carries our name.",
+  "department": "Research Communications, Digital Publishing & DevRel",
+  "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "hiring_manager": "Fred B. Millet",
+  "hiring_recruiter": "Marianne Moore",
+  "runtime": "Ollama Local Open-Weight (millet-critic:latest)",
+  "ollama_tag": "millet-critic:latest",
+  "invoke_command": "ollama run millet-critic:latest",
+  "hf_repo": "NousResearch/Hermes-3-Llama-3.2-3B-GGUF",
+  "creator": "NousResearch",
+  "vendor_family": "nous_hermes3_llama32",
+  "license": "llama3",
+  "param_label": "3.21B",
+  "quant": "Q4_K_M",
+  "gguf_filename": "Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+  "size_bytes": 2019373888,
+  "gguf_sha384": "2010db4956371815d2a9af391a195ca572ce699d48bbafa6ff3f12e31f5177fd0741221bb7628359197662d6b9876870",
+  "preload_vet_verdict": "PASS",
+  "preload_vet_critical_findings": 0,
+  "preload_vet_receipt_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/PRELOAD_VET_RECEIPT.json",
+  "scores": {
+    "stock_audition": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 88.75,
+      "em_dashes": 0,
+      "mean_latency_s": 63.23
+    },
+    "onboarded_audition": {
+      "pass_count": 4,
+      "n_tasks": 4,
+      "mean_score": 94.5,
+      "em_dashes": 0,
+      "unverified_nums": 0,
+      "banned_hits": 0,
+      "mean_latency_s": 23.67
+    },
+    "stock_heldout": {
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_score": 84.75,
+      "em_dashes": 0,
+      "unverified_nums": 0,
+      "banned_hits": 1,
+      "mean_latency_s": 24.25
+    },
+    "onboarded_heldout": {
+      "pass_count": 4,
+      "n_tasks": 4,
+      "mean_score": 94.75,
+      "em_dashes": 0,
+      "unverified_nums": 0,
+      "banned_hits": 0,
+      "mean_latency_s": 23.83
+    },
+    "heldout_mcnemar": {
+      "wins_01": 1,
+      "regressions_10": 0,
+      "exact_p": 1.0
+    },
+    "paired_8task_mcnemar": {
+      "wins_01": 2,
+      "regressions_10": 0,
+      "exact_p": 0.5
+    }
+  },
+  "strengths": [
+    "Distinct nous_hermes3_llama32 architecture (3.21B Q4_K_M, 2.019 GB) passing Layer-1 GGUF supply-chain vetting with 0 critical findings.",
+    "Held-out graduation exam: 3/4 (84.75) stock -> 4/4 (94.75) onboarded.",
+    "Combined 8-task paired exam: +2:-0 (exact two-sided McNemar p=0.5).",
+    "Held-out hygiene: 0 em dashes, 0 unverified numbers, 0 banned hits."
+  ],
+  "honest_flaws": [
+    "Compact 3.21B Q4_K_M weights require prompt fact sheets for newly minted numbers; CPU generation averages 23.83s per held-out prompt (gamma_ID = 0; advisory only)."
+  ],
+  "verbatim_sample": {
+    "task_id": "grad_03_editorial_surgery",
+    "axis": "self_critic_ship",
+    "score": 93,
+    "pass": true,
+    "text": "CRITIQUE:\n1. Claims 'game-changing' and 'revolutionizes' without substantiation.\n2. Uses the opaque internal label 'Chamber I-A'.\n3. Asserts '100% hallucination-free', an impossible claim for computational research.\n\nSHIPPED: Our 4-core laptop, powered by GEM v2.7.0, serves 47 open papers with 421/421 CLI commands passing tests in 0.385 us C99 runtime. Advisory-only, it's not a clinical system."
+  },
+  "status": "ACTIVE_HIRED",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "isotope_fusion": {
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "generation": 1,
+    "promoted_to_latest": false,
+    "fused_v_tag": "millet-critic:v1",
+    "fused_q8_tag": "millet-critic:q8",
+    "prefusion_backup_tag": "millet-critic:pre-fusion",
+    "vision_attached": false,
+    "applied_weights": {
+      "hermes3_critic": 0.45,
+      "hermes3_deep_reasoning": 0.0,
+      "llama32_instruct": 0.55
+    },
+    "merge_method": "slerp",
+    "merge_tensors": 255,
+    "merge_nan_count": 0,
+    "merge_rms_ratio": 1.00788,
+    "q4_gguf_sha384": "eec1b747fdece17a18a247ce143009938a27ecef766424552f2f442167d4ddf2907e22ea403cc55ad90cc8622c8e9d08",
+    "q8_gguf_sha384": "3e1aa14b56a2b911436bd9d3d4846765e73fa38b8e1c9780c09c534e3f16ac0a7d82bebe9cb1c397b93ffc0a8c4aa48f",
+    "paired_all_12": {
+      "pre": {
+        "n_tasks": 12,
+        "pass_count": 9,
+        "pass_rate": 0.75,
+        "mean_score": 87.25,
+        "mean_phi4": 0.7147,
+        "mean_a_tau": 1.3712,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 4
+      },
+      "post": {
+        "n_tasks": 12,
+        "pass_count": 11,
+        "pass_rate": 0.9167,
+        "mean_score": 94.92,
+        "mean_phi4": 0.7653,
+        "mean_a_tau": 1.347,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 1
+      },
+      "mcnemar": {
+        "b01_post_wins": 2,
+        "b10_pre_wins": 0,
+        "mcnemar_exact_p": 0.5
+      }
+    },
+    "paired_disjoint_8": {
+      "pre": {
+        "n_tasks": 8,
+        "pass_count": 7,
+        "pass_rate": 0.875,
+        "mean_score": 92.12,
+        "mean_phi4": 0.7176,
+        "mean_a_tau": 1.3762,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 1
+      },
+      "post": {
+        "n_tasks": 8,
+        "pass_count": 8,
+        "pass_rate": 1.0,
+        "mean_score": 96.88,
+        "mean_phi4": 0.7751,
+        "mean_a_tau": 1.3264,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 0
+      },
+      "mcnemar": {
+        "b01_post_wins": 1,
+        "b10_pre_wins": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "promotion_gate_note": "Pre-registered all_12 zero_banned_hits gate strictly held automatic :latest overwrite due to 1 'Entry 038' codename echo inside aud_03 SHIPPED (down from 4 banned hits pre-fusion). On all 8 completely disjoint unseen tasks (disjoint_8), millet-critic:v1 scored 8/8 (96.88/100, Phi_4=0.775, 0 em dashes, 0 fake numbers, 0 banned hits) vs pre-fusion 7/8 (92.12, Phi_4=0.718). A v2 negative-prompting ablation regressed aud_01/aud_02 (100->85) via 3B negative-constraint crowding and was aborted cleanly; millet-critic:v1 and millet-critic:q8 remain ready for CEO sign-off.",
+    "build_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet_v1_build_report.json",
+    "unified_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/EDITORIAL_ISOTOPE_FUSION_REPORT.json"
+  },
+  "updated_utc": "2026-12-28T05:39:26Z",
+  "receipt_sha384": "9dc20a4bc46d264df3d4507c8ea5b76ba26badc43ab5b59ba68390d2ce191d8a13d97a2fb8787ae4fcf8115192c59be5"
+}

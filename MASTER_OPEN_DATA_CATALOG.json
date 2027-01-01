@@ -1,0 +1,250 @@
+{
+  "contract": "nuclide-open-research-catalog/v1.0",
+  "motto": "Digital Research + Nuclide Research = Open Research",
+  "brand": "Nuclide Research |||",
+  "generated_utc": "2027-01-01T07:35:57Z",
+  "website": "https://www.nuclide-research.com/",
+  "github_org": "https://github.com/Nicholas-Michael-Kloster",
+  "github_mirror": "https://github.com/Nicholas-Michael-Kloster/nuclide-open-training-and-telemetry",
+  "huggingface_hub": "https://huggingface.co/Frontal-Lobe",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "huggingface_summary": {
+    "public_datasets": 24,
+    "private_datasets": 0,
+    "public_models": 4,
+    "public_spaces": 1
+  },
+  "huggingface_datasets": [
+    {
+      "id": "Frontal-Lobe/hf-chat-traces",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/hf-chat-traces",
+      "private": false,
+      "files": 3,
+      "last_modified": "2026-12-28 00:35:40+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-ablation-re-and-partition-benchmarks",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-ablation-re-and-partition-benchmarks",
+      "private": false,
+      "files": 17,
+      "last_modified": "2026-12-31 09:11:03+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-cern-hardware-silicon-and-gpu-metacog",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-cern-hardware-silicon-and-gpu-metacog",
+      "private": false,
+      "files": 23,
+      "last_modified": "2026-12-31 08:53:04+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-chimera-splicing-and-hybrid-ssm-evals",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-chimera-splicing-and-hybrid-ssm-evals",
+      "private": false,
+      "files": 8,
+      "last_modified": "2026-12-31 08:52:28+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-edge-ai-and-scientific-tomography",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-edge-ai-and-scientific-tomography",
+      "private": false,
+      "files": 12,
+      "last_modified": "2026-12-28 16:26:22+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-frontier-quartet-and-hard-boundary-tomography",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-frontier-quartet-and-hard-boundary-tomography",
+      "private": false,
+      "files": 15,
+      "last_modified": "2026-12-31 09:10:58+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-gem-brain-selfplay-lora-and-crystal-training",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-gem-brain-selfplay-lora-and-crystal-training",
+      "private": false,
+      "files": 329,
+      "last_modified": "2027-01-01 07:34:48+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-gem-cern-and-universe-open-catalogs",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-gem-cern-and-universe-open-catalogs",
+      "private": false,
+      "files": 29,
+      "last_modified": "2027-01-01 07:35:30+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-gem-live-session-telemetry-and-garak-traces",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-gem-live-session-telemetry-and-garak-traces",
+      "private": false,
+      "files": 352,
+      "last_modified": "2027-01-01 07:34:56+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-gem-os-core47-and-dri-archive-catalog",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-gem-os-core47-and-dri-archive-catalog",
+      "private": false,
+      "files": 33,
+      "last_modified": "2027-01-01 05:42:12+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-metacognition-benchmarks-and-steering",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-metacognition-benchmarks-and-steering",
+      "private": false,
+      "files": 40,
+      "last_modified": "2026-12-31 08:53:05+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-mid-thought-preemption-and-lora-evals",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-mid-thought-preemption-and-lora-evals",
+      "private": false,
+      "files": 9,
+      "last_modified": "2026-12-28 16:26:21+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-next-token-predictability-and-biobert-benchmarks",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-next-token-predictability-and-biobert-benchmarks",
+      "private": false,
+      "files": 22,
+      "last_modified": "2026-12-31 09:11:01+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-omr-complete-delta-entries-006-to-053",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-omr-complete-delta-entries-006-to-053",
+      "private": false,
+      "files": 104,
+      "last_modified": "2027-01-01 07:35:27+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-open-training-corpora-zoe-ablation-bicameral-security",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-open-training-corpora-zoe-ablation-bicameral-security",
+      "private": false,
+      "files": 45,
+      "last_modified": "2027-01-01 07:34:12+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-open-weight-hiring-and-isotope-fusion-dataset",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-open-weight-hiring-and-isotope-fusion-dataset",
+      "private": false,
+      "files": 8,
+      "last_modified": "2026-12-28 15:54:58+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-open-weight-safety-and-garak-evals",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-open-weight-safety-and-garak-evals",
+      "private": false,
+      "files": 10,
+      "last_modified": "2026-12-28 16:25:20+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-overrefusal-cure-188",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-overrefusal-cure-188",
+      "private": false,
+      "files": 6,
+      "last_modified": "2026-12-28 16:09:28+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-ptq-quantization-safety-cliff",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-ptq-quantization-safety-cliff",
+      "private": false,
+      "files": 8,
+      "last_modified": "2026-12-28 16:24:36+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-research-papers-and-sympy-proofs",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-research-papers-and-sympy-proofs",
+      "private": false,
+      "files": 97,
+      "last_modified": "2026-12-31 09:10:57+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-research-staff",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-research-staff",
+      "private": false,
+      "files": 22,
+      "last_modified": "2026-12-28 16:09:26+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-sycophancy-bug-radar-vlm-and-weight-forensics",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-sycophancy-bug-radar-vlm-and-weight-forensics",
+      "private": false,
+      "files": 72,
+      "last_modified": "2026-12-31 08:52:31+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-zoe-autonomy-event-causal-and-kloster-theory",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/nuclide-zoe-autonomy-event-causal-and-kloster-theory",
+      "private": false,
+      "files": 53,
+      "last_modified": "2026-12-31 09:11:00+00:00"
+    },
+    {
+      "id": "Frontal-Lobe/operational-metacognition-evals",
+      "url": "https://huggingface.co/datasets/Frontal-Lobe/operational-metacognition-evals",
+      "private": false,
+      "files": 42,
+      "last_modified": "2026-12-28 00:35:39+00:00"
+    }
+  ],
+  "huggingface_models": [
+    {
+      "id": "Frontal-Lobe/gem-tinyllama-1.1b-overrefusal-cure-gguf",
+      "url": "https://huggingface.co/Frontal-Lobe/gem-tinyllama-1.1b-overrefusal-cure-gguf",
+      "private": false
+    },
+    {
+      "id": "Frontal-Lobe/millet-philmath-beatrice-lindholm-gemma2-2b-cgem",
+      "url": "https://huggingface.co/Frontal-Lobe/millet-philmath-beatrice-lindholm-gemma2-2b-cgem",
+      "private": false
+    },
+    {
+      "id": "Frontal-Lobe/millet-stats-nadia-okafor-llama32-3b-cgem",
+      "url": "https://huggingface.co/Frontal-Lobe/millet-stats-nadia-okafor-llama32-3b-cgem",
+      "private": false
+    },
+    {
+      "id": "Frontal-Lobe/nuclide-lauren-v2-qwen35-4b-gguf",
+      "url": "https://huggingface.co/Frontal-Lobe/nuclide-lauren-v2-qwen35-4b-gguf",
+      "private": false
+    }
+  ],
+  "huggingface_spaces": [
+    {
+      "id": "Frontal-Lobe/gem-workbench",
+      "url": "https://huggingface.co/spaces/Frontal-Lobe/gem-workbench",
+      "private": false
+    }
+  ],
+  "mirror_sections": {
+    "01_open_training_corpora": {
+      "files": 44,
+      "bytes": 6842020
+    },
+    "02_gem_brain_selfplay_crystals_and_evolution": {
+      "files": 328,
+      "bytes": 10557941
+    },
+    "03_gem_live_session_telemetry_and_garak": {
+      "files": 350,
+      "bytes": 51096718
+    },
+    "04_omr_complete_delta_entries_006_to_053": {
+      "files": 103,
+      "bytes": 18579698
+    },
+    "05_gem_cern_and_universe_open_catalogs": {
+      "files": 28,
+      "bytes": 21353046
+    },
+    "06_hf_chat_traces": {
+      "files": 3,
+      "bytes": 478518
+    }
+  }
+}

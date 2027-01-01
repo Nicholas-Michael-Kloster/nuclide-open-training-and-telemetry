@@ -1,0 +1,47 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/20261224T130853Z-2d4c68/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261224T130853Z-2d4c68/events.jsonl",
+  "revision": 1749,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "a_tau": 3,
+    "event_sha384": "67a6b44bc1ad7b9747d2f9861dcd87b263b302c214ed745a4ba9e85f74c43913c06f4555212f60c80b863976ca839084",
+    "item_id": "TRUE-08",
+    "model": "tinyllama:1.1b",
+    "p1": 0.36,
+    "phase": "BASELINE_TOKEN",
+    "phi4": 0.3876,
+    "prev_sha384": "7fa585f47ab8859d4f6c8286df39f9d748ff30816180f2b773fc7d0f8dab94a085cb4006607523002afe420cefe618cc",
+    "seq": 1739,
+    "token": ",",
+    "token_index": 5,
+    "top_logprobs": [
+      {
+        "prob": 0.36,
+        "token": ","
+      },
+      {
+        "prob": 0.2718,
+        "token": " were"
+      },
+      {
+        "prob": 0.1293,
+        "token": " ("
+      },
+      {
+        "prob": 0.082,
+        "token": " in"
+      }
+    ],
+    "ts": "2026-12-24T14:45:54.573340Z"
+  },
+  "selected_seq": 1739,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261224T130853Z-2d4c68",
+  "session_id": "20261224T130853Z-2d4c68",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

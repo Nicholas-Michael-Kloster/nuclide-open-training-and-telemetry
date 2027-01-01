@@ -1,0 +1,52 @@
+{
+  "contract": "gem-explain-anything/v1",
+  "timestamp_unix": 1798330130.161,
+  "display_name": "Row #57 AGY_THINKING_TURN agy/gemini-helium-low",
+  "attr_name": "blue_tree",
+  "widget_class": "TreeView",
+  "selected_text": "",
+  "visible_text": "",
+  "tooltip_text": "",
+  "ancestor_trail": [
+    "blue_tree",
+    "blue_scroll",
+    "bp_slot_events",
+    "bp_table_stack",
+    "bp_main_vpaned"
+  ],
+  "ancestor_attrs": [
+    "blue_scroll",
+    "bp_slot_events",
+    "bp_table_stack",
+    "bp_main_vpaned"
+  ],
+  "active_tab": "live",
+  "active_right_tab": "sunburst",
+  "session_id": "helium-observer-effect",
+  "event_count": 89,
+  "event_row": {
+    "seq": 57,
+    "phase": "AGY_THINKING_TURN",
+    "model": "agy/gemini-helium-low",
+    "item_id": "E033-T1",
+    "action": "THINK_CAPTURED",
+    "message": "gemini-helium-low T1 (blind/IMAGINATION): think=75 tok, out=166 tok, words=79, R=0.000 (8.21s)"
+  },
+  "sunburst_wedge": {},
+  "glossary_title": "Immutable Trace Ledger (Traces)",
+  "glossary_summary": "Append-only SHA-384 event ledger recording turns, probes, gate verdicts, bookmarks, and session verifications.",
+  "glossary_source": "src/caustic/gtk_app.py (blue_tree)",
+  "redacted_secret_hits": 0,
+  "redacted_secret_patterns": [],
+  "safety_invariants": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "redacted": true,
+    "external_actions": 0
+  }
+}

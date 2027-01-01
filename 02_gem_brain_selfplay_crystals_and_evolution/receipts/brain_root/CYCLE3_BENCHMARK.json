@@ -1,0 +1,1078 @@
+{
+  "full_model_cpw_gemma3_claude": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "experiment": "cycle_3b_backbone_delta_svd_cspc",
+    "elapsed_sec": 288.17,
+    "base_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+    "spec_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-claude.Q8_0.gguf",
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+    "svd_rank": 32,
+    "cspc_deadzone": 1,
+    "full_model": true,
+    "tensors_compressed": 444,
+    "tensors_total_in_gguf": 444,
+    "roundtrip_c99_crc32c_ok": 444,
+    "mode_counts": {
+      "ZERO": 206,
+      "CSPC_DIRECT": 0,
+      "SVD_CSPC": 238
+    },
+    "orig_tensors_bytes": 4123860992,
+    "orig_tensors_human": "3.84 GiB",
+    "cpw_file_bytes": 55608455,
+    "cpw_file_human": "53.0 MiB",
+    "compression_ratio": 74.16,
+    "spec_gguf_bytes": 4130402944,
+    "projected_full_cpw_bytes": 55608455,
+    "projected_full_cpw_human": "53.0 MiB",
+    "mean_raw_byte_h0_bits": 5.8687,
+    "mean_delta_byte_h0_bits": 5.1354,
+    "mean_sv_eq18_phi4": 0.51471,
+    "mean_sv_eq18_a_tau": 3.86,
+    "mean_delta_cos": 0.98369,
+    "mean_full_weight_cos": 0.999982,
+    "min_full_weight_cos": 0.999954,
+    "mean_full_rel_l2": 0.004334,
+    "cpw_crc32c_hex": "f0cd659f",
+    "cpw_sha384": "d56a5d57f06fe4dc3ca0afcd971182c3d392f61f1aff93524d06d18abbe41b0b1a7055731777ff0f6784b061ff45b86e",
+    "samples": [
+      {
+        "name": "blk.0.attn_k.weight",
+        "shape": [
+          1024,
+          2560
+        ],
+        "orig_bytes": 2785280,
+        "cpw_bytes": 108022,
+        "ratio": 25.78,
+        "raw_h0": 7.6679,
+        "delta_h0": 4.973,
+        "delta_cos": 0.99002,
+        "full_weight_cos": 0.999968,
+        "full_rel_l2": 0.00798
+      },
+      {
+        "name": "blk.0.attn_output.weight",
+        "shape": [
+          2560,
+          2048
+        ],
+        "orig_bytes": 5570560,
+        "cpw_bytes": 135815,
+        "ratio": 41.02,
+        "raw_h0": 7.623,
+        "delta_h0": 5.115,
+        "delta_cos": 0.98781,
+        "full_weight_cos": 0.999966,
+        "full_rel_l2": 0.008191
+      },
+      {
+        "name": "blk.0.attn_q.weight",
+        "shape": [
+          2048,
+          2560
+        ],
+        "orig_bytes": 5570560,
+        "cpw_bytes": 119054,
+        "ratio": 46.79,
+        "raw_h0": 7.666,
+        "delta_h0": 3.5181,
+        "delta_cos": 0.99595,
+        "full_weight_cos": 0.999959,
+        "full_rel_l2": 0.009097
+      },
+      {
+        "name": "blk.0.attn_v.weight",
+        "shape": [
+          1024,
+          2560
+        ],
+        "orig_bytes": 2785280,
+        "cpw_bytes": 110397,
+        "ratio": 25.23,
+        "raw_h0": 7.652,
+        "delta_h0": 5.1598,
+        "delta_cos": 0.96676,
+        "full_weight_cos": 0.999969,
+        "full_rel_l2": 0.007859
+      },
+      {
+        "name": "blk.0.ffn_down.weight",
+        "shape": [
+          2560,
+          10240
+        ],
+        "orig_bytes": 27852800,
+        "cpw_bytes": 373961,
+        "ratio": 74.48,
+        "raw_h0": 7.6441,
+        "delta_h0": 4.8266,
+        "delta_cos": 0.98499,
+        "full_weight_cos": 0.999965,
+        "full_rel_l2": 0.008352
+      },
+      {
+        "name": "blk.0.ffn_gate.weight",
+        "shape": [
+          10240,
+          2560
+        ],
+        "orig_bytes": 27852800,
+        "cpw_bytes": 362414,
+        "ratio": 76.85,
+        "raw_h0": 7.6201,
+        "delta_h0": 4.2704,
+        "delta_cos": 0.96966,
+        "full_weight_cos": 0.999966,
+        "full_rel_l2": 0.00823
+      },
+      {
+        "name": "blk.0.ffn_up.weight",
+        "shape": [
+          10240,
+          2560
+        ],
+        "orig_bytes": 27852800,
+        "cpw_bytes": 366590,
+        "ratio": 75.98,
+        "raw_h0": 7.6521,
+        "delta_h0": 4.309,
+        "delta_cos": 0.96124,
+        "full_weight_cos": 0.999967,
+        "full_rel_l2": 0.008066
+      },
+      {
+        "name": "blk.1.attn_k.weight",
+        "shape": [
+          1024,
+          2560
+        ],
+        "orig_bytes": 2785280,
+        "cpw_bytes": 104995,
+        "ratio": 26.53,
+        "raw_h0": 7.6406,
+        "delta_h0": 5.3704,
+        "delta_cos": 0.97798,
+        "full_weight_cos": 0.999968,
+        "full_rel_l2": 0.008018
+      },
+      {
+        "name": "blk.1.attn_output.weight",
+        "shape": [
+          2560,
+          2048
+        ],
+        "orig_bytes": 5570560,
+        "cpw_bytes": 122028,
+        "ratio": 45.65,
+        "raw_h0": 7.6427,
+        "delta_h0": 4.3692,
+        "delta_cos": 0.98513,
+        "full_weight_cos": 0.999968,
+        "full_rel_l2": 0.007979
+      },
+      {
+        "name": "blk.1.attn_q.weight",
+        "shape": [
+          2048,
+          2560
+        ],
+        "orig_bytes": 5570560,
+        "cpw_bytes": 116068,
+        "ratio": 47.99,
+        "raw_h0": 7.6347,
+        "delta_h0": 3.966,
+        "delta_cos": 0.99628,
+        "full_weight_cos": 0.999954,
+        "full_rel_l2": 0.009585
+      }
+    ],
+    "sha384": "7f4691246ecb0fddff32ec8b7e718d22f8d2aa36bef92faac9231872b2d239159fcc7ef3e3b25ecae1ffd064cbb8cf6a"
+  },
+  "reconstructed_gguf_gemma3_claude": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "operation": "materialize_gguf_from_cpw",
+    "elapsed_sec": 54.738,
+    "base_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+    "out_gguf_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_RECONSTRUCTED_r32.gguf",
+    "out_gguf_bytes": 4130402176,
+    "patched_tensors": 238,
+    "copied_tensors": 206,
+    "crc32c_verified": true,
+    "svd_rank": 32,
+    "cspc_deadzone": 1
+  },
+  "full_model_cpw_hermes3": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "experiment": "cycle_3b_backbone_delta_svd_cspc",
+    "elapsed_sec": 435.217,
+    "base_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Llama-3.2-3B-Instruct-Q8_0.gguf",
+    "spec_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Hermes-3-Llama-3.2-3B.Q8_0.gguf",
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/hermes3_llama32_3b_FULL_r32.cpw",
+    "svd_rank": 32,
+    "cspc_deadzone": 1,
+    "full_model": true,
+    "tensors_compressed": 255,
+    "tensors_total_in_gguf": 255,
+    "roundtrip_c99_crc32c_ok": 255,
+    "mode_counts": {
+      "ZERO": 1,
+      "CSPC_DIRECT": 57,
+      "SVD_CSPC": 197
+    },
+    "orig_tensors_bytes": 3414061312,
+    "orig_tensors_human": "3.18 GiB",
+    "cpw_file_bytes": 52867393,
+    "cpw_file_human": "50.4 MiB",
+    "compression_ratio": 64.58,
+    "spec_gguf_bytes": 3421895488,
+    "projected_full_cpw_bytes": 52867393,
+    "projected_full_cpw_human": "50.4 MiB",
+    "mean_raw_byte_h0_bits": 6.5875,
+    "mean_delta_byte_h0_bits": 5.2674,
+    "mean_sv_eq18_phi4": 0.0984,
+    "mean_sv_eq18_a_tau": 1.56,
+    "mean_delta_cos": 0.44193,
+    "mean_full_weight_cos": 0.992478,
+    "min_full_weight_cos": 0.982963,
+    "mean_full_rel_l2": 0.105727,
+    "cpw_crc32c_hex": "7f61766c",
+    "cpw_sha384": "7e7308be4ab4093cf878a5e771ef7fc5538f7e3a219c734a246f87ecc9eb25d5e65a953c7747549acba7810e6a91f649",
+    "samples": [
+      {
+        "name": "output_norm.weight",
+        "shape": [
+          3072
+        ],
+        "orig_bytes": 12288,
+        "cpw_bytes": 3160,
+        "ratio": 3.89,
+        "raw_h0": 2.9737,
+        "delta_h0": 2.2613,
+        "delta_cos": 0.99998,
+        "full_weight_cos": 1.0,
+        "full_rel_l2": 5.8e-05
+      },
+      {
+        "name": "token_embd.weight",
+        "shape": [
+          128256,
+          3072
+        ],
+        "orig_bytes": 418627584,
+        "cpw_bytes": 4180455,
+        "ratio": 100.14,
+        "raw_h0": 7.6225,
+        "delta_h0": 3.5006,
+        "delta_cos": 0.55843,
+        "full_weight_cos": 0.990375,
+        "full_rel_l2": 0.143228
+      },
+      {
+        "name": "blk.0.attn_k.weight",
+        "shape": [
+          1024,
+          3072
+        ],
+        "orig_bytes": 3342336,
+        "cpw_bytes": 130193,
+        "ratio": 25.67,
+        "raw_h0": 7.5505,
+        "delta_h0": 4.9031,
+        "delta_cos": 0.82825,
+        "full_weight_cos": 0.999309,
+        "full_rel_l2": 0.040313
+      },
+      {
+        "name": "blk.0.attn_norm.weight",
+        "shape": [
+          3072
+        ],
+        "orig_bytes": 12288,
+        "cpw_bytes": 3031,
+        "ratio": 4.05,
+        "raw_h0": 3.8172,
+        "delta_h0": 4.6644,
+        "delta_cos": 0.99899,
+        "full_weight_cos": 0.999998,
+        "full_rel_l2": 0.002024
+      },
+      {
+        "name": "blk.0.attn_output.weight",
+        "shape": [
+          3072,
+          3072
+        ],
+        "orig_bytes": 10027008,
+        "cpw_bytes": 191262,
+        "ratio": 52.43,
+        "raw_h0": 7.652,
+        "delta_h0": 5.5154,
+        "delta_cos": 0.2888,
+        "full_weight_cos": 0.985035,
+        "full_rel_l2": 0.172354
+      },
+      {
+        "name": "blk.0.attn_q.weight",
+        "shape": [
+          3072,
+          3072
+        ],
+        "orig_bytes": 10027008,
+        "cpw_bytes": 194168,
+        "ratio": 51.64,
+        "raw_h0": 7.5587,
+        "delta_h0": 4.7603,
+        "delta_cos": 0.75542,
+        "full_weight_cos": 0.998865,
+        "full_rel_l2": 0.049758
+      },
+      {
+        "name": "blk.0.attn_v.weight",
+        "shape": [
+          1024,
+          3072
+        ],
+        "orig_bytes": 3342336,
+        "cpw_bytes": 132114,
+        "ratio": 25.3,
+        "raw_h0": 7.5031,
+        "delta_h0": 4.1681,
+        "delta_cos": 0.37797,
+        "full_weight_cos": 0.988327,
+        "full_rel_l2": 0.152377
+      },
+      {
+        "name": "blk.0.ffn_down.weight",
+        "shape": [
+          3072,
+          8192
+        ],
+        "orig_bytes": 26738688,
+        "cpw_bytes": 360425,
+        "ratio": 74.19,
+        "raw_h0": 7.6468,
+        "delta_h0": 4.6895,
+        "delta_cos": 0.17237,
+        "full_weight_cos": 0.991334,
+        "full_rel_l2": 0.13166
+      },
+      {
+        "name": "blk.0.ffn_gate.weight",
+        "shape": [
+          8192,
+          3072
+        ],
+        "orig_bytes": 26738688,
+        "cpw_bytes": 350183,
+        "ratio": 76.36,
+        "raw_h0": 7.6569,
+        "delta_h0": 5.1598,
+        "delta_cos": 0.20607,
+        "full_weight_cos": 0.992585,
+        "full_rel_l2": 0.121972
+      },
+      {
+        "name": "blk.0.ffn_norm.weight",
+        "shape": [
+          3072
+        ],
+        "orig_bytes": 12288,
+        "cpw_bytes": 3177,
+        "ratio": 3.87,
+        "raw_h0": 2.8438,
+        "delta_h0": 3.0395,
+        "delta_cos": 0.99995,
+        "full_weight_cos": 1.0,
+        "full_rel_l2": 0.000271
+      }
+    ],
+    "sha384": "d7520c981aff23619cf6c6ea403e6d81d3b8c2717b188a06dc3b0af17e4abd74c3265f066d5479493f4253800422999c"
+  },
+  "reconstructed_gguf_hermes3": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "operation": "materialize_gguf_from_cpw",
+    "elapsed_sec": 72.013,
+    "base_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Llama-3.2-3B-Instruct-Q8_0.gguf",
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/hermes3_llama32_3b_FULL_r32.cpw",
+    "out_gguf_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/hermes3_RECONSTRUCTED_from_CPW_r32.gguf",
+    "out_gguf_bytes": 3421899296,
+    "patched_tensors": 254,
+    "copied_tensors": 1,
+    "crc32c_verified": true,
+    "svd_rank": 32,
+    "cspc_deadzone": 1
+  },
+  "slerp_128b_lauren": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "experiment": "cycle_3a_slerp_128b_recipe",
+    "elapsed_sec": 17.795,
+    "parent_a": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+    "parent_b": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-3D-Coder-Q8_0.gguf",
+    "merged_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q8_0.gguf",
+    "slerp_t": 0.5,
+    "merged_bytes": 4482402848,
+    "merged_human": "4.17 GiB",
+    "cpm_recipe_bytes": 128,
+    "compression_ratio": 35018772.2,
+    "tensors_verified": 24,
+    "weights_verified": 286228480,
+    "mean_cos_slerp_vs_disk": 0.999879,
+    "min_cos_slerp_vs_disk": 0.999806,
+    "mean_cos_parent_a": 0.999418,
+    "mean_cos_parent_b": 0.999984,
+    "mean_rel_l2": 0.015335,
+    "samples": [
+      {
+        "name": "blk.0.attn_gate.weight",
+        "shape": [
+          4096,
+          2560
+        ],
+        "cos_slerp_vs_disk": 0.999921,
+        "cos_parent_a_vs_disk": 0.999657,
+        "cos_parent_b_vs_disk": 0.999994,
+        "rel_l2": 0.012595
+      },
+      {
+        "name": "blk.1.ffn_down.weight",
+        "shape": [
+          2560,
+          9216
+        ],
+        "cos_slerp_vs_disk": 0.999849,
+        "cos_parent_a_vs_disk": 0.999249,
+        "cos_parent_b_vs_disk": 0.999976,
+        "rel_l2": 0.017382
+      },
+      {
+        "name": "blk.2.ssm_alpha.weight",
+        "shape": [
+          32,
+          2560
+        ],
+        "cos_slerp_vs_disk": 0.999956,
+        "cos_parent_a_vs_disk": 0.999818,
+        "cos_parent_b_vs_disk": 0.999998,
+        "rel_l2": 0.009356
+      },
+      {
+        "name": "blk.4.attn_qkv.weight",
+        "shape": [
+          8192,
+          2560
+        ],
+        "cos_slerp_vs_disk": 0.999905,
+        "cos_parent_a_vs_disk": 0.999576,
+        "cos_parent_b_vs_disk": 0.999991,
+        "rel_l2": 0.013758
+      },
+      {
+        "name": "blk.5.ffn_up.weight",
+        "shape": [
+          9216,
+          2560
+        ],
+        "cos_slerp_vs_disk": 0.999832,
+        "cos_parent_a_vs_disk": 0.999141,
+        "cos_parent_b_vs_disk": 0.999971,
+        "rel_l2": 0.018353
+      },
+      {
+        "name": "blk.6.ssm_beta.weight",
+        "shape": [
+          32,
+          2560
+        ],
+        "cos_slerp_vs_disk": 0.999893,
+        "cos_parent_a_vs_disk": 0.999496,
+        "cos_parent_b_vs_disk": 0.999987,
+        "rel_l2": 0.014607
+      },
+      {
+        "name": "blk.8.ffn_down.weight",
+        "shape": [
+          2560,
+          9216
+        ],
+        "cos_slerp_vs_disk": 0.99983,
+        "cos_parent_a_vs_disk": 0.999134,
+        "cos_parent_b_vs_disk": 0.999971,
+        "rel_l2": 0.018435
+      },
+      {
+        "name": "blk.9.ssm_alpha.weight",
+        "shape": [
+          32,
+          2560
+        ],
+        "cos_slerp_vs_disk": 0.999929,
+        "cos_parent_a_vs_disk": 0.999688,
+        "cos_parent_b_vs_disk": 0.999995,
+        "rel_l2": 0.01193
+      }
+    ],
+    "sha384": "8ea39cc8a5c662a4f1118ec8e0e5a9c5e5d86e1227999f4ec8a0e44f3c457b4caa0b593f20a9f455073e1c42b585ed20"
+  },
+  "delta_sweep": {
+    "gemma3_4b_docwriter_r32": {
+      "contract": "nuclide-cpm-mpm-compress/v2.0",
+      "experiment": "cycle_3b_backbone_delta_svd_cspc",
+      "elapsed_sec": 20.022,
+      "base_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "spec_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-document-writer.Q8_0.gguf",
+      "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_docwriter_r32.cpw",
+      "svd_rank": 32,
+      "cspc_deadzone": 1,
+      "full_model": false,
+      "tensors_compressed": 24,
+      "tensors_total_in_gguf": 444,
+      "roundtrip_c99_crc32c_ok": 24,
+      "mode_counts": {
+        "ZERO": 6,
+        "CSPC_DIRECT": 6,
+        "SVD_CSPC": 12
+      },
+      "orig_tensors_bytes": 167202816,
+      "orig_tensors_human": "159.5 MiB",
+      "cpw_file_bytes": 2783532,
+      "cpw_file_human": "2.7 MiB",
+      "compression_ratio": 60.07,
+      "spec_gguf_bytes": 4130403040,
+      "projected_full_cpw_bytes": 68761456,
+      "projected_full_cpw_human": "65.6 MiB",
+      "mean_raw_byte_h0_bits": 5.6954,
+      "mean_delta_byte_h0_bits": 2.6611,
+      "mean_sv_eq18_phi4": 0.54461,
+      "mean_sv_eq18_a_tau": 3.5,
+      "mean_delta_cos": 0.81269,
+      "mean_full_weight_cos": 0.999989,
+      "min_full_weight_cos": 0.999974,
+      "mean_full_rel_l2": 0.003295,
+      "cpw_crc32c_hex": "93b25495",
+      "cpw_sha384": "bc082f4acb68d4d7a140818048ef17dc9e9b933728a92f181b5836428962a79095bba339e2d3c4a6eaf51e0a6c679660",
+      "samples": [
+        {
+          "name": "blk.1.attn_q_norm.weight",
+          "shape": [
+            256
+          ],
+          "orig_bytes": 1024,
+          "cpw_bytes": 76,
+          "ratio": 13.47,
+          "raw_h0": 3.859,
+          "delta_h0": 0.1685,
+          "delta_cos": 0.99999,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 0.0
+        },
+        {
+          "name": "blk.2.post_attention_norm.weight",
+          "shape": [
+            2560
+          ],
+          "orig_bytes": 10240,
+          "cpw_bytes": 238,
+          "ratio": 43.03,
+          "raw_h0": 4.1243,
+          "delta_h0": 0.227,
+          "delta_cos": 0.99999,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 0.0
+        },
+        {
+          "name": "blk.4.attn_q.weight",
+          "shape": [
+            2048,
+            2560
+          ],
+          "orig_bytes": 5570560,
+          "cpw_bytes": 136524,
+          "ratio": 40.8,
+          "raw_h0": 7.6317,
+          "delta_h0": 4.2881,
+          "delta_cos": 0.61888,
+          "full_weight_cos": 0.999978,
+          "full_rel_l2": 0.006602
+        },
+        {
+          "name": "blk.5.ffn_up.weight",
+          "shape": [
+            10240,
+            2560
+          ],
+          "orig_bytes": 27852800,
+          "cpw_bytes": 403282,
+          "ratio": 69.07,
+          "raw_h0": 7.6443,
+          "delta_h0": 3.4929,
+          "delta_cos": 0.57286,
+          "full_weight_cos": 0.999979,
+          "full_rel_l2": 0.006557
+        },
+        {
+          "name": "blk.7.attn_q.weight",
+          "shape": [
+            2048,
+            2560
+          ],
+          "orig_bytes": 5570560,
+          "cpw_bytes": 137424,
+          "ratio": 40.54,
+          "raw_h0": 7.6208,
+          "delta_h0": 3.2309,
+          "delta_cos": 0.58593,
+          "full_weight_cos": 0.99998,
+          "full_rel_l2": 0.006293
+        },
+        {
+          "name": "blk.8.ffn_up.weight",
+          "shape": [
+            10240,
+            2560
+          ],
+          "orig_bytes": 27852800,
+          "cpw_bytes": 399865,
+          "ratio": 69.66,
+          "raw_h0": 7.6444,
+          "delta_h0": 3.2407,
+          "delta_cos": 0.59829,
+          "full_weight_cos": 0.999979,
+          "full_rel_l2": 0.006467
+        },
+        {
+          "name": "blk.10.attn_output.weight",
+          "shape": [
+            2560,
+            2048
+          ],
+          "orig_bytes": 5570560,
+          "cpw_bytes": 134903,
+          "ratio": 41.29,
+          "raw_h0": 7.6656,
+          "delta_h0": 4.43,
+          "delta_cos": 0.66528,
+          "full_weight_cos": 0.999978,
+          "full_rel_l2": 0.006678
+        },
+        {
+          "name": "blk.16.attn_norm.weight",
+          "shape": [
+            2560
+          ],
+          "orig_bytes": 10240,
+          "cpw_bytes": 73,
+          "ratio": 140.27,
+          "raw_h0": 3.8393,
+          "delta_h0": 0.015,
+          "delta_cos": 1.0,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 0.0
+        },
+        {
+          "name": "blk.17.ffn_gate.weight",
+          "shape": [
+            10240,
+            2560
+          ],
+          "orig_bytes": 27852800,
+          "cpw_bytes": 381885,
+          "ratio": 72.94,
+          "raw_h0": 7.6171,
+          "delta_h0": 3.7066,
+          "delta_cos": 0.68879,
+          "full_weight_cos": 0.999976,
+          "full_rel_l2": 0.006928
+        },
+        {
+          "name": "blk.19.attn_k_norm.weight",
+          "shape": [
+            256
+          ],
+          "orig_bytes": 1024,
+          "cpw_bytes": 90,
+          "ratio": 11.38,
+          "raw_h0": 3.8963,
+          "delta_h0": 0.3228,
+          "delta_cos": 1.0,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 0.0
+        }
+      ],
+      "sha384": "44ebaaff96c817fc6fb8c51a52545c47cd1ca9a55fdeb2e05dad6b2ff637aaf94ad5ca2aa9b4c537ec23af2aa8d3e901"
+    },
+    "gemma3_4b_qat_r32": {
+      "contract": "nuclide-cpm-mpm-compress/v2.0",
+      "experiment": "cycle_3b_backbone_delta_svd_cspc",
+      "elapsed_sec": 19.236,
+      "base_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "spec_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-qat-Q8_0.gguf",
+      "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_qat_r32.cpw",
+      "svd_rank": 32,
+      "cspc_deadzone": 1,
+      "full_model": false,
+      "tensors_compressed": 24,
+      "tensors_total_in_gguf": 444,
+      "roundtrip_c99_crc32c_ok": 24,
+      "mode_counts": {
+        "ZERO": 0,
+        "CSPC_DIRECT": 12,
+        "SVD_CSPC": 12
+      },
+      "orig_tensors_bytes": 167202816,
+      "orig_tensors_human": "159.5 MiB",
+      "cpw_file_bytes": 2761629,
+      "cpw_file_human": "2.6 MiB",
+      "compression_ratio": 60.54,
+      "spec_gguf_bytes": 4130402176,
+      "projected_full_cpw_bytes": 68220373,
+      "projected_full_cpw_human": "65.1 MiB",
+      "mean_raw_byte_h0_bits": 5.716,
+      "mean_delta_byte_h0_bits": 3.0358,
+      "mean_sv_eq18_phi4": 0.13403,
+      "mean_sv_eq18_a_tau": 2.58,
+      "mean_delta_cos": 0.65322,
+      "mean_full_weight_cos": 0.999964,
+      "min_full_weight_cos": 0.999901,
+      "mean_full_rel_l2": 0.01883,
+      "cpw_crc32c_hex": "06e33d2b",
+      "cpw_sha384": "b19d8bb006e3b6dea50bdcbed265eb46fa2ea0e804fdefd1488c8aa7deac0b9311ab98ee81a7e0369ef0d7d7f96e9c69",
+      "samples": [
+        {
+          "name": "output_norm.weight",
+          "shape": [
+            2560
+          ],
+          "orig_bytes": 10240,
+          "cpw_bytes": 115,
+          "ratio": 89.04,
+          "raw_h0": 3.7176,
+          "delta_h0": 0.0667,
+          "delta_cos": 0.99999,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 1e-06
+        },
+        {
+          "name": "blk.1.attn_q_norm.weight",
+          "shape": [
+            256
+          ],
+          "orig_bytes": 1024,
+          "cpw_bytes": 274,
+          "ratio": 3.74,
+          "raw_h0": 3.8848,
+          "delta_h0": 2.2803,
+          "delta_cos": 0.99999,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 1e-05
+        },
+        {
+          "name": "blk.2.post_attention_norm.weight",
+          "shape": [
+            2560
+          ],
+          "orig_bytes": 10240,
+          "cpw_bytes": 2185,
+          "ratio": 4.69,
+          "raw_h0": 4.164,
+          "delta_h0": 2.4666,
+          "delta_cos": 1.0,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 6e-06
+        },
+        {
+          "name": "blk.4.attn_q.weight",
+          "shape": [
+            2048,
+            2560
+          ],
+          "orig_bytes": 5570560,
+          "cpw_bytes": 145888,
+          "ratio": 38.18,
+          "raw_h0": 7.6302,
+          "delta_h0": 5.2082,
+          "delta_cos": 0.41372,
+          "full_weight_cos": 0.999927,
+          "full_rel_l2": 0.025476
+        },
+        {
+          "name": "blk.5.ffn_up.weight",
+          "shape": [
+            10240,
+            2560
+          ],
+          "orig_bytes": 27852800,
+          "cpw_bytes": 301049,
+          "ratio": 92.52,
+          "raw_h0": 7.641,
+          "delta_h0": 4.7024,
+          "delta_cos": 0.1723,
+          "full_weight_cos": 0.999937,
+          "full_rel_l2": 0.054387
+        },
+        {
+          "name": "blk.7.attn_q.weight",
+          "shape": [
+            2048,
+            2560
+          ],
+          "orig_bytes": 5570560,
+          "cpw_bytes": 140664,
+          "ratio": 39.6,
+          "raw_h0": 7.6172,
+          "delta_h0": 4.2229,
+          "delta_cos": 0.40157,
+          "full_weight_cos": 0.99993,
+          "full_rel_l2": 0.025602
+        },
+        {
+          "name": "blk.8.ffn_up.weight",
+          "shape": [
+            10240,
+            2560
+          ],
+          "orig_bytes": 27852800,
+          "cpw_bytes": 402310,
+          "ratio": 69.23,
+          "raw_h0": 7.6427,
+          "delta_h0": 4.3955,
+          "delta_cos": 0.19449,
+          "full_weight_cos": 0.999928,
+          "full_rel_l2": 0.054163
+        },
+        {
+          "name": "blk.10.attn_output.weight",
+          "shape": [
+            2560,
+            2048
+          ],
+          "orig_bytes": 5570560,
+          "cpw_bytes": 137257,
+          "ratio": 40.58,
+          "raw_h0": 7.6623,
+          "delta_h0": 5.0401,
+          "delta_cos": 0.39847,
+          "full_weight_cos": 0.999921,
+          "full_rel_l2": 0.025962
+        },
+        {
+          "name": "blk.11.ffn_norm.weight",
+          "shape": [
+            2560
+          ],
+          "orig_bytes": 10240,
+          "cpw_bytes": 488,
+          "ratio": 20.98,
+          "raw_h0": 3.7778,
+          "delta_h0": 0.5148,
+          "delta_cos": 0.99999,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 1e-06
+        },
+        {
+          "name": "blk.13.attn_norm.weight",
+          "shape": [
+            2560
+          ],
+          "orig_bytes": 10240,
+          "cpw_bytes": 129,
+          "ratio": 79.38,
+          "raw_h0": 3.7367,
+          "delta_h0": 0.0847,
+          "delta_cos": 1.0,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 0.0
+        }
+      ],
+      "sha384": "81cdb4eff86844075060476a15c63eeddf342b908c5de8439a2b29d8690e3be5f755e4d6690aaecececacd7e9e30835e"
+    },
+    "qwen35_4b_tweetwriter_r32": {
+      "contract": "nuclide-cpm-mpm-compress/v2.0",
+      "experiment": "cycle_3b_backbone_delta_svd_cspc",
+      "elapsed_sec": 22.278,
+      "base_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+      "spec_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Tweet-Writer-426-Q8_0.gguf",
+      "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/qwen35_4b_tweetwriter_r32.cpw",
+      "svd_rank": 32,
+      "cspc_deadzone": 1,
+      "full_model": false,
+      "tensors_compressed": 24,
+      "tensors_total_in_gguf": 426,
+      "roundtrip_c99_crc32c_ok": 24,
+      "mode_counts": {
+        "ZERO": 11,
+        "CSPC_DIRECT": 3,
+        "SVD_CSPC": 10
+      },
+      "orig_tensors_bytes": 201151104,
+      "orig_tensors_human": "191.8 MiB",
+      "cpw_file_bytes": 3197220,
+      "cpw_file_human": "3.0 MiB",
+      "compression_ratio": 62.91,
+      "spec_gguf_bytes": 4482402848,
+      "projected_full_cpw_bytes": 71246082,
+      "projected_full_cpw_human": "67.9 MiB",
+      "mean_raw_byte_h0_bits": 5.8391,
+      "mean_delta_byte_h0_bits": 5.2291,
+      "mean_sv_eq18_phi4": 0.37735,
+      "mean_sv_eq18_a_tau": 3.1,
+      "mean_delta_cos": 0.94334,
+      "mean_full_weight_cos": 0.999968,
+      "min_full_weight_cos": 0.999875,
+      "mean_full_rel_l2": 0.005009,
+      "cpw_crc32c_hex": "b601fa8d",
+      "cpw_sha384": "bcb39e4feeb5c3db322ac8448004adac0d1faa2d132d209624484f9f6d00857d4637a9d07906884dde03b61bb4e32f7e",
+      "samples": [
+        {
+          "name": "blk.1.ffn_down.weight",
+          "shape": [
+            2560,
+            9216
+          ],
+          "orig_bytes": 25067520,
+          "cpw_bytes": 380349,
+          "ratio": 65.91,
+          "raw_h0": 7.5987,
+          "delta_h0": 4.6925,
+          "delta_cos": 0.83495,
+          "full_weight_cos": 0.999945,
+          "full_rel_l2": 0.010445
+        },
+        {
+          "name": "blk.5.ffn_up.weight",
+          "shape": [
+            9216,
+            2560
+          ],
+          "orig_bytes": 25067520,
+          "cpw_bytes": 381126,
+          "ratio": 65.77,
+          "raw_h0": 7.668,
+          "delta_h0": 5.7707,
+          "delta_cos": 0.85025,
+          "full_weight_cos": 0.999877,
+          "full_rel_l2": 0.015657
+        },
+        {
+          "name": "blk.8.ffn_down.weight",
+          "shape": [
+            2560,
+            9216
+          ],
+          "orig_bytes": 25067520,
+          "cpw_bytes": 381415,
+          "ratio": 65.72,
+          "raw_h0": 7.5716,
+          "delta_h0": 5.1692,
+          "delta_cos": 0.83084,
+          "full_weight_cos": 0.999939,
+          "full_rel_l2": 0.011014
+        },
+        {
+          "name": "blk.10.ssm_norm.weight",
+          "shape": [
+            128
+          ],
+          "orig_bytes": 512,
+          "cpw_bytes": 188,
+          "ratio": 2.72,
+          "raw_h0": 4.4372,
+          "delta_h0": 5.6434,
+          "delta_cos": 0.99999,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 1e-05
+        },
+        {
+          "name": "blk.12.ffn_up.weight",
+          "shape": [
+            9216,
+            2560
+          ],
+          "orig_bytes": 25067520,
+          "cpw_bytes": 380631,
+          "ratio": 65.86,
+          "raw_h0": 7.6569,
+          "delta_h0": 5.8947,
+          "delta_cos": 0.85723,
+          "full_weight_cos": 0.999875,
+          "full_rel_l2": 0.015826
+        },
+        {
+          "name": "blk.15.attn_k.weight",
+          "shape": [
+            1024,
+            2560
+          ],
+          "orig_bytes": 2785280,
+          "cpw_bytes": 116294,
+          "ratio": 23.95,
+          "raw_h0": 7.6657,
+          "delta_h0": 6.2468,
+          "delta_cos": 0.85298,
+          "full_weight_cos": 0.999921,
+          "full_rel_l2": 0.012563
+        },
+        {
+          "name": "blk.17.ssm_norm.weight",
+          "shape": [
+            128
+          ],
+          "orig_bytes": 512,
+          "cpw_bytes": 188,
+          "ratio": 2.72,
+          "raw_h0": 4.3606,
+          "delta_h0": 5.5382,
+          "delta_cos": 0.99999,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 9e-06
+        },
+        {
+          "name": "blk.19.attn_output.weight",
+          "shape": [
+            2560,
+            4096
+          ],
+          "orig_bytes": 11141120,
+          "cpw_bytes": 215368,
+          "ratio": 51.73,
+          "raw_h0": 7.5542,
+          "delta_h0": 4.7785,
+          "delta_cos": 0.85061,
+          "full_weight_cos": 0.999946,
+          "full_rel_l2": 0.010365
+        },
+        {
+          "name": "blk.22.attn_gate.weight",
+          "shape": [
+            4096,
+            2560
+          ],
+          "orig_bytes": 11141120,
+          "cpw_bytes": 207057,
+          "ratio": 53.81,
+          "raw_h0": 7.6631,
+          "delta_h0": 5.4278,
+          "delta_cos": 0.88414,
+          "full_weight_cos": 0.999972,
+          "full_rel_l2": 0.007544
+        },
+        {
+          "name": "blk.24.ssm_norm.weight",
+          "shape": [
+            128
+          ],
+          "orig_bytes": 512,
+          "cpw_bytes": 187,
+          "ratio": 2.74,
+          "raw_h0": 3.7989,
+          "delta_h0": 2.8736,
+          "delta_cos": 0.99999,
+          "full_weight_cos": 1.0,
+          "full_rel_l2": 6e-06
+        }
+      ],
+      "sha384": "a24e80a71af693d2ea7409272bcc3640938e9da89394fb368d80e7bf6bfb57b652f8fa33206e27cb467bbd60689839f4"
+    }
+  }
+}

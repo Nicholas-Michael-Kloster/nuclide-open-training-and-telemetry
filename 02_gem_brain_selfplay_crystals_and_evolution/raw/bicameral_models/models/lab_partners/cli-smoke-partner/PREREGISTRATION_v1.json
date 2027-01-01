@@ -1,0 +1,76 @@
+{
+  "contract": "gem-isotope-fusion-studio/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "locked_utc": "2026-12-30T23:36:14Z",
+  "partner_id": "cli-smoke-partner",
+  "name": "CLI Smoke Partner",
+  "role_label": "Adversarial Reviewer & Fact Auditor",
+  "desk_motto": "Check the denominator, flag unsupported leaps, and surface the sharpest counterexample first.",
+  "is_lab_partner": true,
+  "archetype_id": "skeptical_reviewer",
+  "backbone_id": "llama32_3b",
+  "ollama_base_name": "gem-partner-cli-smoke-partner",
+  "cgem": {
+    "tau": 0.12,
+    "temperature_power": 2.5,
+    "min_score_floor": 65.0,
+    "max_single_share": 0.55,
+    "karcher_iters": 3,
+    "dot_threshold": 0.9995,
+    "stream_row_chunk": 2048,
+    "quant_type": "Q4_K_M"
+  },
+  "runtime": {
+    "temperature": 0.25,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.07,
+    "num_ctx": 2048,
+    "supports_vision": false
+  },
+  "promotion_gates": {
+    "require_zero_nan_inf": true,
+    "require_zero_em_dashes_post": true,
+    "require_zero_hype_post": true,
+    "require_zero_privacy_leaks_post": true,
+    "require_post_ge_pre_heldout_score": true
+  },
+  "isotopes": [
+    {
+      "key": "cli-a",
+      "path": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_a.gguf",
+      "hf_repo": "",
+      "role": ""
+    },
+    {
+      "key": "cli-b",
+      "path": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_b.gguf",
+      "hf_repo": "",
+      "role": ""
+    }
+  ],
+  "audition_task_ids": [
+    "rev_aud_01_small_n_check",
+    "rev_aud_02_overconfident_error",
+    "rev_aud_03_static_vs_dynamic",
+    "rev_aud_04_jargon_cut"
+  ],
+  "heldout_task_ids": [
+    "rev_ho_01_subgroup_masking",
+    "rev_ho_02_cross_family",
+    "rev_ho_03_quant_illusion",
+    "rev_ho_04_hold_gate"
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "preregistration_sha384": "af667b7975c81d5369dfdebbdb5a73889a668fe0a375b3b66607ccc1c253dc189d3c473fcb875cda41bf4203a30b1486"
+}

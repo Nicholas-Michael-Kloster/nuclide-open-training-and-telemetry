@@ -1,0 +1,81 @@
+{
+  "alphamissense": {
+    "amb_count": 763,
+    "canonical_variants": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9857,
+        "protein_variant": "R175H"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9968,
+        "protein_variant": "R248W"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9889,
+        "protein_variant": "R273H"
+      }
+    ],
+    "lben_count": 3287,
+    "lpath_count": 3417,
+    "lpath_fraction": 0.4576,
+    "mean_pathogenicity": 0.5267,
+    "source": "live_alphamissense_v6",
+    "top_hotspots": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C176E"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C176K"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C176Q"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C238K"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C238Q"
+      }
+    ],
+    "total_variants": 7467
+  },
+  "am_annotations_url": "https://alphafold.ebi.ac.uk/files/AF-P04637-F1-aa-substitutions.csv",
+  "cif_url": "https://alphafold.ebi.ac.uk/files/AF-P04637-F1-model_v6.cif",
+  "constitutional": {
+    "attribution": "Nicholas Michael Kloster, March 6, 2026; Google DeepMind AlphaFold/AlphaMissense",
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "external_actions": 0,
+    "l5_agi_qualified": false,
+    "measurement_only": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe-deepmind-science/v1",
+  "description": "Cellular tumor antigen p53",
+  "entry_id": "AF-P04637-F1",
+  "fraction_plddt_confident": 0.071,
+  "fraction_plddt_very_high": 0.527,
+  "gene": "TP53",
+  "global_plddt": 75.06,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P04637-F1-model_v6.pdb",
+  "receipt_sha256": "3bb11436bd6f0eac71880225c3de2d64cc5fbdb44ce0499d1af480b32e651099",
+  "role": "p53 tumor suppressor \u2014 high-frequency DNA-binding domain hotspot mutations in H3K27M DMG & GBM",
+  "sequence_length": 393,
+  "source_mode": "live_alphafold_v6",
+  "uniprot": "P04637"
+}

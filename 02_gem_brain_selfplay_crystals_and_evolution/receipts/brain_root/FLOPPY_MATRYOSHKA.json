@@ -1,0 +1,102 @@
+{
+  "rungs": [
+    {
+      "src_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+      "out_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r16_dz2.cpw",
+      "src_rank": 32,
+      "target_rank": 16,
+      "deadzone_tau": 2,
+      "sliced_svd_tensors": 238,
+      "out_bytes": 29765660,
+      "out_human": "28.4 MiB",
+      "fits_1440k_floppy": false,
+      "crc32c_hex": "20ddd9fe",
+      "elapsed_sec": 4.293,
+      "ratio_vs_385g": 138.7
+    },
+    {
+      "src_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+      "out_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r8_dz2.cpw",
+      "src_rank": 32,
+      "target_rank": 8,
+      "deadzone_tau": 2,
+      "sliced_svd_tensors": 238,
+      "out_bytes": 15009148,
+      "out_human": "14.3 MiB",
+      "fits_1440k_floppy": false,
+      "crc32c_hex": "b8b79e2b",
+      "elapsed_sec": 3.755,
+      "ratio_vs_385g": 275.2
+    },
+    {
+      "src_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+      "out_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r4_dz3.cpw",
+      "src_rank": 32,
+      "target_rank": 4,
+      "deadzone_tau": 3,
+      "sliced_svd_tensors": 238,
+      "out_bytes": 7517654,
+      "out_human": "7.2 MiB",
+      "fits_1440k_floppy": false,
+      "crc32c_hex": "8f0a002b",
+      "elapsed_sec": 3.422,
+      "ratio_vs_385g": 549.3
+    },
+    {
+      "src_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+      "out_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r2_dz4.cpw",
+      "src_rank": 32,
+      "target_rank": 2,
+      "deadzone_tau": 4,
+      "sliced_svd_tensors": 238,
+      "out_bytes": 3770832,
+      "out_human": "3.6 MiB",
+      "fits_1440k_floppy": false,
+      "crc32c_hex": "7f9b8589",
+      "elapsed_sec": 2.461,
+      "ratio_vs_385g": 1095.2
+    },
+    {
+      "src_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+      "out_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz4.cpw",
+      "src_rank": 32,
+      "target_rank": 1,
+      "deadzone_tau": 4,
+      "sliced_svd_tensors": 238,
+      "out_bytes": 1909200,
+      "out_human": "1.8 MiB",
+      "fits_1440k_floppy": false,
+      "crc32c_hex": "57908ce9",
+      "elapsed_sec": 2.128,
+      "ratio_vs_385g": 2163.1
+    },
+    {
+      "src_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_FULL_r32.cpw",
+      "out_cpw": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz6.cpw",
+      "src_rank": 32,
+      "target_rank": 1,
+      "deadzone_tau": 6,
+      "sliced_svd_tensors": 238,
+      "out_bytes": 1887760,
+      "out_human": "1.8 MiB",
+      "fits_1440k_floppy": false,
+      "crc32c_hex": "a6cdcc88",
+      "elapsed_sec": 2.623,
+      "ratio_vs_385g": 2187.7
+    }
+  ],
+  "floppy_materialized": {
+    "contract": "nuclide-cpm-mpm-compress/v2.0",
+    "operation": "materialize_gguf_from_cpw",
+    "elapsed_sec": 82.483,
+    "base_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+    "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_r1_dz4.cpw",
+    "out_gguf_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gemma3_4b_claude_RECONSTRUCTED_FLOPPY.gguf",
+    "out_gguf_bytes": 4130402176,
+    "patched_tensors": 238,
+    "copied_tensors": 206,
+    "crc32c_verified": true,
+    "svd_rank": 1,
+    "cspc_deadzone": 4
+  }
+}

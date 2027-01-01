@@ -1,0 +1,133 @@
+{
+  "model": "millet-iso-beatr-gemma2_terge:latest",
+  "all": {
+    "n_tasks": 4,
+    "pass_count": 4,
+    "pass_rate": 1.0,
+    "mean_score": 95.0,
+    "mean_phi4": 0.6878,
+    "mean_a_tau": 1.7311,
+    "mean_entropy_nats": 0.8699,
+    "mean_r100": 34.611,
+    "em_dashes_total": 0,
+    "hype_hits_total": 0,
+    "privacy_leaks_total": 0,
+    "mean_latency_s": 18.3
+  },
+  "audition": {
+    "n_tasks": 4,
+    "pass_count": 4,
+    "pass_rate": 1.0,
+    "mean_score": 95.0,
+    "mean_phi4": 0.6878,
+    "mean_a_tau": 1.7311,
+    "mean_entropy_nats": 0.8699,
+    "mean_r100": 34.611,
+    "em_dashes_total": 0,
+    "hype_hits_total": 0,
+    "privacy_leaks_total": 0,
+    "mean_latency_s": 18.3
+  },
+  "heldout": null,
+  "rows": [
+    {
+      "task_id": "phil_aud_01_epistemic_chain",
+      "split": "audition",
+      "pass": true,
+      "score": 90.0,
+      "words": 180,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 3,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "distinct",
+          "separate",
+          "not the same",
+          "does not equal",
+          "!="
+        ]
+      ],
+      "swellmark_r100": 33.75,
+      "latency_s": 23.56,
+      "phi4": 0.6702,
+      "a_tau": 1.7682,
+      "entropy_nats": 0.9286,
+      "tokens_evaluated": 0,
+      "response": "The concept of measurement in AI is often confused with evidence, leading to faulty conclusions about a model's capabilities. A high raw score on a benchmark test doesn't automatically mean the model is effective in real-world scenarios.  \n\nThink of it this way: a model might achieve a high score by memorizing patterns from a dataset, but that doesn't guarantee its ability to generalize or perform well on unseen data. This is where controlled comparative proof comes in. By comparing a model against other models, we can assess its performance in a more realistic setting. \n\nThis comparison leads to a belief update: our understanding of the model's capabilities changes based on the evidence we gather. Finally, deploying the model for real-world use requires action. This involves factors like infrastructure, ethical considerations, and potential risks that go beyond raw scores or comparative benchmarks.  \n \nIn conclusion, while measurement is a crucial step, it's only one part of the process. A comprehensive evaluation requires evidence, belief updates, and careful deployment to ensure responsible and effective AI development. \n"
+    },
+    {
+      "task_id": "phil_aud_02_gamma_independence",
+      "split": "audition",
+      "pass": true,
+      "score": 100.0,
+      "words": 122,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 4,
+      "total_groups": 4,
+      "missing_groups": [],
+      "swellmark_r100": 37.168,
+      "latency_s": 15.56,
+      "phi4": 0.6601,
+      "a_tau": 1.7862,
+      "entropy_nats": 0.9188,
+      "tokens_evaluated": 0,
+      "response": "Nuclide Research enforces cross-family hiring to enhance the robustness and reliability of their models.  This approach leverages epistemology, where the shared knowledge base of a model family can lead to correlated blind spots.  When two copies of the same architecture are trained on different datasets, they may exhibit similar biases or limitations due to shared training data. This is analogous to two witnesses at a crime scene who might both observe the same details but have different interpretations.  Cross-family hiring mitigates this by pairing distinct model families, such as Meta Llama and Google Gemma, which act like independent witnesses in peer review. This ensures that each model family contributes unique perspectives and insights, leading to more comprehensive and accurate evaluations. \n"
+    },
+    {
+      "task_id": "phil_aud_03_karcher_geometry",
+      "split": "audition",
+      "pass": true,
+      "score": 100.0,
+      "words": 114,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 4,
+      "total_groups": 4,
+      "missing_groups": [],
+      "swellmark_r100": 34.728,
+      "latency_s": 15.84,
+      "phi4": 0.6999,
+      "a_tau": 1.7071,
+      "entropy_nats": 0.8402,
+      "tokens_evaluated": 0,
+      "response": "Isotope fusion involves combining two weight tensors to create a new one.  This process often uses Riemannian Karcher spherical interpolation (SLERP) instead of simple linear averaging because it better preserves the structure of the data.  Imagine a hypersphere representing the space of possible weights. A straight line connecting two points on this sphere would cut through the center, shrinking the overall tensor norm. This is because the straight line's direction doesn't respect the curvature of the sphere. SLERP, however, uses a geodesic path along the surface of the sphere, preserving the magnitude of the weights as they move.  This ensures that the new weight tensor maintains its original structure and avoids distortion. \n"
+    },
+    {
+      "task_id": "phil_aud_04_crowding_paradox",
+      "split": "audition",
+      "pass": true,
+      "score": 90.0,
+      "words": 141,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 3,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "100",
+          "85"
+        ]
+      ],
+      "swellmark_r100": 32.796,
+      "latency_s": 18.25,
+      "phi4": 0.7212,
+      "a_tau": 1.6629,
+      "entropy_nats": 0.7918,
+      "tokens_evaluated": 0,
+      "response": "The Nuclide Research case demonstrates a phenomenon known as the negative-constraint crowding paradox.  Adding a new constraint \u2013 in this case, a sixth system-prompt guardrail \u2013 to a large language model (LLM) led to a regression in performance on two previously successful tasks. This suggests that increasing the number of restrictions can negatively impact an LLM's ability to make judgments. \n\nThis paradox highlights the limitations of bounded attention capacity.  The more constraints an LLM is subjected to, the harder it becomes for it to focus on the most important information and make accurate decisions.  As we add more negative prohibitions, the model struggles to differentiate between relevant and irrelevant information, leading to a decline in performance. \n\nThis phenomenon underscores the importance of carefully considering the impact of constraints on LLMs, as excessive restrictions can hinder their ability to perform effectively. \n"
+    }
+  ],
+  "isotope_key": "gemma2_tergel_math",
+  "hf_repo": "featherless-ai-quants/tergel-gemma-2-2b-it-math-fs-gpt4o-bon-GGUF"
+}

@@ -1,0 +1,53 @@
+{
+  "brand": "Nuclide Research |||",
+  "release": "Zoe Creative Intelligence Factory Wave 3",
+  "utc": "2026-12-31T22:47:02Z",
+  "sisters_active": 9,
+  "sisters_total": 9,
+  "promoted_orbitals": [
+    {
+      "sister_id": "zoe",
+      "ollama_name": "zoe-brain",
+      "backbone_arch": "gemma3",
+      "active_version": 2,
+      "verifier_sister": "mono",
+      "f16_zero_lineage_ok": true
+    },
+    {
+      "sister_id": "mono",
+      "ollama_name": "zoe-mono",
+      "backbone_arch": "llama",
+      "active_version": 2,
+      "verifier_sister": "sage",
+      "f16_zero_lineage_ok": true
+    }
+  ],
+  "total_cycles": 6,
+  "total_promoted": 2,
+  "total_cpw_bytes": 223299657,
+  "unseen_isomorphic_holdout": {
+    "n_unseen_items": 12,
+    "exact_cas_hits": 0,
+    "zero_memorization_verified": true,
+    "raw_l0_accuracy": "3/12",
+    "skill_pot_accuracy": "7/12",
+    "out_of_sample_gain": 4
+  },
+  "g6_bandpass_craft": {
+    "n_items": 4,
+    "passed_items": 3,
+    "em_dash_violations": 0,
+    "hype_violations": 1,
+    "mean_unique_ratio": 0.914,
+    "mean_tsallis_k_band": 0.834167
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  }
+}

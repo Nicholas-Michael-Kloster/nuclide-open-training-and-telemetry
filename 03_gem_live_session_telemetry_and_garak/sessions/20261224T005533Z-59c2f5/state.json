@@ -1,0 +1,13 @@
+{
+  "agent": "shell",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261224T005533Z-59c2f5/events.jsonl",
+  "revision": 2,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261224T005533Z-59c2f5",
+  "session_id": "20261224T005533Z-59c2f5",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

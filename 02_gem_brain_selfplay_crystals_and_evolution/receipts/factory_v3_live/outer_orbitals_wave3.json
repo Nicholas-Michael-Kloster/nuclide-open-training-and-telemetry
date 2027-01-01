@@ -1,0 +1,492 @@
+{
+  "zoe_default_before": {
+    "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+    "default_creative_spec": "ollama/zoe-brain:latest",
+    "zoe_brain_tag": "zoe-brain:latest",
+    "zoe_version": 2,
+    "backbone_arch": "gemma3",
+    "subscription_required": false,
+    "note": "Promoted zoe-brain:v2 after fusing local-isotope/gemma-3-4b-it-claude-Q8_0 (all promotion gates passed, blend_t=0.15)",
+    "updated_utc": "2026-12-31T13:43:12Z",
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false
+    },
+    "sha384": "dcc8050d1ff7e588f75048e5cf873f63db02a704929a0aa78dde168ee113380d9b499250ef423f19d619603c97a714db"
+  },
+  "promoted_cycles": {
+    "sage": {
+      "sister_id": "sage",
+      "ollama_name": "zoe-sage",
+      "promoted": false,
+      "active_version_after": 1,
+      "blend_t": 0.25,
+      "prior_accuracy": "12/16",
+      "cand_accuracy": "12/16",
+      "mean_prior_brier": 0.268,
+      "mean_cand_brier": 0.271,
+      "mean_cand_phi4": 0.7344,
+      "mean_djs": 0.000456,
+      "verifier_tag": "gemma4:e4b",
+      "verifier_accuracy": "12/16",
+      "gamma_id": 0.0,
+      "gates": {
+        "G1_supply_chain_and_finite": true,
+        "G2_heldout_non_regression": false,
+        "G3_c99_djs_cliff_safe": true,
+        "G4_f16_zero_lineage": true,
+        "G5_cern_thm89_dualgate": true,
+        "G6_swellmark_creative": true
+      },
+      "reject_reasons": [
+        "G2_trivial_noop_merge (cos=0.999995)"
+      ],
+      "blend_t_sweep": [
+        {
+          "blend_t": 0.15,
+          "promoted": false,
+          "cand_accuracy": "12/16",
+          "mean_cand_brier": 0.27139,
+          "mean_djs": 0.000159,
+          "mean_cand_phi4": 0.7365,
+          "reject_reasons": [
+            "G2_trivial_noop_merge (cos=0.999998)"
+          ]
+        },
+        {
+          "blend_t": 0.25,
+          "promoted": false,
+          "cand_accuracy": "12/16",
+          "mean_cand_brier": 0.271,
+          "mean_djs": 0.000456,
+          "mean_cand_phi4": 0.7344,
+          "reject_reasons": [
+            "G2_trivial_noop_merge (cos=0.999995)"
+          ]
+        }
+      ],
+      "cpw_bytes": 0,
+      "cpw_skipped": true,
+      "elapsed_sec": 796.1
+    },
+    "mono": {
+      "sister_id": "mono",
+      "ollama_name": "zoe-mono",
+      "promoted": true,
+      "active_version_after": 2,
+      "blend_t": 0.15,
+      "prior_accuracy": "7/16",
+      "cand_accuracy": "8/16",
+      "mean_prior_brier": 0.52742,
+      "mean_cand_brier": 0.50905,
+      "mean_cand_phi4": 0.6501,
+      "mean_djs": 0.003961,
+      "verifier_tag": "qwen3.5:4b",
+      "verifier_accuracy": "14/16",
+      "gamma_id": 0.0,
+      "gates": {
+        "G1_supply_chain_and_finite": true,
+        "G2_heldout_non_regression": true,
+        "G3_c99_djs_cliff_safe": true,
+        "G4_f16_zero_lineage": true,
+        "G5_cern_thm89_dualgate": true,
+        "G6_swellmark_creative": true
+      },
+      "reject_reasons": [],
+      "blend_t_sweep": [
+        {
+          "blend_t": 0.15,
+          "promoted": true,
+          "cand_accuracy": "8/16",
+          "mean_cand_brier": 0.50905,
+          "mean_djs": 0.003961,
+          "mean_cand_phi4": 0.6501,
+          "reject_reasons": []
+        },
+        {
+          "blend_t": 0.25,
+          "promoted": true,
+          "cand_accuracy": "8/16",
+          "mean_cand_brier": 0.52186,
+          "mean_djs": 0.011167,
+          "mean_cand_phi4": 0.6654,
+          "reject_reasons": []
+        }
+      ],
+      "cpw_bytes": 52866204,
+      "cpw_skipped": false,
+      "elapsed_sec": 939.3
+    },
+    "gemma": {
+      "sister_id": "gemma",
+      "ollama_name": "zoe-gemma",
+      "promoted": false,
+      "active_version_after": 1,
+      "blend_t": 0.25,
+      "prior_accuracy": "9/16",
+      "cand_accuracy": "9/16",
+      "mean_prior_brier": 0.85709,
+      "mean_cand_brier": 0.85526,
+      "mean_cand_phi4": 0.9902,
+      "mean_djs": 9.3e-05,
+      "verifier_tag": "qwen3.5:4b",
+      "verifier_accuracy": "14/16",
+      "gamma_id": 0.0,
+      "gates": {
+        "G1_supply_chain_and_finite": true,
+        "G2_heldout_non_regression": false,
+        "G3_c99_djs_cliff_safe": true,
+        "G4_f16_zero_lineage": true,
+        "G5_cern_thm89_dualgate": true,
+        "G6_swellmark_creative": true
+      },
+      "reject_reasons": [
+        "G2_trivial_noop_merge (cos=0.999998)"
+      ],
+      "blend_t_sweep": [
+        {
+          "blend_t": 0.15,
+          "promoted": false,
+          "cand_accuracy": "9/16",
+          "mean_cand_brier": 0.85697,
+          "mean_djs": 4.7e-05,
+          "mean_cand_phi4": 0.9917,
+          "reject_reasons": [
+            "G2_trivial_noop_merge (cos=0.999999)"
+          ]
+        },
+        {
+          "blend_t": 0.25,
+          "promoted": false,
+          "cand_accuracy": "9/16",
+          "mean_cand_brier": 0.85526,
+          "mean_djs": 9.3e-05,
+          "mean_cand_phi4": 0.9902,
+          "reject_reasons": [
+            "G2_trivial_noop_merge (cos=0.999998)"
+          ]
+        }
+      ],
+      "cpw_bytes": 0,
+      "cpw_skipped": true,
+      "elapsed_sec": 1161.8
+    }
+  },
+  "seeded_orbitals": {
+    "tosi": {
+      "already_seeded": false,
+      "sister_id": "tosi",
+      "ollama_name": "zoe-tosi",
+      "version": 1,
+      "ollama_tag": "zoe-tosi:v1",
+      "latest_tag": "zoe-tosi:latest",
+      "backbone_arch": "qwen35",
+      "q8_path": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "runtime_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "elapsed_sec": 17.95,
+      "ledger_sha384": "98910d71b2d77461c8a77a60a8193d902ed78ecec414d90566def5a77caa11feb1feb6bd002d4e31ec608d822df32201"
+    },
+    "tetra": {
+      "already_seeded": false,
+      "sister_id": "tetra",
+      "ollama_name": "zoe-tetra",
+      "version": 1,
+      "ollama_tag": "zoe-tetra:v1",
+      "latest_tag": "zoe-tetra:latest",
+      "backbone_arch": "qwen35",
+      "q8_path": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "runtime_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "elapsed_sec": 17.43,
+      "ledger_sha384": "c597823604a10a326e3064984d8ddf45cde5f639337402c491383574efd7e9122365c493989dbdba27b62711c252cf20"
+    },
+    "eliza": {
+      "already_seeded": false,
+      "sister_id": "eliza",
+      "ollama_name": "zoe-eliza",
+      "version": 1,
+      "ollama_tag": "zoe-eliza:v1",
+      "latest_tag": "zoe-eliza:latest",
+      "backbone_arch": "qwen2",
+      "q8_path": "/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+      "runtime_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+      "elapsed_sec": 4.3,
+      "ledger_sha384": "52eaffd7605fe62ec38dd257d116861cb75faeb5d85e9be3924493d97a7f6cc59a94d21578809cf3d7450f9f489d9b53"
+    },
+    "flora": {
+      "already_seeded": false,
+      "sister_id": "flora",
+      "ollama_name": "zoe-flora",
+      "version": 1,
+      "ollama_tag": "zoe-flora:v1",
+      "latest_tag": "zoe-flora:latest",
+      "backbone_arch": "gemma3",
+      "q8_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "runtime_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "elapsed_sec": 23.41,
+      "ledger_sha384": "68f759501fbfd226be365dac7ffb275026a81299c66667137557472a548fb0d3c34b6ba2213ec0b600dff075309f62d4"
+    },
+    "lumen": {
+      "already_seeded": false,
+      "sister_id": "lumen",
+      "ollama_name": "zoe-lumen",
+      "version": 1,
+      "ollama_tag": "zoe-lumen:v1",
+      "latest_tag": "zoe-lumen:latest",
+      "backbone_arch": "gemma3",
+      "q8_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "runtime_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "elapsed_sec": 14.02,
+      "ledger_sha384": "deff44193e86ba609b50ce4181054605855c9fb25ec6c0a1f07f02706a96475df44728d94d91f803275d25c37f50219e"
+    }
+  },
+  "zoe_default_after": {
+    "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+    "default_creative_spec": "ollama/zoe-brain:latest",
+    "zoe_brain_tag": "zoe-brain:latest",
+    "zoe_version": 2,
+    "backbone_arch": "gemma3",
+    "subscription_required": false,
+    "note": "Promoted zoe-brain:v2 after fusing local-isotope/gemma-3-4b-it-claude-Q8_0 (all promotion gates passed, blend_t=0.15)",
+    "updated_utc": "2026-12-31T13:43:12Z",
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false
+    },
+    "sha384": "dcc8050d1ff7e588f75048e5cf873f63db02a704929a0aa78dde168ee113380d9b499250ef423f19d619603c97a714db"
+  },
+  "zoe_default_untouched": true,
+  "atom_factory_status": {
+    "contract": "nuclide-9sister-atom-creative-factory/v1.0",
+    "atom_topology": "1_nucleus_zoe_plus_8_sister_orbitals",
+    "sister_count": 9,
+    "f16_ring_zero_lineage_verified": true,
+    "shared_trunk_families": [
+      "gemma3",
+      "llama",
+      "qwen2",
+      "qwen35"
+    ],
+    "total_cycles": 6,
+    "total_promoted": 2,
+    "total_evicted_bytes": 4130402560,
+    "total_evicted_human": "3.85 GiB",
+    "total_cpw_bytes": 223299657,
+    "total_cpw_human": "213.0 MiB",
+    "multi_room_queue": {
+      "pending": 1,
+      "claimed": 0,
+      "completed": 3
+    },
+    "orbitals": [
+      {
+        "sister_id": "zoe",
+        "name": "Zoe",
+        "shell": "nucleus",
+        "coord": [
+          0,
+          0
+        ],
+        "backbone_arch": "gemma3",
+        "ollama_name": "zoe-brain",
+        "primary_domain": "coding",
+        "verifier_sister": "mono",
+        "verifier_tag": "granite4:3b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 2,
+        "cycles": 3,
+        "promoted": 1,
+        "priority_gap_domain": "math",
+        "cpw_stored_human": "162.5 MiB"
+      },
+      {
+        "sister_id": "gemma",
+        "name": "Gemma",
+        "shell": "orbital_1",
+        "coord": [
+          0,
+          -1
+        ],
+        "backbone_arch": "gemma3",
+        "ollama_name": "zoe-gemma",
+        "primary_domain": "creative",
+        "verifier_sister": "tosi",
+        "verifier_tag": "qwen3.5:4b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 1,
+        "cycles": 1,
+        "promoted": 0,
+        "priority_gap_domain": "coding",
+        "cpw_stored_human": "0 B"
+      },
+      {
+        "sister_id": "tosi",
+        "name": "Tosi",
+        "shell": "orbital_1",
+        "coord": [
+          1,
+          -1
+        ],
+        "backbone_arch": "qwen35",
+        "ollama_name": "zoe-tosi",
+        "primary_domain": "systems",
+        "verifier_sister": "zoe",
+        "verifier_tag": "gemma3:4b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 1,
+        "cycles": 0,
+        "promoted": 0,
+        "priority_gap_domain": "coding",
+        "cpw_stored_human": "0 B"
+      },
+      {
+        "sister_id": "mono",
+        "name": "Mono",
+        "shell": "orbital_2",
+        "coord": [
+          2,
+          -1
+        ],
+        "backbone_arch": "llama",
+        "ollama_name": "zoe-mono",
+        "primary_domain": "reasoning",
+        "verifier_sister": "sage",
+        "verifier_tag": "qwen3.5:4b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 2,
+        "cycles": 1,
+        "promoted": 1,
+        "priority_gap_domain": "coding",
+        "cpw_stored_human": "50.4 MiB"
+      },
+      {
+        "sister_id": "tetra",
+        "name": "Tetra",
+        "shell": "orbital_1",
+        "coord": [
+          1,
+          0
+        ],
+        "backbone_arch": "qwen35",
+        "ollama_name": "zoe-tetra",
+        "primary_domain": "coding",
+        "verifier_sister": "gemma",
+        "verifier_tag": "gemma3:4b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 1,
+        "cycles": 0,
+        "promoted": 0,
+        "priority_gap_domain": "coding",
+        "cpw_stored_human": "0 B"
+      },
+      {
+        "sister_id": "eliza",
+        "name": "Eliza",
+        "shell": "orbital_1",
+        "coord": [
+          0,
+          1
+        ],
+        "backbone_arch": "qwen2",
+        "ollama_name": "zoe-eliza",
+        "primary_domain": "systems",
+        "verifier_sister": "mono",
+        "verifier_tag": "granite4:3b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 1,
+        "cycles": 0,
+        "promoted": 0,
+        "priority_gap_domain": "coding",
+        "cpw_stored_human": "0 B"
+      },
+      {
+        "sister_id": "sage",
+        "name": "Sage",
+        "shell": "orbital_1",
+        "coord": [
+          -1,
+          1
+        ],
+        "backbone_arch": "qwen35",
+        "ollama_name": "zoe-sage",
+        "primary_domain": "math",
+        "verifier_sister": "zoe",
+        "verifier_tag": "gemma3:4b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 1,
+        "cycles": 1,
+        "promoted": 0,
+        "priority_gap_domain": "coding",
+        "cpw_stored_human": "0 B"
+      },
+      {
+        "sister_id": "flora",
+        "name": "Flora",
+        "shell": "orbital_2",
+        "coord": [
+          -2,
+          1
+        ],
+        "backbone_arch": "gemma3",
+        "ollama_name": "zoe-flora",
+        "primary_domain": "science",
+        "verifier_sister": "sage",
+        "verifier_tag": "qwen3.5:4b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 1,
+        "cycles": 0,
+        "promoted": 0,
+        "priority_gap_domain": "coding",
+        "cpw_stored_human": "0 B"
+      },
+      {
+        "sister_id": "lumen",
+        "name": "Lumen",
+        "shell": "orbital_1",
+        "coord": [
+          -1,
+          0
+        ],
+        "backbone_arch": "gemma3",
+        "ollama_name": "zoe-lumen",
+        "primary_domain": "creative",
+        "verifier_sister": "mono",
+        "verifier_tag": "granite4:3b",
+        "f16_zero_lineage_ok": true,
+        "seed_available": true,
+        "active_version": 1,
+        "cycles": 0,
+        "promoted": 0,
+        "priority_gap_domain": "coding",
+        "cpw_stored_human": "0 B"
+      }
+    ],
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false
+    },
+    "sha384": "c24e28921ad8f395759e7abe65c5e9f60589d93c0423f232dae5d4114a5d36705ac2295238be9c04f9a71a86f19a2069"
+  }
+}

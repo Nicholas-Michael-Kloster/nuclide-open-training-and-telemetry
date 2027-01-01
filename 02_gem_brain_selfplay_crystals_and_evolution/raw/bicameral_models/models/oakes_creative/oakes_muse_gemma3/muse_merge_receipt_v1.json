@@ -1,0 +1,66 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-28T05:26:55Z",
+  "method": "riemannian_karcher_slerp",
+  "architecture": "gemma3",
+  "n_isotopes": 4,
+  "isotopes": [
+    {
+      "name": "heretic_creative",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Heretic-Creative-Q8_0.gguf",
+      "weight": 0.3931,
+      "mean_cos_to_merged": 0.999915
+    },
+    {
+      "name": "limarp_writer",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-LimaRP-Writer-Q8_0.gguf",
+      "weight": 0.2345,
+      "mean_cos_to_merged": 0.999896
+    },
+    {
+      "name": "story_tuned_v2",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-StoryTuned-v2-Q8_0.gguf",
+      "weight": 0.1896,
+      "mean_cos_to_merged": 0.999705
+    },
+    {
+      "name": "document_writer",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Document-Writer-Q8_0.gguf",
+      "weight": 0.1828,
+      "mean_cos_to_merged": 0.999909
+    }
+  ],
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q8_0.gguf",
+  "out_bytes": 4130402880,
+  "out_sha384": "93f53344dd44808f62e144e8293994302183d5715e3118ab06c3a52bfd607ba1f879838685b78ef98328b4573a8b05f3",
+  "total_tensors": 444,
+  "merged_tensors": 444,
+  "passthrough_tensors": 0,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_rms_ratio": 1.000111,
+  "elapsed_s": 1727.04,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "aa5df6fbd0c827eae75d1ecd2e66aca421c19b713b27615cd02a21da15e534d3c669c7ca437502688db4d659e925d9c1",
+  "q4_k_m_quant": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "quant_type": "Q4_K_M",
+    "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q8_0.gguf",
+    "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q4_K_M.gguf",
+    "dst_bytes": 2489894720,
+    "dst_sha384": "787c72a1b3def69a85ece3a4bade3eff94a816609594febdec272f30ab5b854c5290cd6adbe5e48878a5a319b42d8b66",
+    "elapsed_s": 217.58,
+    "receipt_sha384": "98c5c468f5776c9aad1511e394102eb05c32505f1ee31330a4906f301d38e2e0cd3e57b5fe39e32dea2f185c44dd55ce"
+  }
+}

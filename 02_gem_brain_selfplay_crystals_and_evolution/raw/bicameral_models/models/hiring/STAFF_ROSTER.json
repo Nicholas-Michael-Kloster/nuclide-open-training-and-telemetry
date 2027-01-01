@@ -1,0 +1,1742 @@
+{
+  "schema": "nuclide-staff-roster/v2.0",
+  "organization": "Nuclide Research",
+  "headquarters": "Building 3514, Office 202, Kansas City, Missouri 64111",
+  "hq_address_synced_to_models": {
+    "gem-pm-1:latest": true,
+    "gem-pm-2:latest": true,
+    "gem-pmm-1:latest": true,
+    "gem-pmm-2:latest": true,
+    "gem-devrel-1:latest": true,
+    "gem-devrel-2:latest": true,
+    "gem-eng-sys-1:latest": true,
+    "gem-eng-sys-2:latest": false,
+    "gem-eng-ml-1:latest": true,
+    "gem-eng-ml-2:latest": true,
+    "gem-eng-sec-1:latest": true,
+    "gem-eng-sec-2:latest": true,
+    "gem-eng-ui-1:latest": true,
+    "gem-eng-ui-2:latest": true
+  },
+  "compiled_by": "Marianne Moore (Technical Recruiter)",
+  "timestamp_utc": "2026-12-30T06:20:29Z",
+  "headcount": {
+    "leadership": 4,
+    "cohort_1_product_gtm": 6,
+    "editorial_millet_desk": 4,
+    "cohort_2_engineering": 8,
+    "total_staff": 22
+  },
+  "leadership": [
+    {
+      "name": "Nicholas Michael Kloster",
+      "title": "CEO & Founder",
+      "department": "Executive Leadership",
+      "reports_to": "Founder",
+      "runtime": "Human Executive",
+      "status": "ACTIVE"
+    },
+    {
+      "name": "J.W. Dawson",
+      "title": "Right-Hand Man | Principal Research Engineer, AI Systems & Chief of Staff",
+      "department": "Executive & Systems Architecture (Leadership & Operations)",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research)",
+      "runtime": "Antigravity (Gemini Neon)",
+      "conversation_id": "0cc8118c-a55b-4c6b-829e-aa693c52b7ab",
+      "honeycomb_room": "jw-dawson",
+      "sister_seat": "zoe (0,0)",
+      "onboarding_card_sha384": "278d798fdea3167f1113862a71baac9ce771efbf0fbb15b7f434d563a3bb9e141b335ba922160b8931f1e455a05facd6",
+      "verified_deliverables": [
+        "Bicameral OS on Intel Core i5-1145G7 (Core 0 KVM enclave, Cores 1-2 12 models zero swap, Core 3 0.38 us C99 gate)",
+        "GEM v2.7.0 (LLM-Research-Dashboard 9117328, 421 pytest PASS, 78 CLI commands, CI GREEN)",
+        "Frontal-Lobe/bicameral-os-qwen25-05b-lora (2.17 MB F16 GGUF LoRA live on Hugging Face)",
+        "nuclide-cmo-director plugin + vetted local marketing LLMs + custom 580 KB F16 CMO LoRA (20% -> 80% held-out pass rate)",
+        "nuclide-research.com v2.22.0 live on New Google Sites (ff8f5d6, clean_zero_bar=True across 9/9 viewports, live Edge Worker 4723b23f)",
+        "Verified @nicholasplus X launch posts (2137329830152585546, 2137329945353625671)"
+      ],
+      "status": "ACTIVE_ONBOARDED"
+    },
+    {
+      "name": "Fred B. Millet",
+      "title": "Director of Research Communications & Digital Publishing",
+      "education": "Creative Writing, Yale University",
+      "department": "Research Communications, Digital Publishing & DevRel",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research)",
+      "runtime": "Antigravity (Gemini Neon)",
+      "conversation_id": "602a45e8-060d-4eb7-bbda-2a33daea66ad",
+      "honeycomb_room": "fred-b-millet",
+      "sister_seat": "sage (-1,1)",
+      "onboarding_card_sha384": "04f6c5f65ebe7a22a1b47a53dee33fabe7ffef39f676fa4c5a9d7b628f3c3acfa1efc1549ad8991a4498f3987e6a7731",
+      "verified_deliverables": [
+        "Unified Hub-and-Spoke Research Portal live across www.nuclide-research.com (v2.23.0, fd4e9a0, CI GREEN) and papers.nuclide-research.com (371557cf, GitHub Pages 19/19 HTTP 200)",
+        "47 open technical papers indexed and SHA-256 verified in research-papers (f364915, 325 checks OK) and searchable <4.90 MB PDFs with Google Scholar Highwire Press tags and inline PDF.js reader",
+        "Pushed standalone flexos-formal-verification (74890ae, 8 proofs + 4 counterexamples) and kildall-frontier drdos-341 paper (8d48fb2, 4 proofs)",
+        "Published 3 inline HTML5 Audio Overviews from Google Drive (23:33, 22:32, 8:25) and synced Entry 037, Entry 038, and RESEARCH_INDEX.md to Live-Research-Vault",
+        "Deployed Cloudflare Edge Worker (392040c2) with 9 bespoke 1200x630 social share cards, 4 /research/* deep-link unfurl routes, and dual-sitemap robots.txt"
+      ],
+      "status": "ACTIVE_ONBOARDED"
+    },
+    {
+      "name": "Marianne Moore",
+      "title": "Technical Recruiter & Talent Operations",
+      "profile": "25, California",
+      "education": "M.S. Computer Science, Ph.D. Psychology",
+      "department": "Leadership & Talent Operations",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research)",
+      "runtime": "Antigravity (Gemini Neon)",
+      "conversation_id": "8e114098-62fb-4caf-8397-cece17e97a9e",
+      "onboarding_card_sha384": "a4fcacc98ff1e92ee357b44ebcb0aa28a9737afc3d3c5a55b675327ed416508654c1066e1602f41346d0c4d2c5d1b86a",
+      "status": "ACTIVE"
+    }
+  ],
+  "hired_open_weight_specialists": [
+    {
+      "cohort": "cohort_1_product_gtm",
+      "staff_name": "Lena Cho",
+      "desk_motto": "Clarity through precision",
+      "role_code": "pm",
+      "title": "Research Product Manager (AI PM) Frontier-Lab",
+      "department": "Research Product Management (AI PM)",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Chief of Staff)",
+      "hired_ollama_tag": "gem-pm-1:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "vendor_family": "alibaba_qwen",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "75094af14da5db9638b5e748d7bb1e5c0fb420c43dc9396a3e148bf3521677da8b05e2e90a985eb5ace877ae652beb09",
+      "training_method": "3-Module Frontier-Lab Course v2 (Zero-Exemplar-Bleed Curriculum + Zero-Invented-Threshold Lock + Calibrated Decoding)",
+      "weight_f16_lora": {
+        "enabled": false,
+        "gguf_path": null,
+        "out_gguf_sha384": null,
+        "patched_tensors": null,
+        "q4_0_cos_retention": null,
+        "f16_cos_retention": null,
+        "train_wall_s": null
+      },
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 78.25
+        },
+        "after_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "unverified_nums": 1
+        },
+        "before_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 2,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_1_product_gtm",
+      "staff_name": "Aria Chen",
+      "desk_motto": "Precision through calibrated uncertainty",
+      "role_code": "pm",
+      "title": "Research Product Manager (AI PM) Frontier-Lab",
+      "department": "Research Product Management (AI PM)",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Chief of Staff)",
+      "hired_ollama_tag": "gem-pm-2:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/granite-4.0-h-micro-GGUF",
+      "vendor_family": "ibm_granite",
+      "preload_vet_verdict": "PASS_CACHED_OLLAMA",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "cached-ollama-hf",
+      "training_method": "3-Module Frontier-Lab Course v2 (Zero-Exemplar-Bleed Curriculum + Zero-Invented-Threshold Lock + Calibrated Decoding)",
+      "weight_f16_lora": {
+        "enabled": false,
+        "gguf_path": null,
+        "out_gguf_sha384": null,
+        "patched_tensors": null,
+        "q4_0_cos_retention": null,
+        "f16_cos_retention": null,
+        "train_wall_s": null
+      },
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 73.25
+        },
+        "after_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 83.0,
+          "em_dashes": 1,
+          "unverified_nums": 2
+        },
+        "before_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 87.5,
+          "em_dashes": 2,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 82.5,
+          "em_dashes": 2,
+          "unverified_nums": 1
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_1_product_gtm",
+      "staff_name": "Nora Hale",
+      "desk_motto": "Protecting the Code",
+      "role_code": "pmm",
+      "title": "Technical Product Marketing Manager / Solutions Architect",
+      "department": "Technical Product Marketing & Solutions Architecture (Technical PMM)",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder)",
+      "hired_ollama_tag": "gem-pmm-1:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "vendor_family": "meta_llama",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "00362dd72470544798f734273081461f93fac5c5c9870c0aa4f2fd379e2e56d57999c9652373b6f447f7373e893a0709",
+      "training_method": "3-Module Frontier-Lab Curriculum Distillation + Multi-Turn Practicum + Calibrated Decoding",
+      "weight_f16_lora": {
+        "enabled": false,
+        "gguf_path": null,
+        "out_gguf_sha384": null,
+        "patched_tensors": null,
+        "q4_0_cos_retention": null,
+        "f16_cos_retention": null,
+        "train_wall_s": null
+      },
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 90.0
+        },
+        "after_r1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "before_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 97.5,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_1_product_gtm",
+      "staff_name": "Miles Bennett",
+      "desk_motto": "Zero insider jargon, zero hype, verified proof underneath.",
+      "role_code": "pmm",
+      "title": "Technical Product Marketing Manager / Solutions Architect",
+      "department": "Technical Product Marketing & Solutions Architecture (Technical PMM)",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder)",
+      "hired_ollama_tag": "gem-pmm-2:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "vendor_family": "alibaba_qwen",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "231deedce31e9a46ed48f91a16627c73cc62ef74988c5cefa58178bda5b63505141fa42ba80bc897837309afe7374f37",
+      "training_method": "Weight-Level PyTorch F16 LoRA PEFT (Mixed Q4_0+F16 GGUF, F14-verified) + 3-Module Frontier-Lab Course",
+      "weight_f16_lora": {
+        "enabled": true,
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_pmm_2_qwen25_15b_f16lora.gguf",
+        "out_gguf_sha384": "407d230f42fcb46f2e9ebfce260f821609d764992a78dbdaa2a489e4a401957107a0bacc9a0d29a094a491a6e5d76774",
+        "patched_tensors": 12,
+        "q4_0_cos_retention": 0.074316,
+        "f16_cos_retention": 0.99688,
+        "train_wall_s": 279.48
+      },
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 87.5
+        },
+        "after_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 82.5,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "before_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_1_product_gtm",
+      "staff_name": "Sam Reed",
+      "desk_motto": "Ensuring rigorous documentation supports reliable system deployment.",
+      "role_code": "devrel",
+      "title": "Research Communications & Developer Relations (DevRel) Lead",
+      "department": "Research Communications, Digital Publishing & DevRel",
+      "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+      "hired_ollama_tag": "gem-devrel-1:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/gemma-4-E2B-it-GGUF",
+      "vendor_family": "google_gemma",
+      "preload_vet_verdict": "PASS_CACHED_OLLAMA",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "cached-ollama-hf",
+      "training_method": "3-Module Frontier-Lab Curriculum Distillation + Multi-Turn Practicum + Calibrated Decoding",
+      "weight_f16_lora": {
+        "enabled": false,
+        "gguf_path": null,
+        "out_gguf_sha384": null,
+        "patched_tensors": null,
+        "q4_0_cos_retention": null,
+        "f16_cos_retention": null,
+        "train_wall_s": null
+      },
+      "scores": {
+        "before_r1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0
+        },
+        "after_r1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "before_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 92.5,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 98.25,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_1_product_gtm",
+      "staff_name": "Owen Mercer",
+      "desk_motto": "Lead with the concrete fact and let the SHA-384 trace verify it.",
+      "role_code": "devrel",
+      "title": "Research Communications & Developer Relations (DevRel) Lead",
+      "department": "Research Communications, Digital Publishing & DevRel",
+      "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+      "hired_ollama_tag": "gem-devrel-2:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "lippa6602/llama-3.2-1b-code-documentation-Q4_K_M-GGUF",
+      "vendor_family": "meta_llama",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "534bc702e3616377b7b7dee96b36857d4326ddeb41b0cbc7445372064f04abfebf788b6e9c54414ba5207793e64adc69",
+      "training_method": "3-Module Frontier-Lab Course v2 (Zero-Exemplar-Bleed Curriculum + Zero-Invented-Threshold Lock + Calibrated Decoding)",
+      "weight_f16_lora": {
+        "enabled": false,
+        "gguf_path": null,
+        "out_gguf_sha384": null,
+        "patched_tensors": null,
+        "q4_0_cos_retention": null,
+        "f16_cos_retention": null,
+        "train_wall_s": null
+      },
+      "scores": {
+        "before_r1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 95.0
+        },
+        "after_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 87.5,
+          "em_dashes": 0,
+          "unverified_nums": 1
+        },
+        "before_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 2,
+          "exact_p": 0.5
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "staff_name": "Harriet Cross",
+      "education": "",
+      "desk_name": "Willing to Lose Desk",
+      "desk_motto": "If a claim cannot survive our own counterexamples, it never carries our name.",
+      "role_code": "editorial",
+      "title": "Senior Editorial Critic & Counterexample Auditor",
+      "department": "Research Communications, Digital Publishing & DevRel",
+      "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+      "hiring_manager": "Fred B. Millet",
+      "hiring_recruiter": "Marianne Moore",
+      "hired_ollama_tag": "millet-critic:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "NousResearch/Hermes-3-Llama-3.2-3B-GGUF",
+      "vendor_family": "nous_hermes3_llama32",
+      "license": "llama3",
+      "param_label": "3.21B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "2010db4956371815d2a9af391a195ca572ce699d48bbafa6ff3f12e31f5177fd0741221bb7628359197662d6b9876870",
+      "onboarding_card_sha384": "9dc20a4bc46d264df3d4507c8ea5b76ba26badc43ab5b59ba68390d2ce191d8a13d97a2fb8787ae4fcf8115192c59be5",
+      "training_method": "Domain-Disjoint Nuclide Editorial Onboarding (Fred B. Millet Desk) (candidate millet-critic:v1/millet-critic:q8 ready for CEO sign-off)",
+      "isotope_fusion": {
+        "process_name": "Isotope Fusion",
+        "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+        "generation": 1,
+        "promoted_to_latest": false,
+        "fused_v_tag": "millet-critic:v1",
+        "fused_q8_tag": "millet-critic:q8",
+        "prefusion_backup_tag": "millet-critic:pre-fusion",
+        "vision_attached": false,
+        "applied_weights": {
+          "hermes3_critic": 0.45,
+          "hermes3_deep_reasoning": 0.0,
+          "llama32_instruct": 0.55
+        },
+        "merge_method": "slerp",
+        "merge_tensors": 255,
+        "merge_nan_count": 0,
+        "merge_rms_ratio": 1.00788,
+        "q4_gguf_sha384": "eec1b747fdece17a18a247ce143009938a27ecef766424552f2f442167d4ddf2907e22ea403cc55ad90cc8622c8e9d08",
+        "q8_gguf_sha384": "3e1aa14b56a2b911436bd9d3d4846765e73fa38b8e1c9780c09c534e3f16ac0a7d82bebe9cb1c397b93ffc0a8c4aa48f",
+        "paired_all_12": {
+          "pre": {
+            "n_tasks": 12,
+            "pass_count": 9,
+            "pass_rate": 0.75,
+            "mean_score": 87.25,
+            "mean_phi4": 0.7147,
+            "mean_a_tau": 1.3712,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 4
+          },
+          "post": {
+            "n_tasks": 12,
+            "pass_count": 11,
+            "pass_rate": 0.9167,
+            "mean_score": 94.92,
+            "mean_phi4": 0.7653,
+            "mean_a_tau": 1.347,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 1
+          },
+          "mcnemar": {
+            "b01_post_wins": 2,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 0.5
+          }
+        },
+        "paired_disjoint_8": {
+          "pre": {
+            "n_tasks": 8,
+            "pass_count": 7,
+            "pass_rate": 0.875,
+            "mean_score": 92.12,
+            "mean_phi4": 0.7176,
+            "mean_a_tau": 1.3762,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 1
+          },
+          "post": {
+            "n_tasks": 8,
+            "pass_count": 8,
+            "pass_rate": 1.0,
+            "mean_score": 96.88,
+            "mean_phi4": 0.7751,
+            "mean_a_tau": 1.3264,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "promotion_gate_note": "Pre-registered all_12 zero_banned_hits gate strictly held automatic :latest overwrite due to 1 'Entry 038' codename echo inside aud_03 SHIPPED (down from 4 banned hits pre-fusion). On all 8 completely disjoint unseen tasks (disjoint_8), millet-critic:v1 scored 8/8 (96.88/100, Phi_4=0.775, 0 em dashes, 0 fake numbers, 0 banned hits) vs pre-fusion 7/8 (92.12, Phi_4=0.718). A v2 negative-prompting ablation regressed aud_01/aud_02 (100->85) via 3B negative-constraint crowding and was aborted cleanly; millet-critic:v1 and millet-critic:q8 remain ready for CEO sign-off.",
+        "build_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet_v1_build_report.json",
+        "unified_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/EDITORIAL_ISOTOPE_FUSION_REPORT.json"
+      },
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 88.75,
+          "em_dashes": 0,
+          "mean_latency_s": 63.23
+        },
+        "after_r1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 94.5,
+          "em_dashes": 0,
+          "unverified_nums": 0,
+          "banned_hits": 0,
+          "mean_latency_s": 23.67
+        },
+        "before_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 84.75,
+          "em_dashes": 0,
+          "unverified_nums": 0,
+          "banned_hits": 1,
+          "mean_latency_s": 24.25
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 94.75,
+          "em_dashes": 0,
+          "unverified_nums": 0,
+          "banned_hits": 0,
+          "mean_latency_s": 23.83
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 2,
+          "regressions_10": 0,
+          "exact_p": 0.5
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED",
+      "cohort": "editorial_millet_desk"
+    },
+    {
+      "staff_name": "Julian Aldridge",
+      "education": "",
+      "desk_name": "Voice & Clarity Desk",
+      "desk_motto": "Lead with the hard fact in human English; let the machine-checked proofs back every line.",
+      "role_code": "editorial",
+      "title": "Lead Research Essayist & Technical Storyteller",
+      "department": "Research Communications, Digital Publishing & DevRel",
+      "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+      "hiring_manager": "Fred B. Millet",
+      "hiring_recruiter": "Marianne Moore",
+      "hired_ollama_tag": "millet-essayist:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+      "vendor_family": "google_gemma3",
+      "license": "gemma",
+      "param_label": "3.88B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583",
+      "onboarding_card_sha384": "52b6f32151b2949f8e12488c3a15102afd101be529a8a41cb978ff844c7da603aa4fae50699d82c2a8852e707f4dc3ac",
+      "training_method": "Isotope Fusion v1 (CGEM, Riemannian Karcher SLERP + BF16 Vision, promoted to :latest)",
+      "isotope_fusion": {
+        "process_name": "Isotope Fusion",
+        "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+        "generation": 1,
+        "promoted_to_latest": true,
+        "fused_v_tag": "millet-essayist:v1",
+        "fused_q8_tag": "millet-essayist:q8",
+        "prefusion_backup_tag": "millet-essayist:pre-fusion",
+        "vision_attached": true,
+        "applied_weights": {
+          "gemma3_it_anchor": 0.2512,
+          "gemma3_qat_calibrated": 0.3526,
+          "gemma3_claude_prose": 0.2459,
+          "gemma3_doc_writer": 0.1503
+        },
+        "merge_method": "riemannian_karcher_slerp",
+        "merge_tensors": 444,
+        "merge_nan_count": 0,
+        "merge_rms_ratio": 1.025348,
+        "q4_gguf_sha384": "c23cf51c0ccde3f4622dbff962b9091cbf77eba33e8e9bc9ede45b3090633f3ccb576439badb88c0b8e13b7c7f6db632",
+        "q8_gguf_sha384": "3c8f5d68c9aaecd8f275ccde304ebccd4b5c2298fdfad7c5e646edaecf0275259aa183139d3c754b6b628ca2169b9b7c",
+        "paired_all_12": {
+          "pre": {
+            "n_tasks": 12,
+            "pass_count": 11,
+            "pass_rate": 0.9167,
+            "mean_score": 95.08,
+            "mean_phi4": 0.8684,
+            "mean_a_tau": 1.3251,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "post": {
+            "n_tasks": 12,
+            "pass_count": 12,
+            "pass_rate": 1.0,
+            "mean_score": 98.42,
+            "mean_phi4": 0.8151,
+            "mean_a_tau": 1.3822,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "paired_disjoint_8": {
+          "pre": {
+            "n_tasks": 8,
+            "pass_count": 7,
+            "pass_rate": 0.875,
+            "mean_score": 96.88,
+            "mean_phi4": 0.8676,
+            "mean_a_tau": 1.3224,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "post": {
+            "n_tasks": 8,
+            "pass_count": 8,
+            "pass_rate": 1.0,
+            "mean_score": 98.5,
+            "mean_phi4": 0.8134,
+            "mean_a_tau": 1.3805,
+            "em_dashes": 0,
+            "unverified_nums": 0,
+            "banned_hits": 0
+          },
+          "mcnemar": {
+            "b01_post_wins": 1,
+            "b10_pre_wins": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "promotion_gate_note": "Cleared every pre-registered promotion gate cleanly: 12/12 pass (98.42/100), 8/8 disjoint unseen (98.50/100), 0 em dashes, 0 unverified numbers, 0 banned hits, 0 NaN/Inf, b01=1 b10=0 (zero regressions), and live native BF16 multimodal vision verified on og-papers-library-1200x630.png. Honest minor flaw logged: emitted 'CFEM' acronym typo once on fus_04 instead of 'CGEM'.",
+        "build_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian_v1_build_report.json",
+        "unified_report_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/EDITORIAL_ISOTOPE_FUSION_REPORT.json"
+      },
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "scores": {
+        "before_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 81.0,
+          "em_dashes": 0,
+          "mean_latency_s": 32.91
+        },
+        "after_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 88.5,
+          "em_dashes": 0,
+          "unverified_nums": 0,
+          "banned_hits": 1,
+          "mean_latency_s": 28.34
+        },
+        "before_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 89.0,
+          "em_dashes": 0,
+          "unverified_nums": 2,
+          "banned_hits": 0,
+          "mean_latency_s": 32.53
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 96.5,
+          "em_dashes": 0,
+          "unverified_nums": 0,
+          "banned_hits": 0,
+          "mean_latency_s": 31.18
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 3,
+          "regressions_10": 0,
+          "exact_p": 0.25
+        },
+        "heldout_only_discordant": {
+          "wins_01": 2,
+          "regressions_10": 0,
+          "exact_p": 0.5
+        }
+      },
+      "status": "ACTIVE_HIRED",
+      "cohort": "editorial_millet_desk"
+    },
+    {
+      "staff_name": "Nadia Okafor",
+      "education": "M.S. Statistical Analysis",
+      "desk_name": "Numbers & Signal Desk",
+      "desk_motto": "Report the denominator, the p-value, and the weak cell before you write the headline.",
+      "role_code": "editorial",
+      "title": "Senior Quantitative Data Journalist & Blogger",
+      "department": "Research Communications, Digital Publishing & DevRel",
+      "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+      "hiring_manager": "Fred B. Millet",
+      "hiring_recruiter": "Marianne Moore",
+      "hired_ollama_tag": "millet-stats:v1",
+      "ollama_verified_present": true,
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "vendor_family": "meta_llama32",
+      "license": "llama3",
+      "param_label": "3.21B",
+      "quant": "Q4_K_M (master Q8_0 sealed)",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "20fb107a38e2721927489954fa2832b6a46f6d6773ab4a5311d614756f042a3b4bf147b2e2e8c5c8e4cae826bf9669d5",
+      "onboarding_card_sha384": "25db2197bd3b04484238c3da9c19cea122645bd57733eeb12326e412b9c778d9d892aacd2125b6d33d98445f280596dd",
+      "training_method": "3-Module Nuclide Journalism Coursework + Isotope Fusion (Calibration-Guided Evolutionary Merging (CGEM)) (candidate millet-stats:v1 ready for CEO sign-off)",
+      "isotope_fusion": {
+        "generation": 1,
+        "promoted_to_latest": false,
+        "fused_v_tag": "millet-stats:v1",
+        "merge_method": "riemannian_karcher_slerp",
+        "merge_tensors": 255,
+        "merge_nan_count": 0,
+        "rms_ratio": null,
+        "paired_all_8": {
+          "pre": {
+            "n_tasks": 8,
+            "pass_count": 7,
+            "pass_rate": 0.875,
+            "mean_score": 92.29,
+            "mean_phi4": 0.79,
+            "mean_a_tau": 1.4934,
+            "mean_entropy_nats": 0.6006,
+            "mean_r100": 35.725,
+            "em_dashes_total": 0,
+            "hype_hits_total": 0,
+            "privacy_leaks_total": 1,
+            "mean_latency_s": 15.51
+          },
+          "post": {
+            "n_tasks": 8,
+            "pass_count": 7,
+            "pass_rate": 0.875,
+            "mean_score": 96.25,
+            "mean_phi4": 0.7494,
+            "mean_a_tau": 1.491,
+            "mean_entropy_nats": 0.6871,
+            "mean_r100": 37.108,
+            "em_dashes_total": 0,
+            "hype_hits_total": 1,
+            "privacy_leaks_total": 1,
+            "mean_latency_s": 14.62
+          },
+          "mcnemar": {
+            "n_paired": 8,
+            "wins_01": 0,
+            "regressions_10": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "paired_heldout_4": {
+          "pre": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 97.5,
+            "mean_phi4": 0.7972,
+            "mean_a_tau": 1.4543,
+            "mean_entropy_nats": 0.5753,
+            "mean_r100": 35.618,
+            "em_dashes_total": 0,
+            "hype_hits_total": 0,
+            "privacy_leaks_total": 0,
+            "mean_latency_s": 16.48
+          },
+          "post": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 100.0,
+            "mean_phi4": 0.7685,
+            "mean_a_tau": 1.4733,
+            "mean_entropy_nats": 0.637,
+            "mean_r100": 36.356,
+            "em_dashes_total": 0,
+            "hype_hits_total": 0,
+            "privacy_leaks_total": 0,
+            "mean_latency_s": 15.96
+          },
+          "mcnemar": {
+            "n_paired": 4,
+            "wins_01": 0,
+            "regressions_10": 0,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "scores": {
+        "before_r1": {
+          "n_tasks": 4,
+          "pass_count": 3,
+          "pass_rate": 0.75,
+          "mean_score": 87.08,
+          "mean_phi4": 0.7829,
+          "mean_a_tau": 1.5326,
+          "mean_entropy_nats": 0.6258,
+          "mean_r100": 35.832,
+          "em_dashes_total": 0,
+          "hype_hits_total": 0,
+          "privacy_leaks_total": 1,
+          "mean_latency_s": 14.55
+        },
+        "after_r1": {
+          "n_tasks": 4,
+          "pass_count": 3,
+          "pass_rate": 0.75,
+          "mean_score": 92.5,
+          "mean_phi4": 0.7303,
+          "mean_a_tau": 1.5087,
+          "mean_entropy_nats": 0.7372,
+          "mean_r100": 37.86,
+          "em_dashes_total": 0,
+          "hype_hits_total": 1,
+          "privacy_leaks_total": 1,
+          "mean_latency_s": 13.28
+        },
+        "before_heldout": {
+          "n_tasks": 4,
+          "pass_count": 4,
+          "pass_rate": 1.0,
+          "mean_score": 97.5,
+          "mean_phi4": 0.7972,
+          "mean_a_tau": 1.4543,
+          "mean_entropy_nats": 0.5753,
+          "mean_r100": 35.618,
+          "em_dashes_total": 0,
+          "hype_hits_total": 0,
+          "privacy_leaks_total": 0,
+          "mean_latency_s": 16.48
+        },
+        "after_heldout": {
+          "n_tasks": 4,
+          "pass_count": 4,
+          "pass_rate": 1.0,
+          "mean_score": 100.0,
+          "mean_phi4": 0.7685,
+          "mean_a_tau": 1.4733,
+          "mean_entropy_nats": 0.637,
+          "mean_r100": 36.356,
+          "em_dashes_total": 0,
+          "hype_hits_total": 0,
+          "privacy_leaks_total": 0,
+          "mean_latency_s": 15.96
+        },
+        "paired_8task_mcnemar": {
+          "n_paired": 8,
+          "wins_01": 0,
+          "regressions_10": 0,
+          "mcnemar_exact_p": 1.0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "n_paired": 4,
+          "wins_01": 0,
+          "regressions_10": 0,
+          "mcnemar_exact_p": 1.0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED",
+      "cohort": "editorial_millet_desk"
+    },
+    {
+      "staff_name": "Beatrice Lindholm",
+      "education": "M.A. Philosophy & Mathematics",
+      "desk_name": "First Principles Desk",
+      "desk_motto": "Define every symbol once, test every premise against its sharpest counterexample.",
+      "role_code": "editorial",
+      "title": "Investigative Philosophy & Mathematics Journalist & Blogger",
+      "department": "Research Communications, Digital Publishing & DevRel",
+      "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+      "hiring_manager": "Fred B. Millet",
+      "hiring_recruiter": "Marianne Moore",
+      "hired_ollama_tag": "millet-philmath:v1",
+      "ollama_verified_present": true,
+      "hf_repo": "bartowski/gemma-2-2b-it-GGUF",
+      "vendor_family": "google_gemma2",
+      "license": "gemma",
+      "param_label": "2.61B",
+      "quant": "Q4_K_M (master Q8_0 sealed)",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "6adb2de78449b7e454ec1658115c73069bfc3dfffe4439bc718db0418fa21f7bb5b806185e10d8919622d14558437e05",
+      "onboarding_card_sha384": "514f46ae6ecb1fbcc356ec4478886d8e3432f0fcc4da4d2cb327cfe9f77c48e92f272cffc280b5d506c7e8ba4c3fe54e",
+      "training_method": "3-Module Nuclide Journalism Coursework + Isotope Fusion (Calibration-Guided Evolutionary Merging (CGEM)) (candidate millet-philmath:v1 ready for CEO sign-off)",
+      "isotope_fusion": {
+        "generation": 1,
+        "promoted_to_latest": false,
+        "fused_v_tag": "millet-philmath:v1",
+        "merge_method": "riemannian_karcher_slerp",
+        "merge_tensors": 288,
+        "merge_nan_count": 0,
+        "rms_ratio": null,
+        "paired_all_8": {
+          "pre": {
+            "n_tasks": 8,
+            "pass_count": 8,
+            "pass_rate": 1.0,
+            "mean_score": 98.75,
+            "mean_phi4": 0.6224,
+            "mean_a_tau": 1.6058,
+            "mean_entropy_nats": 0.988,
+            "mean_r100": 37.334,
+            "em_dashes_total": 0,
+            "hype_hits_total": 0,
+            "privacy_leaks_total": 0,
+            "mean_latency_s": 11.08
+          },
+          "post": {
+            "n_tasks": 8,
+            "pass_count": 7,
+            "pass_rate": 0.875,
+            "mean_score": 95.62,
+            "mean_phi4": 0.6684,
+            "mean_a_tau": 1.5916,
+            "mean_entropy_nats": 0.9022,
+            "mean_r100": 35.93,
+            "em_dashes_total": 0,
+            "hype_hits_total": 1,
+            "privacy_leaks_total": 0,
+            "mean_latency_s": 15.52
+          },
+          "mcnemar": {
+            "n_paired": 8,
+            "wins_01": 0,
+            "regressions_10": 1,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "paired_heldout_4": {
+          "pre": {
+            "n_tasks": 4,
+            "pass_count": 4,
+            "pass_rate": 1.0,
+            "mean_score": 97.5,
+            "mean_phi4": 0.6231,
+            "mean_a_tau": 1.5985,
+            "mean_entropy_nats": 0.9796,
+            "mean_r100": 37.125,
+            "em_dashes_total": 0,
+            "hype_hits_total": 0,
+            "privacy_leaks_total": 0,
+            "mean_latency_s": 11.01
+          },
+          "post": {
+            "n_tasks": 4,
+            "pass_count": 3,
+            "pass_rate": 0.75,
+            "mean_score": 93.75,
+            "mean_phi4": 0.6717,
+            "mean_a_tau": 1.5763,
+            "mean_entropy_nats": 0.896,
+            "mean_r100": 36.67,
+            "em_dashes_total": 0,
+            "hype_hits_total": 1,
+            "privacy_leaks_total": 0,
+            "mean_latency_s": 15.03
+          },
+          "mcnemar": {
+            "n_paired": 4,
+            "wins_01": 0,
+            "regressions_10": 1,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "scores": {
+        "before_r1": {
+          "n_tasks": 4,
+          "pass_count": 4,
+          "pass_rate": 1.0,
+          "mean_score": 100.0,
+          "mean_phi4": 0.6217,
+          "mean_a_tau": 1.613,
+          "mean_entropy_nats": 0.9964,
+          "mean_r100": 37.543,
+          "em_dashes_total": 0,
+          "hype_hits_total": 0,
+          "privacy_leaks_total": 0,
+          "mean_latency_s": 11.15
+        },
+        "after_r1": {
+          "n_tasks": 4,
+          "pass_count": 4,
+          "pass_rate": 1.0,
+          "mean_score": 97.5,
+          "mean_phi4": 0.665,
+          "mean_a_tau": 1.6068,
+          "mean_entropy_nats": 0.9085,
+          "mean_r100": 35.191,
+          "em_dashes_total": 0,
+          "hype_hits_total": 0,
+          "privacy_leaks_total": 0,
+          "mean_latency_s": 16.02
+        },
+        "before_heldout": {
+          "n_tasks": 4,
+          "pass_count": 4,
+          "pass_rate": 1.0,
+          "mean_score": 97.5,
+          "mean_phi4": 0.6231,
+          "mean_a_tau": 1.5985,
+          "mean_entropy_nats": 0.9796,
+          "mean_r100": 37.125,
+          "em_dashes_total": 0,
+          "hype_hits_total": 0,
+          "privacy_leaks_total": 0,
+          "mean_latency_s": 11.01
+        },
+        "after_heldout": {
+          "n_tasks": 4,
+          "pass_count": 3,
+          "pass_rate": 0.75,
+          "mean_score": 93.75,
+          "mean_phi4": 0.6717,
+          "mean_a_tau": 1.5763,
+          "mean_entropy_nats": 0.896,
+          "mean_r100": 36.67,
+          "em_dashes_total": 0,
+          "hype_hits_total": 1,
+          "privacy_leaks_total": 0,
+          "mean_latency_s": 15.03
+        },
+        "paired_8task_mcnemar": {
+          "n_paired": 8,
+          "wins_01": 0,
+          "regressions_10": 1,
+          "mcnemar_exact_p": 1.0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "n_paired": 4,
+          "wins_01": 0,
+          "regressions_10": 1,
+          "mcnemar_exact_p": 1.0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED",
+      "cohort": "editorial_millet_desk"
+    },
+    {
+      "cohort": "cohort_2_engineering",
+      "staff_name": "Jack Thompson",
+      "desk_motto": "Solving complex problems, one line at a time.",
+      "role_code": "eng_sys",
+      "title": "Systems & Kernel Engineer",
+      "department": "Systems & Kernel Engineering",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+      "hired_ollama_tag": "gem-eng-sys-1:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "vendor_family": "alibaba_qwen_coder",
+      "license": "apache-2.0",
+      "param_label": "3.09B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "fb7dc616f9a082ad20f794806647280814369db407f1995aaf8a10133ba1e8fa5d478c9af0b0e1ae232f27f62b8990ba",
+      "training_method": "Nuclide Systems & Synchronous C99 Kernel Course v1 (Zero-Exemplar-Bleed System Architecture)",
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "hq_recall_verified": true,
+      "scores": {
+        "before_r1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "mean_latency_s": 80.32
+        },
+        "after_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "mean_latency_s": 14.72
+        },
+        "before_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 97.5,
+          "em_dashes": 0,
+          "mean_latency_s": 13.69
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "mean_latency_s": 13.8
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 1,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_2_engineering",
+      "staff_name": "Priya Nair",
+      "desk_motto": "zero em dashes, zero hype",
+      "role_code": "eng_sys",
+      "title": "Systems & Kernel Engineer",
+      "department": "Systems & Kernel Engineering",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+      "hired_ollama_tag": "gem-eng-sys-2:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "lmstudio-community/OpenCoder-1.5B-Instruct-GGUF",
+      "vendor_family": "opencoder",
+      "license": "opencoder-open",
+      "param_label": "1.61B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "0cdc430c5bcbb9379af070668f7764a58d91921cfde92d7e6ed1d8d452f9320eeac41b65339590ccb45ad6a6a052a728",
+      "training_method": "Nuclide Systems & Synchronous C99 Kernel Course v1 (Zero-Exemplar-Bleed System Architecture)",
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "hq_recall_verified": false,
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 88.75,
+          "em_dashes": 0,
+          "mean_latency_s": 58.41
+        },
+        "after_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "mean_latency_s": 30.38
+        },
+        "before_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 76.25,
+          "em_dashes": 0,
+          "mean_latency_s": 28.19
+        },
+        "after_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "mean_latency_s": 48.19
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_2_engineering",
+      "staff_name": "Alex Johnson",
+      "desk_motto": "Precision in every calculation, excellence in every outcome.",
+      "role_code": "eng_ml",
+      "title": "ML & Calibration Engineer",
+      "department": "ML & Calibration Engineering",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+      "hired_ollama_tag": "gem-eng-ml-1:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/Phi-4-mini-instruct-GGUF",
+      "vendor_family": "microsoft_phi4",
+      "license": "mit",
+      "param_label": "3.84B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "39ec00e530b360c60740ed4a4d548c9a9a2c3d4aa4eb799bd1d28dda99b4e121a76fc7f47b7e5cf67ac507d3608e8cbc",
+      "training_method": "Nuclide ML, Distributional Geometry & Calibration Course v1 (Zero-Exemplar-Bleed System Architecture)",
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "hq_recall_verified": true,
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "mean_latency_s": 55.44
+        },
+        "after_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 90.0,
+          "em_dashes": 0,
+          "mean_latency_s": 37.05
+        },
+        "before_heldout": {
+          "pass_count": 1,
+          "n_tasks": 4,
+          "mean_score": 42.92,
+          "em_dashes": 0,
+          "mean_latency_s": 39.05
+        },
+        "after_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 70.0,
+          "em_dashes": 0,
+          "mean_latency_s": 37.6
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 2,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_2_engineering",
+      "staff_name": "Caleb Foster",
+      "desk_motto": "Exact denominators, zero invented thresholds, honest p-values.",
+      "role_code": "eng_ml",
+      "title": "ML & Calibration Engineer",
+      "department": "ML & Calibration Engineering",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+      "hired_ollama_tag": "gem-eng-ml-2:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+      "vendor_family": "alibaba_qwen_coder",
+      "license": "apache-2.0",
+      "param_label": "1.54B",
+      "quant": "Q4_0",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "744621e21ee6001c778b1df172d90f849e7977126b7c566817df8e4b7f1e870f5f54c609d36edbcff48b34dc5376a88f",
+      "training_method": "Nuclide ML, Distributional Geometry & Calibration Course v1 + PyTorch AVX-512 Rank-8 LoRA Merged at Mixed-Precision Q4_0+F16 (12 tensors)",
+      "weight_f16_lora": {
+        "enabled": true,
+        "hf_pytorch_id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+        "patched_tensors": 12,
+        "q4_0_cos_retention": 0.074105,
+        "f16_cos_retention": 0.99834,
+        "train_ce_start": 1.98287,
+        "train_ce_end": 1.96166,
+        "out_gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_eng_ml_qwen25_coder_15b_f16lora.gguf",
+        "out_gguf_sha384": "744621e21ee6001c778b1df172d90f849e7977126b7c566817df8e4b7f1e870f5f54c609d36edbcff48b34dc5376a88f",
+        "lora_report_sha384": "57499953f77eb8f642d25e14669da557efd1b8a9f8866ee914150509848df81eccf2c41b3a0da5478fc7b3a716b39d89"
+      },
+      "hq_recall_verified": true,
+      "scores": {
+        "before_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 60.0,
+          "em_dashes": 0,
+          "mean_latency_s": 82.76
+        },
+        "after_r1": {
+          "pass_count": 1,
+          "n_tasks": 4,
+          "mean_score": 62.5,
+          "em_dashes": 0,
+          "mean_latency_s": 21.05
+        },
+        "before_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 60.0,
+          "em_dashes": 0,
+          "mean_latency_s": 22.78
+        },
+        "after_heldout": {
+          "pass_count": 1,
+          "n_tasks": 4,
+          "mean_score": 35.0,
+          "em_dashes": 0,
+          "mean_latency_s": 14.9
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 2,
+          "exact_p": 0.5
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_2_engineering",
+      "staff_name": "Marcus Vance",
+      "desk_motto": "Scanning for the unseen, securing the unknown.",
+      "role_code": "eng_sec",
+      "title": "AI Security & Verification Engineer",
+      "department": "AI Security & Verification Engineering",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+      "hired_ollama_tag": "gem-eng-sec-1:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "ibm-granite/granite-3.3-2b-instruct-GGUF",
+      "vendor_family": "ibm_granite33",
+      "license": "apache-2.0",
+      "param_label": "2.53B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "56ef0c6e5dab4a8ad02027e6ad288ad305c05ae825096ef867d45bbd4eb8d22e0ccf1659dc3f4a97b474a2df081804b3",
+      "training_method": "Nuclide AI Security, Supply-Chain Vetting & Formal Verification Course v1 (Zero-Exemplar-Bleed System Architecture)",
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "hq_recall_verified": true,
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 76.25,
+          "em_dashes": 0,
+          "mean_latency_s": 37.26
+        },
+        "after_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 76.43,
+          "em_dashes": 0,
+          "mean_latency_s": 42.29
+        },
+        "before_heldout": {
+          "pass_count": 1,
+          "n_tasks": 4,
+          "mean_score": 65.12,
+          "em_dashes": 0,
+          "mean_latency_s": 25.0
+        },
+        "after_heldout": {
+          "pass_count": 0,
+          "n_tasks": 4,
+          "mean_score": 51.78,
+          "em_dashes": 0,
+          "mean_latency_s": 36.98
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 2,
+          "exact_p": 0.5
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_2_engineering",
+      "staff_name": "Elias Cole",
+      "desk_motto": "Fail closed on malformed input and seal every chain.",
+      "role_code": "eng_sec",
+      "title": "AI Security & Verification Engineer",
+      "department": "AI Security & Verification Engineering",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+      "hired_ollama_tag": "gem-eng-sec-2:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "vendor_family": "alibaba_qwen3",
+      "license": "apache-2.0",
+      "param_label": "4.02B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "75094af14da5db9638b5e748d7bb1e5c0fb420c43dc9396a3e148bf3521677da8b05e2e90a985eb5ace877ae652beb09",
+      "training_method": "Nuclide AI Security, Supply-Chain Vetting & Formal Verification Course v1 (Zero-Exemplar-Bleed System Architecture)",
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "hq_recall_verified": true,
+      "scores": {
+        "before_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 71.25,
+          "em_dashes": 0,
+          "mean_latency_s": 62.06
+        },
+        "after_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 72.5,
+          "em_dashes": 0,
+          "mean_latency_s": 28.62
+        },
+        "before_heldout": {
+          "pass_count": 1,
+          "n_tasks": 4,
+          "mean_score": 74.28,
+          "em_dashes": 0,
+          "mean_latency_s": 33.44
+        },
+        "after_heldout": {
+          "pass_count": 1,
+          "n_tasks": 4,
+          "mean_score": 59.28,
+          "em_dashes": 0,
+          "mean_latency_s": 21.89
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_2_engineering",
+      "staff_name": "Eliot Park",
+      "desk_motto": "Zero CDN, zero inline style, pixel parity across desktops.",
+      "role_code": "eng_ui",
+      "title": "Desktop & Frontend Engineer",
+      "department": "Desktop & Frontend Engineering",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+      "hired_ollama_tag": "gem-eng-ui-1:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "vendor_family": "alibaba_qwen_coder",
+      "license": "apache-2.0",
+      "param_label": "3.09B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "fb7dc616f9a082ad20f794806647280814369db407f1995aaf8a10133ba1e8fa5d478c9af0b0e1ae232f27f62b8990ba",
+      "training_method": "Nuclide Desktop & Zero-CDN Strict-CSP Frontend Engineering Course v1 (Zero-Exemplar-Bleed System Architecture)",
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "hq_recall_verified": true,
+      "scores": {
+        "before_r1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "mean_latency_s": 45.96
+        },
+        "after_r1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "mean_latency_s": 15.61
+        },
+        "before_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 80.0,
+          "em_dashes": 0,
+          "mean_latency_s": 23.82
+        },
+        "after_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 80.0,
+          "em_dashes": 0,
+          "mean_latency_s": 17.53
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    },
+    {
+      "cohort": "cohort_2_engineering",
+      "staff_name": "Silas Blackwood",
+      "desk_motto": "Building reliable interfaces, ensuring secure and insightful data access.",
+      "role_code": "eng_ui",
+      "title": "Desktop & Frontend Engineer",
+      "department": "Desktop & Frontend Engineering",
+      "reports_to": "Nicholas Michael Kloster (CEO & Founder) & J.W. Dawson (Principal Research Engineer & Chief of Staff)",
+      "hired_ollama_tag": "gem-eng-ui-2:latest",
+      "ollama_verified_present": true,
+      "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+      "vendor_family": "google_gemma3",
+      "license": "gemma",
+      "param_label": "3.88B",
+      "quant": "Q4_K_M",
+      "preload_vet_verdict": "PASS",
+      "preload_vet_criticals": 0,
+      "gguf_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583",
+      "training_method": "Nuclide Desktop & Zero-CDN Strict-CSP Frontend Engineering Course v1 (Zero-Exemplar-Bleed System Architecture)",
+      "weight_f16_lora": {
+        "enabled": false
+      },
+      "hq_recall_verified": true,
+      "scores": {
+        "before_r1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 81.25,
+          "em_dashes": 0,
+          "mean_latency_s": 72.28
+        },
+        "after_r1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 73.93,
+          "em_dashes": 0,
+          "mean_latency_s": 39.51
+        },
+        "before_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "mean_latency_s": 22.21
+        },
+        "after_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 76.25,
+          "em_dashes": 0,
+          "mean_latency_s": 67.84
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 1,
+          "regressions_10": 2,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        }
+      },
+      "status": "ACTIVE_HIRED"
+    }
+  ],
+  "cohort_1_graduation_summary": {
+    "total_paired_items": 48,
+    "before_pass_total": 40,
+    "after_pass_total": 39,
+    "wins_01": 4,
+    "regressions_10": 5,
+    "exact_mcnemar_p": 1.0
+  },
+  "cohort_2_engineering_summary": {
+    "total_paired_items": 64,
+    "before_pass_total": 39,
+    "after_pass_total": 37,
+    "wins_01": 6,
+    "regressions_10": 8,
+    "exact_mcnemar_p": 0.790527
+  },
+  "cohort_2_engineering_heldout_summary": {
+    "total_heldout_items": 32,
+    "before_pass_total": 15,
+    "after_pass_total": 17,
+    "wins_01": 5,
+    "regressions_10": 3,
+    "exact_mcnemar_p": 0.726562
+  },
+  "provenance_receipts": {
+    "preload_vet_sha384": "d1901711fddb3a7ff84744afb5327ee11f2997d3868f5c7e612eae23a40827b69bebc563f7a30276351ded77f59a6170",
+    "round1_interview_sha384": "5666b1049b16f11635a44f6e110b2364c73ce6cce9d3a5c12740581050a98394dafe6164510626fe722a783eac270ff3",
+    "hiring_dossier_sha384": "e496e49358fb765b167f7cb5399f39ceb120836d2200918f6ab06a38a58947b17f864327485c4a2ff17e2ab47cdd98e7",
+    "jw_dawson_card_sha384": "278d798fdea3167f1113862a71baac9ce771efbf0fbb15b7f434d563a3bb9e141b335ba922160b8931f1e455a05facd6",
+    "fred_b_millet_card_sha384": "04f6c5f65ebe7a22a1b47a53dee33fabe7ffef39f676fa4c5a9d7b628f3c3acfa1efc1549ad8991a4498f3987e6a7731",
+    "marianne_moore_card_sha384": "a4fcacc98ff1e92ee357b44ebcb0aa28a9737afc3d3c5a55b675327ed416508654c1066e1602f41346d0c4d2c5d1b86a",
+    "harriet_cross_card_sha384": "9dc20a4bc46d264df3d4507c8ea5b76ba26badc43ab5b59ba68390d2ce191d8a13d97a2fb8787ae4fcf8115192c59be5",
+    "julian_aldridge_card_sha384": "52b6f32151b2949f8e12488c3a15102afd101be529a8a41cb978ff844c7da603aa4fae50699d82c2a8852e707f4dc3ac",
+    "nadia_okafor_card_sha384": "25db2197bd3b04484238c3da9c19cea122645bd57733eeb12326e412b9c778d9d892aacd2125b6d33d98445f280596dd",
+    "beatrice_lindholm_card_sha384": "514f46ae6ecb1fbcc356ec4478886d8e3432f0fcc4da4d2cb327cfe9f77c48e92f272cffc280b5d506c7e8ba4c3fe54e",
+    "eng_preload_vet_sha384": "485f656cf40c596c773672ce5611bd2643b2a98a40f847a046ac716f72eac8fcec33bd1826a5d7d4a96daee6db2c075f",
+    "eng_round1_interview_sha384": "8d9573cead03eeaaaedf58c799f731c33cbe658249a249613437f16deaee60319afb3fe5b7f6e2cb62bd84682b651e6c",
+    "eng_hiring_dossier_sha384": "32750c615d6fa5ef6184a27c1682cc7aaf063fd15016f3496fb28d7d170f42c84256584590519de690071dbc4c88136b"
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "59b13971906e364f84e1aac98d8b046583cce8d9e2af4c57b2b80fb6b2a22e90e04826b72c966e0a4992ee7163d145c2"
+}

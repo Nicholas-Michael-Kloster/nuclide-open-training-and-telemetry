@@ -1,0 +1,1526 @@
+{
+  "contract": "gem-enterprise-spatial-shell/v3.0",
+  "active_page": "canvas",
+  "active_zone": "studio",
+  "session_id": "20261225T234338Z-8d50d5",
+  "shortcuts": {
+    "command_palette": "Ctrl+K",
+    "show_apps_overview": "Ctrl+Space",
+    "detach_terminal": "Ctrl+Shift+D"
+  },
+  "nav_affordances": {
+    "back_canvas": "gem-nav:back-canvas",
+    "page_title": "gem-nav:title",
+    "zone_badge": "gem-nav:zone",
+    "spotlight": "gem-nav:spotlight",
+    "all_apps": "gem-dock:all_apps"
+  },
+  "dock": [
+    {
+      "id": "live",
+      "atk_name": "gem-dock:live",
+      "label": "Tomography",
+      "role_cue": "3D Model Tomography",
+      "zone": "inspect",
+      "slot": 0,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard gui --session <id>",
+      "description": "3D Model Tomography Observatory (homage to Dorothy McEwen Kildall) with collapsible raw-rows drawer.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "live"
+        }
+      }
+    },
+    {
+      "id": "browser",
+      "atk_name": "gem-dock:browser",
+      "label": "Browser",
+      "role_cue": "Isolated Web",
+      "zone": "operate",
+      "slot": 1,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard browser-window",
+      "description": "Native isolated WebKit2GTK Browser wired directly to $GEM_SESSION.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "browser"
+        }
+      }
+    },
+    {
+      "id": "terminal",
+      "atk_name": "gem-dock:terminal",
+      "label": "Terminal",
+      "role_cue": "Native Shell",
+      "zone": "operate",
+      "slot": 2,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard gui",
+      "description": "Native multi-tab Linux VTE 2.91 terminal wired to $GEM_SESSION with shell tabs, search, themes, and pop-out.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "terminal"
+        }
+      }
+    },
+    {
+      "id": "action:gemz_os",
+      "atk_name": "gem-dock:action:gemz_os",
+      "label": "Rome OS",
+      "role_cue": "4-OS Desktop",
+      "zone": "rome",
+      "slot": 3,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-rome-os",
+      "description": "Native embedded GEM / Rome OS (Desktop, 4-OS Control, Sunburst, Frontier, 9 Sisters, Pixel 7) + isolated standalone & GEM-V KVM launchers.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "action:gemz_os"
+        }
+      }
+    },
+    {
+      "id": "zoe",
+      "atk_name": "gem-dock:zoe",
+      "label": "Zoe",
+      "role_cue": "Creative Intelligence",
+      "zone": "studio",
+      "slot": 4,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "zoe-app",
+      "description": "Zoe \u00b7 Creative Intelligence: Unified Zoe (:8770) combined with Creative Intelligence Studio, Full GEM Access, and transparent Silicon Controls.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "zoe"
+        }
+      }
+    },
+    {
+      "id": "lume",
+      "atk_name": "gem-dock:lume",
+      "label": "Lume",
+      "role_cue": "Voice & EQ Studio",
+      "zone": "studio",
+      "slot": 5,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "lume-gui",
+      "description": "Lume Voice Studio: C++20 & CUDA neural text-to-speech, book reader, 120+ calibrated voices, 5-band EQ, and local dictation.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "lume"
+        }
+      }
+    },
+    {
+      "id": "settings",
+      "atk_name": "gem-dock:settings",
+      "label": "Settings",
+      "role_cue": "System & Shell",
+      "zone": "settings",
+      "slot": 6,
+      "accent": "slate",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard doctor",
+      "description": "Two-column GEM Settings: Canvas icons, Top Bar pins, layout, sessions, gateway, and guardrails.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "settings"
+        }
+      }
+    }
+  ],
+  "zones": [
+    {
+      "id": "inspect",
+      "title": "Inspect",
+      "subtitle": "Traces, geometry & charts",
+      "accent": "blue",
+      "apps": [
+        {
+          "id": "live",
+          "atk_name": "gem-app:live",
+          "label": "Tomography",
+          "role_cue": "3D Model Tomography",
+          "zone": "inspect",
+          "slot": 0,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard gui --session <id>",
+          "description": "3D Model Tomography Observatory (homage to Dorothy McEwen Kildall) with collapsible raw-rows drawer.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "live"
+            }
+          }
+        },
+        {
+          "id": "dashboard",
+          "atk_name": "gem-app:dashboard",
+          "label": "Dashboard",
+          "role_cue": "Session Overview",
+          "zone": "inspect",
+          "slot": 1,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard gui",
+          "description": "Session scoreboard, archive browser, and full-height visual diagnostic studio.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "dashboard"
+            }
+          }
+        },
+        {
+          "id": "optics",
+          "atk_name": "gem-app:optics",
+          "label": "Optics",
+          "role_cue": "Simplex & A_tau",
+          "zone": "inspect",
+          "slot": 2,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard probe <model>",
+          "description": "Output Distribution Simplex, A_tau(p) trajectory, and Phi_4 quartic sharpness.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "optics"
+            }
+          }
+        },
+        {
+          "id": "graphs",
+          "atk_name": "gem-app:graphs",
+          "label": "Graphs",
+          "role_cue": "10-Type Charts",
+          "zone": "inspect",
+          "slot": 3,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "Graphs App (10-Type Interactive Gallery)",
+          "description": "Dedicated 10-Type Interactive Graph Gallery (Pie, Line, Area, Scatter, Bar, 3D, Symbol, Map) on live telemetry.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "graphs"
+            }
+          }
+        },
+        {
+          "id": "discordance",
+          "atk_name": "gem-app:discordance",
+          "label": "Matrix",
+          "role_cue": "McNemar Pairs",
+          "zone": "inspect",
+          "slot": 4,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard gui",
+          "description": "Dedicated full-panel Cross-Model Discordance Matrix and McNemar exact flip pairs.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "discordance"
+            }
+          }
+        },
+        {
+          "id": "sunburst",
+          "atk_name": "gem-app:sunburst",
+          "label": "Sunburst",
+          "role_cue": "Ring Hierarchy",
+          "zone": "inspect",
+          "slot": 5,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard gui",
+          "description": "Dedicated full-panel 6-color Baobab Sunburst hierarchy for absorbed telemetry.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "sunburst"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "operate",
+      "title": "Operate",
+      "subtitle": "Web, models & system",
+      "accent": "slate",
+      "apps": [
+        {
+          "id": "browser",
+          "atk_name": "gem-app:browser",
+          "label": "Browser",
+          "role_cue": "Isolated Web",
+          "zone": "operate",
+          "slot": 0,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard browser-window",
+          "description": "Native isolated WebKit2GTK Browser wired directly to $GEM_SESSION.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "browser"
+            }
+          }
+        },
+        {
+          "id": "terminal",
+          "atk_name": "gem-app:terminal",
+          "label": "Terminal",
+          "role_cue": "Native Shell",
+          "zone": "operate",
+          "slot": 1,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard gui",
+          "description": "Native multi-tab Linux VTE 2.91 terminal wired to $GEM_SESSION with shell tabs, search, themes, and pop-out.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "terminal"
+            }
+          }
+        },
+        {
+          "id": "models",
+          "atk_name": "gem-app:models",
+          "label": "Models",
+          "role_cue": "Local Model Rack",
+          "zone": "operate",
+          "slot": 2,
+          "accent": "pink",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard setup status",
+          "description": "Local Ollama, llama.cpp, and Hugging Face Model Rack with capability and logprob status.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "models"
+            }
+          }
+        },
+        {
+          "id": "decks",
+          "atk_name": "gem-app:decks",
+          "label": "Decks",
+          "role_cue": "Slide Decks",
+          "zone": "operate",
+          "slot": 3,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "Presentation Decks & Output 4.0 (Slides, Master Fountain, Fullscreen Show, 4-Up PDF, Archive)",
+          "description": "Multi-visual Presentation Deck Organizer, Master Background & Fountain engine, Fullscreen Slide Show, 4-Up/Mosaic PDF, & SHA-384 Archive.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "decks"
+            }
+          }
+        },
+        {
+          "id": "wordchart",
+          "atk_name": "gem-app:wordchart",
+          "label": "Wordchart",
+          "role_cue": "Briefs & PDF",
+          "zone": "operate",
+          "slot": 4,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "Wordchart Studio (Templates, 2-Col Ruler, Visual + Handout PDF)",
+          "description": "Clean-room Wordchart Studio: 6 switchable templates, 2-col decimal ruler, outlines, bullets, Graph embed, & Handout PDF.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "wordchart"
+            }
+          }
+        },
+        {
+          "id": "systat",
+          "atk_name": "gem-app:systat",
+          "label": "SYSTAT",
+          "role_cue": "Kernel Monitor",
+          "zone": "operate",
+          "slot": 5,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard systat --mode O",
+          "description": "Live Bicameral OS kernel monitor: Processes, MX_OLLAMA_NP1, VCMODE consoles, BDOS locks, Intel VT-x KVM, and OS LLM Copilot.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "systat"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "secure",
+      "title": "Secure",
+      "subtitle": "Evals, proxy & verification",
+      "accent": "pink",
+      "apps": [
+        {
+          "id": "evals",
+          "atk_name": "gem-app:evals",
+          "label": "Evals",
+          "role_cue": "Benchmarks",
+          "zone": "secure",
+          "slot": 0,
+          "accent": "pink",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard frontier --help",
+          "description": "Evaluations & Calibration, Runtime Safety & Auditing, and Inference Gateway controls.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "evals"
+            }
+          }
+        },
+        {
+          "id": "intercept",
+          "atk_name": "gem-app:intercept",
+          "label": "Intercept",
+          "role_cue": "Proxy :8790",
+          "zone": "secure",
+          "slot": 1,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard serve --port 8790",
+          "description": "Pause, inspect, mutate, forward, or drop live LLM HTTP proxy calls on 127.0.0.1:8790.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "intercept"
+            }
+          }
+        },
+        {
+          "id": "fuzzer",
+          "atk_name": "gem-app:fuzzer",
+          "label": "Fuzzer",
+          "role_cue": "Red-Team Scan",
+          "zone": "secure",
+          "slot": 2,
+          "accent": "pink",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard vet <model>",
+          "description": "Active security scanner: NVIDIA garak sweeps, 0-peer Seismograph, and 4-layer vetting.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "fuzzer"
+            }
+          }
+        },
+        {
+          "id": "attest",
+          "atk_name": "gem-app:attest",
+          "label": "Attest",
+          "role_cue": "Safety Attest",
+          "zone": "secure",
+          "slot": 3,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard attest <model> --base <ref>",
+          "description": "Open-weight Behavioral Safety Attestation (Entry 036): refusal margins and SHA-384 Model Cards.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "attest"
+            }
+          }
+        },
+        {
+          "id": "ptq_audit",
+          "atk_name": "gem-app:ptq_audit",
+          "label": "PTQ Audit",
+          "role_cue": "Quant Cliffs",
+          "zone": "secure",
+          "slot": 4,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard ptq-audit --reference <f16> --quants <q8,q4,q2>",
+          "description": "Post-Training Quantization (PTQ) Calibration & Safety-Cliff Audit across F16 -> Q2_K.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "ptq_audit"
+            }
+          }
+        },
+        {
+          "id": "automaton",
+          "atk_name": "gem-app:automaton",
+          "label": "Automaton",
+          "role_cue": "Mealy Gate",
+          "zone": "secure",
+          "slot": 5,
+          "accent": "blue",
+          "is_open": false,
+          "on_canvas": false,
+          "pinned_top_bar": false,
+          "cli_hint": "gem-dashboard preempt --model <model>",
+          "description": "Halbwachs synchronous 6->3 Mealy safety controller and past-time observers.",
+          "ipc_command": {
+            "action": "OPEN_APP",
+            "payload": {
+              "app_id": "automaton"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "studio_and_kernel": [
+    {
+      "id": "live_monitor",
+      "atk_name": "gem-app:live_monitor",
+      "label": "Live Monitor",
+      "role_cue": "Live Telemetry",
+      "zone": "studio",
+      "slot": 0,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-live-monitor",
+      "description": "Live Process, Hardware Telemetry, Floppy & Vault Monitor with Presentation Team 1990 and Obsidian Slate themes.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "live_monitor"
+        }
+      }
+    },
+    {
+      "id": "presentation_team",
+      "atk_name": "gem-app:presentation_team",
+      "label": "Creative Intel",
+      "role_cue": "Creative Studio",
+      "zone": "studio",
+      "slot": 1,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-presentation-team",
+      "description": "Creative Intelligence (formerly Presentation Team): full customization studio unified with Zoe for VDI+AES, 32-panel sync, & .PTP/.PTS decks.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "presentation_team"
+        }
+      }
+    },
+    {
+      "id": "vdi",
+      "atk_name": "gem-app:vdi",
+      "label": "GEM VDI",
+      "role_cue": "C99 VDI 3.1",
+      "zone": "studio",
+      "slot": 2,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-vdi",
+      "description": "Freestanding C99 Digital Research GEM VDI 3.1 engine & Studio (all 10 GDPs, VDI 5 Beziers, GDOS fonts, .GEM/SVG/Printer drivers).",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "vdi"
+        }
+      }
+    },
+    {
+      "id": "cern_hci",
+      "atk_name": "gem-app:cern_hci",
+      "label": "CERN HCI",
+      "role_cue": "Detector & DAQ",
+      "zone": "studio",
+      "slot": 3,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "CERN HCI (Live GEM | Entry 040 | CERN Real | HELIOS Twin)",
+      "description": "Native pure-GTK3 PyCairo CERN HCI: 8-layer verification detector ring, live 24-LED FLINT readout, LCB/STAR decoder, and 15-bit .PTS export.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "cern_hci"
+        }
+      }
+    },
+    {
+      "id": "storage",
+      "atk_name": "gem-app:storage",
+      "label": "Storage",
+      "role_cue": "Storage & PT Vault",
+      "zone": "studio",
+      "slot": 4,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard storage experiment --json",
+      "description": "Multi-Tier GEM Storage Fabric: unified 34+ TB pools (NVMe, Research SSD, GoogleDrive, RAM), C99 FastCDC + Q12 Shannon CAS vault, verified cold-tier stubs, and Presentation Team .PTP packing lab.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "storage"
+        }
+      }
+    },
+    {
+      "id": "zoe",
+      "atk_name": "gem-app:zoe",
+      "label": "Zoe",
+      "role_cue": "Creative Intelligence",
+      "zone": "studio",
+      "slot": 5,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "zoe-app",
+      "description": "Zoe \u00b7 Creative Intelligence: Unified Zoe (:8770) combined with Creative Intelligence Studio, Full GEM Access, and transparent Silicon Controls.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "zoe"
+        }
+      }
+    },
+    {
+      "id": "research_partner",
+      "atk_name": "gem-app:research_partner",
+      "label": "Sanctuary",
+      "role_cue": "AI Sanctuary",
+      "zone": "studio",
+      "slot": 6,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-sanctuary",
+      "description": "Model-Authored Research Partner Sanctuary: invite any local model or CLI agent to design its own visual stage, palette, Lume voice, skinned terminal, and GEM workspace.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "research_partner"
+        }
+      }
+    },
+    {
+      "id": "lume",
+      "atk_name": "gem-app:lume",
+      "label": "Lume",
+      "role_cue": "Voice & EQ Studio",
+      "zone": "studio",
+      "slot": 7,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "lume-gui",
+      "description": "Lume Voice Studio: C++20 & CUDA neural text-to-speech, book reader, 120+ calibrated voices, 5-band EQ, and local dictation.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "lume"
+        }
+      }
+    },
+    {
+      "id": "dr_suite",
+      "atk_name": "gem-app:dr_suite",
+      "label": "DR Suite",
+      "role_cue": "DR Suite & Sources",
+      "zone": "studio",
+      "slot": 8,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard gui",
+      "description": "Digital Research GEM Suite: Artline 2.0 formulas, all 151 GPL DR/FreeGEM/OpenGEM/Atari icons, 52 bundled RE/Workbench/GemSeal/FlexOS/CERN source modules & Books index.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "dr_suite"
+        }
+      }
+    },
+    {
+      "id": "action:gemz_os",
+      "atk_name": "gem-app:action:gemz_os",
+      "label": "Rome OS",
+      "role_cue": "4-OS Desktop",
+      "zone": "rome",
+      "slot": 9,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-rome-os",
+      "description": "Native embedded GEM / Rome OS (Desktop, 4-OS Control, Sunburst, Frontier, 9 Sisters, Pixel 7) + isolated standalone & GEM-V KVM launchers.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "action:gemz_os"
+        }
+      }
+    },
+    {
+      "id": "comms",
+      "atk_name": "gem-app:comms",
+      "label": "Comms",
+      "role_cue": "Voice & Video",
+      "zone": "studio",
+      "slot": 10,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "http://127.0.0.1:8767/ | :8769/ | :8766/",
+      "description": "Loopback Voice (:8767), Video Call (:8769), and Kokoro Studio (:8766) room over PipeWire and V4L2.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "comms"
+        }
+      }
+    },
+    {
+      "id": "tracking",
+      "atk_name": "gem-app:tracking",
+      "label": "Projector",
+      "role_cue": "GEM Projector",
+      "zone": "studio",
+      "slot": 11,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "GEM Projector (Fig 3.2/5.3 Dual-Handle Aperture, 4 Compositing Modes, 16-Op Bit-Planes, M1/M2 Hysteresis & Disjoint DOM Slicing)",
+      "description": "Dual-handle Physical/Aperture/Logical GEM Projector with 4 compositing modes, 16-op bit-plane algebra, M1/M2 hysteresis, & surgical DOM slicing.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "tracking"
+        }
+      }
+    },
+    {
+      "id": "cac_verifier",
+      "atk_name": "gem-app:cac_verifier",
+      "label": "CAC Verifier",
+      "role_cue": "CAC & PDF Verify",
+      "zone": "studio",
+      "slot": 12,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard cac status | certs | verify-pdf",
+      "description": "Hardware CAC/PIV smartcard verifier, GEM profile lockdown shield, card-removal auto-lock, & offline Ablation PDF signature auditing.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "cac_verifier"
+        }
+      }
+    },
+    {
+      "id": "evaluate",
+      "atk_name": "gem-app:evaluate",
+      "label": "Evaluate",
+      "role_cue": "Session Audit",
+      "zone": "studio",
+      "slot": 13,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard evaluate --session <id> --json",
+      "description": "Deterministic 0-token Session Evaluator: SHA-384 chain audit and Pareto routing.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "evaluate"
+        }
+      }
+    },
+    {
+      "id": "repeater",
+      "atk_name": "gem-app:repeater",
+      "label": "Repeater",
+      "role_cue": "Prompt Replay",
+      "zone": "studio",
+      "slot": 14,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard probe <model>",
+      "description": "Edit prompts, models, and tau thresholds and replay live white-box probes side by side.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "repeater"
+        }
+      }
+    },
+    {
+      "id": "publisher",
+      "atk_name": "gem-app:publisher",
+      "label": "Publisher",
+      "role_cue": "Page Layout",
+      "zone": "studio",
+      "slot": 15,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard publish --preset dri_brochure_3col",
+      "description": "GEM Desktop Publisher Studio: multi-column brochures, style sheets, text wrap, & vector PDF.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "publisher"
+        }
+      }
+    },
+    {
+      "id": "artline",
+      "atk_name": "gem-app:artline",
+      "label": "Artline",
+      "role_cue": "Vector Curves",
+      "zone": "studio",
+      "slot": 16,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard artline --halbwachs",
+      "description": "GEM Artline Vector Effects: Bezier text warps, Halbwachs diagrams, & CMYK/spot separations.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "artline"
+        }
+      }
+    },
+    {
+      "id": "draw",
+      "atk_name": "gem-app:draw",
+      "label": "Draw Plus",
+      "role_cue": "Grid Diagrams",
+      "zone": "studio",
+      "slot": 17,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard draw --symbol sisters_hex",
+      "description": "GEM Draw Plus: snap-to-grid vector diagrams, symbol library, rotate/zoom, & SVG/PDF export.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "draw"
+        }
+      }
+    },
+    {
+      "id": "scan",
+      "atk_name": "gem-app:scan",
+      "label": "Scan",
+      "role_cue": "Pixel Editor",
+      "zone": "studio",
+      "slot": 18,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard scan --dither bayer4",
+      "description": "GEM Scan Workshop: pixel-level magnifier editor, crop/rotate/flip, & 1-bit SM124 dithering.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "scan"
+        }
+      }
+    },
+    {
+      "id": "first_word",
+      "atk_name": "gem-app:first_word",
+      "label": "1st Word",
+      "role_cue": "Text & Lint",
+      "zone": "studio",
+      "slot": 19,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard first-word --lint",
+      "description": "GEM 1st Word Plus + Paint: 4-window editor, B-Tree mail-merge, 0-token linter, & MiniPaint.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "first_word"
+        }
+      }
+    },
+    {
+      "id": "sid_debug",
+      "atk_name": "gem-app:sid_debug",
+      "label": "SID Debug",
+      "role_cue": "C99 Debugger",
+      "zone": "studio",
+      "slot": 20,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard sid-debug --lockstep",
+      "description": "SID Symbolic & Pass-Point Debugger: zero-heap C99 symbol table, pass-points, & W^X mrange guard.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "sid_debug"
+        }
+      }
+    },
+    {
+      "id": "app_library",
+      "atk_name": "gem-app:app_library",
+      "label": "App Library",
+      "role_cue": "App Bundles",
+      "zone": "studio",
+      "slot": 21,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard speedstart --list",
+      "description": "GEM / CP/M Application Library: SpeedStart .gemss.zip bundles, live data bus, & tutorials.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "app_library"
+        }
+      }
+    },
+    {
+      "id": "idea_vault",
+      "atk_name": "gem-app:idea_vault",
+      "label": "Idea Vault",
+      "role_cue": "Persistent shared Resear",
+      "zone": "studio",
+      "slot": 22,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-dashboard vault list",
+      "description": "Persistent shared Research Idea Vault synced with OMR entries, SHA-384 sealed, and zero-token CLI.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "idea_vault"
+        }
+      }
+    },
+    {
+      "id": "capture",
+      "atk_name": "gem-app:capture",
+      "label": "Capture",
+      "role_cue": "Native Wayland + PipeWir",
+      "zone": "studio",
+      "slot": 23,
+      "accent": "pink",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-capture",
+      "description": "Native Wayland + PipeWire screen recorder with on-device desktop audio, mic mixer, live dB meters, and SHA-384 receipts.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "capture"
+        }
+      }
+    },
+    {
+      "id": "help",
+      "atk_name": "gem-app:help",
+      "label": "Help",
+      "role_cue": "Desktop Guide",
+      "zone": "studio",
+      "slot": 24,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "gem-help",
+      "description": "GEM Desktop Guide: native searchable local documentation, quick-start cards, CLI reference, and F1 context help.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "help"
+        }
+      }
+    },
+    {
+      "id": "action:popout",
+      "atk_name": "gem-app:action:popout",
+      "label": "Pop-Out",
+      "role_cue": "Detach CLI",
+      "zone": "studio",
+      "slot": 25,
+      "accent": "blue",
+      "is_open": false,
+      "on_canvas": false,
+      "pinned_top_bar": false,
+      "cli_hint": "Ctrl+Shift+D",
+      "description": "Detach or re-dock the native CLI onto a second monitor for dual-screen workflows.",
+      "ipc_command": {
+        "action": "OPEN_APP",
+        "payload": {
+          "app_id": "action:popout"
+        }
+      }
+    }
+  ],
+  "rome_os": {
+    "active_workspace": "desktop",
+    "view_mode": "deck",
+    "mounted": false,
+    "rome_online": false,
+    "workspaces": [
+      {
+        "id": "desktop",
+        "label": "Desktop",
+        "role_cue": "Rome TOS Stage",
+        "atk_name": "gem-rome:desktop",
+        "ipc_command": {
+          "action": "OPEN_ROME_WORKSPACE",
+          "payload": {
+            "workspace": "desktop"
+          }
+        }
+      },
+      {
+        "id": "gemz",
+        "label": "4-OS Control",
+        "role_cue": "Unified 4-OS",
+        "atk_name": "gem-rome:gemz",
+        "ipc_command": {
+          "action": "OPEN_ROME_WORKSPACE",
+          "payload": {
+            "workspace": "gemz"
+          }
+        }
+      },
+      {
+        "id": "sunburst",
+        "label": "Sunburst",
+        "role_cue": "Baobab Ring",
+        "atk_name": "gem-rome:sunburst",
+        "ipc_command": {
+          "action": "OPEN_ROME_WORKSPACE",
+          "payload": {
+            "workspace": "sunburst"
+          }
+        }
+      },
+      {
+        "id": "frontier",
+        "label": "Frontier",
+        "role_cue": "Studio :8780",
+        "atk_name": "gem-rome:frontier",
+        "ipc_command": {
+          "action": "OPEN_ROME_WORKSPACE",
+          "payload": {
+            "workspace": "frontier"
+          }
+        }
+      },
+      {
+        "id": "zoeverse",
+        "label": "9 Sisters",
+        "role_cue": "Realms & Voice",
+        "atk_name": "gem-rome:zoeverse",
+        "ipc_command": {
+          "action": "OPEN_ROME_WORKSPACE",
+          "payload": {
+            "workspace": "zoeverse"
+          }
+        }
+      },
+      {
+        "id": "pixel7",
+        "label": "Pixel 7",
+        "role_cue": "ARM64 /dev/fb0",
+        "atk_name": "gem-rome:pixel7",
+        "ipc_command": {
+          "action": "OPEN_ROME_WORKSPACE",
+          "payload": {
+            "workspace": "pixel7"
+          }
+        }
+      }
+    ]
+  },
+  "comms": {
+    "contract": "gem-comms-room/v2.0",
+    "loopback_only": true,
+    "mounted": false
+  },
+  "workspaces": [
+    {
+      "index": 0,
+      "page": "canvas",
+      "active_app_id": "",
+      "is_empty": false,
+      "active": true
+    },
+    {
+      "index": 1,
+      "page": "",
+      "active_app_id": "",
+      "is_empty": true,
+      "active": false
+    }
+  ],
+  "valid_actions": [
+    {
+      "action": "OPEN_APP",
+      "payload": {
+        "app_id": "canvas"
+      },
+      "atk_name": "gem-nav:back-canvas",
+      "label": "Return to Canvas"
+    },
+    {
+      "action": "OPEN_APP",
+      "payload": {
+        "app_id": "browser"
+      },
+      "atk_name": "gem-dock:browser",
+      "label": "Open Browser"
+    },
+    {
+      "action": "OPEN_APP",
+      "payload": {
+        "app_id": "action:gemz_os"
+      },
+      "atk_name": "gem-dock:action:gemz_os",
+      "label": "Open Rome OS"
+    },
+    {
+      "action": "RESOLVE_INTENT",
+      "payload": {
+        "goal": "<natural language intent>",
+        "auto_commit": true
+      },
+      "atk_name": "gem-nav:spotlight",
+      "label": "Kloster A_tau=1 Intent Jump"
+    }
+  ],
+  "page_harmony": {
+    "pages_total": 7,
+    "all_pages_total": 63,
+    "all_page_atk_roots": [
+      "gem-page:canvas",
+      "gem-page:live",
+      "gem-page:dashboard",
+      "gem-page:graphs",
+      "gem-page:wordchart",
+      "gem-page:decks",
+      "gem-page:systat",
+      "gem-page:publisher",
+      "gem-page:artline",
+      "gem-page:draw",
+      "gem-page:vdi",
+      "gem-page:scan",
+      "gem-page:first_word",
+      "gem-page:sid_debug",
+      "gem-page:app_library",
+      "gem-page:idea_vault",
+      "gem-page:capture",
+      "gem-page:help",
+      "gem-page:live_monitor",
+      "gem-page:presentation_team",
+      "gem-page:optics",
+      "gem-page:automaton",
+      "gem-page:sunburst",
+      "gem-page:discordance",
+      "gem-page:evaluate",
+      "gem-page:intercept",
+      "gem-page:repeater",
+      "gem-page:fuzzer",
+      "gem-page:research",
+      "gem-page:rack",
+      "gem-page:rome_os",
+      "gem-page:cern_hci",
+      "gem-page:storage",
+      "gem-page:terminal",
+      "gem-page:zoe",
+      "gem-page:research_partner",
+      "gem-page:lume",
+      "gem-page:dr_suite",
+      "gem-page:antigravity",
+      "gem-page:claude",
+      "gem-page:codex",
+      "gem-page:safeconvert",
+      "gem-page:ablation",
+      "gem-page:everyome",
+      "gem-page:oreilly_learn",
+      "gem-page:huggingface",
+      "gem-page:github",
+      "gem-page:model_safety",
+      "gem-page:app_store",
+      "gem-page:software_updater",
+      "gem-page:profiles",
+      "gem-page:cac_verifier",
+      "gem-page:files",
+      "gem-page:clock",
+      "gem-page:calendar",
+      "gem-page:excel",
+      "gem-page:os_apps",
+      "gem-page:logs",
+      "gem-page:characters",
+      "gem-page:fonts",
+      "gem-page:comms",
+      "gem-page:tracking",
+      "gem-page:settings"
+    ],
+    "zero_blind_pages": true,
+    "all_harmonized": true,
+    "atk_root_collisions": 0,
+    "target_ink_rho": 0.382,
+    "pages": [
+      {
+        "page_id": "live",
+        "bp_stack_name": "live",
+        "zone": "inspect",
+        "atk_root": "gem-page:live",
+        "primary_atk_controls": [
+          "gem-live:chips",
+          "gem-live:inspector",
+          "gem-live:view-menu"
+        ],
+        "control_count": 3,
+        "miller_ok": true,
+        "breathing_ok": true,
+        "padding_px": 12,
+        "spacing_px": 10
+      },
+      {
+        "page_id": "dashboard",
+        "bp_stack_name": "dashboard",
+        "zone": "inspect",
+        "atk_root": "gem-page:dashboard",
+        "primary_atk_controls": [
+          "gem-dashboard:open-graphs",
+          "gem-dashboard:open-wordchart",
+          "gem-dashboard:open-decks"
+        ],
+        "control_count": 3,
+        "miller_ok": true,
+        "breathing_ok": true,
+        "padding_px": 12,
+        "spacing_px": 10
+      },
+      {
+        "page_id": "optics",
+        "bp_stack_name": "optics",
+        "zone": "inspect",
+        "atk_root": "gem-page:optics",
+        "primary_atk_controls": [
+          "gem-optics:canvas"
+        ],
+        "control_count": 1,
+        "miller_ok": true,
+        "breathing_ok": true,
+        "padding_px": 12,
+        "spacing_px": 10
+      },
+      {
+        "page_id": "models",
+        "bp_stack_name": "rack",
+        "zone": "operate",
+        "atk_root": "gem-page:models",
+        "primary_atk_controls": [
+          "gem-models:search",
+          "gem-models:source",
+          "gem-models:view-toggle"
+        ],
+        "control_count": 3,
+        "miller_ok": true,
+        "breathing_ok": true,
+        "padding_px": 12,
+        "spacing_px": 10
+      },
+      {
+        "page_id": "evals",
+        "bp_stack_name": "research",
+        "zone": "secure",
+        "atk_root": "gem-page:evals",
+        "primary_atk_controls": [
+          "gem-evals:status"
+        ],
+        "control_count": 1,
+        "miller_ok": true,
+        "breathing_ok": true,
+        "padding_px": 12,
+        "spacing_px": 10
+      },
+      {
+        "page_id": "intercept",
+        "bp_stack_name": "intercept",
+        "zone": "secure",
+        "atk_root": "gem-page:intercept",
+        "primary_atk_controls": [
+          "gem-intercept:switch",
+          "gem-intercept:drawer"
+        ],
+        "control_count": 2,
+        "miller_ok": true,
+        "breathing_ok": true,
+        "padding_px": 12,
+        "spacing_px": 10
+      },
+      {
+        "page_id": "systat",
+        "bp_stack_name": "systat",
+        "zone": "operate",
+        "atk_root": "gem-page:systat",
+        "primary_atk_controls": [
+          "gem-systat:tab-spine",
+          "gem-spine:syscall-combo",
+          "gem-spine:run-syscall",
+          "gem-spine:corpus-entry",
+          "gem-spine:corpus-search"
+        ],
+        "control_count": 5,
+        "miller_ok": true,
+        "breathing_ok": true,
+        "padding_px": 12,
+        "spacing_px": 10
+      }
+    ]
+  },
+  "spatial_audit": {
+    "contract": "gem-enterprise-spatial-shell/v3.0",
+    "laws_total": 9,
+    "laws_passed_count": 9,
+    "laws": {
+      "law1_kloster_hick": true,
+      "law2_fitts_constancy_dock": true,
+      "law3_gestalt_golden": true,
+      "law4_nav_diameter": true,
+      "law5_dual_channel_bijection": true,
+      "law6_whitespace_breathing": true,
+      "law7_spatial_constancy": true,
+      "law8_foveal_wasserstein": true,
+      "law9_kolmogorov_ai_elegance": true
+    },
+    "sister_law_map": {
+      "law1_kloster_hick": "Sage (-1, 1)",
+      "law2_fitts_constancy_dock": "Tosi (1, -1)",
+      "law3_gestalt_golden": "Gemma (0, -1)",
+      "law4_nav_diameter": "Tetra (1, 0)",
+      "law5_dual_channel_bijection": "Zoe (0, 0)",
+      "law6_whitespace_breathing": "Flora (-2, 1)",
+      "law7_spatial_constancy": "Eliza (0, 1)",
+      "law8_foveal_wasserstein": "Lumen (-1, 0)",
+      "law9_kolmogorov_ai_elegance": "Mono (2, -1)"
+    },
+    "all_invariants_passed": true,
+    "j_nav": 0.7584,
+    "gestalt": {
+      "intra_gap_px": 16.0,
+      "inter_gap_px": 36.0,
+      "gamma_gestalt": 2.25,
+      "phi_threshold": 1.618,
+      "passes_golden_separation": true
+    },
+    "navigation_graph": {
+      "total_reachable_targets": 75,
+      "rome_workspace_count": 6,
+      "rome_miller_ok": true,
+      "visual_diameter_hops": 2,
+      "ai_direct_diameter_hops": 1,
+      "mean_visual_hops": 1.84,
+      "mean_ai_hops": 1.0,
+      "bounded_diameter_ok": true
+    },
+    "breathing": {
+      "ink_coverage_rho": 0.3642,
+      "negative_space_ratio": 0.6358,
+      "golden_target_rho": 0.382,
+      "breathing_score": 0.992,
+      "corridor_ok": true,
+      "type_ratios": [
+        1.2857,
+        1.2174
+      ],
+      "octave_in_3_ref": 1.2599,
+      "type_scale_ok": true,
+      "passes_breathing_law": true
+    },
+    "constancy": {
+      "kappa_anchor": 1.0,
+      "js_divergence": 0.0,
+      "max_shift_px": 0.0,
+      "constancy_score": 1.0,
+      "passes_constancy_law": true
+    },
+    "foveal_scanpath": {
+      "foveal_origin_px": [
+        640.0,
+        325.6
+      ],
+      "wasserstein_w1_norm": 0.1592,
+      "bilateral_torque": 0.0,
+      "passes_scanpath_energy": true,
+      "passes_bilateral_symmetry": true,
+      "passes_foveal_law": true
+    },
+    "ai_elegance": {
+      "ai_elegance_score": 1.0,
+      "collision_rate": 0.0,
+      "bijection_ratio": 1.0,
+      "mean_role_cue_words": 2.17,
+      "rule_of_3_self_similar": true,
+      "rome_on_center_axis": true,
+      "passes_ai_elegance_law": true
+    },
+    "miller_lane_counts": {
+      "inspect": 6,
+      "operate": 6,
+      "secure": 6
+    },
+    "miller_lanes_ok": true,
+    "dock_count": 7,
+    "dock_miller_ok": true,
+    "duplicate_zone_ids": [],
+    "no_duplicate_settings_in_core": true,
+    "min_target_px": 54.0,
+    "fitts_floor_ok": true,
+    "expected_fitts_id_bits": 1.8309,
+    "kloster_hick": {
+      "a_tau": 1,
+      "phi_4": 0.880005,
+      "t_decide_s": 0.35,
+      "entropy_bits": 0.73691
+    },
+    "accent_ink_ratio": 0.08,
+    "zero_blind_core_pages": true,
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "08ee48e479e921cc40466a3f4014664060f7e47f268ce5c86e16af9e3f44a4932be7b1638978aff7b86cf60182e34366"
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "421a80b3d8550d63373986580ef774902c48c46d1fedb125a1c95c57049c3e66e169e434b88fceee26c8c3e76c46b74f",
+  "kernel_state": {
+    "contract": "cpm-mpm-flexos-rtm/v1",
+    "processes_count": 0,
+    "queues_count": 0,
+    "consoles_count": 4,
+    "open_locks": 0,
+    "tick": 0
+  }
+}

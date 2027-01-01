@@ -1,0 +1,48 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-30T23:36:14Z",
+  "method": "slerp",
+  "architecture": "qwen35",
+  "n_isotopes": 2,
+  "isotopes": [
+    {
+      "name": "cli-a",
+      "path": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_a.gguf",
+      "weight": 0.5,
+      "mean_cos_to_merged": 0.680127
+    },
+    {
+      "name": "cli-b",
+      "path": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_b.gguf",
+      "weight": 0.5,
+      "mean_cos_to_merged": 0.675895
+    }
+  ],
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner/cli-smoke-partner-brain-qwen35-v1-Q8_0.gguf",
+  "out_bytes": 736,
+  "out_sha384": "ca61738db0a10e4f57dd419db5a7dd63c1455a96aa2fe863b0632dac973154593345006944a0d4cad37d048d852cabda",
+  "total_tensors": 2,
+  "merged_tensors": 2,
+  "passthrough_tensors": 0,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_rms_ratio": 1.023753,
+  "elapsed_s": 0.0,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "f7cd0773f1c1fbc4db4dcd809a1f1ff3ec00a4a986262b1a3e2a72a8295d401bc89463dde7ca872070040c058dfe4d55",
+  "quantization": {
+    "skipped": true,
+    "quant_type": "Q8_0"
+  }
+}

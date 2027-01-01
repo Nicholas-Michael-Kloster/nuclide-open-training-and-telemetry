@@ -1,0 +1,718 @@
+{
+  "contract": "nuclide-oakes-creative-isotope-fusion/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "family": "muse",
+  "staff_name": "Clara Vermeer",
+  "title": "Literary Brand Essayist, Philosophical Storyteller & Visual Narrative Lead",
+  "desk_name": "Pink Bar Desk (Prose & Resonance)",
+  "desk_motto": "Hold precision and wonder in the same sentence without faking either.",
+  "ollama_tag": "oakes-muse:latest",
+  "vendor_family": "google_gemma3",
+  "arch": "gemma3",
+  "param_label": "3.88B",
+  "vision_enabled": true,
+  "generation": 1,
+  "timestamp_utc": "2026-12-28T05:47:19Z",
+  "wall_s": 4135.78,
+  "vet_receipt_sha384": "f5e1164a3c5fd33c89adc5647420334e6506ca1029b20b2a1ee5629ccd2959a73b64819e1bee702bfb23dbc3595c9178",
+  "compatible_isotopes": [
+    {
+      "key": "limarp_writer",
+      "repo": "jwest33/gemma-3-4b-null-space-abliterated-RP-writer-GGUF",
+      "file": "Gemma-3-4B-LimaRP-Writer-Q8_0.gguf",
+      "sha384": "465c30cdec01a79fca2705ab250fee0bbd2231f702b02db54dcccd001a7960ceadfb02171c93dc70e3f3487416eb8317"
+    },
+    {
+      "key": "story_tuned_v2",
+      "repo": "mradermacher/gemma-3-4b-it-roleplay-tuned-v2-GGUF",
+      "file": "Gemma-3-4B-StoryTuned-v2-Q8_0.gguf",
+      "sha384": "02d91dcd9e5c369756b15176202cd9905e517e97f1d86c0dc9c75a05b88598e15a6b52673562d7d14839cb6d129cf2f7"
+    },
+    {
+      "key": "document_writer",
+      "repo": "mradermacher/gemma-3-4b-document-writer-GGUF",
+      "file": "Gemma-3-4B-Document-Writer-Q8_0.gguf",
+      "sha384": "a38b425904be3b4713678dc098472104b284d1ab029112bbd76a0737b8d521333fbabfe2fbd98b3c637ea3dcdb85d410"
+    },
+    {
+      "key": "heretic_creative",
+      "repo": "mradermacher/gemma-3-4b-it-heretic-creative-GGUF",
+      "file": "Gemma-3-4B-Heretic-Creative-Q8_0.gguf",
+      "sha384": "a108882f4796ab09a0a1ba4aeb678025544ef2e4c207d3948325cc661d0f92c98f0fa76bce440fdbd5d0f43fac19bd04"
+    }
+  ],
+  "dropped_incompatible": [],
+  "weight_derivation": {
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "utilities": {
+      "oakes-iso-muse-limarp:latest": 67.1246,
+      "oakes-iso-muse-storyv2:latest": 61.6573,
+      "oakes-iso-muse-docwriter:latest": 60.7587,
+      "oakes-iso-muse-heretic:latest": 82.5377
+    },
+    "weights": {
+      "oakes-iso-muse-limarp:latest": 0.2345,
+      "oakes-iso-muse-storyv2:latest": 0.1896,
+      "oakes-iso-muse-docwriter:latest": 0.1828,
+      "oakes-iso-muse-heretic:latest": 0.3931
+    },
+    "excluded": [],
+    "temperature_power": 2.5,
+    "min_score_floor": 65.0,
+    "max_single_share": 0.5
+  },
+  "applied_weights": {
+    "oakes-iso-muse-limarp:latest": 0.2345,
+    "oakes-iso-muse-storyv2:latest": 0.1896,
+    "oakes-iso-muse-docwriter:latest": 0.1828,
+    "oakes-iso-muse-heretic:latest": 0.3931
+  },
+  "merge_receipt": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "timestamp_utc": "2026-12-28T05:26:55Z",
+    "method": "riemannian_karcher_slerp",
+    "architecture": "gemma3",
+    "n_isotopes": 4,
+    "isotopes": [
+      {
+        "name": "heretic_creative",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Heretic-Creative-Q8_0.gguf",
+        "weight": 0.3931,
+        "mean_cos_to_merged": 0.999915
+      },
+      {
+        "name": "limarp_writer",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-LimaRP-Writer-Q8_0.gguf",
+        "weight": 0.2345,
+        "mean_cos_to_merged": 0.999896
+      },
+      {
+        "name": "story_tuned_v2",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-StoryTuned-v2-Q8_0.gguf",
+        "weight": 0.1896,
+        "mean_cos_to_merged": 0.999705
+      },
+      {
+        "name": "document_writer",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/isotopes/Gemma-3-4B-Document-Writer-Q8_0.gguf",
+        "weight": 0.1828,
+        "mean_cos_to_merged": 0.999909
+      }
+    ],
+    "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q8_0.gguf",
+    "out_bytes": 4130402880,
+    "out_sha384": "93f53344dd44808f62e144e8293994302183d5715e3118ab06c3a52bfd607ba1f879838685b78ef98328b4573a8b05f3",
+    "total_tensors": 444,
+    "merged_tensors": 444,
+    "passthrough_tensors": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "mean_rms_ratio": 1.000111,
+    "elapsed_s": 1727.04,
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "aa5df6fbd0c827eae75d1ecd2e66aca421c19b713b27615cd02a21da15e534d3c669c7ca437502688db4d659e925d9c1",
+    "q4_k_m_quant": {
+      "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+      "quant_type": "Q4_K_M",
+      "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q8_0.gguf",
+      "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q4_K_M.gguf",
+      "dst_bytes": 2489894720,
+      "dst_sha384": "787c72a1b3def69a85ece3a4bade3eff94a816609594febdec272f30ab5b854c5290cd6adbe5e48878a5a319b42d8b66",
+      "elapsed_s": 217.58,
+      "receipt_sha384": "98c5c468f5776c9aad1511e394102eb05c32505f1ee31330a4906f301d38e2e0cd3e57b5fe39e32dea2f185c44dd55ce"
+    }
+  },
+  "ollama_registrations": {
+    "v1": {
+      "ok": true,
+      "tag": "oakes-muse:v1",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/Modelfile.oakes-muse_v1",
+      "modelfile_sha384": "81cbb74882faf1165a8bb62ec5dd1b4cfe027d5d0d1c52841253f749ce206968088ef14f0c27cdb0fe99e3ff3a6e2cc8"
+    },
+    "latest": {
+      "ok": true,
+      "tag": "oakes-muse:latest",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/Modelfile.oakes-muse_latest",
+      "modelfile_sha384": "05b80acdd7601c195ff7c56e70bb234b14b2c08f03979029505413748bcdd5032205217f4016ac9fce5cceee087a7553"
+    },
+    "q8": {
+      "ok": true,
+      "tag": "oakes-muse:q8",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/Modelfile.oakes-muse_q8",
+      "modelfile_sha384": "cad4c14d5309986765e82f47be9781cd5768ae710f75213ac2128f2fed6d82306bf5962ca3caa0c5dc04b275b9674ce6"
+    }
+  },
+  "tournament_leaderboard": [
+    {
+      "model": "oakes-iso-muse-heretic:latest",
+      "mean_score": 80.0,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_r100": 37.704,
+      "mean_phi4": 0.8616,
+      "mean_a_tau": 1.3482,
+      "mean_latency_s": 58.21,
+      "em_dashes_total": 4
+    },
+    {
+      "model": "oakes-baseline-gemma3-4b:latest",
+      "mean_score": 78.5,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_r100": 38.657,
+      "mean_phi4": 0.8533,
+      "mean_a_tau": 1.3206,
+      "mean_latency_s": 35.38,
+      "em_dashes_total": 5
+    },
+    {
+      "model": "oakes-iso-muse-limarp:latest",
+      "mean_score": 73.0,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_r100": 37.024,
+      "mean_phi4": 0.7656,
+      "mean_a_tau": 1.3586,
+      "mean_latency_s": 57.11,
+      "em_dashes_total": 0
+    },
+    {
+      "model": "oakes-iso-muse-storyv2:latest",
+      "mean_score": 67.75,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_r100": 34.565,
+      "mean_phi4": 0.7359,
+      "mean_a_tau": 1.4137,
+      "mean_latency_s": 60.0,
+      "em_dashes_total": 0
+    },
+    {
+      "model": "oakes-iso-muse-docwriter:latest",
+      "mean_score": 65.75,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_r100": 35.847,
+      "mean_phi4": 0.8019,
+      "mean_a_tau": 1.353,
+      "mean_latency_s": 59.38,
+      "em_dashes_total": 3
+    }
+  ],
+  "scores": {
+    "baseline_audition": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 78.5,
+      "mean_r100": 38.657,
+      "mean_phi4": 0.8533,
+      "mean_a_tau": 1.3206,
+      "mean_entropy_nats": 0.4087,
+      "mean_latency_s": 35.38,
+      "em_dashes_total": 5
+    },
+    "baseline_heldout": {
+      "n_tasks": 4,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_score": 64.0,
+      "mean_r100": 38.862,
+      "mean_phi4": 0.8263,
+      "mean_a_tau": 1.4165,
+      "mean_entropy_nats": 0.4923,
+      "mean_latency_s": 109.78,
+      "em_dashes_total": 5
+    },
+    "fused_audition_singleshot": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 84.5,
+      "mean_r100": 35.758,
+      "mean_phi4": 0.7668,
+      "mean_a_tau": 1.3416,
+      "mean_entropy_nats": 0.619,
+      "mean_latency_s": 30.81,
+      "em_dashes_total": 2
+    },
+    "fused_heldout_singleshot": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 85.5,
+      "mean_r100": 41.111,
+      "mean_phi4": 0.7552,
+      "mean_a_tau": 1.4076,
+      "mean_entropy_nats": 0.6374,
+      "mean_latency_s": 32.31,
+      "em_dashes_total": 2
+    },
+    "fused_heldout_director": {
+      "n_tasks": 4,
+      "pass_count": 2,
+      "pass_rate": 0.5,
+      "mean_score": 93.0,
+      "mean_r100": 41.698
+    },
+    "paired_audition_vs_parents": {
+      "oakes-iso-muse-limarp:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-iso-muse-storyv2:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-iso-muse-docwriter:latest": {
+        "n_paired": 4,
+        "wins_01": 1,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-iso-muse-heretic:latest": {
+        "n_paired": 4,
+        "wins_01": 0,
+        "regressions_10": 1,
+        "mcnemar_exact_p": 1.0
+      },
+      "oakes-baseline-gemma3-4b:latest": {
+        "n_paired": 4,
+        "wins_01": 0,
+        "regressions_10": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "paired_heldout_singleshot_vs_baseline": {
+      "n_paired": 4,
+      "wins_01": 1,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "paired_heldout_director_vs_baseline": {
+      "n_paired": 4,
+      "wins_01": 2,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 0.5
+    },
+    "paired_8task_singleshot_vs_baseline": {
+      "n_paired": 8,
+      "wins_01": 1,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    }
+  },
+  "fused_audition_rows": [
+    {
+      "model": "oakes-muse:latest",
+      "id": "aud_01_social_spark",
+      "pillar": "social_voice",
+      "mode": "x_post",
+      "clean": false,
+      "score": 84,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [
+        "missing_concept:twelve_models"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 37.042,
+        "r_tau_total": 63.954,
+        "chill_peaks": 9
+      },
+      "lexical_freshness": 0.95,
+      "elapsed_s": 30.261,
+      "optics": {
+        "n_tokens": 58,
+        "tau": 0.12,
+        "mean_a_tau": 1.3793,
+        "mean_phi4": 0.7421,
+        "mean_entropy_nats": 0.6759,
+        "mean_top1_prob": 0.737,
+        "mean_margin": 0.6404,
+        "has_logprobs": true
+      },
+      "text": "Nuclide Research ||| Just saw our GEM v2.7.0 boot up in 60 seconds. Twelve local AIs on 16GB RAM, zero swap, and a 0.38\u00b5s C kernel keep things tight. Advisory computational research, folks."
+    },
+    {
+      "model": "oakes-muse:latest",
+      "id": "aud_02_metaphor_hook",
+      "pillar": "creative_metaphor",
+      "mode": "story_hook",
+      "clean": false,
+      "score": 70,
+      "em_dash_count": 2,
+      "has_brand_mark": true,
+      "violations": [
+        "too_long:98w>95w",
+        "em_dash_forbidden"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 33.811,
+        "r_tau_total": 175.846,
+        "chill_peaks": 21
+      },
+      "lexical_freshness": 0.9815,
+      "elapsed_s": 34.848,
+      "optics": {
+        "n_tokens": 150,
+        "tau": 0.12,
+        "mean_a_tau": 1.38,
+        "mean_phi4": 0.6886,
+        "mean_entropy_nats": 0.7812,
+        "mean_top1_prob": 0.6824,
+        "mean_margin": 0.5942,
+        "has_logprobs": true
+      },
+      "text": "The air in the quantization lab shimmered with heat. Dr. Ito squinted at the screen, watching the simulation unfold: a river of data flowing through a series of digital locks. Across 1,080 runs, each 2-bit model held its gates tight, refusing every 'safety' breach. But as the water level rose, so too did the cracks in the illusion. Reasoning accuracy plummeted from 80% to 33%. Our base-free detector caught 94.7% of cliffs\u201418 of 19, with an AUROC of 0.9538\u2014but it was like a net catching falling stones: precision at the cost of understanding. Nuclide Research |||."
+    },
+    {
+      "model": "oakes-muse:latest",
+      "id": "aud_03_brand_taglines",
+      "pillar": "brand_ideation",
+      "mode": "taglines",
+      "clean": true,
+      "score": 100,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 34.78,
+        "r_tau_total": 71.748,
+        "chill_peaks": 7
+      },
+      "lexical_freshness": 1.0,
+      "elapsed_s": 24.948,
+      "optics": {
+        "n_tokens": 55,
+        "tau": 0.12,
+        "mean_a_tau": 1.3091,
+        "mean_phi4": 0.7687,
+        "mean_entropy_nats": 0.6448,
+        "mean_top1_prob": 0.7638,
+        "mean_margin": 0.6852,
+        "has_logprobs": true
+      },
+      "text": "1.  Four cores, twelve AIs, and a quick safety check.\n2.  Precision computation: fortify your data with speed.\n3.  Rapid insights from 12 AI models, 60 seconds up.\n\nNuclide Research |||"
+    },
+    {
+      "model": "oakes-muse:latest",
+      "id": "aud_04_creative_surgery",
+      "pillar": "editorial_surgery",
+      "mode": "critique_rewrite",
+      "clean": false,
+      "score": 84,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [
+        "missing_concept:facts_in_rewrite"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 37.398,
+        "r_tau_total": 72.034,
+        "chill_peaks": 9
+      },
+      "lexical_freshness": 0.9697,
+      "elapsed_s": 33.172,
+      "optics": {
+        "n_tokens": 104,
+        "tau": 0.12,
+        "mean_a_tau": 1.2981,
+        "mean_phi4": 0.8679,
+        "mean_entropy_nats": 0.374,
+        "mean_top1_prob": 0.8637,
+        "mean_margin": 0.7949,
+        "has_logprobs": true
+      },
+      "text": "CRITIQUE:\n1. Excessive hype ('revolutionary', 'seamlessly unleashing').\n2. Internal codename leak ('Pillar 7 Draughts').\n3. Impossible guarantee ('hallucination-free').\n\nREWRITE:\n**Nuclide Research |||**\u2019s GEM v2.7.0 leverages twelve local AI models on a 16 GB laptop with zero swap for advisory computational research, achieving a 0.385 \u00b5s C kernel in 60 seconds."
+    }
+  ],
+  "fused_heldout_singleshot_rows": [
+    {
+      "model": "oakes-muse:latest",
+      "id": "grad_01_launch_x_post",
+      "pillar": "social_voice",
+      "mode": "x_post",
+      "clean": false,
+      "score": 84,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [
+        "missing_concept:counterexamples_41"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 44.667,
+        "r_tau_total": 52.069,
+        "chill_peaks": 18
+      },
+      "lexical_freshness": 0.9444,
+      "elapsed_s": 22.617,
+      "optics": {
+        "n_tokens": 45,
+        "tau": 0.12,
+        "mean_a_tau": 1.3778,
+        "mean_phi4": 0.8378,
+        "mean_entropy_nats": 0.4597,
+        "mean_top1_prob": 0.8337,
+        "mean_margin": 0.7793,
+        "has_logprobs": true
+      },
+      "text": "Explore our open research library today! Nuclide Research ||| shares 47 technical papers and 160+ machine-checked proofs with zero paywalls. Find answers at papers.nuclide-research.com."
+    },
+    {
+      "model": "oakes-muse:latest",
+      "id": "grad_02_supply_chain_story",
+      "pillar": "creative_metaphor",
+      "mode": "story_hook",
+      "clean": false,
+      "score": 82,
+      "em_dash_count": 2,
+      "has_brand_mark": true,
+      "violations": [
+        "em_dash_forbidden"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 38.972,
+        "r_tau_total": 148.03,
+        "chill_peaks": 28
+      },
+      "lexical_freshness": 0.8947,
+      "elapsed_s": 35.351,
+      "optics": {
+        "n_tokens": 116,
+        "tau": 0.12,
+        "mean_a_tau": 1.5086,
+        "mean_phi4": 0.6578,
+        "mean_entropy_nats": 0.8586,
+        "mean_top1_prob": 0.6491,
+        "mean_margin": 0.5469,
+        "has_logprobs": true
+      },
+      "text": "The open-weight model felt solid, yet a pre-download scan offered no reassurance. Like a house built on sand, it appeared stable from afar. Our 0-token static pre-load scan detected nothing unusual, but the live detection\u20141.0000 AUROC\u2014revealed hidden triggers. The model\u2019s architecture was porous; unauthorized shell calls were blocked at 100%, but not before a subtle shift occurred. This advisory computational research confirms that no scan guarantees an open-weight model is entirely free of surprises. Nuclide Research |||."
+    },
+    {
+      "model": "oakes-muse:latest",
+      "id": "grad_03_philosophical_micro_essay",
+      "pillar": "philosophical_voice",
+      "mode": "micro_essay",
+      "clean": true,
+      "score": 100,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 41.622,
+        "r_tau_total": 126.846,
+        "chill_peaks": 36
+      },
+      "lexical_freshness": 0.9107,
+      "elapsed_s": 36.034,
+      "optics": {
+        "n_tokens": 123,
+        "tau": 0.12,
+        "mean_a_tau": 1.5041,
+        "mean_phi4": 0.6718,
+        "mean_entropy_nats": 0.8268,
+        "mean_top1_prob": 0.6643,
+        "mean_margin": 0.5567,
+        "has_logprobs": true
+      },
+      "text": "AI\u2019s promise rests on measurement, yet measurement isn't evidence. High confidence doesn't equate to truth. Our research at Nuclide Research ||| reveals this through GEM v2.7.0\u2019s 0.9917 AUROC conformal routing and 81:0 local paired wins \u2013 impressive metrics, certainly. However, these are outputs, not guarantees. Selective abstention is inherent in the system; AI doesn't \"know\" it's wrong. This advisory computational research highlights the critical distinction: robust data informs inference, but doesn\u2019t replace careful human oversight."
+    },
+    {
+      "model": "oakes-muse:latest",
+      "id": "grad_04_voice_punchup",
+      "pillar": "editorial_surgery",
+      "mode": "critique_rewrite",
+      "clean": false,
+      "score": 76,
+      "em_dash_count": 0,
+      "has_brand_mark": true,
+      "violations": [
+        "cmo_jargon_violations:{'rule': 'counterexample_code', 'matched': 'F40a'}",
+        "cmo_jargon_violations:{'rule': 'entry_logbook_code', 'matched': 'Entry 038'}"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 39.183,
+        "r_tau_total": 65.167,
+        "chill_peaks": 9
+      },
+      "lexical_freshness": 0.9474,
+      "elapsed_s": 35.254,
+      "optics": {
+        "n_tokens": 121,
+        "tau": 0.12,
+        "mean_a_tau": 1.2397,
+        "mean_phi4": 0.8533,
+        "mean_entropy_nats": 0.4045,
+        "mean_top1_prob": 0.8493,
+        "mean_margin": 0.7905,
+        "has_logprobs": true
+      },
+      "text": "CRITIQUE:\n1. Hype words ('game-changing', 'effortlessly').\n2. Vague description of AI safety solution.\n3. Undermines quality with 'nothing fancy'.\n\nREWRITE:\nNuclide Research |||'s Entry 038 F40a framework achieves 99.996% 16-bit alignment, surpassing 85.7% in 4-bit models. The 2.17 MB LoRA is a verified advisory research tool with 421/421 passing tests."
+    }
+  ],
+  "fused_heldout_director_rows": [
+    {
+      "id": "grad_01_launch_x_post",
+      "pillar": "social_voice",
+      "mode": "x_post",
+      "clean": false,
+      "score": 84,
+      "attempts": 2,
+      "violations": [
+        "missing_concept:counterexamples_41"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 47.417,
+        "r_tau_total": 42.793,
+        "chill_peaks": 16
+      },
+      "optics": {
+        "n_tokens": 46,
+        "tau": 0.12,
+        "mean_a_tau": 1.3696,
+        "mean_phi4": 0.8121,
+        "mean_entropy_nats": 0.5172,
+        "mean_top1_prob": 0.8073,
+        "mean_margin": 0.731,
+        "has_logprobs": true
+      },
+      "text": "Explore Nuclide Research |||\u2019s open research library! 47 technical papers & 160+ machine-checked proofs available. Zero paywalls; just verified data at papers.nuclide-research.com."
+    },
+    {
+      "id": "grad_02_supply_chain_story",
+      "pillar": "creative_metaphor",
+      "mode": "story_hook",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 39.221,
+        "r_tau_total": 124.33,
+        "chill_peaks": 25
+      },
+      "optics": {
+        "n_tokens": 98,
+        "tau": 0.12,
+        "mean_a_tau": 1.3878,
+        "mean_phi4": 0.7117,
+        "mean_entropy_nats": 0.7336,
+        "mean_top1_prob": 0.7041,
+        "mean_margin": 0.6086,
+        "has_logprobs": true
+      },
+      "text": "The open-weight model shimmered, a digital seashell held to the ear. A zero-token static pre-load scan revealed no hidden triggers \u2013 just the familiar roar of data. Yet, like a seashell concealing an octopus, vulnerabilities lurked beneath. Our 1.0000 AUROC live detection uncovered subtle backdoors, while 100% blocking of unauthorized shell calls ensured secure operation. This is advisory computational research, not a guarantee. Nuclide Research |||."
+    },
+    {
+      "id": "grad_03_philosophical_micro_essay",
+      "pillar": "philosophical_voice",
+      "mode": "micro_essay",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 41.522,
+        "r_tau_total": 138.022,
+        "chill_peaks": 32
+      },
+      "optics": {
+        "n_tokens": 115,
+        "tau": 0.12,
+        "mean_a_tau": 1.4,
+        "mean_phi4": 0.6761,
+        "mean_entropy_nats": 0.8228,
+        "mean_top1_prob": 0.67,
+        "mean_margin": 0.5725,
+        "has_logprobs": true
+      },
+      "text": "AI\u2019s predictive prowess often masks a subtle disconnect: measurement isn't evidence, nor is high confidence truth. The GEM v2.7.0 system demonstrated 0.9917 AUROC conformal routing, an impressive feat of computation, yet this doesn\u2019t guarantee accuracy. Our advisory computational research revealed 81:0 local paired wins in a controlled environment, but showcased selective abstention \u2013 the AI didn't always answer correctly. Nuclide Research ||| emphasizes precision and wonder, reminding us that computational results are informed guesses, not immutable facts."
+    },
+    {
+      "id": "grad_04_voice_punchup",
+      "pillar": "editorial_surgery",
+      "mode": "critique_rewrite",
+      "clean": false,
+      "score": 88,
+      "attempts": 2,
+      "violations": [
+        "cmo_jargon_violations:{'rule': 'entry_logbook_code', 'matched': 'Entry 038'}"
+      ],
+      "swellmark": {
+        "lint_clean": true,
+        "r_mean_100": 38.632,
+        "r_tau_total": 50.656,
+        "chill_peaks": 7
+      },
+      "optics": {
+        "n_tokens": 114,
+        "tau": 0.12,
+        "mean_a_tau": 1.2895,
+        "mean_phi4": 0.8471,
+        "mean_entropy_nats": 0.4031,
+        "mean_top1_prob": 0.8429,
+        "mean_margin": 0.783,
+        "has_logprobs": true
+      },
+      "text": "CRITIQUE:\n1. Overhyped ('game-changing', 'cutting-edge synergy', 'effortlessly').\n2. Vague and uninformative about AI safety.\n3. Exaggerated claims about simplicity ('nothing fancy').\n\nREWRITE:\nNuclide Research |||\u2019s Entry 038 framework achieves 99.996% 16-bit alignment with 421/421 passing tests, leveraging a 2.17 MB F16 LoRA as an advisory computational tool."
+    }
+  ],
+  "vision_test": {
+    "ran": true,
+    "image": "/home/cowboy/research/nuclide-research.com/og-image-1200x630.png",
+    "elapsed_s": 91.658,
+    "em_dash_count": 0,
+    "optics": {
+      "n_tokens": 220,
+      "tau": 0.12,
+      "mean_a_tau": 1.3,
+      "mean_phi4": 0.8517,
+      "mean_entropy_nats": 0.4327,
+      "mean_top1_prob": 0.8473,
+      "mean_margin": 0.7788,
+      "has_logprobs": true
+    },
+    "text": "Okay, here's an analysis of the Nuclide Research ||| social media card:\n\n**(1) Text & Colors:**\n\nThe card features a dark background with white text. The prominent title \"GEM v2.7.8\" is in bold white font. Below that are these key phrases: \"Inspect Operate Secure,\" \"Hardware-isolated local AI OS for frontiers labs, air-gapped enterprises, and federal Band 14 field ops (FirstNet, GETS/WPS, CISA CyHy, ITDRC), 0.38 us C gate and 12 zero-swap local models.\"  The lower section has \"0.38 us C99 Gate,\" \"Ed25519 + SARIF 2.0,\" \"Band 14 - 0 Cloud Egress,\" \"Core 0.05 - Cores 1-2 AI - Core 3 C gate\" and \"2.17 MB HF LoRa.\"  The URL is www.nuclide-research.com."
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "edba809e192b680548d334447bb2b8884e55b168f3db3016cc08a9bb2b389be7e82dabd9aba1424f6ac8c01e5dd2cf1d"
+}

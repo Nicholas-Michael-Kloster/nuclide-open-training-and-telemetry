@@ -1,0 +1,140 @@
+{
+  "all_enrolled": true,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "l5_agi_qualified": false,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "gem-rome-4os-fleet-bridge/v2.0",
+  "core47_rtl_lint": {
+    "ok": null,
+    "skipped": true
+  },
+  "ed25519_ifma": {
+    "available": true,
+    "binary": "/home/cowboy/bin/gem-ed25519-ifma",
+    "crypto_proofs": "CRYPTO_PROOFS: 1*B=PASS  RFC8032_TV1=PASS  ORDER_L_IDENTITY=PASS  0*B=PASS",
+    "fallback_integrity": "SHA-384-chained-WAL",
+    "ifma_4c_bench": "IFMA_4C_32WAY_ED25519 :   163843 scalar_mults/sec  (6.10 us/op amortized, 4C physical!)",
+    "returncode": 0,
+    "rfc8032_pass": true
+  },
+  "enrolled_count": 4,
+  "enrolled_utc": 1798615203,
+  "enrollment_sha384": "389347ec507e0edcda850c5ba5867c0db9fe9990321a74187d4d4aef4813a38273b495125fbc150ad6716e5729925f7b",
+  "fleet_snapshot_sha384": "33fdeb4ac541218fb9e62e163d76e49afda427ac71c9b398b633bac363d0c9223c4ab0e0fa9425d3399f192ca1c47f99",
+  "ledger_path": "/home/cowboy/.local/share/gem-unified-spine/fleet_enrollment.json",
+  "mono_firewall": {
+    "checked_ports": [
+      8766,
+      8770,
+      8774,
+      8780
+    ],
+    "gate": "sister_mono_loopback_firewall",
+    "loopback_ports_verified": [
+      8766,
+      8770,
+      8774,
+      8780
+    ],
+    "non_loopback_exposures": [],
+    "ok": true
+  },
+  "nodes": [
+    {
+      "attestation_mode": "ed25519-ifma+sha384",
+      "auto_flash_allowed": false,
+      "enrolled": true,
+      "label": "Host Linux Symbiotic GEM OS",
+      "mono_firewall_ok": true,
+      "node_id": "host_linux_gem",
+      "node_key_fingerprint_sha384": "8e33d3c933a8cc4f0c0b08e7ace31497",
+      "status": "ONLINE",
+      "traits": {
+        "bpf_lsm": true,
+        "kernel": "7.0.0-56-generic",
+        "landlock": true,
+        "loopback_services": {
+          "frontier_8780": true,
+          "rome_8774": true,
+          "zoe_desktop_8770": true
+        }
+      }
+    },
+    {
+      "attestation_mode": "ed25519-ifma+sha384",
+      "auto_flash_allowed": false,
+      "enrolled": true,
+      "label": "Bare-Metal x86 KVM / UEFI",
+      "mono_firewall_ok": true,
+      "node_id": "baremetal_x86_kvm",
+      "node_key_fingerprint_sha384": "634b589cb1bb36614e4a311a271048ab",
+      "status": "READY_KVM",
+      "traits": {
+        "image_bytes": 101711872,
+        "kvm_device": true,
+        "launcher_ready": true
+      }
+    },
+    {
+      "attestation_mode": "ed25519-ifma+sha384",
+      "auto_flash_allowed": false,
+      "enrolled": true,
+      "label": "Pixel 7 ARM64 Sovereign Node",
+      "mono_firewall_ok": true,
+      "node_id": "pixel7_arm64",
+      "node_key_fingerprint_sha384": "e6010e60f08b142c1176e9caffce0ab2",
+      "status": "USB_ATTACHED",
+      "traits": {
+        "adb_authorized": true,
+        "android_release": "17",
+        "auto_flash_allowed": false,
+        "battery_pct": 100,
+        "battery_temp_c": 16.8,
+        "cpu_abi": "arm64-v8a",
+        "model": "Pixel 7",
+        "usb_attached": true
+      }
+    },
+    {
+      "attestation_mode": "ed25519-ifma+sha384",
+      "auto_flash_allowed": false,
+      "enrolled": true,
+      "label": "RISC-V & Core-47 RTL Silicon",
+      "mono_firewall_ok": true,
+      "node_id": "silicon_riscv_rtl",
+      "node_key_fingerprint_sha384": "e1a9f8848b174c1667a513ddcc6a62e1",
+      "status": "SIM_AND_TB4_READY",
+      "traits": {
+        "rtl_lint_ok": null,
+        "rtl_lint_tool": "verilator",
+        "sv_modules_count": 7,
+        "thunderbolt4_ports": 2
+      }
+    }
+  ],
+  "pixel7_adb": {
+    "adb_available": true,
+    "android_release": "17",
+    "authorized": true,
+    "auto_flash_allowed": false,
+    "battery_pct": 100,
+    "battery_temp_c": 16.8,
+    "build_fingerprint_sha384": "d791c4886f45b2786ffce055",
+    "connected": true,
+    "cpu_abi": "arm64-v8a",
+    "device": "panther",
+    "model": "Pixel 7",
+    "serial_sha384_prefix": "19fa32845a9396b6ed26c6a6"
+  },
+  "ring_lease": {
+    "gem_domain": "ACTIVE",
+    "linux_domain": "ACTIVE"
+  },
+  "targets_total": 4
+}

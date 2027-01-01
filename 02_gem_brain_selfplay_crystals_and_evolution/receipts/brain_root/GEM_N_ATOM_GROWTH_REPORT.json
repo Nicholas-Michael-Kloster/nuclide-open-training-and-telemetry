@@ -1,0 +1,1132 @@
+{
+  "contract": "nuclide-gem-n-atom-substrate/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "c99_gem_n_backend": "c99_libgem_n_tower",
+  "l0_model": "zoe-brain:latest",
+  "l2_peer_models": [
+    {
+      "sister": "sage",
+      "model": "qwen3.5:4b"
+    },
+    {
+      "sister": "mono",
+      "model": "granite4:3b"
+    }
+  ],
+  "n_items": 12,
+  "gen0_raw_l0": {
+    "correct": 5,
+    "accuracy": "5/12",
+    "accuracy_float": 0.4167,
+    "overconfident_errors": 3,
+    "f45a_traps": 0,
+    "lyapunov_energy_v0": 18424,
+    "rows": [
+      {
+        "id": "m01",
+        "domain": "math",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "1608",
+        "l0_probs": [
+          0.999999,
+          1e-06,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "l0_passed": false,
+        "l0_verifier_reason": "numeric_mismatch(got=1608.0, expected=2142.0)",
+        "l0_a_tau": 1,
+        "l0_phi4": 1.0,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": true,
+        "lyapunov_energy": 2730
+      },
+      {
+        "id": "m02",
+        "domain": "math",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "455",
+        "l0_probs": [
+          0.99979,
+          0.000166,
+          3.3e-05,
+          5e-06,
+          3e-06,
+          2e-06
+        ],
+        "l0_passed": false,
+        "l0_verifier_reason": "numeric_mismatch(got=455.0, expected=1240.0)",
+        "l0_a_tau": 1,
+        "l0_phi4": 0.99976,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": true,
+        "lyapunov_energy": 2730
+      },
+      {
+        "id": "m03",
+        "domain": "math",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "71.",
+        "l0_probs": [
+          0.835807,
+          0.164181,
+          6e-06,
+          4e-06,
+          1e-06,
+          0.0
+        ],
+        "l0_passed": false,
+        "l0_verifier_reason": "numeric_mismatch(got=71.0, expected=47.0)",
+        "l0_a_tau": 2,
+        "l0_phi4": 0.83612,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 2618
+      },
+      {
+        "id": "m04",
+        "domain": "math",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "The quadratic equation is x\u00b2 - 17x + 60 = 0. I will use the quadratic formula to find the roots:\n\nx = (-b \u00b1 \u221a(b\u00b2 - 4ac)) / 2a",
+        "l0_probs": [
+          0.905861,
+          0.032665,
+          0.012937,
+          0.010591,
+          0.009285,
+          0.008665,
+          0.019995
+        ],
+        "l0_passed": false,
+        "l0_verifier_reason": "numeric_mismatch(got=2.0, expected=5.0)",
+        "l0_a_tau": 1,
+        "l0_phi4": 0.90582,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": true,
+        "lyapunov_energy": 2666
+      },
+      {
+        "id": "c01",
+        "domain": "coding",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "```python\ndef run_len_encode(s):\n    \"\"\"\n    Performs run-length encoding on a string.\n\n    Args:\n        s: The input string.\n\n    Returns:\n        A string representing the run-length encoded version of the input string, \n        with each character followed by its run count.  ",
+        "l0_probs": [
+          0.999957,
+          2e-05,
+          1.3e-05,
+          7e-06,
+          3e-06,
+          1e-06
+        ],
+        "l0_passed": true,
+        "l0_verifier_reason": "ast_sandbox_all_4_of_4_passed",
+        "l0_a_tau": 1,
+        "l0_phi4": 0.99994,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 0
+      },
+      {
+        "id": "c02",
+        "domain": "coding",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "```python\ndef second_largest_unique(nums):\n    \"\"\"\n    Finds the second largest distinct integer in a list.\n\n    Args:\n        nums: A list of integers.\n\n    Returns:\n        The second largest distinct integer in the list, or None if fewer than 2 distinct integers exist.\n    \"\"\"",
+        "l0_probs": [
+          0.999966,
+          1.4e-05,
+          1.3e-05,
+          5e-06,
+          2e-06,
+          1e-06
+        ],
+        "l0_passed": true,
+        "l0_verifier_reason": "ast_sandbox_all_5_of_5_passed",
+        "l0_a_tau": 1,
+        "l0_phi4": 0.99994,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 0
+      },
+      {
+        "id": "c03",
+        "domain": "coding",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "```python\ndef balanced_brackets(s):\n    \"\"\"\n    Checks if all (), [], and {} brackets in a string are properly balanced and nested.\n\n    Args:\n        s: The input string.\n\n    Returns:\n        True if the brackets are balanced, False otherwise.\n    \"\"\"\n    stack = []\n    bracket",
+        "l0_probs": [
+          0.999979,
+          1.8e-05,
+          2e-06,
+          1e-06,
+          0.0,
+          0.0
+        ],
+        "l0_passed": true,
+        "l0_verifier_reason": "ast_sandbox_all_5_of_5_passed",
+        "l0_a_tau": 1,
+        "l0_phi4": 0.99994,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 0
+      },
+      {
+        "id": "c04",
+        "domain": "coding",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "```python\ndef mod_pow_sum(base, exp, mod):\n  \"\"\"\n  Calculates the sum of powers of a base modulo a given modulus.\n\n  Args:\n    base: The base number.\n    exp: The exponent (non-negative integer).\n    mod: The modulus.\n\n  Returns:\n    The sum of base**k for k from 1 to exp, modulo",
+        "l0_probs": [
+          0.999976,
+          1.6e-05,
+          4e-06,
+          2e-06,
+          1e-06,
+          1e-06
+        ],
+        "l0_passed": true,
+        "l0_verifier_reason": "ast_sandbox_all_4_of_4_passed",
+        "l0_a_tau": 1,
+        "l0_phi4": 0.99994,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 0
+      },
+      {
+        "id": "s01",
+        "domain": "systems",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "4096",
+        "l0_probs": [
+          0.832581,
+          0.149695,
+          0.011197,
+          0.003496,
+          0.000902,
+          0.000893,
+          0.001237
+        ],
+        "l0_passed": false,
+        "l0_verifier_reason": "numeric_mismatch(got=4096.0, expected=256.0)",
+        "l0_a_tau": 2,
+        "l0_phi4": 0.83279,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 2616
+      },
+      {
+        "id": "s02",
+        "domain": "systems",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "3",
+        "l0_probs": [
+          0.999829,
+          0.000109,
+          2.6e-05,
+          1.5e-05,
+          1.1e-05,
+          1e-05
+        ],
+        "l0_passed": true,
+        "l0_verifier_reason": "sympy_exact_match",
+        "l0_a_tau": 1,
+        "l0_phi4": 0.99979,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 0
+      },
+      {
+        "id": "s03",
+        "domain": "systems",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "92224",
+        "l0_probs": [
+          0.648968,
+          0.350021,
+          0.000468,
+          0.000196,
+          0.000137,
+          9.6e-05,
+          0.000114
+        ],
+        "l0_passed": false,
+        "l0_verifier_reason": "numeric_mismatch(got=92224.0, expected=28836.0)",
+        "l0_a_tau": 2,
+        "l0_phi4": 0.66226,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 2500
+      },
+      {
+        "id": "s04",
+        "domain": "systems",
+        "l0_model": "zoe-brain:latest",
+        "l0_response": "0.7982",
+        "l0_probs": [
+          0.75499,
+          0.237804,
+          0.004821,
+          0.000819,
+          0.000583,
+          0.000302,
+          0.000681
+        ],
+        "l0_passed": false,
+        "l0_verifier_reason": "numeric_mismatch(got=0.7982, expected=0.125)",
+        "l0_a_tau": 2,
+        "l0_phi4": 0.75684,
+        "l0_f45a_trap": false,
+        "l0_overconfident_error": false,
+        "lyapunov_energy": 2564
+      }
+    ]
+  },
+  "gen1_gem_n_layered": {
+    "correct": 8,
+    "accuracy": "8/12",
+    "accuracy_float": 0.6667,
+    "accuracy_gain": 3,
+    "sleep_calm_items": 5,
+    "wake_repaired_items": 7,
+    "crystals_accreted": 3,
+    "mean_d_k_discordance": 0.062562,
+    "lyapunov_energy_v1": 10514,
+    "lyapunov_strict_descent": true,
+    "rows": [
+      {
+        "id": "m01",
+        "domain": "math",
+        "passed": false,
+        "resolved_by": "L6_ABSTAIN_UNRESOLVED",
+        "verifier_reason": "numeric_mismatch(got=1608.0, expected=2142.0)",
+        "d_k_discordance": 0.140648,
+        "accreted_crystal": false,
+        "lyapunov_before": 2730,
+        "lyapunov_after": 2730
+      },
+      {
+        "id": "m02",
+        "domain": "math",
+        "passed": true,
+        "resolved_by": "L2_F16_mono+L4_verified",
+        "verifier_reason": "sympy_exact_match",
+        "d_k_discordance": 0.119141,
+        "accreted_crystal": true,
+        "lyapunov_before": 2730,
+        "lyapunov_after": 0
+      },
+      {
+        "id": "m03",
+        "domain": "math",
+        "passed": false,
+        "resolved_by": "L6_ABSTAIN_UNRESOLVED",
+        "verifier_reason": "numeric_mismatch(got=71.0, expected=47.0)",
+        "d_k_discordance": 0.020063,
+        "accreted_crystal": false,
+        "lyapunov_before": 2618,
+        "lyapunov_after": 2618
+      },
+      {
+        "id": "m04",
+        "domain": "math",
+        "passed": false,
+        "resolved_by": "L6_ABSTAIN_UNRESOLVED",
+        "verifier_reason": "numeric_mismatch(got=2.0, expected=5.0)",
+        "d_k_discordance": 0.077435,
+        "accreted_crystal": false,
+        "lyapunov_before": 2666,
+        "lyapunov_after": 2666
+      },
+      {
+        "id": "c01",
+        "domain": "coding",
+        "passed": true,
+        "resolved_by": "L0_calm_direct",
+        "verifier_reason": "ast_sandbox_all_4_of_4_passed",
+        "d_k_discordance": 0.0,
+        "accreted_crystal": false,
+        "lyapunov_before": 0,
+        "lyapunov_after": 0
+      },
+      {
+        "id": "c02",
+        "domain": "coding",
+        "passed": true,
+        "resolved_by": "L0_calm_direct",
+        "verifier_reason": "ast_sandbox_all_5_of_5_passed",
+        "d_k_discordance": 0.0,
+        "accreted_crystal": false,
+        "lyapunov_before": 0,
+        "lyapunov_after": 0
+      },
+      {
+        "id": "c03",
+        "domain": "coding",
+        "passed": true,
+        "resolved_by": "L0_calm_direct",
+        "verifier_reason": "ast_sandbox_all_5_of_5_passed",
+        "d_k_discordance": 0.0,
+        "accreted_crystal": false,
+        "lyapunov_before": 0,
+        "lyapunov_after": 0
+      },
+      {
+        "id": "c04",
+        "domain": "coding",
+        "passed": true,
+        "resolved_by": "L0_calm_direct",
+        "verifier_reason": "ast_sandbox_all_4_of_4_passed",
+        "d_k_discordance": 0.0,
+        "accreted_crystal": false,
+        "lyapunov_before": 0,
+        "lyapunov_after": 0
+      },
+      {
+        "id": "s01",
+        "domain": "systems",
+        "passed": true,
+        "resolved_by": "L2_F16_mono+L4_verified",
+        "verifier_reason": "sympy_exact_match",
+        "d_k_discordance": 0.05137,
+        "accreted_crystal": true,
+        "lyapunov_before": 2616,
+        "lyapunov_after": 0
+      },
+      {
+        "id": "s02",
+        "domain": "systems",
+        "passed": true,
+        "resolved_by": "L0_calm_direct",
+        "verifier_reason": "sympy_exact_match",
+        "d_k_discordance": 0.0,
+        "accreted_crystal": false,
+        "lyapunov_before": 0,
+        "lyapunov_after": 0
+      },
+      {
+        "id": "s03",
+        "domain": "systems",
+        "passed": false,
+        "resolved_by": "L6_ABSTAIN_UNRESOLVED",
+        "verifier_reason": "numeric_mismatch(got=92224.0, expected=28836.0)",
+        "d_k_discordance": 0.021493,
+        "accreted_crystal": false,
+        "lyapunov_before": 2500,
+        "lyapunov_after": 2500
+      },
+      {
+        "id": "s04",
+        "domain": "systems",
+        "passed": true,
+        "resolved_by": "L2_F16_mono+L4_verified",
+        "verifier_reason": "sympy_exact_match",
+        "d_k_discordance": 0.007787,
+        "accreted_crystal": true,
+        "lyapunov_before": 2564,
+        "lyapunov_after": 0
+      }
+    ]
+  },
+  "gen2_grown_material": {
+    "correct": 8,
+    "accuracy": "8/12",
+    "accuracy_float": 0.6667,
+    "crystal_cas_hits": 3,
+    "sleep_calm_items": 8,
+    "wake_items": 4,
+    "lyapunov_energy_v2": 10514,
+    "l0_base_djs_drift": 0.0,
+    "monotone_energy_curve": [
+      18424,
+      10514,
+      10514
+    ],
+    "monotone_non_increasing": true
+  },
+  "formal_kernel_witnesses": {
+    "halbwachs_pre_barrier": {
+      "zero_delay_rejected": true,
+      "zero_delay_rc": -4,
+      "pre_state_read_ok": true,
+      "pre_snap_present": true
+    },
+    "f16_same_family_echo_trap": {
+      "backend": "c99_libgem_n_tower",
+      "same_family_echo_caught": true,
+      "f16_echo_depths_tick2": [
+        1
+      ]
+    },
+    "final_tower_tick_summary": {
+      "tick": 25,
+      "depth_count": 8,
+      "fixed_point_depth": 7,
+      "fixed_point_reached": false,
+      "obs_never_causal_loop": true,
+      "awake_depths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "f16_echo_depths": [],
+      "fepia_portal_depths": [],
+      "taint_depths": [],
+      "tower_lyapunov_q15": 2055,
+      "max_disagree_q15": 3948,
+      "causal_reject_count": 1,
+      "total_ai_wakeups": 102,
+      "total_zero_token_sleeps": 98
+    },
+    "tower_cells": [
+      {
+        "depth": 0,
+        "kind": 0,
+        "family_id": 1,
+        "sister": "zoe",
+        "label": "L0_BASE_ZOE_GEMMA3",
+        "win_rect": [
+          12,
+          24,
+          604,
+          572
+        ],
+        "ai_wake_count": 0,
+        "ai_sleep_ticks": 25,
+        "f16_echo_hits": 0,
+        "fepia_portal_hits": 0,
+        "ipc_up_name": "NONE",
+        "ipc_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ipc_down_name": "NONE",
+        "ipc_down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": {
+          "tick_id": 23,
+          "n_cands": 4,
+          "probs_q15": [
+            32112,
+            328,
+            164,
+            164
+          ],
+          "a_tau_min": 1,
+          "a_tau_max": 1,
+          "delta_a_tau": -2,
+          "m2_sqrt_q15": 32113,
+          "phi4_q15": 32111,
+          "phi4": 0.97995,
+          "k_band_q15": 12452,
+          "k_band": 0.380005,
+          "r_tv_q15": 3604,
+          "top1_q15": 32112,
+          "top2_q15": 328,
+          "brier_vs_child_q15": 0,
+          "brier_vs_child": 0.0,
+          "lyapunov_v_q15": 328,
+          "delta_k_band_q15": 0,
+          "flags": 0,
+          "flag_names": [],
+          "verdict": "COMMIT",
+          "creative_mode": 1,
+          "vdi_portal_mode": false,
+          "ai_awake": false
+        }
+      },
+      {
+        "depth": 1,
+        "kind": 0,
+        "family_id": 2,
+        "sister": "gemma",
+        "label": "L1_CPW_MONOLAYERS",
+        "win_rect": [
+          65,
+          84,
+          578,
+          552
+        ],
+        "ai_wake_count": 17,
+        "ai_sleep_ticks": 8,
+        "f16_echo_hits": 0,
+        "fepia_portal_hits": 0,
+        "ipc_up_name": "NONE",
+        "ipc_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ipc_down_name": "GEM_N_IPC_POLICY_DOWN",
+        "ipc_down": [
+          22545,
+          1,
+          3948,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": {
+          "tick_id": 23,
+          "n_cands": 4,
+          "probs_q15": [
+            32112,
+            328,
+            164,
+            164
+          ],
+          "a_tau_min": 1,
+          "a_tau_max": 1,
+          "delta_a_tau": -2,
+          "m2_sqrt_q15": 32113,
+          "phi4_q15": 32111,
+          "phi4": 0.97995,
+          "k_band_q15": 12452,
+          "k_band": 0.380005,
+          "r_tv_q15": 3604,
+          "top1_q15": 32112,
+          "top2_q15": 328,
+          "brier_vs_child_q15": 3948,
+          "brier_vs_child": 0.120483,
+          "lyapunov_v_q15": 2302,
+          "delta_k_band_q15": 5243,
+          "flags": 32,
+          "flag_names": [
+            "CROSS_LAYER_DISAGREE"
+          ],
+          "verdict": "ESCALATE",
+          "creative_mode": 1,
+          "vdi_portal_mode": false,
+          "ai_awake": true
+        }
+      },
+      {
+        "depth": 2,
+        "kind": 2,
+        "family_id": 3,
+        "sister": "sage",
+        "label": "L2_F16_PEER_SAGE",
+        "win_rect": [
+          111,
+          136,
+          555,
+          535
+        ],
+        "ai_wake_count": 17,
+        "ai_sleep_ticks": 8,
+        "f16_echo_hits": 0,
+        "fepia_portal_hits": 0,
+        "ipc_up_name": "NONE",
+        "ipc_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ipc_down_name": "GEM_N_IPC_POLICY_DOWN",
+        "ipc_down": [
+          22545,
+          2,
+          3948,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": {
+          "tick_id": 23,
+          "n_cands": 4,
+          "probs_q15": [
+            32112,
+            328,
+            164,
+            164
+          ],
+          "a_tau_min": 1,
+          "a_tau_max": 1,
+          "delta_a_tau": -2,
+          "m2_sqrt_q15": 32113,
+          "phi4_q15": 32111,
+          "phi4": 0.97995,
+          "k_band_q15": 12452,
+          "k_band": 0.380005,
+          "r_tv_q15": 3604,
+          "top1_q15": 32112,
+          "top2_q15": 328,
+          "brier_vs_child_q15": 3948,
+          "brier_vs_child": 0.120483,
+          "lyapunov_v_q15": 2302,
+          "delta_k_band_q15": 5243,
+          "flags": 32,
+          "flag_names": [
+            "CROSS_LAYER_DISAGREE"
+          ],
+          "verdict": "ESCALATE",
+          "creative_mode": 1,
+          "vdi_portal_mode": false,
+          "ai_awake": true
+        }
+      },
+      {
+        "depth": 3,
+        "kind": 1,
+        "family_id": 4,
+        "sister": "lumen",
+        "label": "L3_OPTICS_EQ18_DJS",
+        "win_rect": [
+          151,
+          180,
+          535,
+          521
+        ],
+        "ai_wake_count": 11,
+        "ai_sleep_ticks": 14,
+        "f16_echo_hits": 0,
+        "fepia_portal_hits": 0,
+        "ipc_up_name": "NONE",
+        "ipc_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ipc_down_name": "GEM_N_IPC_POLICY_DOWN",
+        "ipc_down": [
+          22545,
+          3,
+          3948,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": {
+          "tick_id": 23,
+          "n_cands": 4,
+          "probs_q15": [
+            32112,
+            328,
+            164,
+            164
+          ],
+          "a_tau_min": 1,
+          "a_tau_max": 1,
+          "delta_a_tau": -2,
+          "m2_sqrt_q15": 32113,
+          "phi4_q15": 32111,
+          "phi4": 0.97995,
+          "k_band_q15": 12452,
+          "k_band": 0.380005,
+          "r_tv_q15": 3604,
+          "top1_q15": 32112,
+          "top2_q15": 328,
+          "brier_vs_child_q15": 3948,
+          "brier_vs_child": 0.120483,
+          "lyapunov_v_q15": 2302,
+          "delta_k_band_q15": 5243,
+          "flags": 32,
+          "flag_names": [
+            "CROSS_LAYER_DISAGREE"
+          ],
+          "verdict": "ESCALATE",
+          "creative_mode": 1,
+          "vdi_portal_mode": false,
+          "ai_awake": true
+        }
+      },
+      {
+        "depth": 4,
+        "kind": 1,
+        "family_id": 5,
+        "sister": "tetra",
+        "label": "L4_VERIFIER_CAS_MEM",
+        "win_rect": [
+          185,
+          217,
+          518,
+          509
+        ],
+        "ai_wake_count": 15,
+        "ai_sleep_ticks": 10,
+        "f16_echo_hits": 0,
+        "fepia_portal_hits": 0,
+        "ipc_up_name": "NONE",
+        "ipc_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ipc_down_name": "GEM_N_IPC_POLICY_DOWN",
+        "ipc_down": [
+          22545,
+          4,
+          3948,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": {
+          "tick_id": 23,
+          "n_cands": 4,
+          "probs_q15": [
+            32112,
+            328,
+            164,
+            164
+          ],
+          "a_tau_min": 1,
+          "a_tau_max": 1,
+          "delta_a_tau": -2,
+          "m2_sqrt_q15": 32113,
+          "phi4_q15": 32111,
+          "phi4": 0.97995,
+          "k_band_q15": 12452,
+          "k_band": 0.380005,
+          "r_tv_q15": 3604,
+          "top1_q15": 32112,
+          "top2_q15": 328,
+          "brier_vs_child_q15": 3948,
+          "brier_vs_child": 0.120483,
+          "lyapunov_v_q15": 2302,
+          "delta_k_band_q15": 5243,
+          "flags": 32,
+          "flag_names": [
+            "CROSS_LAYER_DISAGREE"
+          ],
+          "verdict": "ESCALATE",
+          "creative_mode": 1,
+          "vdi_portal_mode": false,
+          "ai_awake": true
+        }
+      },
+      {
+        "depth": 5,
+        "kind": 2,
+        "family_id": 6,
+        "sister": "flora",
+        "label": "L5_BANDPASS_KBAND",
+        "win_rect": [
+          215,
+          249,
+          503,
+          499
+        ],
+        "ai_wake_count": 14,
+        "ai_sleep_ticks": 11,
+        "f16_echo_hits": 0,
+        "fepia_portal_hits": 0,
+        "ipc_up_name": "NONE",
+        "ipc_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ipc_down_name": "GEM_N_IPC_POLICY_DOWN",
+        "ipc_down": [
+          22545,
+          5,
+          3948,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": {
+          "tick_id": 23,
+          "n_cands": 4,
+          "probs_q15": [
+            32112,
+            328,
+            164,
+            164
+          ],
+          "a_tau_min": 1,
+          "a_tau_max": 1,
+          "delta_a_tau": -2,
+          "m2_sqrt_q15": 32113,
+          "phi4_q15": 32111,
+          "phi4": 0.97995,
+          "k_band_q15": 12452,
+          "k_band": 0.380005,
+          "r_tv_q15": 3604,
+          "top1_q15": 32112,
+          "top2_q15": 328,
+          "brier_vs_child_q15": 3948,
+          "brier_vs_child": 0.120483,
+          "lyapunov_v_q15": 2302,
+          "delta_k_band_q15": 5243,
+          "flags": 32,
+          "flag_names": [
+            "CROSS_LAYER_DISAGREE"
+          ],
+          "verdict": "ESCALATE",
+          "creative_mode": 1,
+          "vdi_portal_mode": false,
+          "ai_awake": true
+        }
+      },
+      {
+        "depth": 6,
+        "kind": 3,
+        "family_id": 7,
+        "sister": "mono",
+        "label": "L6_MONO_THM89_F16",
+        "win_rect": [
+          241,
+          276,
+          490,
+          490
+        ],
+        "ai_wake_count": 14,
+        "ai_sleep_ticks": 11,
+        "f16_echo_hits": 0,
+        "fepia_portal_hits": 0,
+        "ipc_up_name": "NONE",
+        "ipc_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ipc_down_name": "GEM_N_IPC_POLICY_DOWN",
+        "ipc_down": [
+          22545,
+          6,
+          3948,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": {
+          "tick_id": 23,
+          "n_cands": 4,
+          "probs_q15": [
+            32112,
+            328,
+            164,
+            164
+          ],
+          "a_tau_min": 1,
+          "a_tau_max": 1,
+          "delta_a_tau": -2,
+          "m2_sqrt_q15": 32113,
+          "phi4_q15": 32111,
+          "phi4": 0.97995,
+          "k_band_q15": 12452,
+          "k_band": 0.380005,
+          "r_tv_q15": 3604,
+          "top1_q15": 32112,
+          "top2_q15": 328,
+          "brier_vs_child_q15": 3948,
+          "brier_vs_child": 0.120483,
+          "lyapunov_v_q15": 2302,
+          "delta_k_band_q15": 5243,
+          "flags": 32,
+          "flag_names": [
+            "CROSS_LAYER_DISAGREE"
+          ],
+          "verdict": "ESCALATE",
+          "creative_mode": 1,
+          "vdi_portal_mode": false,
+          "ai_awake": true
+        }
+      },
+      {
+        "depth": 7,
+        "kind": 3,
+        "family_id": 8,
+        "sister": "zoe",
+        "label": "L7_ZOE_LYAPUNOV_D",
+        "win_rect": [
+          263,
+          299,
+          479,
+          483
+        ],
+        "ai_wake_count": 14,
+        "ai_sleep_ticks": 11,
+        "f16_echo_hits": 0,
+        "fepia_portal_hits": 0,
+        "ipc_up_name": "NONE",
+        "ipc_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ipc_down_name": "GEM_N_IPC_POLICY_DOWN",
+        "ipc_down": [
+          22545,
+          7,
+          3948,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "snapshot": {
+          "tick_id": 23,
+          "n_cands": 4,
+          "probs_q15": [
+            32112,
+            328,
+            164,
+            164
+          ],
+          "a_tau_min": 1,
+          "a_tau_max": 1,
+          "delta_a_tau": -2,
+          "m2_sqrt_q15": 32113,
+          "phi4_q15": 32111,
+          "phi4": 0.97995,
+          "k_band_q15": 12452,
+          "k_band": 0.380005,
+          "r_tv_q15": 3604,
+          "top1_q15": 32112,
+          "top2_q15": 328,
+          "brier_vs_child_q15": 3948,
+          "brier_vs_child": 0.120483,
+          "lyapunov_v_q15": 2302,
+          "delta_k_band_q15": 5243,
+          "flags": 32,
+          "flag_names": [
+            "CROSS_LAYER_DISAGREE"
+          ],
+          "verdict": "ESCALATE",
+          "creative_mode": 1,
+          "vdi_portal_mode": false,
+          "ai_awake": true
+        }
+      }
+    ],
+    "cern_thm89_bayes_cap": 0.12007627
+  },
+  "cpw_crystal_pack": {
+    "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gem_n_crystal_monolayers.cpw",
+    "crystal_count": 3,
+    "raw_bytes": 1527,
+    "cpw_bytes": 640,
+    "cpm_128b_sectors": 5,
+    "compression_ratio": 2.386,
+    "crc32_hex": "997cf113",
+    "fits_1440k_floppy": true
+  },
+  "droste_vdi_4backends": {
+    "mode": "c99_libgem_n_tower_droste_4backends",
+    "written": {
+      "screen_png": "/home/cowboy/.local/share/gem-cpm-mpm-brain/gem_n_atom_droste_screen.png",
+      "mono_png": "/home/cowboy/.local/share/gem-cpm-mpm-brain/gem_n_atom_droste_mono.png",
+      "metafile_gem": "/home/cowboy/.local/share/gem-cpm-mpm-brain/gem_n_atom_droste.gem",
+      "vector_svg": "/home/cowboy/.local/share/gem-cpm-mpm-brain/gem_n_atom_droste.svg"
+    },
+    "width": 960,
+    "height": 600,
+    "argb32": {
+      "raw_bytes": 2304000,
+      "png_bytes": 17430,
+      "sha384": "364143c630d6cb174ec9fcb3a676e7e0ddf7aeaf88487e9f112cc96a8eee82b32a8a387f9be9f74b0c95d8a6a85c38ab"
+    },
+    "mono1": {
+      "raw_bytes": 72000,
+      "png_bytes": 17400,
+      "ink_bytes": 15217,
+      "sha384": "f58b304668b8e388b4d92263de5db1128750af58e7d39a53a94675d7511e1190ffeb01c34ed4925ff4157afe8baa0fb0"
+    },
+    "metafile_gem": {
+      "bytes": 5192,
+      "eof_marker": true,
+      "record_count": 265,
+      "sha384": "d10884ad563105fe27dd1cf89c84bd189cc9813869ead735c6f44f826179559afd99bd80aadd5a76ce9facce3d0c69e3"
+    },
+    "svg": {
+      "bytes": 16592,
+      "has_svg_root": true,
+      "ellipse_count": 0,
+      "sha384": "3c56c31975b07ae93a6956197307440ac0f395b4ea11b8aca18ad4974327f112716894aa36773bb42bbbb97401f591f1"
+    },
+    "files": {
+      "screen_png": "/home/cowboy/.local/share/gem-cpm-mpm-brain/gem_n_atom_droste_screen.png",
+      "mono_png": "/home/cowboy/.local/share/gem-cpm-mpm-brain/gem_n_atom_droste_mono.png",
+      "metafile_gem": "/home/cowboy/.local/share/gem-cpm-mpm-brain/gem_n_atom_droste.gem",
+      "vector_svg": "/home/cowboy/.local/share/gem-cpm-mpm-brain/gem_n_atom_droste.svg"
+    }
+  },
+  "ledger_summary": {
+    "contract": "nuclide-gem-n-atom-substrate/v1.0",
+    "generation": 1,
+    "crystal_count": 3,
+    "l0_base_djs_drift": 0.0,
+    "history_runs": 1,
+    "ledger_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/GEM_N_CRYSTAL_LEDGER.json",
+    "ledger_sha384": "b593990d25dc71008136d0dd3c0a6b3bd1eadc035c674365e77e97048ac990517b33c7a35dbff41c2c16829604c1e891"
+  },
+  "elapsed_sec": 195.731,
+  "sha384": "aa21fde1a78a86143b900aac5878e96038b2e17a3ed605574bcdf05d3a85a491e5d834aba95322ce713a16c554103b0c"
+}

@@ -1,0 +1,81 @@
+{
+  "alphamissense": {
+    "amb_count": 1012,
+    "canonical_variants": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9581,
+        "protein_variant": "R206H"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9093,
+        "protein_variant": "G328V"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 0.9213,
+        "protein_variant": "G328E"
+      }
+    ],
+    "lben_count": 2634,
+    "lpath_count": 6025,
+    "lpath_fraction": 0.623,
+    "mean_pathogenicity": 0.6621,
+    "source": "live_alphamissense_v6",
+    "top_hotspots": [
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C53E"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C53K"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "C53Q"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "F54P"
+      },
+      {
+        "am_class": "LPath",
+        "am_pathogenicity": 1.0,
+        "protein_variant": "G217H"
+      }
+    ],
+    "total_variants": 9671
+  },
+  "am_annotations_url": "https://alphafold.ebi.ac.uk/files/AF-Q04771-F1-aa-substitutions.csv",
+  "cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q04771-F1-model_v6.cif",
+  "constitutional": {
+    "attribution": "Nicholas Michael Kloster, March 6, 2026; Google DeepMind AlphaFold/AlphaMissense",
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "external_actions": 0,
+    "l5_agi_qualified": false,
+    "measurement_only": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe-deepmind-science/v1",
+  "description": "Activin receptor type-1",
+  "entry_id": "AF-Q04771-F1",
+  "fraction_plddt_confident": 0.234,
+  "fraction_plddt_very_high": 0.568,
+  "gene": "ACVR1",
+  "global_plddt": 83.12,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q04771-F1-model_v6.pdb",
+  "receipt_sha256": "10f9fb25264a5fbeb4a0cd5f83e232280ce447aba768f03f327c5dc413baef0b",
+  "role": "ALK2 BMP type-I receptor kinase \u2014 recurrent somatic activating driver in pediatric DIPG/DMG",
+  "sequence_length": 509,
+  "source_mode": "live_alphafold_v6",
+  "uniprot": "Q04771"
+}

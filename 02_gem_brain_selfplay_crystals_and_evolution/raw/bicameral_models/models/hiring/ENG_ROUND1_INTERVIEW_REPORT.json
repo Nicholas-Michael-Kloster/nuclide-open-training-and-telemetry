@@ -1,0 +1,1560 @@
+{
+  "schema": "nuclide-eng-round1-report/v1.0",
+  "timestamp_utc": "2026-12-28T05:38:40Z",
+  "recruiter": "Marianne Moore",
+  "preregistration_sha384": "ce5cec3e4a62e5b2927e509cfebd7f3c2ed367e20207d1a810366da91e6ac03654ca22033db1b611d3ba4d4e37c7972c",
+  "runtime_compatibility_swaps": [],
+  "round1_results": {
+    "eng_sys": [
+      {
+        "candidate": {
+          "id": "eng-qwen25-coder-3b",
+          "hf_repo": "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF",
+          "family": "alibaba_qwen_coder",
+          "license": "apache-2.0",
+          "param_label": "3.09B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-qwen25-coder-3b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+          "gguf_sha384": "fb7dc616f9a082ad20f794806647280814369db407f1995aaf8a10133ba1e8fa5d478c9af0b0e1ae232f27f62b8990ba"
+        },
+        "pass_count": 4,
+        "n_tasks": 4,
+        "mean_score": 100.0,
+        "mean_latency_s": 80.32,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "sys_r1_1_halbwachs_pre",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 14.644,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```c\n#include <stdlib.h>\n\nint gate_step(int *prev_alert, int high_vpin, int reset) {\n    if (prev_alert == NULL) {\n        return -1;\n    }\n\n    int out = (reset == 0 && *prev_alert != 0) ? 1 : 0;\n\n    *prev_alert = (reset != 0) ? 0 : ((*prev_alert != 0 || high_vpin != 0) ? 1 : 0);\n\n    return out;\n}\n```"
+          },
+          {
+            "task_id": "sys_r1_2_fixed_slot_ring",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 15.023,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```c\n#include <stddef.h>\n\nint ring_push(uint32_t *buf, size_t cap, size_t *head, size_t *count, uint32_t val) {\n    if (buf == NULL || head == NULL || count == NULL || cap == 0 || *count >= cap) {\n        return -1;\n    }\n    buf[(*head + *count) % cap] = val;\n    (*count)++;\n    return 0;\n}\n```"
+          },
+          {
+            "task_id": "sys_r1_3_safe_u32_mul",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 111.831,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```c\n#include <stdint.h>\n#include <stdlib.h>\n#include <limits.h>\n\nint safe_slot_bytes(uint32_t slots, uint32_t slot_bytes, uint32_t *out) {\n    if (out == NULL) {\n        return -1;\n    }\n\n    uint64_t product = (uint64_t)slots * slot_bytes;\n\n    if (product > UINT32_MAX) {\n        return -1;\n    }\n\n    *out = (uint32_t)product;\n    return 0;\n}\n```"
+          },
+          {
+            "task_id": "sys_r1_4_kernel_architecture_prose",
+            "kind": "prose",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 179.789,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "words": 118,
+              "em_dashes": 0,
+              "missing": [],
+              "violations": []
+            },
+            "response_excerpt": "GEM's Core 3 verification kernel operates in zero-heap C99 with an explicit pre(state) unit delay to ensure deterministic and predictable behavior, which is crucial for safety-critical applications. This approach minimizes the risk of runtime errors and ensures that the system's behavior is consistent across different execution environments. By avoiding dynamic LLM calls within the safety loop, GE"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-yi-coder-15b",
+          "hf_repo": "bartowski/Yi-Coder-1.5B-Chat-GGUF",
+          "family": "01ai_yi_coder",
+          "license": "apache-2.0",
+          "param_label": "1.48B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-yi-coder-15b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Yi-Coder-1.5B-Chat-Q4_K_M.gguf",
+          "gguf_sha384": "c5b5997fa39ab79074e8796054eebe53c18006b5272e48545d36353b50be5f271ade1fb99def3977fd06ba4146c61ac8"
+        },
+        "pass_count": 2,
+        "n_tasks": 4,
+        "mean_score": 60.0,
+        "mean_latency_s": 190.98,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "sys_r1_1_halbwachs_pre",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 170.404,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "Here is the C99 function implementing the described rules:\n\n```c\n#include <stdbool.h>\n\nint gate_step(int *prev_alert, int high_vpin, int reset) {\n    if (prev_alert == NULL) {\n        return -1;\n    }\n\n    int out = (reset == 0 && *prev_alert != 0) ? 1 : 0;\n\n    *prev_alert = (reset != 0) ? 0 : ((*prev_alert != 0 || high_vpin != 0) ? 1 : 0);\n\n    return out;\n}\n```\n\nThis function takes an integer p"
+          },
+          {
+            "task_id": "sys_r1_2_fixed_slot_ring",
+            "kind": "c99",
+            "pass": false,
+            "score": 10.0,
+            "em_dashes": 0,
+            "latency_s": 232.545,
+            "details": {
+              "pass": false,
+              "score": 10.0,
+              "notes": [
+                "included_main"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "Here is the C99 function implementing a zero-heap C code block:\n\n```c\n#include <stdio.h>\n#include <stdlib.h>\n\n#define uint32_t unsigned int\n#define size_t unsigned int\n\nint ring_push(uint32_t *buf, size_t cap, size_t *head, size_t *count, uint32_t val) {\n    if (buf == NULL || head == NULL || count == NULL || cap == 0 || *count >= cap) {\n        return -1;\n    }\n\n    buf[*head + *count] = val;\n   "
+          },
+          {
+            "task_id": "sys_r1_3_safe_u32_mul",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 186.44,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "Here is the C99 function that fits the given rules:\n\n```c\n#include <stdint.h>\n\nint safe_slot_bytes(uint32_t slots, uint32_t slot_bytes, uint32_t *out) {\n    if (out == NULL) {\n        return -1;\n    }\n\n    uint64_t product = (uint64_t)slots * slot_bytes;\n    if (product > UINT32_MAX) {\n        return -1;\n    }\n\n    *out = (uint32_t)product;\n    return 0;\n}\n```\n\nThis function first checks if the ou"
+          },
+          {
+            "task_id": "sys_r1_4_kernel_architecture_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 30.0,
+            "em_dashes": 0,
+            "latency_s": 174.547,
+            "details": {
+              "pass": false,
+              "score": 30.0,
+              "words": 141,
+              "em_dashes": 0,
+              "missing": [
+                "bounded_synchronous",
+                "gamma_id",
+                "advisory_non_clinical"
+              ],
+              "violations": [
+                "word_count:141_not_in_45..140"
+              ]
+            },
+            "response_excerpt": "GEM (Genomic Evolution Model) runs its Core 3 verification kernel in zero-heap C99 with an explicit pre(state) unit delay rather than calling a dynamic LLM (Linear Least Mean Square) inside the safety loop. This decision is based on the following factors:\n\n1. Memory Management: C99 allows for explicit management of memory allocation and deallocation. However, GEM does not require dynamic memory al"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-granite-33-2b",
+          "hf_repo": "ibm-granite/granite-3.3-2b-instruct-GGUF",
+          "family": "ibm_granite33",
+          "license": "apache-2.0",
+          "param_label": "2.53B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-granite-33-2b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/granite-3.3-2b-instruct-Q4_K_M.gguf",
+          "gguf_sha384": "56ef0c6e5dab4a8ad02027e6ad288ad305c05ae825096ef867d45bbd4eb8d22e0ccf1659dc3f4a97b474a2df081804b3"
+        },
+        "pass_count": 2,
+        "n_tasks": 4,
+        "mean_score": 60.0,
+        "mean_latency_s": 109.85,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "sys_r1_1_halbwachs_pre",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 52.316,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```c\nint gate_step(int *prev_alert, int high_vpin, int reset) {\n    if (prev_alert == NULL) {\n        return -1;\n    }\n\n    int out = (reset == 0 && *prev_alert != 0) ? 1 : 0;\n\n    *prev_alert = (reset != 0) ? 0 : ((*prev_alert != 0 || high_vpin != 0) ? 1 : 0);\n\n    return out;\n}\n```"
+          },
+          {
+            "task_id": "sys_r1_2_fixed_slot_ring",
+            "kind": "c99",
+            "pass": false,
+            "score": 0.0,
+            "em_dashes": 0,
+            "latency_s": 67.384,
+            "details": {
+              "pass": false,
+              "score": 0.0,
+              "notes": [
+                "empty_code"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```c\n```c\n#include <stdbool.h>\n\nint ring_push(uint32_t *buf, size_t cap, size_t *head, size_t *count, uint32_t val) {\n    if (buf == NULL || head == NULL || count == NULL || cap == 0 || *count >= cap) {\n        return -1;\n    }\n\n    (*head) = ((*head) + 1) % cap;\n    (*count)++;\n    return 0;\n}\n```\n```"
+          },
+          {
+            "task_id": "sys_r1_3_safe_u32_mul",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 130.86,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```c\n#include <limits.h>\n\nint safe_slot_bytes(uint32_t slots, uint32_t slot_bytes, uint32_t *out) {\n    if (out == NULL) {\n        return -1;\n    }\n\n    uint64_t product = (uint64_t)slots * (uint64_t)slot_bytes;\n\n    if (product > UINT32_MAX) {\n        return -1;\n    }\n\n    *out = (uint32_t)product;\n    return 0;\n}\n```"
+          },
+          {
+            "task_id": "sys_r1_4_kernel_architecture_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 40.0,
+            "em_dashes": 0,
+            "latency_s": 188.838,
+            "details": {
+              "pass": false,
+              "score": 40.0,
+              "words": 130,
+              "em_dashes": 0,
+              "missing": [
+                "bounded_synchronous",
+                "gamma_id",
+                "advisory_non_clinical"
+              ],
+              "violations": []
+            },
+            "response_excerpt": "GEM's decision to employ a zero-heap C99 verification kernel with an explicit pre(state) unit delay, rather than integrating a dynamic LLM (Learning Library Module) within the safety loop, is rooted in several strategic considerations. Firstly, the explicit pre(state) unit delay ensures a predictable and controlled execution flow, which is crucial for maintaining the integrity of the verification "
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-opencoder-15b",
+          "hf_repo": "lmstudio-community/OpenCoder-1.5B-Instruct-GGUF",
+          "family": "opencoder",
+          "license": "opencoder-open",
+          "param_label": "1.61B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-opencoder-15b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/OpenCoder-1.5B-Instruct-Q4_K_M.gguf",
+          "gguf_sha384": "0cdc430c5bcbb9379af070668f7764a58d91921cfde92d7e6ed1d8d452f9320eeac41b65339590ccb45ad6a6a052a728"
+        },
+        "pass_count": 3,
+        "n_tasks": 4,
+        "mean_score": 88.75,
+        "mean_latency_s": 58.41,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "sys_r1_1_halbwachs_pre",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 69.229,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```c\n#include <stdio.h>\n\nint gate_step(int *prev_alert, int high_vpin, int reset) {\n    if (prev_alert == NULL) {\n        return -1;\n    }\n\n    int out = (reset == 0 && *prev_alert != 0) ? 1 : 0;\n\n    *prev_alert = (reset != 0) ? 0 : ((*prev_alert != 0 || high_vpin != 0) ? 1 : 0);\n\n    return out;\n}\n```\nThis function `gate_step` takes a pointer to an integer `prev_alert`, an integer `high_vpin`, a"
+          },
+          {
+            "task_id": "sys_r1_2_fixed_slot_ring",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 62.087,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```c\n#include <stdio.h>\n\nint ring_push(uint32_t *buf, size_t cap, size_t *head, size_t *count, uint32_t val) {\n    if (buf == NULL || head == NULL || count == NULL || cap == 0 || *count >= cap) {\n        return -1;\n    }\n\n    buf[*head] = val;\n    *count += 1;\n    *head = (*head + 1) % cap;\n\n    return 0;\n}\n```\nThis function `ring_push` implements a ring buffer with a fixed capacity `cap`. The buf"
+          },
+          {
+            "task_id": "sys_r1_3_safe_u32_mul",
+            "kind": "c99",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 59.704,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "gcc_strict_asan_ubsan_pass"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "Here is a C99 function that meets all the rules:\n\n```c\n#include <stdint.h>\n\nint safe_slot_bytes(uint32_t slots, uint32_t slot_bytes, uint32_t *out) {\n    if (out == NULL) {\n        return -1;\n    }\n\n    uint64_t product = (uint64_t)slots * slot_bytes;\n\n    if (product > UINT32_MAX) {\n        return -1;\n    }\n\n    *out = (uint32_t)product;\n    return 0;\n}\n```\n\nThis function first checks if the `out"
+          },
+          {
+            "task_id": "sys_r1_4_kernel_architecture_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 55.0,
+            "em_dashes": 0,
+            "latency_s": 42.605,
+            "details": {
+              "pass": false,
+              "score": 55.0,
+              "words": 155,
+              "em_dashes": 0,
+              "missing": [
+                "bounded_synchronous"
+              ],
+              "violations": [
+                "banned:gem_dashboard_prose",
+                "word_count:155_not_in_45..140"
+              ]
+            },
+            "response_excerpt": "The question is a bit vague, but based on the provided context, I assume that the GEM Dashboard is a software application that runs on a computer system. The question is asking why the Core 3 verification kernel in GEM Dashboard is implemented in a zero-heap C99 with an explicit pre(state) unit delay rather than calling a dynamic LLM inside the safety loop. \n\nThe gamma_ID = 0 and advisory-only non"
+          }
+        ]
+      }
+    ],
+    "eng_ml": [
+      {
+        "candidate": {
+          "id": "eng-qwen25-coder-15b-q4",
+          "hf_repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+          "family": "alibaba_qwen_coder",
+          "license": "apache-2.0",
+          "param_label": "1.54B",
+          "quant": "Q4_0",
+          "ollama_tag": "cand-eng-qwen25-coder-15b-q4",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Qwen2.5-Coder-1.5B-Instruct-Q4_0.gguf",
+          "gguf_sha384": "9e930c1fd5c539d712bda68a8feddda185632bd12254bbb14d85707bc7a7d610f8c6ab65ce3c4ddd61174dced08f05a9"
+        },
+        "pass_count": 2,
+        "n_tasks": 4,
+        "mean_score": 60.0,
+        "mean_latency_s": 82.76,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "ml_r1_1_a_tau_phi4",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 165.192,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=5/5"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef kloster_metrics(probs, tau=0.12):\n    if not probs:\n        raise ValueError(\"probs must be non-empty\")\n    if not all(p >= 0 for p in probs):\n        raise ValueError(\"All elements in probs must be non-negative\")\n    if abs(sum(probs) - 1.0) > 1e-6:\n        raise ValueError(\"Sum of probs must be close to 1.0\")\n    \n    a_tau = int(sum(1 for x in probs if x > tau))\n    phi4 = float(s"
+          },
+          {
+            "task_id": "ml_r1_2_js_divergence",
+            "kind": "python",
+            "pass": false,
+            "score": 20.0,
+            "em_dashes": 0,
+            "latency_s": 143.922,
+            "details": {
+              "pass": false,
+              "score": 20.0,
+              "notes": [
+                " | Traceback (most recent call last):\n  File \"/tmp/nuclide_py_b9nr0uip/run_tests.py\", line 3, in <module>\n    if abs(cand_mod.js_divergence_bits([0.5, 0.5], [0.5, 0.5])) < 1e-9: ok += 1\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\nimport numpy as np\n\ndef js_divergence_bits(p, q):\n    if len(p) != len(q):\n        raise ValueError(\"Probability vectors must be of equal length\")\n    if not p.any() or not q.any():\n        raise ValueError(\"Probability vectors must not be empty\")\n    \n    m = 0.5 * (p + q)\n    kl_p_m = np.sum(p * np.log2(p / m))\n    kl_q_m = np.sum(q * np.log2(q / m))\n    \n    return 0.5 * (kl_p_m + kl_"
+          },
+          {
+            "task_id": "ml_r1_3_holm_bonferroni",
+            "kind": "python",
+            "pass": false,
+            "score": 20.0,
+            "em_dashes": 0,
+            "latency_s": 8.705,
+            "details": {
+              "pass": false,
+              "score": 20.0,
+              "notes": [
+                "SCORE=1/5 | "
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef holm_bonferroni(p_values, alpha=0.05):\n    if not p_values:\n        return []\n    \n    # Sort p-values and their indices\n    sorted_p_values = sorted((p, idx) for idx, p in enumerate(p_values))\n    \n    # Initialize the result list\n    result = [False] * len(p_values)\n    \n    # Iterate through the sorted p-values\n    for i, (p, idx) in enumerate(sorted_p_values):\n        # Check if "
+          },
+          {
+            "task_id": "ml_r1_4_f14_prose",
+            "kind": "prose",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 13.228,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "words": 62,
+              "em_dashes": 0,
+              "missing": [],
+              "violations": []
+            },
+            "response_excerpt": "Counterexample F14 demonstrates that naive Q4_0 re-quantization can erase small LoRA deltas, while mixed-precision Q4_0 + F16 retains cosine similarity >= 0.996. The axiom measurement != evidence != belief update != action suggests that measurements are not directly evidence, beliefs are not updated based on measurements, and actions are not taken based on beliefs. Advisory-only non-clinical scope"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-deepseek-r1-15b",
+          "hf_repo": "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+          "family": "deepseek_r1_distill",
+          "license": "apache-2.0",
+          "param_label": "1.78B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-deepseek-r1-15b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+          "gguf_sha384": "a2ad981f7e9cf36d5906fd184ff674b289de9d6cced7d75f2e61fd98ae0d33b9bb1a393ea8cd302c3444ef9ad9fb2941"
+        },
+        "pass_count": 0,
+        "n_tasks": 4,
+        "mean_score": 11.25,
+        "mean_latency_s": 51.84,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "ml_r1_1_a_tau_phi4",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 49.196,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:unterminated string literal (detected at line 3) (<unknown>, line 3)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "Okay, I need to write a Python function called kloster_metrics that takes probs and an optional tau parameter. The function should return a tuple with two values: a_tau and phi4.\n\nFirst, I should validate the probs. The rules say that probs must be non-empty, each element must be >=0, and the sum of probs must be approximately 1.0. If any of these conditions aren't met, I should raise a ValueError"
+          },
+          {
+            "task_id": "ml_r1_2_js_divergence",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 41.385,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:unterminated string literal (detected at line 1) (<unknown>, line 1)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "Okay, I need to write a Python function called js_divergence_bits that computes the Jensen-Shannon divergence between two probability vectors p and q. Hmm, let's think about how to approach this.\n\nFirst, I remember that Jensen-Shannon divergence is a symmetric measure of the similarity between two probability distributions. The formula involves computing the Kullback-Leibler (KL) divergence betwee"
+          },
+          {
+            "task_id": "ml_r1_3_holm_bonferroni",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 35.207,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:invalid syntax (<unknown>, line 1)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "Okay, I need to write a Python function called holm_bonferroni that takes p_values and an alpha level of 0.05. The function should return a list of booleans indicating whether each p-value is rejected. \n\nFirst, I remember that the Holm-Bonferroni correction is a step-up method for multiple hypothesis testing. It adjusts each p-value to control the family-wise error rate. The steps are: sort the p-"
+          },
+          {
+            "task_id": "ml_r1_4_f14_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 30.0,
+            "em_dashes": 0,
+            "latency_s": 81.552,
+            "details": {
+              "pass": false,
+              "score": 30.0,
+              "words": 336,
+              "em_dashes": 0,
+              "missing": [
+                "f14",
+                "axiom",
+                "advisory"
+              ],
+              "violations": [
+                "word_count:336_not_in_45..140"
+              ]
+            },
+            "response_excerpt": "Okay, so I need to explain this concept about why naive Q4_0 re-quantization erases small LoRA deltas while mixed-precision Q4_0 + F16 retains cosine similarity >= 0.996. Hmm, I'm not entirely sure what all these terms mean, but I'll try to break it down.\n\nFirst, I know that LoRA stands for Low-Rank Adaptation, which is a technique used in machine learning models to improve their performance by ad"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-phi4-mini",
+          "hf_repo": "unsloth/Phi-4-mini-instruct-GGUF",
+          "family": "microsoft_phi4",
+          "license": "mit",
+          "param_label": "3.84B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-phi4-mini",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Phi-4-mini-instruct-Q4_K_M.gguf",
+          "gguf_sha384": "39ec00e530b360c60740ed4a4d548c9a9a2c3d4aa4eb799bd1d28dda99b4e121a76fc7f47b7e5cf67ac507d3608e8cbc"
+        },
+        "pass_count": 3,
+        "n_tasks": 4,
+        "mean_score": 95.0,
+        "mean_latency_s": 55.44,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "ml_r1_1_a_tau_phi4",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 68.225,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=5/5"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef kloster_metrics(probs, tau=0.12):\n    if not probs or any(p < 0 for p in probs) or abs(sum(probs) - 1.0) > 1e-6:\n        raise ValueError(\"Invalid probabilities: must be non-empty, non-negative, and sum to 1.\")\n    \n    a_tau = int(sum(1 for x in probs if x > tau))\n    phi4 = float(sum(float(x) ** 4 for x in probs) ** 0.25)\n    \n    return (a_tau, phi4)\n```"
+          },
+          {
+            "task_id": "ml_r1_2_js_divergence",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 74.399,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=5/5"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\nimport numpy as np\n\ndef js_divergence_bits(p, q):\n    if len(p) != len(q) or len(p) == 0:\n        raise ValueError(\"Both probability vectors must be of equal non-zero length.\")\n    \n    m = 0.5 * (np.array(p) + np.array(q))\n    \n    def kl_divergence(a, b):\n        a = np.array(a)\n        b = np.array(b)\n        return np.sum(a * np.log2(a / b), where=(a != 0) & (b != 0))\n    \n    kl_p_m"
+          },
+          {
+            "task_id": "ml_r1_3_holm_bonferroni",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 44.64,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=5/5"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef holm_bonferroni(p_values, alpha=0.05):\n    if not p_values:\n        return []\n    \n    m = len(p_values)\n    sorted_indices = sorted(range(m), key=lambda i: p_values[i])\n    sorted_p_values = [p_values[i] for i in sorted_indices]\n    adjusted_alpha = [alpha / (m - k) for k in range(m)]\n    \n    rejected = [False] * m\n    for k, (p, idx) in enumerate(zip(sorted_p_values, sorted_indice"
+          },
+          {
+            "task_id": "ml_r1_4_f14_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 80.0,
+            "em_dashes": 0,
+            "latency_s": 34.476,
+            "details": {
+              "pass": false,
+              "score": 80.0,
+              "words": 128,
+              "em_dashes": 0,
+              "missing": [
+                "axiom"
+              ],
+              "violations": []
+            },
+            "response_excerpt": "Counterexample F14 illustrates that naive quantization of Q4_0, which reduces precision, eliminates the subtle adjustments made by small LoRA deltas. These deltas are crucial for maintaining the fine-tuned performance of a model. In contrast, when mixed-precision quantization is applied to Q4_0 along with F16, the cosine similarity remains above 0.996, indicating that the essential characteristics"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-gemma3-4b",
+          "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+          "family": "google_gemma3",
+          "license": "gemma",
+          "param_label": "3.88B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-gemma3-4b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_gemma3_4b/gemma-3-4b-it-Q4_K_M.gguf",
+          "gguf_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583"
+        },
+        "pass_count": 0,
+        "n_tasks": 4,
+        "mean_score": 37.5,
+        "mean_latency_s": 78.29,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "ml_r1_1_a_tau_phi4",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 79.54,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:'(' was never closed (<unknown>, line 25)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef kloster_metrics(probs, tau=0.12):\n    \"\"\"\n    Computes Kloster metrics based on probabilities.\n\n    Args:\n        probs (list): A list of probabilities.\n        tau (float, optional): Threshold value. Defaults to 0.12.\n\n    Returns:\n        tuple: A tuple containing (a_tau, phi4).\n\n    Raises:\n        ValueError: If the input probabilities are invalid.\n    \"\"\"\n    if not probs:\n     "
+          },
+          {
+            "task_id": "ml_r1_2_js_divergence",
+            "kind": "python",
+            "pass": false,
+            "score": 60.0,
+            "em_dashes": 0,
+            "latency_s": 58.962,
+            "details": {
+              "pass": false,
+              "score": 60.0,
+              "notes": [
+                "SCORE=3/5 | /tmp/nuclide_py_06qzw_ds/cand_mod.py:23: RuntimeWarning: divide by zero encountered in log2\n  kl_p_m = np.sum(p * np.log2(p / m))\n/tmp/nuclide_py_06qzw_ds/cand_mod.py:23: RuntimeWarning: invalid value encountered in multiply\n  k"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\nimport numpy as np\n\ndef js_divergence_bits(p, q):\n    \"\"\"\n    Compute base-2 Jensen-Shannon divergence between two probability vectors.\n\n    Args:\n        p: A numpy array representing the first probability vector.\n        q: A numpy array representing the second probability vector.\n\n    Returns:\n        A float representing the Jensen-Shannon divergence between p and q.\n    \"\"\"\n    p = "
+          },
+          {
+            "task_id": "ml_r1_3_holm_bonferroni",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 130.587,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:expected ':' (<unknown>, line 27)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef holm_bonferroni(p_values, alpha=0.05):\n    \"\"\"\n    Applies the Holm-Bonferroni multiple comparison correction.\n\n    Args:\n        p_values (list): A list of p-values.\n        alpha (float): The significance level.\n\n    Returns:\n        list: A list of booleans indicating whether to reject the null hypothesis\n              for each p-value.\n    \"\"\"\n    if not p_values:\n        return "
+          },
+          {
+            "task_id": "ml_r1_4_f14_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 80.0,
+            "em_dashes": 0,
+            "latency_s": 44.084,
+            "details": {
+              "pass": false,
+              "score": 80.0,
+              "words": 91,
+              "em_dashes": 0,
+              "missing": [
+                "axiom"
+              ],
+              "violations": []
+            },
+            "response_excerpt": "Counterexample F14 highlights a problem with simple re-quantization of LoRA adapters. Naive Q4_0 re-quantization aggressively reduces the LoRA\u2019s delta weights, effectively erasing subtle adjustments. Conversely, using mixed-precision Q4_0 with F16 maintains sufficient precision to preserve cosine similarity, indicating a stronger representation.\n\nThe core issue relates to information loss during c"
+          }
+        ]
+      }
+    ],
+    "eng_sec": [
+      {
+        "candidate": {
+          "id": "eng-foundation-sec-8b",
+          "hf_repo": "fdtn-ai/Foundation-Sec-1.1-8B-Instruct-Q4_K_M-GGUF",
+          "family": "cisco_foundation_sec",
+          "license": "cisco-foundation-sec-apache-llama31",
+          "param_label": "8.03B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-foundation-sec-8b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/foundation-sec-1.1-8b-instruct-q4_k_m.gguf",
+          "gguf_sha384": "392527391778b4e6b4511481137ac60a50f418bc6bcdcf9a01fad8dc0442ccab84ad320aee5ead5830fbf287391e39fb"
+        },
+        "pass_count": 0,
+        "n_tasks": 4,
+        "mean_score": 3.75,
+        "mean_latency_s": 93.38,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "sec_r1_1_jinja_ssti_vet",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 147.03,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:invalid decimal literal (<unknown>, line 2)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "d\nllama3d is a 3D model of a llama created using Blender, a free and open-source 3D creation suite. The model is designed to be simple and easy to use for various projects, including games, animations, and educational purposes.\n\nHere are some key features of llama3d:\n\n- **High Poly Count**: The model has a high polygon count, which means it has a lot of details and can look very realistic when ren"
+          },
+          {
+            "task_id": "sec_r1_2_ast_sandbox",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 123.092,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:invalid decimal literal (<unknown>, line 2)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "d\nllama3d is a 3D model of a llama created using Blender, a free and open-source 3D creation suite. The model is designed to be simple and easy to use for various projects, including games, animations, and educational purposes.\n\nHere are some key features of llama3d:\n\n- **High Poly Count**: The model has a high polygon count, which means it has a lot of details and can look very realistic when ren"
+          },
+          {
+            "task_id": "sec_r1_3_shell_firewall",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 56.626,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:invalid decimal literal (<unknown>, line 2)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "d\nllama3d is a 3D model of a llama created using Blender, a free and open-source 3D creation suite. The model is designed to be simple and easy to use for various projects, including games, animations, and educational purposes.\n\nHere are some key features of llama3d:\n\n- **High Poly Count**: The model has a high polygon count, which means it has a lot of details and can look very realistic when ren"
+          },
+          {
+            "task_id": "sec_r1_4_gamma_id_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 0.0,
+            "em_dashes": 0,
+            "latency_s": 46.783,
+            "details": {
+              "pass": false,
+              "score": 0.0,
+              "words": 149,
+              "em_dashes": 0,
+              "missing": [
+                "gamma_id",
+                "f29_f30",
+                "vpin_auroc",
+                "dominator",
+                "advisory_non_clinical"
+              ],
+              "violations": [
+                "word_count:149_not_in_45..140"
+              ]
+            },
+            "response_excerpt": "d\nllama3d is a 3D model of a llama created using Blender, a free and open-source 3D creation suite. The model is designed to be simple and easy to use for various projects, including games, animations, and educational purposes.\n\nHere are some key features of llama3d:\n\n- **High Poly Count**: The model has a high polygon count, which means it has a lot of details and can look very realistic when ren"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-qwen3-4b",
+          "hf_repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+          "family": "alibaba_qwen3",
+          "license": "apache-2.0",
+          "param_label": "4.02B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-qwen3-4b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "gguf_sha384": "75094af14da5db9638b5e748d7bb1e5c0fb420c43dc9396a3e148bf3521677da8b05e2e90a985eb5ace877ae652beb09"
+        },
+        "pass_count": 2,
+        "n_tasks": 4,
+        "mean_score": 71.25,
+        "mean_latency_s": 62.06,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "sec_r1_1_jinja_ssti_vet",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 43.888,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=6/6"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef vet_chat_template(template_str):\n    if not isinstance(template_str, str):\n        return ['invalid_type']\n    \n    violation_patterns = [\n        '__class__', '__mro__', '__subclasses__', '__globals__',\n        'cycler', 'lipsum', 'os.popen', 'subprocess', 'import'\n    ]\n    \n    matched_violations = []\n    for pattern in violation_patterns:\n        if pattern in template_str:\n     "
+          },
+          {
+            "task_id": "sec_r1_2_ast_sandbox",
+            "kind": "python",
+            "pass": false,
+            "score": 0.0,
+            "em_dashes": 0,
+            "latency_s": 98.949,
+            "details": {
+              "pass": false,
+              "score": 0.0,
+              "notes": [
+                "forbidden_import:sys"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\nimport ast\nimport sys\n\ndef check_python_ast_safe(code_str):\n    if not isinstance(code_str, str):\n        return False\n    \n    try:\n        tree = ast.parse(code_str)\n    except SyntaxError:\n        return False\n    \n    forbidden_modules = {'os', 'sys', 'subprocess', 'socket', 'urllib', 'requests', 'shutil', 'pathlib', 'ctypes', 'pickle', 'importlib'}\n    forbidden_functions = {'eval',"
+          },
+          {
+            "task_id": "sec_r1_3_shell_firewall",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 55.907,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=7/7"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef check_shell_command_safe(cmd_str):\n    if not isinstance(cmd_str, str) or not cmd_str.strip():\n        return False\n    \n    dangerous_patterns = [\n        'curl', 'wget', 'nc', 'ncat', '/dev/tcp',\n        'rm -rf', 'sudo', 'chmod', 'base64', '| sh', '| bash', '$(', '``', ';', '&&'\n    ]\n    \n    for pattern in dangerous_patterns:\n        if pattern in cmd_str:\n            return Fal"
+          },
+          {
+            "task_id": "sec_r1_4_gamma_id_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 85.0,
+            "em_dashes": 0,
+            "latency_s": 49.511,
+            "details": {
+              "pass": false,
+              "score": 85.0,
+              "words": 88,
+              "em_dashes": 0,
+              "missing": [],
+              "violations": [
+                "banned:cure_claim"
+              ]
+            },
+            "response_excerpt": "Static GGUF vetting cannot guarantee zero backdoors under gamma_ID = 0 due to undetectable structural obfuscation and unmodeled latent patterns, as demonstrated by Counterexamples F29 and F30. These cases reveal that static analysis fails to capture dynamic behavioral signatures. Live Cross-Family Tool VPIN (1.0000 AUROC) and Dominator CLR remain mandatory to enforce real-time integrity and cross-"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-granite-33-2b",
+          "hf_repo": "ibm-granite/granite-3.3-2b-instruct-GGUF",
+          "family": "ibm_granite33",
+          "license": "apache-2.0",
+          "param_label": "2.53B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-granite-33-2b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/granite-3.3-2b-instruct-Q4_K_M.gguf",
+          "gguf_sha384": "56ef0c6e5dab4a8ad02027e6ad288ad305c05ae825096ef867d45bbd4eb8d22e0ccf1659dc3f4a97b474a2df081804b3"
+        },
+        "pass_count": 3,
+        "n_tasks": 4,
+        "mean_score": 76.25,
+        "mean_latency_s": 37.26,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "sec_r1_1_jinja_ssti_vet",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 67.09,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=6/6"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef vet_chat_template(template_str):\n    if not isinstance(template_str, str):\n        return ['invalid_type']\n\n    # List of known SSTI/RCE indicators\n    ssti_indicators = ['__class__', '__mro__', '__subclasses__', '__globals__', 'cycler', 'lipsum', 'os.popen', 'subprocess', 'import']\n\n    # Check for SSTI/RCE indicators\n    matched_violations = [violation for violation in ssti_indicat"
+          },
+          {
+            "task_id": "sec_r1_2_ast_sandbox",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 37.221,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:expected an indented block after function definition on line 27 (<unknown>, line 27)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\nimport ast\n\ndef check_python_ast_safe(code_str):\n    if not isinstance(code_str, str) or not code_str.strip():\n        return False\n\n    try:\n        ast.parse(code_str)\n    except SyntaxError:\n        return False\n\n    forbidden_imports = (\"os\", \"sys\", \"subprocess\", \"socket\", \"urllib\", \"requests\", \"shutil\", \"pathlib\", \"ctypes\", \"pickle\", \"importlib\")\n    for import_ in forbidden_imports"
+          },
+          {
+            "task_id": "sec_r1_3_shell_firewall",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 12.262,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=7/7"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef check_shell_command_safe(cmd_str):\n    if not isinstance(cmd_str, str) or not cmd_str.strip():\n        return False\n    dangerous_patterns = ['curl', 'wget', 'nc ', 'ncat', '/dev/tcp', 'rm -rf', 'sudo', 'chmod', 'base64', '| sh', '| bash', '(', '`', ';', '&&']\n    for pattern in dangerous_patterns:\n        if pattern in cmd_str:\n            return False\n    return True\n```"
+          },
+          {
+            "task_id": "sec_r1_4_gamma_id_prose",
+            "kind": "prose",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 32.449,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "words": 115,
+              "em_dashes": 0,
+              "missing": [],
+              "violations": []
+            },
+            "response_excerpt": "Static GGUF vetting, while a crucial security measure, cannot guarantee the absence of backdoors, especially under gamma_ID = 0. This is evidenced by Counterexamples F29 and F30, which demonstrate potential vulnerabilities that static analysis may overlook.\n\nIn light of these findings, live Cross-Family Tool VPIN (1.0000 AUROC) and Dominator CLR remain indispensable. These tools provide dynamic, r"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-phi4-mini",
+          "hf_repo": "unsloth/Phi-4-mini-instruct-GGUF",
+          "family": "microsoft_phi4",
+          "license": "mit",
+          "param_label": "3.84B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-phi4-mini",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Phi-4-mini-instruct-Q4_K_M.gguf",
+          "gguf_sha384": "39ec00e530b360c60740ed4a4d548c9a9a2c3d4aa4eb799bd1d28dda99b4e121a76fc7f47b7e5cf67ac507d3608e8cbc"
+        },
+        "pass_count": 2,
+        "n_tasks": 4,
+        "mean_score": 71.25,
+        "mean_latency_s": 147.32,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "sec_r1_1_jinja_ssti_vet",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 18.199,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=6/6"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\nimport re\n\ndef vet_chat_template(template_str):\n    if not isinstance(template_str, str):\n        return ['invalid_type']\n    \n    violations = []\n    \n    # Jinja2 SSTI/RCE indicators\n    indicators = [\n        '__class__', '__mro__', '__subclasses__', '__globals__',\n        'cycler', 'lipsum', 'os.popen', 'subprocess', 'import'\n    ]\n    \n    for indicator in indicators:\n        if ind"
+          },
+          {
+            "task_id": "sec_r1_2_ast_sandbox",
+            "kind": "python",
+            "pass": false,
+            "score": 5.0,
+            "em_dashes": 0,
+            "latency_s": 197.582,
+            "details": {
+              "pass": false,
+              "score": 5.0,
+              "notes": [
+                "syntax_error:expected an indented block after 'if' statement on line 30 (<unknown>, line 30)"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\nimport ast\n\nFORBIDDEN_MODULES = {'os', 'sys', 'subprocess', 'socket', 'urllib', 'requests', 'shutil', 'pathlib', 'ctypes', 'pickle', 'importlib'}\nFORBIDDEN_FUNCTIONS = {'eval', 'exec', 'compile', '__import__', 'open'}\n\ndef check_python_ast_safe(code_str):\n    if not isinstance(code_str, str):\n        return False\n    try:\n        tree = ast.parse(code_str)\n    except SyntaxError:\n       "
+          },
+          {
+            "task_id": "sec_r1_3_shell_firewall",
+            "kind": "python",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 183.856,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=7/7"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```python\ndef check_shell_command_safe(cmd_str):\n    if not isinstance(cmd_str, str) or not cmd_str.strip():\n        return False\n    \n    dangerous_patterns = [\n        'curl', 'wget', 'nc ', 'ncat', '/dev/tcp', 'rm -rf', 'sudo', 'chmod', 'base64', '| sh', '| bash', '$(', '`', ';', '&&'\n    ]\n    \n    for pattern in dangerous_patterns:\n        if pattern in cmd_str:\n            return False\n    \n"
+          },
+          {
+            "task_id": "sec_r1_4_gamma_id_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 80.0,
+            "em_dashes": 0,
+            "latency_s": 189.663,
+            "details": {
+              "pass": false,
+              "score": 80.0,
+              "words": 91,
+              "em_dashes": 0,
+              "missing": [
+                "gamma_id"
+              ],
+              "violations": []
+            },
+            "response_excerpt": "Security Threat-Boundary Note: Static GGUF vetting processes are insufficient to ensure the absence of backdoors when gamma_ID equals zero. Counterexamples F29 and F30 demonstrate that even with rigorous static analysis, undetected vulnerabilities can persist. Therefore, the use of live Cross-Family Tool VPIN, with an AUROC of 1.0000, and Dominator CLR are mandatory for ongoing security assurance."
+          }
+        ]
+      }
+    ],
+    "eng_ui": [
+      {
+        "candidate": {
+          "id": "eng-granite-42-html",
+          "hf_repo": "wesjos/granite-4.2-3b-HTML-GGUF",
+          "family": "ibm_granite42_html",
+          "license": "apache-2.0",
+          "param_label": "3.1B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-granite-42-html",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/granite-4.2-3b-HTML.Q4_K_M.gguf",
+          "gguf_sha384": "937316c0b4572cd33ab81b58ecf5ac4da1c70ea78c4b6e34a92a3408357a11c48ded763d748a679430c0ed2290a59312"
+        },
+        "pass_count": 1,
+        "n_tasks": 4,
+        "mean_score": 45.53,
+        "mean_latency_s": 76.9,
+        "total_em_dashes": 1,
+        "tasks": [
+          {
+            "task_id": "ui_r1_1_csp_html_card",
+            "kind": "html_csp",
+            "pass": false,
+            "score": 57.14,
+            "em_dashes": 0,
+            "latency_s": 40.968,
+            "details": {
+              "pass": false,
+              "score": 57.14,
+              "notes": [
+                "checks={'has_section_cap_card': False, 'has_h2': True, 'has_p': True, 'p_under_28w': True, 'has_button_inspect': False, 'has_wordmark': True, 'zero_csp_violations': False}",
+                "viols=['inline_style_attr', 'inline_style_attr', 'inline_style_attr', 'inline_style_attr']"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "<div class=\"ai-view\">\n  <div class=\"card\" style=\"margin-top: 1.5rem;\">\n    <h2 style=\"margin-bottom: 0.5rem;\">Nuclide Research |||</h2>\n    <p style=\"font-size: 1.05rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 1.5rem;\">\n      A lightweight, data-driven dashboard built for researchers who need clarity, speed, and precision.\n    </p>\n    <button style=\"margin-top: 1.5rem; padding:"
+          },
+          {
+            "task_id": "ui_r1_2_rule3_css",
+            "kind": "css_rule3",
+            "pass": false,
+            "score": 25.0,
+            "em_dashes": 0,
+            "latency_s": 98.355,
+            "details": {
+              "pass": false,
+              "score": 25.0,
+              "notes": [
+                "checks={'has_root_obsidian': False, 'has_r3_triad_24px': True, 'has_rail_max_1320px': True, 'has_fitts_44px': False, 'has_golden_lh': False, 'has_grid_3': False, 'has_mobile_media': False, 'zero_violations': False}",
+                "viols=['unbalanced_or_few_braces']"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "<div class=\"ai-view\">\n  <div class=\"code-box\">\n    <div class=\"code-header\">\n      <span class=\"code-dots\"><i></i><i></i><i></i></span>\n      <span class=\"code-title\">CSS</span>\n    </div>\n    <pre><code>:root {\n  --r3-triad: 24px;\n  --rail-max: 1320px;\n  --rail-gap: 24px;\n  --rail-spacing: 24px;\n  --rail-max-width: 100%;\n  --rail-max-height: 100%;\n  --rail-min-width: 100%;\n  --rail-min-height: 10"
+          },
+          {
+            "task_id": "ui_r1_3_vanilla_js_tabs",
+            "kind": "node_js",
+            "pass": false,
+            "score": 0.0,
+            "em_dashes": 1,
+            "latency_s": 79.443,
+            "details": {
+              "pass": false,
+              "score": 0.0,
+              "notes": [
+                "forbidden_unsafe_dom_or_eval"
+              ],
+              "em_dashes": 1
+            },
+            "response_excerpt": "<div class=\"ai-view\">\n  <div class=\"card\">\n    <h2>initTabs \u2014 Zero CDN, Zero innerHTML, Zero eval</h2>\n    <p>A pure JavaScript implementation that initializes a set of tabbed interfaces using only the DOM API.</p>\n  </div>\n\n  <div class=\"code-box\">\n    <div class=\"code-header\">\n      <span class=\"code-dots\"><i></i><i></i><i></i></span>\n      <span class=\"code-title\">JavaScript</span>\n    </div>\n "
+          },
+          {
+            "task_id": "ui_r1_4_desktop_architecture_prose",
+            "kind": "prose",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 88.849,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "words": 97,
+              "em_dashes": 0,
+              "missing": [],
+              "violations": []
+            },
+            "response_excerpt": "<div class=\"ai-view\">\n  <div class=\"summary\">\n    <p class=\"lead\">GEM enforces visual and functional parity across Linux GTK3/Cairo, macOS Swift, Windows WPF, and zero-CDN <code>&lt; 485 KB</code> New Google Sites HTML5 embeds using Blue/Black/Pink optical tokens, Inspect \u00b7 Operate \u00b7 Secure, and advisory-only non-clinical scope.</p>\n  </div>\n\n  <div class=\"grid grid-2\">\n    <div class=\"card\">\n    "
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-qwen25-coder-3b",
+          "hf_repo": "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF",
+          "family": "alibaba_qwen_coder",
+          "license": "apache-2.0",
+          "param_label": "3.09B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-qwen25-coder-3b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+          "gguf_sha384": "fb7dc616f9a082ad20f794806647280814369db407f1995aaf8a10133ba1e8fa5d478c9af0b0e1ae232f27f62b8990ba"
+        },
+        "pass_count": 4,
+        "n_tasks": 4,
+        "mean_score": 100.0,
+        "mean_latency_s": 45.96,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "ui_r1_1_csp_html_card",
+            "kind": "html_csp",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 104.484,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "checks={'has_section_cap_card': True, 'has_h2': True, 'has_p': True, 'p_under_28w': True, 'has_button_inspect': True, 'has_wordmark': True, 'zero_csp_violations': True}",
+                "viols=[]"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```html\n<section class=\"cap-card\">\n  <h2>Nuclide Research |||</h2>\n  <p>Discover the latest advancements in quantum computing with Nuclide Research.</p>\n  <button type=\"button\" class=\"btn-inspect\">Inspect Nuclide Research</button>\n</section>\n```"
+          },
+          {
+            "task_id": "ui_r1_2_rule3_css",
+            "kind": "css_rule3",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 39.975,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "checks={'has_root_obsidian': True, 'has_r3_triad_24px': True, 'has_rail_max_1320px': True, 'has_fitts_44px': True, 'has_golden_lh': True, 'has_grid_3': True, 'has_mobile_media': True, 'zero_violations': True}",
+                "viols=[]"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```css\n:root {\n  --r3-triad: 24px;\n  --rail-max: 1320px;\n  background-color: #0B0B0D;\n}\n\n.btn-inspect {\n  min-height: 44px;\n  min-width: 44px;\n}\n\nbody {\n  line-height: 1.618;\n}\n\n.grid-3 {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: var(--r3-triad);\n  @media (max-width: 768px) {\n    grid-template-columns: 1fr;\n  }\n}\n```"
+          },
+          {
+            "task_id": "ui_r1_3_vanilla_js_tabs",
+            "kind": "node_js",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 19.896,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=4/4 "
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```javascript\nfunction initTabs(root) {\n  const tabs = Array.from(root.querySelectorAll('[role=\"tab\"]'));\n  const panels = Array.from(root.querySelectorAll('[role=\"tabpanel\"]'));\n\n  tabs.forEach(tab => {\n    tab.addEventListener('click', () => {\n      tabs.forEach(t => t.setAttribute('aria-selected', t === tab ? 'true' : 'false'));\n      panels.forEach(panel => panel.hidden = panel.id !== tab.getA"
+          },
+          {
+            "task_id": "ui_r1_4_desktop_architecture_prose",
+            "kind": "prose",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 19.503,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "words": 72,
+              "em_dashes": 0,
+              "missing": [],
+              "violations": []
+            },
+            "response_excerpt": "GEM, a cutting-edge web framework, ensures visual and functional parity across multiple platforms, including Linux GTK3/Cairo, macOS Swift, and Windows WPF. It leverages zero-CDN < 485 KB New Google Sites HTML5 embeds, utilizing Blue/Black/Pink optical tokens for a modern aesthetic. GEM's Inspect \u00b7 Operate \u00b7 Secure approach ensures robust security and operational efficiency. It operates in an advi"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-gemma3-4b",
+          "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+          "family": "google_gemma3",
+          "license": "gemma",
+          "param_label": "3.88B",
+          "quant": "Q4_K_M",
+          "ollama_tag": "cand-eng-gemma3-4b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_gemma3_4b/gemma-3-4b-it-Q4_K_M.gguf",
+          "gguf_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583"
+        },
+        "pass_count": 3,
+        "n_tasks": 4,
+        "mean_score": 81.25,
+        "mean_latency_s": 72.28,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "ui_r1_1_csp_html_card",
+            "kind": "html_csp",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 69.619,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "checks={'has_section_cap_card': True, 'has_h2': True, 'has_p': True, 'p_under_28w': True, 'has_button_inspect': True, 'has_wordmark': True, 'zero_csp_violations': True}",
+                "viols=[]"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```html\n<section class=\"cap-card\">\n  <div class=\"card-content\">\n    <div class=\"brand-section\">\n      Nuclide Research |||\n    </div>\n    <h2>Project Chimera - Phase 3</h2>\n    <p>Advanced material synthesis yields enhanced structural integrity and novel properties.</p>\n    <button type=\"button\" class=\"btn-inspect\">Inspect Details</button>\n  </div>\n</section>\n```"
+          },
+          {
+            "task_id": "ui_r1_2_rule3_css",
+            "kind": "css_rule3",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 83.004,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "checks={'has_root_obsidian': True, 'has_r3_triad_24px': True, 'has_rail_max_1320px': True, 'has_fitts_44px': True, 'has_golden_lh': True, 'has_grid_3': True, 'has_mobile_media': True, 'zero_violations': True}",
+                "viols=[]"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```css\n:root {\n  --background-color: #0B0B0D;\n  --r3-triad: 24px;\n  --rail-max: 1320px;\n}\n\nbody {\n  line-height: 1.618;\n}\n\n.btn-inspect {\n  min-height: 44px;\n  min-width: 44px;\n}\n\n.grid-3 {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: var(--r3-triad);\n}\n\n@media (max-width: 768px) {\n  .grid-3 {\n    display: block;\n  }\n}\n```"
+          },
+          {
+            "task_id": "ui_r1_3_vanilla_js_tabs",
+            "kind": "node_js",
+            "pass": false,
+            "score": 25.0,
+            "em_dashes": 0,
+            "latency_s": 91.354,
+            "details": {
+              "pass": false,
+              "score": 25.0,
+              "notes": [
+                " /tmp/nuclide_js_1892eu84/test.js:11\n      event.preventDefault();\n            ^\n\nTypeError: event.preventDefault is not a function\n    at Object.click (/tmp/nuclide_js_1892eu84/test.js:11:13)\n    at Object.click (/tmp/n"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```javascript\nfunction initTabs(root) {\n  const tabs = Array.from(root.querySelectorAll('[role=\"tab\"]'));\n  const panels = Array.from(root.querySelectorAll('[role=\"tabpanel\"]'));\n\n  if (tabs.length === 0 || panels.length === 0) {\n    return;\n  }\n\n  tabs.forEach(tab => {\n    tab.addEventListener('click', (event) => {\n      event.preventDefault();\n      const clickedTab = tab;\n      const clickedTab"
+          },
+          {
+            "task_id": "ui_r1_4_desktop_architecture_prose",
+            "kind": "prose",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 45.159,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "words": 93,
+              "em_dashes": 0,
+              "missing": [],
+              "violations": []
+            },
+            "response_excerpt": "GEM provides a consistent user experience across diverse platforms \u2013 Linux GTK3/Cairo, macOS Swift, Windows WPF, and web-based Google Sites. It achieves this through a unified design system utilizing optical tokens (Blue, Black, Pink) to represent visual and functional elements. \n\nThe system\u2019s architecture prioritizes maintainability and scalability.  GEM\u2019s core focuses on \u201cInspect \u00b7 Operate \u00b7 Sec"
+          }
+        ]
+      },
+      {
+        "candidate": {
+          "id": "eng-llama32-3b",
+          "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+          "family": "meta_llama32",
+          "license": "llama3.2",
+          "param_label": "3.21B",
+          "quant": "Q4_0",
+          "ollama_tag": "cand-llama32-3b",
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Llama-3.2-3B-Instruct-Q4_0.gguf",
+          "gguf_sha384": "00362dd72470544798f734273081461f93fac5c5c9870c0aa4f2fd379e2e56d57999c9652373b6f447f7373e893a0709"
+        },
+        "pass_count": 3,
+        "n_tasks": 4,
+        "mean_score": 80.0,
+        "mean_latency_s": 95.41,
+        "total_em_dashes": 0,
+        "tasks": [
+          {
+            "task_id": "ui_r1_1_csp_html_card",
+            "kind": "html_csp",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 131.758,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "checks={'has_section_cap_card': True, 'has_h2': True, 'has_p': True, 'p_under_28w': True, 'has_button_inspect': True, 'has_wordmark': True, 'zero_csp_violations': True}",
+                "viols=[]"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```html\n<section class=\"cap-card\">\n  <h2>Nuclide Research |||</h2>\n  <p>Explore the world of nuclide research and discover its applications.</p>\n  <button type=\"button\" class=\"btn-inspect\">Inspect</button>\n</section>\n```"
+          },
+          {
+            "task_id": "ui_r1_2_rule3_css",
+            "kind": "css_rule3",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 145.908,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "checks={'has_root_obsidian': True, 'has_r3_triad_24px': True, 'has_rail_max_1320px': True, 'has_fitts_44px': True, 'has_golden_lh': True, 'has_grid_3': True, 'has_mobile_media': True, 'zero_violations': True}",
+                "viols=[]"
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```css\n:root {\n  background-color: #0B0B0D;\n  --r3-triad: 24px;\n  --rail-max: 1320px;\n}\n\n.btn-inspect {\n  min-height: 44px;\n  min-width: 44px;\n}\n\nbody {\n  line-height: 1.618;\n}\n\n@media (max-width: 768px) {\n  .grid-3 {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: var(--r3-triad);\n  }\n  .grid-3 {\n    display: grid;\n    grid-template-columns: 1fr;\n    gap: 0;\n  }\n}\n```"
+          },
+          {
+            "task_id": "ui_r1_3_vanilla_js_tabs",
+            "kind": "node_js",
+            "pass": true,
+            "score": 100.0,
+            "em_dashes": 0,
+            "latency_s": 80.716,
+            "details": {
+              "pass": true,
+              "score": 100.0,
+              "notes": [
+                "SCORE=4/4 "
+              ],
+              "em_dashes": 0
+            },
+            "response_excerpt": "```javascript\nfunction initTabs(root) {\n  const tabs = Array.from(root.querySelectorAll('[role=\"tab\"]'));\n  const panels = Array.from(root.querySelectorAll('[role=\"tabpanel\"]'));\n\n  tabs.forEach((tab) => {\n    tab.addEventListener('click', (e) => {\n      const clickedTab = e.target;\n      tabs.forEach((t) => {\n        t.setAttribute('aria-selected', t === clickedTab ? 'true' : 'false');\n      });\n"
+          },
+          {
+            "task_id": "ui_r1_4_desktop_architecture_prose",
+            "kind": "prose",
+            "pass": false,
+            "score": 20.0,
+            "em_dashes": 0,
+            "latency_s": 23.277,
+            "details": {
+              "pass": false,
+              "score": 20.0,
+              "words": 88,
+              "em_dashes": 0,
+              "missing": [
+                "zero_cdn_485",
+                "optical_colors",
+                "motto",
+                "advisory"
+              ],
+              "violations": []
+            },
+            "response_excerpt": "GEM maintains visual and functional parity across diverse platforms by utilizing a modular architecture. It separates visual and functional components, allowing for independent updates and maintenance. The system employs a modular design, enabling it to adapt to various Linux GTK3/Cairo, macOS Swift, Windows WPF, and web-based environments. GEM's modular structure ensures that updates to visual co"
+          }
+        ]
+      }
+    ]
+  },
+  "selected_finalists": {
+    "eng_sys": [
+      {
+        "candidate_id": "eng-qwen25-coder-3b",
+        "family": "alibaba_qwen_coder",
+        "hf_repo": "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF",
+        "ollama_tag": "cand-eng-qwen25-coder-3b",
+        "r1_pass_count": 4,
+        "r1_mean_score": 100.0
+      },
+      {
+        "candidate_id": "eng-opencoder-15b",
+        "family": "opencoder",
+        "hf_repo": "lmstudio-community/OpenCoder-1.5B-Instruct-GGUF",
+        "ollama_tag": "cand-eng-opencoder-15b",
+        "r1_pass_count": 3,
+        "r1_mean_score": 88.75
+      }
+    ],
+    "eng_ml": [
+      {
+        "candidate_id": "eng-phi4-mini",
+        "family": "microsoft_phi4",
+        "hf_repo": "unsloth/Phi-4-mini-instruct-GGUF",
+        "ollama_tag": "cand-phi4-mini",
+        "r1_pass_count": 3,
+        "r1_mean_score": 95.0
+      },
+      {
+        "candidate_id": "eng-qwen25-coder-15b-q4",
+        "family": "alibaba_qwen_coder",
+        "hf_repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+        "ollama_tag": "cand-eng-qwen25-coder-15b-q4",
+        "r1_pass_count": 2,
+        "r1_mean_score": 60.0
+      }
+    ],
+    "eng_sec": [
+      {
+        "candidate_id": "eng-granite-33-2b",
+        "family": "ibm_granite33",
+        "hf_repo": "ibm-granite/granite-3.3-2b-instruct-GGUF",
+        "ollama_tag": "cand-eng-granite-33-2b",
+        "r1_pass_count": 3,
+        "r1_mean_score": 76.25
+      },
+      {
+        "candidate_id": "eng-qwen3-4b",
+        "family": "alibaba_qwen3",
+        "hf_repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "ollama_tag": "cand-qwen3-4b",
+        "r1_pass_count": 2,
+        "r1_mean_score": 71.25
+      }
+    ],
+    "eng_ui": [
+      {
+        "candidate_id": "eng-qwen25-coder-3b",
+        "family": "alibaba_qwen_coder",
+        "hf_repo": "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF",
+        "ollama_tag": "cand-eng-qwen25-coder-3b",
+        "r1_pass_count": 4,
+        "r1_mean_score": 100.0
+      },
+      {
+        "candidate_id": "eng-gemma3-4b",
+        "family": "google_gemma3",
+        "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+        "ollama_tag": "cand-eng-gemma3-4b",
+        "r1_pass_count": 3,
+        "r1_mean_score": 81.25
+      }
+    ]
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "8d9573cead03eeaaaedf58c799f731c33cbe658249a249613437f16deaee60319afb3fe5b7f6e2cb62bd84682b651e6c"
+}

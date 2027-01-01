@@ -1,0 +1,153 @@
+{
+  "contract": "nuclide-gem-n-lever4-keystone-fp16-cpw/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "utc": "2026-12-31T16:55:41Z",
+  "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle22_lever4_keystone/CYCLE22_LEVER4_SUPERWEIGHT.cpw",
+  "cpw_bytes": 16512,
+  "superweight_cliff_benchmark": {
+    "shape": [
+      128,
+      256
+    ],
+    "pack_meta": {
+      "rows": 128,
+      "cols": 256,
+      "num_weights": 32768,
+      "keystone_count": 16,
+      "keystone_frac": 0.000488,
+      "flat_spectrum_bypass": false,
+      "raw_phi4": 0.391723,
+      "flat_floor_phi4": 0.074325,
+      "phi4_over_flat": 5.2704,
+      "raw_max_abs": 28.0,
+      "bulk_max_abs": 0.8499971628189087,
+      "bulk_scale": 0.12142816611698695,
+      "dynamic_range_collapse_rho": 32.9413,
+      "predicted_bulk_mse_reduction": 1085.13,
+      "keystone_table_bytes": 96,
+      "packed_bulk_bytes": 16384,
+      "raw_stream_bytes": 16512,
+      "cpw_aligned_bytes": 16512,
+      "cpm_sectors": 129,
+      "compression_vs_fp32": 7.938,
+      "compression_vs_fp16": 3.969,
+      "payload_crc32c": "26f124e4"
+    },
+    "crc32c_verified": true,
+    "tamper_1bit_rejected": true,
+    "naive_int4": {
+      "scale": 4.0,
+      "rel_frob_error": 0.621547,
+      "cosine": 0.783377,
+      "mse": 0.24098618811372893,
+      "mean_djs_bits": 0.090555,
+      "max_djs_bits": 0.263267,
+      "djs_cliff_tripped": true,
+      "a_tau_exact_match_rate": 0.625
+    },
+    "lever4_csk4": {
+      "bulk_scale": 0.121428,
+      "rel_frob_error": 0.044304,
+      "cosine": 0.999022,
+      "mse": 0.0012244376617188703,
+      "mean_djs_bits": 0.000623,
+      "max_djs_bits": 0.002359,
+      "djs_gate_pass": true,
+      "a_tau_exact_match_rate": 0.9219
+    },
+    "empirical_mse_reduction_x": 196.81,
+    "cliff_rescued": true
+  },
+  "flat_spectrum_counterexample": {
+    "shape": [
+      128,
+      256
+    ],
+    "pack_meta": {
+      "rows": 128,
+      "cols": 256,
+      "num_weights": 32768,
+      "keystone_count": 0,
+      "keystone_frac": 0.0,
+      "flat_spectrum_bypass": true,
+      "raw_phi4": 0.086102,
+      "flat_floor_phi4": 0.074325,
+      "phi4_over_flat": 1.1585,
+      "raw_max_abs": 0.749988317489624,
+      "bulk_max_abs": 0.749988317489624,
+      "bulk_scale": 0.10714118821280343,
+      "dynamic_range_collapse_rho": 1.0,
+      "predicted_bulk_mse_reduction": 1.0,
+      "keystone_table_bytes": 0,
+      "packed_bulk_bytes": 16384,
+      "raw_stream_bytes": 16416,
+      "cpw_aligned_bytes": 16512,
+      "cpm_sectors": 129,
+      "compression_vs_fp32": 7.938,
+      "compression_vs_fp16": 3.969,
+      "payload_crc32c": "6d69169f"
+    },
+    "crc32c_verified": true,
+    "tamper_1bit_rejected": true,
+    "naive_int4": {
+      "scale": 0.107141,
+      "rel_frob_error": 0.071505,
+      "cosine": 0.997475,
+      "mse": 0.0009563031689682814,
+      "mean_djs_bits": 0.00083,
+      "max_djs_bits": 0.00144,
+      "djs_cliff_tripped": false,
+      "a_tau_exact_match_rate": 0.9688
+    },
+    "lever4_csk4": {
+      "bulk_scale": 0.107141,
+      "rel_frob_error": 0.071505,
+      "cosine": 0.997475,
+      "mse": 0.0009563031689682814,
+      "mean_djs_bits": 0.00083,
+      "max_djs_bits": 0.00144,
+      "djs_gate_pass": true,
+      "a_tau_exact_match_rate": 0.9688
+    },
+    "empirical_mse_reduction_x": 1.0,
+    "cliff_rescued": false
+  },
+  "theorems_verified": [
+    "B28_lever4_keystone_fp16_dynamic_range_collapse",
+    "B29_lever4_phi4_superweight_detector_and_djs_cliff_rescue"
+  ],
+  "all_gates_passed": true,
+  "vdi_4backends": {
+    "argb32_png": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle22_lever4_keystone/cycle22_lever4_keystone_vdi.png",
+      "bytes": 16084
+    },
+    "mono1_pbm": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle22_lever4_keystone/cycle22_lever4_keystone_mono1.pbm",
+      "bytes": 68451
+    },
+    "metafile_gem": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle22_lever4_keystone/cycle22_lever4_keystone.gem",
+      "bytes": 3250,
+      "records": 86
+    },
+    "svg_vector": {
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle22_lever4_keystone/cycle22_lever4_keystone.svg",
+      "bytes": 5364,
+      "ellipse_count": 0
+    },
+    "all_4_backends_verified": true
+  },
+  "elapsed_sec": 0.668,
+  "sha384": "0b6576351ad98ebe672125a0499267240545192513ef8666cb59cbe60b6fde0a0000a4b775f2c24698b25f49f58e803f"
+}

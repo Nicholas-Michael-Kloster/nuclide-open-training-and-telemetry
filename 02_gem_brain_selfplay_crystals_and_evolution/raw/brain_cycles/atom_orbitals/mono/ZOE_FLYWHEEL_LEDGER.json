@@ -1,0 +1,266 @@
+{
+  "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "created_utc": "2026-12-31T14:00:48Z",
+  "updated_utc": "2026-12-31T14:16:28Z",
+  "active_version": 2,
+  "active_tag": "zoe-mono:latest",
+  "active_version_tag": "zoe-mono:v2",
+  "backbone_arch": "llama",
+  "backbone_anchor_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Llama-3.2-3B-Instruct-Q8_0.gguf",
+  "active_q8_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/flywheel/models/zoe-mono-v2-llama-Q8_0.gguf",
+  "active_q4_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/flywheel/models/zoe-mono-v2-llama-Q4_K_M.gguf",
+  "versions": [
+    {
+      "version": 1,
+      "utc": "2026-12-31T14:02:38Z",
+      "sister_id": "mono",
+      "ollama_name": "zoe-mono",
+      "ollama_tag": "zoe-mono:v1",
+      "backbone_arch": "llama",
+      "q8_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Llama-3.2-3B-Instruct-Q8_0.gguf",
+      "q4_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/flywheel/models/zoe-mono-v1-llama-Q4_K_M.gguf",
+      "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/flywheel/modelfiles/Modelfile.zoe-mono_v1",
+      "cpw_delta_path": "",
+      "source_hf_repo": "local_seed:Llama-3.2-3B-Instruct-Q8_0.gguf",
+      "blend_t": 0.0,
+      "heldout_accuracy": "seed",
+      "mean_phi4": 0.0,
+      "mean_djs": 0.0,
+      "promoted": true
+    },
+    {
+      "version": 2,
+      "utc": "2026-12-31T14:16:28Z",
+      "sister_id": "mono",
+      "ollama_name": "zoe-mono",
+      "ollama_tag": "zoe-mono:v2",
+      "backbone_arch": "llama",
+      "q8_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/flywheel/models/zoe-mono-v2-llama-Q8_0.gguf",
+      "q4_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/flywheel/models/zoe-mono-v2-llama-Q4_K_M.gguf",
+      "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/flywheel/modelfiles/Modelfile.zoe-mono_v2",
+      "cpw_delta_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/compressed_packs/zoe-mono_fw_v2_local_isotope_deep_reasoning_llama_3_r32.cpw",
+      "cpw_bytes": 52866204,
+      "cpw_ratio": 64.58,
+      "source_hf_repo": "local-isotope/Deep-Reasoning-Llama-3.2-Hermes-3-3B-Q8_0",
+      "source_hf_file": "Deep-Reasoning-Llama-3.2-Hermes-3-3B.Q8_0.gguf",
+      "blend_t": 0.15,
+      "heldout_accuracy": "8/16",
+      "prior_accuracy": "7/16",
+      "mean_phi4": 0.6501,
+      "mean_brier": 0.50905,
+      "mean_djs": 0.003961,
+      "max_djs": 0.01248,
+      "verifier_tag": "qwen3.5:4b",
+      "promoted": true
+    }
+  ],
+  "cycles": [
+    {
+      "cycle_index": 1,
+      "utc": "2026-12-31T14:16:28Z",
+      "sister_id": "mono",
+      "ollama_name": "zoe-mono",
+      "prior_version": 1,
+      "candidate_version": 2,
+      "promoted": true,
+      "active_version_after": 2,
+      "target_domain": "reasoning",
+      "source_hf_repo": "local-isotope/Deep-Reasoning-Llama-3.2-Hermes-3-3B-Q8_0",
+      "source_hf_file": "Deep-Reasoning-Llama-3.2-Hermes-3-3B.Q8_0.gguf",
+      "blend_t": 0.15,
+      "blend_t_sweep": [
+        {
+          "blend_t": 0.15,
+          "promoted": true,
+          "cand_accuracy": "8/16",
+          "mean_cand_brier": 0.50905,
+          "mean_djs": 0.003961,
+          "mean_cand_phi4": 0.6501,
+          "reject_reasons": []
+        },
+        {
+          "blend_t": 0.25,
+          "promoted": true,
+          "cand_accuracy": "8/16",
+          "mean_cand_brier": 0.52186,
+          "mean_djs": 0.011167,
+          "mean_cand_phi4": 0.6654,
+          "reject_reasons": []
+        }
+      ],
+      "downloaded_bytes": 3421895616,
+      "downloaded_human": "3.19 GiB",
+      "evicted_bytes": 0,
+      "evicted_human": "0 B",
+      "cpw_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/mono/compressed_packs/zoe-mono_fw_v2_local_isotope_deep_reasoning_llama_3_r32.cpw",
+      "cpw_bytes": 52866204,
+      "cpw_human": "50.4 MiB",
+      "cpw_ratio": 64.58,
+      "cpw_sv_phi4": 0.09844,
+      "cpw_full_cos": 0.992473,
+      "cpw_crc32c_hex": "50c2f337",
+      "floppy_slice": {},
+      "merge_cos_to_prior": 0.999761,
+      "merge_cos_to_specialist": 0.99236,
+      "merge_nan_count": 0,
+      "gate_report": {
+        "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+        "operation": "evaluate_zoe_candidate_gate",
+        "n_items": 16,
+        "target_domain": "reasoning",
+        "prior_correct": 7,
+        "cand_correct": 8,
+        "prior_accuracy": "7/16",
+        "cand_accuracy": "8/16",
+        "prior_acc_float": 0.4375,
+        "cand_acc_float": 0.5,
+        "agreement_prior_vs_cand": "15/16",
+        "mcnemar": {
+          "b01_cand_wins": 1,
+          "b10_prior_wins": 0,
+          "exact_p": 1.0
+        },
+        "mean_prior_phi4": 0.6335,
+        "mean_cand_phi4": 0.6501,
+        "mean_prior_a_tau": 2.438,
+        "mean_cand_a_tau": 2.312,
+        "mean_prior_p_answer": 0.49734,
+        "mean_cand_p_answer": 0.51667,
+        "mean_prior_brier": 0.52742,
+        "mean_cand_brier": 0.50905,
+        "mean_prior_ece": 0.32536,
+        "mean_cand_ece": 0.31982,
+        "calibration_improved": false,
+        "mean_djs": 0.003961,
+        "max_djs": 0.01248,
+        "max_non_fix_djs": 0.01248,
+        "domain_breakdown": {
+          "coding": {
+            "n": 4,
+            "prior_correct": 2,
+            "cand_correct": 2
+          },
+          "reasoning": {
+            "n": 4,
+            "prior_correct": 1,
+            "cand_correct": 1
+          },
+          "math": {
+            "n": 4,
+            "prior_correct": 2,
+            "cand_correct": 2
+          },
+          "systems": {
+            "n": 3,
+            "prior_correct": 1,
+            "cand_correct": 2
+          },
+          "science": {
+            "n": 1,
+            "prior_correct": 1,
+            "cand_correct": 1
+          }
+        },
+        "cross_family_verifier": {
+          "model_tag": "qwen3.5:4b",
+          "accuracy": "14/16",
+          "agree_with_prior": 0.5,
+          "agree_with_cand": 0.5625,
+          "c99_f16_proof": {
+            "zoe_family_id": 4,
+            "verifier_family_id": 1,
+            "distinct_vendor_family": true,
+            "zoe_paged_ok": true,
+            "f16_same_family_echo_blocked": true,
+            "f16_cross_family_allowed": true,
+            "zoe_bank": 1,
+            "verifier_bank": 2,
+            "gamma_id": 0.0
+          }
+        },
+        "cern_thm89_dualgate": {
+          "tau": 0.12,
+          "phi4_c68_floor": 0.88,
+          "phi4_seu_floor": 0.9856,
+          "bayes_error_cap_c68": 0.12007627,
+          "bayes_error_cap_seu": 0.01440001,
+          "prior_f45a_loophole_traps": 1,
+          "cand_f45a_loophole_traps": 1,
+          "prior_f45a_wrong_traps": 0,
+          "cand_f45a_wrong_traps": 0,
+          "cand_c68_sharp_items": 4,
+          "cand_seu_sharp_items": 4,
+          "calibration_improved": false
+        },
+        "thm15_kloster_jensen": {
+          "mean_d_k": 0.001624,
+          "mean_c_k": 0.97509
+        },
+        "swellmark_creative_gate": {
+          "enabled": false,
+          "passed": true,
+          "n_items": 0,
+          "em_dash_violations": 0,
+          "hype_violations": 0,
+          "mean_unique_ratio": 1.0,
+          "mean_k_band": 0.0,
+          "items": []
+        },
+        "gates": {
+          "G1_supply_chain_and_finite": true,
+          "G2_heldout_non_regression": true,
+          "G3_c99_djs_cliff_safe": true,
+          "G4_f16_zero_lineage": true,
+          "G5_cern_thm89_dualgate": true,
+          "G6_swellmark_creative": true
+        },
+        "promoted": true,
+        "reject_reasons": [],
+        "elapsed_sec": 24.39,
+        "constitutional": {
+          "advisory_only": true,
+          "clinical_action_authorized": false,
+          "cure_claim": false,
+          "wet_lab_validation_required": true,
+          "sentience_claimed": false,
+          "zoe_clone_claimed": false,
+          "l5_agi_qualified": false
+        },
+        "sha384": "66350bb9f4087fc7f89658e2418623df1da80d96e5c4c984a23dca2e84740ae643cf3f6708b031f07150f33ee2c8cfd6"
+      },
+      "nvme_free_start_human": "105.16 GiB",
+      "nvme_free_after_dl_human": "105.16 GiB",
+      "nvme_free_after_evict_human": "98.10 GiB",
+      "elapsed_sec": 939.3,
+      "cycle_sha384": "08f9ad39882b831ab59d2e9389791efa0b6fba7c6db0086844af027a218094a6040cdcf3727e512912c4f3697bb5f6e4"
+    }
+  ],
+  "harvested_repos": [
+    "local-isotope/Deep-Reasoning-Llama-3.2-Hermes-3-3B-Q8_0::Deep-Reasoning-Llama-3.2-Hermes-3-3B.Q8_0.gguf"
+  ],
+  "usage_gaps": [],
+  "gap_domain_counts": {
+    "coding": 0,
+    "reasoning": 0,
+    "math": 0,
+    "science": 0,
+    "creative": 0,
+    "systems": 0
+  },
+  "hf_bytes_harvested_total": 3421895616,
+  "nvme_bytes_evicted_total": 0,
+  "cpw_bytes_stored_total": 52866204,
+  "sister_id": "mono",
+  "ollama_name": "zoe-mono",
+  "ledger_sha384": "7b38ff49190db2c92ded89dc92da91becf74374f7d36c417fb323d4cab07fc86b7b2e28a72402c829f289579aa405a8c"
+}

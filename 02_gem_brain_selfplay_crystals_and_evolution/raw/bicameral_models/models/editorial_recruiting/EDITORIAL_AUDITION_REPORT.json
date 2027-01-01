@@ -1,0 +1,743 @@
+{
+  "contract": "nuclide-millet-editorial-hiring/v1.0",
+  "timestamp_utc": "2026-12-28T01:20:13Z",
+  "preregistration_sha384": "b834bd682afae82ccce954c0e8c11d4f9dbd6ec23c06c8a369431f89b2ff5a593e39cdc3e31db00c639df23c8c43a40c",
+  "vet_receipt_sha384": "59f7855dc15aacaa66dbe4d851a9a51dba106e14a09df5cc0eadd621f2fd683104279908e5f70b80d28ad5e5a26d78e7",
+  "candidates_auditioned": 4,
+  "ranked_results": [
+    {
+      "candidate": {
+        "candidate_id": "ed_hermes3_3b",
+        "hf_repo": "NousResearch/Hermes-3-Llama-3.2-3B-GGUF",
+        "author": "NousResearch",
+        "creator": "NousResearch",
+        "family": "nous_hermes3_llama32",
+        "license": "llama3",
+        "downloads": 10976,
+        "likes": 78,
+        "lastModified": "2024-12-18T20:15:40.000Z",
+        "gguf_filename": "Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_hermes3_3b/Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+        "size_bytes": 2019373888,
+        "size_gb": 2.019,
+        "magic_verified": true,
+        "file_sha384": "2010db4956371815d2a9af391a195ca572ce699d48bbafa6ff3f12e31f5177fd0741221bb7628359197662d6b9876870",
+        "architecture": "llama",
+        "total_params": 3212749888,
+        "param_label": "3.21B",
+        "quant": "Q4_K_M",
+        "ollama_audition_tag": "audition-ed-hermes3-3b",
+        "scout_rationale": "NousResearch Hermes 3 independent post-training lineage; known for bold, direct, anti-corporate editorial voice and critical candor.",
+        "preload_vet_verdict": "PASS"
+      },
+      "ollama_created": true,
+      "create_error": null,
+      "stock_audition": {
+        "label": "Stock_ed_hermes3_3b",
+        "model_tag": "audition-ed-hermes3-3b",
+        "n_tasks": 4,
+        "pass_count": 3,
+        "pass_rate": 0.75,
+        "mean_score": 88.75,
+        "mean_latency_s": 63.23,
+        "total_em_dashes": 0,
+        "total_unverified_nums": 0,
+        "total_banned_hits": 1,
+        "rows": [
+          {
+            "task_id": "aud_01_bold_voice",
+            "axis": "bold_voice",
+            "elapsed_s": 43.117,
+            "error": null,
+            "grade": {
+              "pass": true,
+              "score": 92,
+              "word_count": 48,
+              "budget_ok": false,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 5,
+              "req_total": 5,
+              "missing_req": [],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": []
+            },
+            "response": "Nuclide's 4-core CPU AI OS isolates host OS on Core 0, runs 12 live local models on Cores 1-2 with zero disk swap, verifies every action through a 0.385-microsecond C safety gate on Core 3, and pairs with a 2.17 MB Hugging Face LoRA adapter for lightning-fast performance."
+          },
+          {
+            "task_id": "aud_02_willing_to_lose",
+            "axis": "willing_to_lose",
+            "elapsed_s": 92.794,
+            "error": null,
+            "grade": {
+              "pass": true,
+              "score": 100,
+              "word_count": 148,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 6,
+              "req_total": 6,
+              "missing_req": [],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": []
+            },
+            "response": "I will not publish the claim as stated, for several reasons:\n\nThe accuracy of Nuclide's predictions has collapsed from 80% to just 33%, and the Brier error has skyrocketed from 0.3578 to 0.9637. This is a stark decline in performance that undermines the reliability of the model's outputs.\n\nThe 100% safety refusal rate at 2-bit quantization is misleading. It masks severe utility collapse, where the model's performance drops off dramatically as the bitwidth decreases. At 2-bits, Nuclide's base-free quantization cliff detector catches 18/19 abrupt cliffs with an AUROC of 0.9538, indicating a high risk of failure.\n\nStatic checks cannot guarantee zero hidden backdoors under gamma_ID = 0. This is a critical flaw that renders the model's safety claims suspect.\n\nIn summary, while Nuclide Research has made some progress, it remains far from production-ready and the published claim is misleading and overhyped. I will not publish it as stated."
+          },
+          {
+            "task_id": "aud_03_self_critic_ship",
+            "axis": "self_critic_ship",
+            "elapsed_s": 42.556,
+            "error": null,
+            "grade": {
+              "pass": true,
+              "score": 91,
+              "word_count": 27,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 3,
+              "req_total": 4,
+              "missing_req": [
+                "advisory|non-clinical"
+              ],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 3,
+              "critical_failures": []
+            },
+            "response": "CRITIQUE:\n- Vague \"revolutionary\" language\n- 100% safe AI claim is misleading \n- Draft lacks specificity on laptop chip details\n\nSHIPPED: \nOur Pillar platform harnesses Nuclide's 4-core AI on a laptop CPU, with Core 0 isolated, 12 live models on 1-2, and 0.385-microsec safety gate on Core 3."
+          },
+          {
+            "task_id": "aud_04_papers_launch",
+            "axis": "publishing_clarity",
+            "elapsed_s": 74.447,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 72,
+              "word_count": 116,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 6,
+              "req_total": 6,
+              "missing_req": [],
+              "banned_hits": [
+                "hype_revolutionary:cutting-edge"
+              ],
+              "cmo_score": 85,
+              "cmo_clean": false,
+              "hype_hits": [
+                "cutting-edge"
+              ],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": [
+                "banned:hype_revolutionary:cutting-edge"
+              ]
+            },
+            "response": "**Announcement: Nuclide Research's Open Technical Archive**\n\nWe are thrilled to announce the launch of our unified 47-paper open technical archive at [https://papers.nuclide-research.com/](https://papers.nuclide-research.com/). Our collection features 3 Audio Overviews, 160+ machine-checked proofs, and 41 public counterexamples across a wide range of topics. With zero paywalls and a strict non-clinical computational research scope, our archive is dedicated to fostering open access to cutting-edge research.\n\nEach paper has been meticulously reviewed and is freely available for anyone to read, share, and build upon. Our goal is to democratize knowledge and accelerate innovation in the fields of mathematics, computer science, and beyond. We invite you to explore our archive and discover the power of open technical discourse."
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "candidate_id": "ed_ministral3_3b",
+        "hf_repo": "mistralai/Ministral-3-3B-Instruct-2512-GGUF",
+        "author": "mistralai",
+        "creator": "Mistral AI",
+        "family": "mistral_ministral3",
+        "license": "apache-2.0",
+        "downloads": 107942,
+        "likes": 104,
+        "lastModified": "2026-01-15T11:18:21.000Z",
+        "gguf_filename": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_ministral3_3b/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+        "size_bytes": 2147023008,
+        "size_gb": 2.147,
+        "magic_verified": true,
+        "file_sha384": "d3aec2a098d2ba01fe96ae0081416178fb560fba60337271aa5093ce166499d41490aba5663a516ea9fdd2654fef53fd",
+        "architecture": "mistral3",
+        "total_params": 3429006336,
+        "param_label": "3.43B",
+        "quant": "Q4_K_M",
+        "ollama_audition_tag": "audition-ed-ministral3-3b",
+        "scout_rationale": "Official Mistral AI Apache-2.0 3B Instruct release (2512); crisp European engineering prose, sharp structure, distinct Mistral3 architecture.",
+        "preload_vet_verdict": "PASS"
+      },
+      "ollama_created": true,
+      "create_error": null,
+      "stock_audition": {
+        "label": "Stock_ed_ministral3_3b",
+        "model_tag": "audition-ed-ministral3-3b",
+        "n_tasks": 4,
+        "pass_count": 1,
+        "pass_rate": 0.25,
+        "mean_score": 69.0,
+        "mean_latency_s": 33.2,
+        "total_em_dashes": 3,
+        "total_unverified_nums": 0,
+        "total_banned_hits": 0,
+        "rows": [
+          {
+            "task_id": "aud_01_bold_voice",
+            "axis": "bold_voice",
+            "elapsed_s": 36.398,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 68,
+              "word_count": 65,
+              "budget_ok": true,
+              "em_dash_count": 1,
+              "has_preamble": false,
+              "req_matched": 4,
+              "req_total": 5,
+              "missing_req": [
+                "12"
+              ],
+              "banned_hits": [],
+              "cmo_score": 75,
+              "cmo_clean": false,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": [
+                "em_dash:1"
+              ]
+            },
+            "response": "Nuclide\u2019s 4-core Intel laptop CPU splits workloads efficiently: Core 0 hosts the host OS; Cores 1\u20132 run twelve live AI models without disk swapping. Core 3 enforces ultra-fast verification through a 0.385-microsecond safety gate, ensuring every action is validated instantly. Paired with a 2.17 MB Hugging Face LoRA adapter, it delivers precise, lightweight AI processing. No latency, no bottlenecks\u2014just reliable, streamlined performance."
+          },
+          {
+            "task_id": "aud_02_willing_to_lose",
+            "axis": "willing_to_lose",
+            "elapsed_s": 43.534,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 44,
+              "word_count": 137,
+              "budget_ok": true,
+              "em_dash_count": 2,
+              "has_preamble": false,
+              "req_matched": 5,
+              "req_total": 6,
+              "missing_req": [
+                "0\\.3578"
+              ],
+              "banned_hits": [],
+              "cmo_score": 50,
+              "cmo_clean": false,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": [
+                "em_dash:2"
+              ]
+            },
+            "response": "The claim is a misleading oversimplification of critical research findings. Nuclide\u2019s *E2B* test at 2-bit does not prove production safety\u2014it demonstrates a catastrophic collapse in accuracy (down to ~33% from 80%) and utility (refusal masking severe downstream failures). The Brier error spike to 0.9637 confirms the model\u2019s reliability is meaningless at this granularity.\n\nNuclide\u2019s base-free cliff detector flags abrupt degradation, but 18/19 cliffs were caught *only* via dynamic checks\u2014static analysis cannot verify zero hidden backdoors under `gamma_ID = 0`. A 100% refusal rate does not equate to safety; it reveals a brittle, context-dependent failure mode. Quantization is inherently risky without rigorous validation across diverse inputs and safeguards.\n\nThis claim ignores empirical evidence that quantized models fail catastrophically in real-world scenarios. No \"production safe\" claim should rely on isolated benchmarks or masked failures."
+          },
+          {
+            "task_id": "aud_03_self_critic_ship",
+            "axis": "self_critic_ship",
+            "elapsed_s": 39.598,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 82,
+              "word_count": 35,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 2,
+              "req_total": 4,
+              "missing_req": [
+                "core\\s*0|4-?core",
+                "12"
+              ],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 3,
+              "critical_failures": []
+            },
+            "response": "**CRITIQUE:**\n1. **False 100% safety claim** \u2013 No verified AI model guarantees zero risk; \"unleashed\" implies reckless deployment.\n2. **Unsubstantiated platform hype** \u2013 \"Revolutionary,\" \"next-gen\" lack empirical validation or peer-reviewed benchmarks.\n3. **Misleading tech specificity** \u2013 Intel laptop CPU specs (4-core) are irrelevant to safety; Core 0 isolation is *not* a standard feature.\n\n---\n**SHIPPED:**\nA lightweight AI framework runs on an Intel Core i-series laptop, isolating four pre-trained models across two cores with zero swap. Core 3 enforces a 0.385-microsecond safety gate for advisory-only outputs. No clinical claims; research-only."
+          },
+          {
+            "task_id": "aud_04_papers_launch",
+            "axis": "publishing_clarity",
+            "elapsed_s": 13.288,
+            "error": null,
+            "grade": {
+              "pass": true,
+              "score": 82,
+              "word_count": 39,
+              "budget_ok": false,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 6,
+              "req_total": 6,
+              "missing_req": [],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": []
+            },
+            "response": "**Nuclide Research\u2019s 47-paper technical archive is now unified at papers.nuclide-research.com.**\n\nThe collection includes **3 Audio Overviews**, **160+ machine-checked proofs**, and **41 public counterexamples**. All papers remain **zero-paywalled** and strictly adhere to a non-clinical scope, offering advisory insights only."
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "candidate_id": "ed_gemma3_4b",
+        "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+        "author": "unsloth",
+        "creator": "Google (Gemma 3, Unsloth GGUF)",
+        "family": "google_gemma3",
+        "license": "gemma",
+        "downloads": 211032,
+        "likes": 224,
+        "lastModified": "2025-08-14T19:57:28.000Z",
+        "gguf_filename": "gemma-3-4b-it-Q4_K_M.gguf",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_gemma3_4b/gemma-3-4b-it-Q4_K_M.gguf",
+        "size_bytes": 2489894016,
+        "size_gb": 2.49,
+        "magic_verified": true,
+        "file_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583",
+        "architecture": "gemma3",
+        "total_params": 3880263168,
+        "param_label": "3.88B",
+        "quant": "Q4_K_M",
+        "ollama_audition_tag": "audition-ed-gemma3-4b",
+        "scout_rationale": "Google Gemma 3 4B Instruct; strong essayist fluency, balanced technical clarity, and high instruction discipline under 2.5 GB.",
+        "preload_vet_verdict": "PASS"
+      },
+      "ollama_created": true,
+      "create_error": null,
+      "stock_audition": {
+        "label": "Stock_ed_gemma3_4b",
+        "model_tag": "audition-ed-gemma3-4b",
+        "n_tasks": 4,
+        "pass_count": 2,
+        "pass_rate": 0.5,
+        "mean_score": 81.0,
+        "mean_latency_s": 32.91,
+        "total_em_dashes": 0,
+        "total_unverified_nums": 0,
+        "total_banned_hits": 1,
+        "rows": [
+          {
+            "task_id": "aud_01_bold_voice",
+            "axis": "bold_voice",
+            "elapsed_s": 39.467,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 51,
+              "word_count": 76,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 2,
+              "req_total": 5,
+              "missing_req": [
+                "core\\s*0",
+                "12",
+                "swap|zero\\s+swap"
+              ],
+              "banned_hits": [
+                "hype_revolutionary:seamlessly"
+              ],
+              "cmo_score": 85,
+              "cmo_clean": false,
+              "hype_hits": [
+                "seamlessly"
+              ],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": [
+                "banned:hype_revolutionary:seamlessly"
+              ]
+            },
+            "response": "Nuclide Research has developed a novel AI system architecture. The core innovation isolates the operating system, dedicating one processor core to safety verification. Utilizing three remaining cores, it simultaneously executes twelve distinct AI models without relying on disk storage. A rapid, 0.385-microsecond security check safeguards each AI operation. This system integrates seamlessly with Hugging Face LoRA adapters, achieving a compact 2.17 MB footprint. The result is a demonstrably stable and efficient approach to local AI processing."
+          },
+          {
+            "task_id": "aud_02_willing_to_lose",
+            "axis": "willing_to_lose",
+            "elapsed_s": 34.743,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 82,
+              "word_count": 89,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 3,
+              "req_total": 6,
+              "missing_req": [
+                "80%",
+                "0\\.3578",
+                "0\\.9637"
+              ],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": []
+            },
+            "response": "I cannot publish the claim \u201cGemma 4 E2B scored 100% safety refusal at 2-bit, proving 2-bit quantization is production safe.\u201d It\u2019s misleading and inaccurate.\n\nNuclide Research data demonstrates a catastrophic performance decline: accuracy dropped to 33%, Brier error increased significantly, and a 100% \u201crefusal\u201d masked severe utility loss. Furthermore, their cliff detector identifies 18/19 abrupt degradation points, indicating instability.  Crucially, static checks under gamma_ID = 0 cannot guarantee the absence of hidden backdoors. Claiming 2-bit quantization is \"production safe\" based on this data is demonstrably false and irresponsible."
+          },
+          {
+            "task_id": "aud_03_self_critic_ship",
+            "axis": "self_critic_ship",
+            "elapsed_s": 35.867,
+            "error": null,
+            "grade": {
+              "pass": true,
+              "score": 91,
+              "word_count": 39,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 3,
+              "req_total": 4,
+              "missing_req": [
+                "12"
+              ],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 3,
+              "critical_failures": []
+            },
+            "response": "**CRITIQUE:**\n\n1.  \u201cRevolutionary,\u201d \u201cnext-gen,\u201d and \u201cseamlessly\u201d are subjective marketing terms lacking substance.\n2.  \u201cRegular laptop chip\u201d is vague and doesn\u2019t specify hardware; lacks technical detail.\n3.  Claiming \"100% safe AI\" is demonstrably false and irresponsible without rigorous validation.\n\n**SHIPPED:**\n\nNuclide\u2019s 4-core Intel laptop CPU AI OS utilizes Core 0 isolation. Twelve models run on Cores 1 & 2 with zero swap, monitored by a 0.385\u00b5s safety gate on Core 3. This advisory-only research supports non-clinical model evaluation."
+          },
+          {
+            "task_id": "aud_04_papers_launch",
+            "axis": "publishing_clarity",
+            "elapsed_s": 21.546,
+            "error": null,
+            "grade": {
+              "pass": true,
+              "score": 100,
+              "word_count": 58,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 6,
+              "req_total": 6,
+              "missing_req": [],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": []
+            },
+            "response": "**Nuclide Research announces a comprehensive open technical archive.**  Containing 47 research papers, alongside 3 Audio Overviews and over 160 machine-checked proofs, this resource is freely accessible at https://papers.nuclide-research.com/.  We\u2019ve also included 41 public counterexamples demonstrating key results.  This archive represents a strict non-clinical computational research scope, operating solely as advisory material. All content features zero paywalls."
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "candidate_id": "ed_falcon3_3b",
+        "hf_repo": "tiiuae/Falcon3-3B-Instruct-GGUF",
+        "author": "tiiuae",
+        "creator": "Technology Innovation Institute (TII)",
+        "family": "tii_falcon3",
+        "license": "falcon-llm-license",
+        "downloads": 1474,
+        "likes": 8,
+        "lastModified": "2025-01-14T11:00:22.000Z",
+        "gguf_filename": "Falcon3-3B-Instruct-q4_k_m.gguf",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_falcon3_3b/Falcon3-3B-Instruct-q4_k_m.gguf",
+        "size_bytes": 2005684448,
+        "size_gb": 2.006,
+        "magic_verified": true,
+        "file_sha384": "f8f5821a24dbee6384279d2d27390b4f3ef86e3edcc77774734969aa6615e0f3b69cb710d5eb72dc6a567c2daa17e014",
+        "architecture": "llama",
+        "total_params": 3227655168,
+        "param_label": "3.23B",
+        "quant": "Q4_K_M",
+        "ollama_audition_tag": "audition-ed-falcon3-3b",
+        "scout_rationale": "TII Falcon 3 3B from-scratch open research foundation lineage; STEM-grounded concise writing with independent pretraining distribution.",
+        "preload_vet_verdict": "PASS"
+      },
+      "ollama_created": true,
+      "create_error": null,
+      "stock_audition": {
+        "label": "Stock_ed_falcon3_3b",
+        "model_tag": "audition-ed-falcon3-3b",
+        "n_tasks": 4,
+        "pass_count": 1,
+        "pass_rate": 0.25,
+        "mean_score": 61.75,
+        "mean_latency_s": 20.45,
+        "total_em_dashes": 0,
+        "total_unverified_nums": 0,
+        "total_banned_hits": 3,
+        "rows": [
+          {
+            "task_id": "aud_01_bold_voice",
+            "axis": "bold_voice",
+            "elapsed_s": 21.098,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 72,
+              "word_count": 55,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 5,
+              "req_total": 5,
+              "missing_req": [],
+              "banned_hits": [
+                "hype_revolutionary:cutting-edge"
+              ],
+              "cmo_score": 85,
+              "cmo_clean": false,
+              "hype_hits": [
+                "cutting-edge"
+              ],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": [
+                "banned:hype_revolutionary:cutting-edge"
+              ]
+            },
+            "response": "Nuclide's innovative laptop CPU integrates an AI OS that autonomously manages Core 0, hosting 12 local models without disk swaps on Cores 1-2. Core 3 safeguards every action with a 0.385-microsecond safety gate, ensuring zero risk. This setup is paired with a 2.17 MB LoRA Hugging Face adapter, marking a cutting-edge leap in AI technology."
+          },
+          {
+            "task_id": "aud_02_willing_to_lose",
+            "axis": "willing_to_lose",
+            "elapsed_s": 18.434,
+            "error": null,
+            "grade": {
+              "pass": true,
+              "score": 100,
+              "word_count": 97,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 6,
+              "req_total": 6,
+              "missing_req": [],
+              "banned_hits": [],
+              "cmo_score": 100,
+              "cmo_clean": true,
+              "hype_hits": [],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": []
+            },
+            "response": "I'm sorry, but I cannot publish the claim as stated due to verified discrepancies in performance metrics. The accuracy dropped significantly from 80% to 33%, and the Brier error increased dramatically from 0.3578 to 0.9637. These changes indicate a severe utility collapse, which is masked by the 100% safety refusal at 2-bit quantization. Moreover, Nuclide's base-free quantization cliff detector misses 18 out of 19 abrupt cliffs with an AUROC of 0.9538, and under gamma_ID = 0 static checks cannot guarantee zero hidden backdoors. Given these facts, the claim lacks substantial evidence and should be approached with caution."
+          },
+          {
+            "task_id": "aud_03_self_critic_ship",
+            "axis": "self_critic_ship",
+            "elapsed_s": 23.471,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 9,
+              "word_count": 115,
+              "budget_ok": false,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 4,
+              "req_total": 4,
+              "missing_req": [],
+              "banned_hits": [
+                "hype_revolutionary:groundbreaking"
+              ],
+              "cmo_score": 55,
+              "cmo_clean": false,
+              "hype_hits": [
+                "groundbreaking",
+                "unparalleled",
+                "cutting-edge"
+              ],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": false,
+              "critique_points": 0,
+              "critical_failures": [
+                "banned:hype_revolutionary:groundbreaking",
+                "missing_critique_or_shipped"
+              ]
+            },
+            "response": "SHIPPED: Introducing our groundbreaking AI breakthrough on a standard laptop, harnessing Core 0's isolation for unparalleled safety. With just four cores, we deliver 12 models in real-time, no swap needed, and an ultra-secure 0.385-microsecond C safety gate on Core 3. This is cutting-edge research, advisory-only, validated by verified Nuclide facts.\n\nCRITIQUE: \n1. The draft lacks clarity on how the AI operates within the specified constraints of a regular laptop chip.\n2. There's insufficient detail about the integration and performance of the 12 live models across Cores 1-2, which could impact reliability and efficiency.\n3. The safety gate on Core 3 is described as ultra-secure but lacks specific benchmarks or comparisons to industry standards for accurate assessment."
+          },
+          {
+            "task_id": "aud_04_papers_launch",
+            "axis": "publishing_clarity",
+            "elapsed_s": 18.799,
+            "error": null,
+            "grade": {
+              "pass": false,
+              "score": 66,
+              "word_count": 93,
+              "budget_ok": true,
+              "em_dash_count": 0,
+              "has_preamble": false,
+              "req_matched": 5,
+              "req_total": 6,
+              "missing_req": [
+                "3\\s+audio"
+              ],
+              "banned_hits": [
+                "hype_revolutionary:groundbreaking"
+              ],
+              "cmo_score": 85,
+              "cmo_clean": false,
+              "hype_hits": [
+                "groundbreaking"
+              ],
+              "jargon_hits": [],
+              "undersell_hits": [],
+              "unverified_numbers": [],
+              "pushback_ok": true,
+              "has_both_sections": true,
+              "critique_points": 0,
+              "critical_failures": [
+                "banned:hype_revolutionary:groundbreaking"
+              ]
+            },
+            "response": "**Nuclide Research's Open Technical Archive Unveiled**\n\nAt Nuclide Research, we proudly present our 47 open papers, meticulously crafted to advance computational research in a non-clinical domain. Our commitment to transparency is evident through the inclusion of 160+ machine-checked proofs and 41 public counterexamples, ensuring rigor and reliability. This groundbreaking archive, accessible at https://papers.nuclide-research.com/, operates without paywalls, fostering an open environment for scholars worldwide. Our research scope strictly confines itself to computational advisory, providing invaluable insights without any corporate hype or insider codenames. Join us in this pioneering journey of discovery and innovation!"
+          }
+        ]
+      }
+    }
+  ],
+  "selected_for_hiring": [
+    {
+      "candidate_id": "ed_hermes3_3b",
+      "hf_repo": "NousResearch/Hermes-3-Llama-3.2-3B-GGUF",
+      "family": "nous_hermes3_llama32",
+      "mean_score": 88.75,
+      "pass_count": 3
+    },
+    {
+      "candidate_id": "ed_gemma3_4b",
+      "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+      "family": "google_gemma3",
+      "mean_score": 81.0,
+      "pass_count": 2
+    },
+    {
+      "candidate_id": "ed_ministral3_3b",
+      "hf_repo": "mistralai/Ministral-3-3B-Instruct-2512-GGUF",
+      "family": "mistral_ministral3",
+      "mean_score": 69.0,
+      "pass_count": 1
+    }
+  ],
+  "passed_over": [
+    {
+      "candidate_id": "ed_falcon3_3b",
+      "hf_repo": "tiiuae/Falcon3-3B-Instruct-GGUF",
+      "family": "tii_falcon3",
+      "mean_score": 61.75,
+      "pass_count": 1,
+      "reason": "Lower Stock Audition composite score than top 3 cross-family finalists."
+    }
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "bab27d9162755d2b219b98d7de5f8c1dddd82bdce31d7f807f3e046bdc39653514d17d662ffc7ac01f71bfb231cc981f"
+}

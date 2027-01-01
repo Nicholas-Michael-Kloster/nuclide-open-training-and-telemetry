@@ -1,0 +1,71 @@
+{
+  "contract": "nuclide-gem-n-atom-substrate/v1.0",
+  "operation": "export_crystals_to_fusion_rotation",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "utc": "2026-12-31T09:09:29Z",
+  "exported_crystals": 3,
+  "jsonl_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/fusion_rotation/gem_n_verified_crystals.jsonl",
+  "jsonl_bytes": 2479,
+  "jsonl_sha384": "016831d3ad538bd8a69746267afdeed15a044308893ecafb2cdc2eb1f6aebdd8b4993e470e5b3aa4f13b188af5ace380",
+  "cpw_crystal_pack": {
+    "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/compressed_packs/gem_n_crystal_monolayers.cpw",
+    "crystal_count": 3,
+    "raw_bytes": 1527,
+    "cpw_bytes": 640,
+    "cpm_128b_sectors": 5,
+    "compression_ratio": 2.386,
+    "crc32_hex": "997cf113",
+    "fits_1440k_floppy": true
+  },
+  "unresolved_domains": {
+    "math": 3,
+    "systems": 1
+  },
+  "flywheel_gaps_logged": 4,
+  "next_rotation_target": {
+    "sister_id": "sage",
+    "domain": "math",
+    "flywheel_next_gap": "math"
+  },
+  "queued_atom_job": {
+    "ok": true,
+    "job": {
+      "contract": "nuclide-9sister-atom-creative-factory/v1.0",
+      "job_id": "20261231T090929Z_sage_math_254011",
+      "status": "pending",
+      "sister_id": "sage",
+      "backbone_arch": "qwen35",
+      "domain": "math",
+      "repo_id": "",
+      "filename": "",
+      "blend_t": 0.25,
+      "verifier_sister": "zoe",
+      "verifier_tag": "gemma3:4b",
+      "submitted_by_room": "nucleus-zoe",
+      "created_utc": "2026-12-31T09:09:29Z",
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false
+      },
+      "sha384": "abbea5f51e2a3489a3d21a82d7b57ead0e47072a2264d305fd8e6134aa1ceacceb17a35441da40a7a4ac772ceb9d0cc3"
+    },
+    "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/factory_queue/pending/20261231T090929Z_sage_math_254011.json"
+  },
+  "l0_base_djs_drift": 0.0,
+  "manifest_sha384": "b9bb797fd749d9b32dd7675083f48d6efb0b2932920bbec7cc0b1ea84fdf8a0c51949fa0c3a79bec1e8b30306ec64e8a"
+}

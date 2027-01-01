@@ -1,0 +1,10 @@
+{
+  "contract": "gem-browser-control/v1",
+  "engine": "webkit2gtk",
+  "handoff_enabled": true,
+  "pid": 748706,
+  "port": 37247,
+  "session_id": "hf-safety-attestation-e036",
+  "started_at": 1798635720.3119493,
+  "url": "http://127.0.0.1:37247"
+}

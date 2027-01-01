@@ -1,0 +1,100 @@
+{
+  "adapters": {
+    "9sisters": {
+      "em_dash_count": 0,
+      "eval_count": 45,
+      "eval_path": "/home/cowboy/.cache/zoe1-datasets/9sisters_eval.jsonl",
+      "eval_sha384": "a456bc8d1ff89d048537dcec79edf9639e640e3d522cb706c762c0b6ccf10171c30ed59876d564f4ad269841aa9dcaf4",
+      "teacher_distilled_count": 0,
+      "train_count": 117,
+      "train_eval_prompt_overlap": 0,
+      "train_path": "/home/cowboy/.cache/zoe1-datasets/9sisters_train.jsonl",
+      "train_sha384": "85e9f16885608b2c51965f6ac7d418c22a9497bf660dc6b68e12190dee77bbdfbe0d7c881a0a448c77f5efcf03c4874e"
+    },
+    "lumen_voice": {
+      "em_dash_count": 0,
+      "eval_count": 32,
+      "eval_path": "/home/cowboy/.cache/zoe1-datasets/lumen_voice_eval.jsonl",
+      "eval_sha384": "6837176f3e69c7c8e0eace024ae5c22936f164ca7374c515a1de4cdec8a2c06721e700052cb9c33343906b20013896ef",
+      "teacher_distilled_count": 0,
+      "train_count": 112,
+      "train_eval_prompt_overlap": 0,
+      "train_path": "/home/cowboy/.cache/zoe1-datasets/lumen_voice_train.jsonl",
+      "train_sha384": "1825a25a20623df58d797b956dc0aa7b179c310b83a66b99230b06f87de553e39325c5378b1d0b0353c507f1aea75b25"
+    },
+    "swellmark": {
+      "em_dash_count": 0,
+      "eval_count": 24,
+      "eval_path": "/home/cowboy/.cache/zoe1-datasets/swellmark_eval.jsonl",
+      "eval_sha384": "399d93b8062754bd31861ff5370298af25767c7e0f982dc507cd363790c1724684e805b0fb5b854d71a89f70105983d7",
+      "teacher_distilled_count": 0,
+      "train_count": 84,
+      "train_eval_prompt_overlap": 0,
+      "train_path": "/home/cowboy/.cache/zoe1-datasets/swellmark_train.jsonl",
+      "train_sha384": "87095bb685809c77d45d32f02a0f47bb3315ddb37d17104c7dbc894a74ce1ee63e0dfe16de8dc3234bb3926c7296002e"
+    },
+    "tool_router": {
+      "em_dash_count": 0,
+      "eval_count": 66,
+      "eval_path": "/home/cowboy/.cache/zoe1-datasets/tool_router_eval.jsonl",
+      "eval_sha384": "b34f10e0080f442607d996ff2325c11ea606d53a1f193f5aa3baced5c6055409346c98682e13b14d9d81a69db6916f2b",
+      "teacher_distilled_count": 0,
+      "train_count": 231,
+      "train_eval_prompt_overlap": 0,
+      "train_path": "/home/cowboy/.cache/zoe1-datasets/tool_router_train.jsonl",
+      "train_sha384": "9d57d9b446cece2b278922ab839abdd4a482b097ca8085519cad97859d4317b53751190b5a72b7bdaf01819d2647803c"
+    },
+    "zoe_core": {
+      "em_dash_count": 0,
+      "eval_count": 60,
+      "eval_path": "/home/cowboy/.cache/zoe1-datasets/zoe_core_eval.jsonl",
+      "eval_sha384": "fdd63f00a04b4f5d1b66ec585f5b60c4ecaa981f556141e2334b5fc4c33ac5a86d0c5e65fc77d2662cc4909e337f13b7",
+      "teacher_distilled_count": 0,
+      "train_count": 210,
+      "train_eval_prompt_overlap": 0,
+      "train_path": "/home/cowboy/.cache/zoe1-datasets/zoe_core_train.jsonl",
+      "train_sha384": "94633bf7bec23d0f6c58045935b7608d093842255ae9675368281eb8f6f4422da6e8cf7d882db31eeabe35c108b1f4d3"
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "l5_agi_qualified": false,
+    "operational_metacognition_verified": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe1-distill-datasets/v3.0",
+  "generated_utc": "2026-12-27T03:28:25.901326+00:00",
+  "manifest_sha384": "ac770a12fee487212f74ca283b041fc12c145c6f4ab5b83935ad8c7c5abb2930c55b74cd4105c7b546f83d3369a66db6",
+  "out_dir": "/home/cowboy/.cache/zoe1-datasets",
+  "safe_tools_covered": [
+    "zoe_gate",
+    "sisters_route",
+    "zoe_manifest",
+    "swellmark_lint",
+    "sympy_verify",
+    "dorothy_status",
+    "pala_list",
+    "gem_observe",
+    "voice_status",
+    "voice_speak",
+    "voice_mood",
+    "audition_gallery",
+    "lora_status",
+    "calibrator_audit",
+    "constitution_check"
+  ],
+  "seed": 20261225,
+  "teacher_distillation": {
+    "accepted": 0,
+    "attempted": 0,
+    "rejected": 0,
+    "rejection_reasons": {},
+    "teacher": null
+  },
+  "total_eval": 227,
+  "total_train": 754
+}

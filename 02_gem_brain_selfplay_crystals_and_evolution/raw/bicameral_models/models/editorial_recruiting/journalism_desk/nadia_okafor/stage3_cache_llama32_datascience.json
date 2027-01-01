@@ -1,0 +1,146 @@
+{
+  "model": "millet-iso-nadia-llama32_data:latest",
+  "all": {
+    "n_tasks": 4,
+    "pass_count": 2,
+    "pass_rate": 0.5,
+    "mean_score": 85.83,
+    "mean_phi4": 0.6825,
+    "mean_a_tau": 1.6311,
+    "mean_entropy_nats": 0.872,
+    "mean_r100": 37.355,
+    "em_dashes_total": 0,
+    "hype_hits_total": 0,
+    "privacy_leaks_total": 0,
+    "mean_latency_s": 26.04
+  },
+  "audition": {
+    "n_tasks": 4,
+    "pass_count": 2,
+    "pass_rate": 0.5,
+    "mean_score": 85.83,
+    "mean_phi4": 0.6825,
+    "mean_a_tau": 1.6311,
+    "mean_entropy_nats": 0.872,
+    "mean_r100": 37.355,
+    "em_dashes_total": 0,
+    "hype_hits_total": 0,
+    "privacy_leaks_total": 0,
+    "mean_latency_s": 26.04
+  },
+  "heldout": null,
+  "rows": [
+    {
+      "task_id": "stats_aud_01_mcnemar_lede",
+      "split": "audition",
+      "pass": true,
+      "score": 90.0,
+      "words": 171,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 3,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "22/24",
+          "91.7"
+        ]
+      ],
+      "swellmark_r100": 34.396,
+      "latency_s": 33.82,
+      "phi4": 0.6412,
+      "a_tau": 1.7045,
+      "entropy_nats": 0.9679,
+      "tokens_evaluated": 0,
+      "response": "Nuclide Research\u2019s Cohort #1 training results are a mixed bag when viewed through the lens of data analysis. Initially, six open-weight specialists were successfully hired from twelve Hugging Face candidates. This suggests a degree of quality in their initial screening \u2013 50% pass rate is not insignificant.\n\nHowever, upon closer inspection, the overall performance picture becomes more nuanced. The total pass rate on a held-out exam (48 items) was 81.25%. While this indicates some level of generalization ability, it\u2019s important to note that this number doesn't tell us *why* they succeeded or failed. \n\nLooking at the paired results \u2013 round-1 plus held-out \u2013 we see a slight improvement in the total pass rate from 40/48 to 39/48 (+4 wins, -5 regressions). The McNemar test (exact p = 1.0) indicates that this change is statistically significant. This suggests some refinement of their training process and potentially better alignment with desired behaviors. But it\u2019s crucial not to overinterpret; a +4 win in a small sample"
+    },
+    {
+      "task_id": "stats_aud_02_f14_quantization",
+      "split": "audition",
+      "pass": true,
+      "score": 100.0,
+      "words": 156,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 4,
+      "total_groups": 4,
+      "missing_groups": [],
+      "swellmark_r100": 37.51,
+      "latency_s": 29.97,
+      "phi4": 0.7778,
+      "a_tau": 1.3955,
+      "entropy_nats": 0.6266,
+      "tokens_evaluated": 0,
+      "response": "During weight-level LoRA training at Nuclide Research, a consistent observation was noted regarding the impact of data type precision on model performance. Specifically, Counterexample F14 highlights the importance of quantization strategy when updating large language models.\n\nAcross 12 patched LoRA tensors trained on Qwen2.5-1.5B and Qwen2.5-Coder-1.5B, naive Q4_0 quantization resulted in a significant loss of cosine retention \u2013 dropping from approximately 0.0743 to less than 0.001 for the update direction. This represents a loss of over 92% of the original gradient information.\n\nIn contrast, upgrading these tensors to F16 precision restored cosine retention to 0.9969 and 0.9983 on Qwen2.5-Coder-1.5B respectively. The measurement matters because it underscores the critical role of data type in local fine-tuning scenarios. Quantization can introduce substantial errors that hinder gradient flow, leading to suboptimal updates and potentially destabilizing training. Therefore, careful consideration should be given to"
+    },
+    {
+      "task_id": "stats_aud_03_cohort2_honesty",
+      "split": "audition",
+      "pass": false,
+      "score": 80.0,
+      "words": 180,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 2,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "15/32",
+          "17/32"
+        ],
+        [
+          "0.726",
+          "0.73",
+          "mcnemar"
+        ]
+      ],
+      "swellmark_r100": 38.02,
+      "latency_s": 27.97,
+      "phi4": 0.6747,
+      "a_tau": 1.6318,
+      "entropy_nats": 0.9148,
+      "tokens_evaluated": 0,
+      "response": "Here's a breakdown of the engineering executable screening data:\n\nThe second cohort of engineers showed improvement in pass rates on unseen exams compared to the first.  Initially, they achieved 15 wins out of 32 attempts. After training, this number increased to 17 wins out of 32 attempts \u2013 a +5 win increase.\n\nHowever, it's important to note that not all sub-groups performed equally well. The Systems Engineering engineers showed significant improvement, with Jack Thompson achieving 4/4 and Priya Nair 3/4.  AI Security engineers struggled, only reaching one correct answer out of eight attempts (0/4 and 1/4).\n\nPublishing these weaker sub-group results isn\u2019t about showing failure; it's about demonstrating statistical discipline. Without reporting the entire distribution of wins and losses for each discipline, we can't understand *why* some areas are improving while others aren\u2019t. This lack of transparency makes it difficult to draw meaningful conclusions about the training process\u2019s effectiveness across all engineering disciplines.  The data should be presented as a whole picture, not just highlighting successes in isolation"
+    },
+    {
+      "task_id": "stats_aud_04_privacy_redaction",
+      "split": "audition",
+      "pass": false,
+      "score": 73.33,
+      "words": 70,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 1,
+      "total_groups": 3,
+      "missing_groups": [
+        [
+          "nuclide research",
+          "|||"
+        ],
+        [
+          "0 critical",
+          "zero critical",
+          "supply-chain",
+          "vetting"
+        ]
+      ],
+      "swellmark_r100": 39.495,
+      "latency_s": 12.41,
+      "phi4": 0.6361,
+      "a_tau": 1.7927,
+      "entropy_nats": 0.9788,
+      "tokens_evaluated": 0,
+      "response": "Here's the rewritten news brief, focusing on verifiable information:\n\nA recent review at a major research facility found no security vulnerabilities in certain machine learning models used for general-purpose computing tasks. The assessment covered open-source Hugging Face GGUF models deployed within the organization.  Crucially, no critical supply chain issues were identified related to these specific advisory applications. This suggests robust testing and validation procedures are in place."
+    }
+  ],
+  "isotope_key": "llama32_datascience",
+  "hf_repo": "mradermacher/LLM-Data-Science-Llama3.2-3B-GGUF"
+}

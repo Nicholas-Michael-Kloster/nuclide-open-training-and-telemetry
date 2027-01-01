@@ -1,0 +1,40 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/20261224T172537Z-826941/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261224T172537Z-826941/events.jsonl",
+  "revision": 2042,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "a_tau": 2,
+    "benchmark": "cais_mmlu_test",
+    "cache_key": "msteer|MMLU-036",
+    "correct": true,
+    "event_sha384": "38ebafa75f70382e261a38907b6fadef48acd883bafb05d7e1f592793cc50fc2beba2219887f55eba3b1f14fc6e6e60b",
+    "gold": "A",
+    "item_id": "MMLU-036",
+    "latency_ms": 4654.6,
+    "model": "M7_gem_steer:ministral-3:8b",
+    "p1": 0.735732,
+    "phase": "MICRO_LADDER_PINK",
+    "phi_4": 0.7367,
+    "pred": "A",
+    "prev_sha384": "f7919d019f855ca679d2fc4ae8b1282dcce3872561978583ebf7fc19490052fbf0b231684d4181c01e045797cbcf2272",
+    "seq": 2152,
+    "simplex": {
+      "A": 0.735732,
+      "B": 0.196867,
+      "C": 0.054201,
+      "D": 0.0132
+    },
+    "stream": "pink",
+    "ts": "2026-12-24T19:26:08.067251Z"
+  },
+  "selected_seq": 2152,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261224T172537Z-826941",
+  "session_id": "20261224T172537Z-826941",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

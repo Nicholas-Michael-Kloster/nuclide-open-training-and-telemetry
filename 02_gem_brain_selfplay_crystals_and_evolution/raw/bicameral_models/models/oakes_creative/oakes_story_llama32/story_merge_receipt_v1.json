@@ -1,0 +1,60 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-28T04:22:43Z",
+  "method": "riemannian_karcher_slerp",
+  "architecture": "llama",
+  "n_isotopes": 3,
+  "isotopes": [
+    {
+      "name": "creative_voice",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-Creative-Q8_0.gguf",
+      "weight": 0.3977,
+      "mean_cos_to_merged": 0.999439
+    },
+    {
+      "name": "roleplay_tuned",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-RoleplayTuned-Q8_0.gguf",
+      "weight": 0.3462,
+      "mean_cos_to_merged": 0.999632
+    },
+    {
+      "name": "creative_writer",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-CreativeWriter-Q8_0.gguf",
+      "weight": 0.2561,
+      "mean_cos_to_merged": 0.999348
+    }
+  ],
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q8_0.gguf",
+  "out_bytes": 3421899872,
+  "out_sha384": "9b96e76ebcdb9927c9031899d186ed1451ce675ef9f05aa072e65039862efbd764ddee71c28cddfffafa7117eba57e8d",
+  "total_tensors": 255,
+  "merged_tensors": 255,
+  "passthrough_tensors": 0,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_rms_ratio": 1.001049,
+  "elapsed_s": 1897.15,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "f58a2d2b1c18aa59b17c895cff27d562740edb9b52557e93c9aa698a2d69e0436cf859f63103ec75b64b895d5803d171",
+  "q4_k_m_quant": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "quant_type": "Q4_K_M",
+    "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q8_0.gguf",
+    "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q4_K_M.gguf",
+    "dst_bytes": 2019378272,
+    "dst_sha384": "07d235188c424c72ef4078d99700f58bef2386139d8d89761c97395dc6048384753cd344f505855d05b7a22c29416245",
+    "elapsed_s": 425.83,
+    "receipt_sha384": "177f564abf268f11026593de10aadad19d8470fc9503ab75910d6e4959626cb1a4ef8597e5edae74fb62e34f10623a21"
+  }
+}

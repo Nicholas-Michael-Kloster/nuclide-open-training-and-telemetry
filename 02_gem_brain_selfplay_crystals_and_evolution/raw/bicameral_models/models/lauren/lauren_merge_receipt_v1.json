@@ -1,0 +1,41 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "method": "slerp",
+  "architecture": "qwen35",
+  "parent_a": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+  "parent_b": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-3D-Coder-Q8_0.gguf",
+  "weight_a": 0.4066,
+  "weight_b": 0.5934,
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q8_0.gguf",
+  "out_bytes": 4482402848,
+  "out_sha384": "2702a144177254e5178e23d5d03731ba2b8918d756d17e7d5bb2e2a0e4e8f381d66a492b27b3e2d2717b0f202c433204",
+  "total_tensors": 426,
+  "merged_tensors": 426,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_cos_to_parent_a": 0.999731,
+  "mean_cos_to_parent_b": 0.999874,
+  "mean_cos_between_parents": 0.999237,
+  "mean_rms_ratio": 1.000153,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "0b9c48b6816e2628e132a3161236f2e49610ac8165cea8c3005a0f2805cb1dbf53a1ac180b4ed0b585408cc83d33c6b1",
+  "quantization": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "quant_type": "Q4_K_M",
+    "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q8_0.gguf",
+    "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q4_K_M.gguf",
+    "dst_bytes": 2708804128,
+    "dst_sha384": "20aa54c5fe456707936069daf8b4c4d9e9cb94fc34d68e2ea2bf85487ee19e60b444697ada44c209658ea17748965e1b",
+    "elapsed_s": 240.05,
+    "receipt_sha384": "4c225620e332126d05c66f6ca0c4c03db0e2c1b390f150a0911671dd7dfe28137f1270220b0283ef7a51342f1b81da7d"
+  }
+}

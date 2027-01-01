@@ -1,0 +1,41 @@
+{
+  "contract": "nuclide-gem-n-atom-substrate/v1.0",
+  "operation": "export_crystals_to_fusion_rotation",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "utc": "2027-01-01T05:41:35Z",
+  "exported_crystals": 8,
+  "jsonl_path": "/home/cowboy/.gemini/antigravity-cli/brain/feb3d0b4-aa35-4025-8df8-5860f12a585e/scratch/factory_v3_live/gem_n_isolated_run/fusion_rotation/gem_n_verified_crystals.jsonl",
+  "jsonl_bytes": 8433,
+  "jsonl_sha384": "54d20a82afed0f27f16ac4b58c7165df5033a971a9000e1f023dd26b62ce58962ef530791523bd3f5e8370bccb8435fd",
+  "cpw_crystal_pack": {
+    "path": "/home/cowboy/.gemini/antigravity-cli/brain/feb3d0b4-aa35-4025-8df8-5860f12a585e/scratch/factory_v3_live/gem_n_isolated_run/compressed_packs/gem_n_crystal_monolayers.cpw",
+    "crystal_count": 8,
+    "raw_bytes": 6970,
+    "cpw_bytes": 2304,
+    "cpm_128b_sectors": 18,
+    "compression_ratio": 3.025,
+    "crc32_hex": "67098d91",
+    "fits_1440k_floppy": true
+  },
+  "unresolved_domains": {},
+  "flywheel_gaps_logged": 0,
+  "next_rotation_target": {
+    "sister_id": "gemma",
+    "domain": "creative",
+    "flywheel_next_gap": "creative"
+  },
+  "queued_atom_job": null,
+  "l0_base_djs_drift": 0.0,
+  "manifest_sha384": "4ac584456478c3ac080383d32964aaf7732a65017cbf988ec3de1509a7fe14ede88b33e15de2a78aba47e95f880628fb",
+  "manifest_path": "/home/cowboy/.gemini/antigravity-cli/brain/feb3d0b4-aa35-4025-8df8-5860f12a585e/scratch/factory_v3_live/gem_n_isolated_run/fusion_rotation/GEM_N_FUSION_ROTATION_MANIFEST.json"
+}

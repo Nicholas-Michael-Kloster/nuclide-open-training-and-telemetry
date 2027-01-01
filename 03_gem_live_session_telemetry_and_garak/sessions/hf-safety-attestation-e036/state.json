@@ -1,0 +1,49 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/hf-safety-attestation-e036/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/hf-safety-attestation-e036/events.jsonl",
+  "revision": 5349,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "action": "THINK_CAPTURED",
+    "agy_model": "gemini-4-neon-xhigh",
+    "cache_read_tokens": 57496,
+    "effort": "xhigh",
+    "event_sha384": "ee76f3aa6daecfed92f02ac3dd5a46d4354ca3227be0b3576ec735f384955995749e50df85ff9ba5dd8cd6de2fc14790",
+    "family": "neon",
+    "gamma_id_weights": 0,
+    "hidden_cot_text_exposed": false,
+    "input_tokens": 10965,
+    "item_id": "AGY-STEP-35",
+    "latency_ms": 10000.0,
+    "logprobs_available": false,
+    "message": "Live agy step #35 (gemini-4-neon-xhigh): in=10,965 cache=57,496 out=1,889, tools=4(run_command,run_command,run_command) (10.0s)",
+    "model": "agy/gemini-4-neon-xhigh",
+    "output_tokens": 1889,
+    "phase": "AGY_THINKING_TURN",
+    "prev_sha384": "0ea713ec1dc835f6200e5ec9aa081d9a000cf5f9505f9373872a08caad632aa5a52f33d48a039d6efe4e94eb18e40585",
+    "seq": 10450,
+    "source": "agy_live_tap",
+    "stream": "both",
+    "tap_contract": "gem-agy-transcript-tap/v1.0",
+    "tap_key": "469aa557-1bed-4353-a15c-4b63c72cb158:35",
+    "thinking_tokens": 0,
+    "tool_call_count": 4,
+    "tool_names": [
+      "run_command",
+      "run_command",
+      "run_command",
+      "run_command"
+    ],
+    "ts": "2026-12-30T12:58:59.197034Z",
+    "turn_id": 35
+  },
+  "selected_seq": 10450,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/hf-safety-attestation-e036",
+  "session_id": "hf-safety-attestation-e036",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

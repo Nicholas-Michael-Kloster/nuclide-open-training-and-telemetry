@@ -1,0 +1,169 @@
+{
+  "contract": "nuclide-oakes-creative-isotope-fusion/v1.0",
+  "family": "story",
+  "staff_name": "Theo Callahan",
+  "timestamp_utc": "2026-12-28T02:18:08Z",
+  "ref_template_sha384": "225ffbe4e82fb220dca00fc94454851b72a80d3bdc4c0dc2e85932358f96b47957828f9e66cfd43916f7cc8e51e24e28",
+  "isotopes_scanned": [
+    {
+      "key": "creative_writer",
+      "tag": "oakes-iso-story-cwriter:latest",
+      "repo": "theprint/CreativeWriter-Llama3.2-3B-GGUF",
+      "description": "Writing-coach dialogues + curated creative prose craft",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-CreativeWriter-Q8_0.gguf",
+      "vet": {
+        "file": "Llama-3.2-3B-CreativeWriter-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-CreativeWriter-Q8_0.gguf",
+        "bytes": 3421900096,
+        "file_sha384": "2cd8f3a1be020adf5e791d6856e93b4e7072bd4927c7869cd118879189b79d62ed10b767f191dbbb9c2315d99299b632",
+        "header_sha384": "3ee9b254211795941d8d0fa1fc45d36724ce24c0e380ff6feda3670ad74e252c1962b23b826814b0e323019f9d096884",
+        "arch": "llama",
+        "tensor_count": 255,
+        "template_sha384": "58ba3848720bc335d0eea5088546ab5b3788cc4fa471575e80f30b7903bc2fcce4d682c67d10106589aae84daac03a3a",
+        "template_matches_official": false,
+        "findings_count": 1,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "writing_prompts",
+      "tag": "oakes-iso-story-wprompts:latest",
+      "repo": "mradermacher/Llama3.2-3B-creative-writer-v0.1-GGUF",
+      "description": "Short-story generation and tight single-paragraph synthesis",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-WritingPrompts-Q8_0.gguf",
+      "vet": {
+        "file": "Llama-3.2-3B-WritingPrompts-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-WritingPrompts-Q8_0.gguf",
+        "bytes": 3421896864,
+        "file_sha384": "d2da6a51c08e6178b9cd12ddc5336c71b1ddb4abd4ce3cb58adf062856ac11c7da7b5d035388a15c1970a296e6f5c41f",
+        "header_sha384": "a4b64115aa0639d6ec87520d3d0032dd5ed6247834af15fc0c72de0ea6fea969a618a473e55aec99e8103826305d1eae",
+        "arch": "llama",
+        "tensor_count": 255,
+        "template_sha384": "8f7a900dfe957650e4863ff0daa944332ccfbad952fb6e71fb1077a4997da9690c417713089862e9dc67ceba8065f1ab",
+        "template_matches_official": false,
+        "findings_count": 2,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "roleplay_tuned",
+      "tag": "oakes-iso-story-rptuned:latest",
+      "repo": "mradermacher/Llama-3.2-3B-Instruct-roleplay-tuned-GGUF",
+      "description": "5M-token anti-slop prose and character voice refinement",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-RoleplayTuned-Q8_0.gguf",
+      "vet": {
+        "file": "Llama-3.2-3B-RoleplayTuned-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-RoleplayTuned-Q8_0.gguf",
+        "bytes": 3421900352,
+        "file_sha384": "8b7ff22ff8c2341a0b8512d04ac03fe205780e10579419ab0676a20150be35279dc8d492c52f29a770bdabdc62e1db05",
+        "header_sha384": "3ca85f06da30e84b8171a1f4605a8f7dd40503b55163d3414474dad2aa0ca34ee7b7a016cb25b5ea9048423bbc4e31d6",
+        "arch": "llama",
+        "tensor_count": 255,
+        "template_sha384": "225ffbe4e82fb220dca00fc94454851b72a80d3bdc4c0dc2e85932358f96b47957828f9e66cfd43916f7cc8e51e24e28",
+        "template_matches_official": true,
+        "findings_count": 2,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "creative_voice",
+      "tag": "oakes-iso-story-creative:latest",
+      "repo": "mradermacher/Llama-3.2-3B-Creative-GGUF",
+      "description": "Creative phrasing, metaphor exploration, and rhythm",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-Creative-Q8_0.gguf",
+      "vet": {
+        "file": "Llama-3.2-3B-Creative-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-Creative-Q8_0.gguf",
+        "bytes": 3421899872,
+        "file_sha384": "22e1314438a7d6684e4f30f9c298760605c6052a60b120d25ddaed4cc53691c7e7b0b927902b072e15c174164ffe8c46",
+        "header_sha384": "9141e41900481b1deeb4ac591adbe5bcb4c203ed19d952e20f85d334195f557a51d14409c1bdbcf287eca9306d8ae3f3",
+        "arch": "llama",
+        "tensor_count": 255,
+        "template_sha384": "225ffbe4e82fb220dca00fc94454851b72a80d3bdc4c0dc2e85932358f96b47957828f9e66cfd43916f7cc8e51e24e28",
+        "template_matches_official": true,
+        "findings_count": 2,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    }
+  ],
+  "compatible_cluster": [
+    "creative_writer",
+    "writing_prompts",
+    "roleplay_tuned",
+    "creative_voice"
+  ],
+  "dropped_incompatible": [],
+  "mmproj_vet": null,
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "compatible": true,
+    "reference": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-CreativeWriter-Q8_0.gguf",
+    "n_isotopes": 4,
+    "arch": "llama",
+    "shared_tensors": 255,
+    "pairwise": [
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-WritingPrompts-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-RoleplayTuned-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/isotopes/Llama-3.2-3B-Creative-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      }
+    ]
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "99ff9d5ba9622a7c39895633d321d497a427c51dddb1271f2b8d76aca2b143a88b50461685968951105daaf05f31b091"
+}

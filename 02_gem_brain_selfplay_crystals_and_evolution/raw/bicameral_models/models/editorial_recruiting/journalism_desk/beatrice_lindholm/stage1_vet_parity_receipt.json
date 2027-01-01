@@ -1,0 +1,122 @@
+{
+  "contract": "nuclide-journalism-desk-isotope-fusion/v1.0",
+  "staff_name": "Beatrice Lindholm",
+  "timestamp_utc": "2026-12-28T11:23:43Z",
+  "range_probe_rejected": [
+    {
+      "hf_repo": "featherless-ai-quants/MergeMerge-Gemma2-2B-Tulu3-SFT-Personas-Math-MATH-GGUF",
+      "filename": "MergeMerge-Gemma2-2B-Tulu3-SFT-Personas-Math-MATH-Q8_0.gguf",
+      "reason": "HTTP-Range pre-download header probe caught dims=1 tensor shape mismatch against gemma-2-2b-it anchor (288 tensors) before downloading."
+    }
+  ],
+  "vetted_isotopes": [
+    {
+      "key": "gemma2_it_anchor",
+      "hf_repo": "bartowski/gemma-2-2b-it-GGUF",
+      "filename": "gemma-2-2b-it-Q8_0.gguf",
+      "role": "Google Gemma-2-2B instruction anchor (KV header donor)",
+      "size_bytes": 2784495456,
+      "sha384": "5f3442850d840cad217f1e3093159f16ac426388779f88de2ec93ca91c1546132a661ddc780b4515e8bb5b82f549cba1",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "gemma2_opus_prose",
+      "hf_repo": "mradermacher/Gemma-2-2B-Opus-Instruct-GGUF",
+      "filename": "Gemma-2-2B-Opus-Instruct.Q8_0.gguf",
+      "role": "Opus-distilled philosophical prose & essayistic voice",
+      "size_bytes": 2784495904,
+      "sha384": "cb8c4c7c7e8065070dfd59414f59c796f6f45824f28dac3e14af31ca452b55eaa8d58e7e2f96bcc3d0d8a1405053dd13",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "gemma2_mergebench_math",
+      "hf_repo": "featherless-ai-quants/MergeBench-gemma-2-2b-it_math-GGUF",
+      "filename": "MergeBench-gemma-2-2b-it_math-Q8_0.gguf",
+      "role": "Formal mathematics reasoning fine-tune",
+      "size_bytes": 2784495168,
+      "sha384": "eade668ce3116e4ad6e7e7f3b921c90379e6e805c76f89ed1657c02aaa981d397d68cd66ea802342b5953b10513a32f9",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "gemma2_tergel_math",
+      "hf_repo": "featherless-ai-quants/tergel-gemma-2-2b-it-math-fs-gpt4o-bon-GGUF",
+      "filename": "tergel-gemma-2-2b-it-math-fs-gpt4o-bon-Q8_0.gguf",
+      "role": "Stepwise mathematical proof & verification fine-tune",
+      "size_bytes": 2784495520,
+      "sha384": "4c5f170343329b65e10a4930ff447a21d4bbe05cd0fb7396c31fbee154cdd3649b918f6bd5b0dbee47010311bc8defb0",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "compatible": true,
+    "reference": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/isotopes/gemma-2-2b-it-Q8_0.gguf",
+    "n_isotopes": 4,
+    "arch": "gemma2",
+    "shared_tensors": 288,
+    "pairwise": [
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/isotopes/Gemma-2-2B-Opus-Instruct.Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "gemma2",
+        "arch_b": "gemma2",
+        "tensor_count_a": 288,
+        "tensor_count_b": 288,
+        "shared_tensors": 288,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/isotopes/MergeBench-gemma-2-2b-it_math-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "gemma2",
+        "arch_b": "gemma2",
+        "tensor_count_a": 288,
+        "tensor_count_b": 288,
+        "shared_tensors": 288,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/isotopes/tergel-gemma-2-2b-it-math-fs-gpt4o-bon-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "gemma2",
+        "arch_b": "gemma2",
+        "tensor_count_a": 288,
+        "tensor_count_b": 288,
+        "shared_tensors": 288,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      }
+    ]
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "c87453fa4ca5648d6e652f3912c4667e58adea28313a5bb516b2b07b2933cd05fb9634ee76a85e23a2cee028bd21708a"
+}

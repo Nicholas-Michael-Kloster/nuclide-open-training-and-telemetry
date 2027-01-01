@@ -1,0 +1,84 @@
+{
+  "contract": "gem-hiring-course-f16-lora/v1.0",
+  "timestamp_utc": "2026-12-28T00:07:57Z",
+  "role": "pmm",
+  "hf_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "src_q4_0_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Qwen2.5-1.5B-Instruct-Q4_0.gguf",
+  "out_mixed_f16_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_pmm_2_qwen25_15b_f16lora.gguf",
+  "out_gguf_sha384": "407d230f42fcb46f2e9ebfce260f821609d764992a78dbdaa2a489e4a401957107a0bacc9a0d29a094a491a6e5d76774",
+  "lora_npz": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_pmm_2_qwen25_15b_f16lora.lora.npz",
+  "rank": 8,
+  "alpha": 16.0,
+  "n_last_layers": 4,
+  "epochs": 2,
+  "train_wall_s": 279.48,
+  "epoch_logs": [
+    {
+      "epoch": 1,
+      "train_ce": 1.0626
+    },
+    {
+      "epoch": 2,
+      "train_ce": 1.03824
+    }
+  ],
+  "f14_retention": {
+    "contract": "gem-gguf-mixed-f16/v2.2",
+    "shape": [
+      1536,
+      1536
+    ],
+    "w0_rms": 0.027649,
+    "dw_rms": 8.8e-05,
+    "q4_0_cos_retention": 0.074316,
+    "f16_cos_retention": 0.997865,
+    "f14_erasure_detected": true,
+    "recommend_mixed_f16": true,
+    "recommend_f16_lora_or_mixed_f16": true,
+    "constitutional": {
+      "axiom": "measurement != evidence != belief update != action",
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "external_actions": 0,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "cba636c52e02e067bfeb34421202a24f4ef8bd175ec4aa3ba80738aba9a5b81d8a824a17080c394457769c0dbd91cdf4"
+  },
+  "patch_receipt": {
+    "contract": "gem-gguf-mixed-f16/v2.2",
+    "patched_tensors": 12,
+    "total_tensors": 338,
+    "mean_f16_cos_retention": 0.99688,
+    "min_f16_cos_retention": 0.993214,
+    "gguf_bytes": 966928640,
+    "constitutional": {
+      "axiom": "measurement != evidence != belief update != action",
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "external_actions": 0,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "1c285696ef0b0e478fe00aeb97c9fbad8f36deecbe29dc8afda1b5927021978230aa2afa9540a343223c6f1142bc90e2"
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "e6ae4100f4648435bdd2e2cb49c383f5eb71d5a759925c06ab2398a82a03d53189c9e718e40a21b994e4cc6a07db3ac8"
+}

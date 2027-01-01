@@ -1,0 +1,72 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-30T06:36:02Z",
+  "method": "riemannian_karcher_slerp",
+  "architecture": "qwen35",
+  "n_isotopes": 5,
+  "isotopes": [
+    {
+      "name": "code_forged",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Code-Forged-Q8_0.gguf",
+      "weight": 0.2548,
+      "mean_cos_to_merged": 0.999959
+    },
+    {
+      "name": "agentic_coding",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Agentic-Coding-Q8_0.gguf",
+      "weight": 0.2337,
+      "mean_cos_to_merged": 0.999961
+    },
+    {
+      "name": "opus_reasoning",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Opus-Reasoning-v2-Q8_0.gguf",
+      "weight": 0.2034,
+      "mean_cos_to_merged": 0.999956
+    },
+    {
+      "name": "safety_thinking",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Safety-Thinking-Q8_0.gguf",
+      "weight": 0.1686,
+      "mean_cos_to_merged": 0.999851
+    },
+    {
+      "name": "math_code_47",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Math-Code-47-Q8_0.gguf",
+      "weight": 0.1395,
+      "mean_cos_to_merged": 0.999959
+    }
+  ],
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q8_0.gguf",
+  "out_bytes": 4482403648,
+  "out_sha384": "ab1f197cb03604b1946c73c7a7995ad46daeef54597c693b7bb1d824e53c4aad1d1214b1a6084524dbe86ab2fe37bf08",
+  "total_tensors": 426,
+  "merged_tensors": 426,
+  "passthrough_tensors": 0,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_rms_ratio": 1.000039,
+  "elapsed_s": 793.03,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "e31c51ab0b92d0f3e128e8f842f21b497a61d69f1a1c277de88661bd430b16e7643f6a7ddae9d202a362e151aaae1d10",
+  "q4_k_m_quant": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "quant_type": "Q4_K_M",
+    "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q8_0.gguf",
+    "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q4_K_M.gguf",
+    "dst_bytes": 2708804928,
+    "dst_sha384": "97ad363c91b19b1fe2df6ded276c46d3230cf9eef95f7605aa4ec4e3e9f138d434b6cc8209e7271a1117a8ebfce5223d",
+    "elapsed_s": 123.72,
+    "receipt_sha384": "81dd0e4d2756f3780bc2ef7edbae9f0cccf6f438d2b7df339c2885e2b02c9e41535f519675fb36e0d1f368a1a2ae666f"
+  }
+}

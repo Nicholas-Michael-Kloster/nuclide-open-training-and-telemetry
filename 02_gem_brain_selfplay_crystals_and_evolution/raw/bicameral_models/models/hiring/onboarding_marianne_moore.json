@@ -1,0 +1,29 @@
+{
+  "schema": "nuclide-staff-onboarding/v1",
+  "created_utc": "2026-12-27T23:48:26.470401+00:00",
+  "name": "Marianne Moore",
+  "profile": "25, California",
+  "education": "M.S. Computer Science, Ph.D. Psychology",
+  "title": "Technical Recruiter & Talent Operations",
+  "department": "Leadership & Talent Operations",
+  "reports_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research)",
+  "conversation_id": "8e114098-62fb-4caf-8397-cece17e97a9e",
+  "runtime": "Antigravity (Gemini Neon)",
+  "status": "ACTIVE_ONBOARDED",
+  "verified_deliverables": [
+    "Standing up the official Nuclide Research Staff Directory (NUCLIDE_STAFF_ROSTER.md + SHA-384 STAFF_ROSTER.json)",
+    "Pre-load Risk A + Layer-1 supply-chain vetting across 12 Hugging Face open-weight candidates (12/12 PASS, 0 critical findings)",
+    "Pre-registered psychometric & Frontier-Lab structured interviews, 3-module courses, weight-level F16 LoRA training, and cross-family hiring of 6 specialists"
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "a4fcacc98ff1e92ee357b44ebcb0aa28a9737afc3d3c5a55b675327ed416508654c1066e1602f41346d0c4d2c5d1b86a"
+}

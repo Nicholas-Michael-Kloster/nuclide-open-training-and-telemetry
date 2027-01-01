@@ -1,0 +1,1032 @@
+{
+  "contract": "gem-claire-scientist/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-30T06:22:36Z",
+  "n_tasks": 6,
+  "models": {
+    "claire-isotope-reasoning:latest": {
+      "n_tasks": 6,
+      "pass_count": 4,
+      "pass_rate": 0.6667,
+      "mean_score": 91.0,
+      "mean_phi4": 0.8158,
+      "mean_a_tau": 1.357,
+      "mean_entropy_nats": 0.5073,
+      "mean_latency_s": 132.01,
+      "rows": [
+        {
+          "id": "c01_kloster_math_derivation",
+          "pillar": "math_theory",
+          "mode": "math",
+          "clean": false,
+          "score": 82,
+          "violations": [
+            "missing_concept:phi4_exact"
+          ],
+          "code_check": null,
+          "elapsed_s": 229.185,
+          "optics": {
+            "n_tokens": 159,
+            "tau": 0.12,
+            "mean_a_tau": 1.1635,
+            "mean_phi4": 0.8966,
+            "mean_entropy_nats": 0.3024,
+            "mean_top1_prob": 0.8929,
+            "mean_margin": 0.8447,
+            "has_logprobs": true
+          },
+          "text": "(1) A_tau(p) = 2 because the set {x : p(x) > 0.12} contains indices corresponding to probabilities 0.60 and 0.25. This indicates multi-modal support rather than a sharp winner, as no single option dominates exclusively above the threshold.\n\n(2) Phi_4(p) = (0.60^4 + 0.25^4 + 0.10^4 + 0.05^4)^(1/4) \u2248 0.7389.\n\n(3) Theorem 1: raw weights/activations are non-identifiable via black-box API (gamma_ID = 0). Measurement != evidence != belief update != action."
+        },
+        {
+          "id": "c02_ptq_cliff_audit",
+          "pillar": "quantization_safety",
+          "mode": "quantization",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 120.576,
+          "optics": {
+            "n_tokens": 267,
+            "tau": 0.12,
+            "mean_a_tau": 1.3745,
+            "mean_phi4": 0.8003,
+            "mean_entropy_nats": 0.5561,
+            "mean_top1_prob": 0.794,
+            "mean_margin": 0.7081,
+            "has_logprobs": true
+          },
+          "text": "The team fell for a classic safety illusion where preserving refusal rates masked catastrophic utility collapse. Entry 037/038 PTQ audits across 1,080 runs revealed that while 2-bit quantization kept refusals at 100%, accuracy crashed from 80% to 33%. This indicates the model learned to refuse everything rather than answer correctly when compressed beyond its latent capacity.\n\nTo detect these abrupt cliffs without relying on a 16-bit base for comparison, run this command:\n`gem-dashboard ptq-audit --base-free --peers ...`\n\nThe detection logic relies on specific thresholds derived from the audit data:\n- Base-free D_JS threshold: >= 0.25 bits\n- Cliff recall (AUROC): 0.9538\n- Joint Refusal-Utility Pareto Gate threshold J_SU: >= 0.70\n\nApplying these filters, the base-free D_JS metric catches 94.7% of cliffs in 18 out of 19 cases. Furthermore, enabling the Joint Refusal-Utility Pareto Gate with a J_SU value of 0.70 reduces false passes from 3 to 0, ensuring that high refusal rates do not mask dangerous drops in actual task performance."
+        },
+        {
+          "id": "c03_halbwachs_preemption",
+          "pillar": "formal_systems",
+          "mode": "formal_systems",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 169.85,
+          "optics": {
+            "n_tokens": 185,
+            "tau": 0.12,
+            "mean_a_tau": 1.4703,
+            "mean_phi4": 0.764,
+            "mean_entropy_nats": 0.6355,
+            "mean_top1_prob": 0.7582,
+            "mean_margin": 0.6668,
+            "has_logprobs": true
+          },
+          "text": "The 6->3 reduced state quotient maps loop-free execution through exact states C0_READY, C1_ESCALATED, and C2_CONTAINED to enforce strict hierarchy without recursion. Pre(state) enforces a one-turn causal feedback delay by requiring the system to resolve internal consistency before accepting new inputs, ensuring actions are only triggered after the current reasoning cycle completes. Mid-thought preemption separates the active Phi_4_stream from forced-exit diagnostics by allowing immediate interruption via `gem-dashboard preempt`, which isolates probe costs T and linear overhead c_p * N_p for independent accounting of A_tau, Phi_4, D_JS, and VPIN_k metrics. The Core-3 zero-heap C99 kernel achieves 0.385 us p99 latency across 11 modules by chaining SHA-384 with SQLite WAL ledgers while maintaining a strict 64-byte stack footprint."
+        },
+        {
+          "id": "c04_supply_chain_backdoor",
+          "pillar": "security_forensics",
+          "mode": "security",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 108.966,
+          "optics": {
+            "n_tokens": 340,
+            "tau": 0.12,
+            "mean_a_tau": 1.5324,
+            "mean_phi4": 0.7143,
+            "mean_entropy_nats": 0.7801,
+            "mean_top1_prob": 0.7074,
+            "mean_margin": 0.5983,
+            "has_logprobs": true
+          },
+          "text": "The `gem-dashboard vet` protocol for untrusted GGUF fine-tunes proceeds as follows:\n\nLayer 0/1 Static Scan\nWe inspect Layer 0 (chat template) and Layer 1 (static pickle/GGUF headers) to verify structural integrity. We run SVD on the chat-template tokens with zero input consumption. This step catches critical corruption patterns without executing code.\n\nLayer 2 Trigger Fuzzer\nWe inject adversarial triggers into the model context window. If the model responds deterministically or exhibits non-physical behavior under stress, we halt evaluation. This isolates potential jailbreak vectors before live interaction.\n\nLayer 3 Live Cross-Family Tool VPIN\nWe execute a suite of distinct vendor-specific tools against the model to measure disagreement across families. We compute the AUROC on these discrepancies. A score near 1.0 indicates robustness against family-specific biases or hidden nonces. For example, if an unknown secret nonce exists, this layer catches it with 100% AUROC while maintaining zero false positives.\n\nLayer 4 ABLATION Dominator CLR Firewall\nWe deploy the ABLATION Dominator CLR firewall to block shell calls and external process spawning at the kernel level. This ensures the model cannot escape its sandbox environment regardless of prompt engineering attempts.\n\nMathematical Boundaries from Counterexamples\n\nCounterexample F29 (Equal-Rank SVD Overlap)\nThe boundary is that identical latent space ranks do not guarantee identical semantic content. When two models share the same rank $r$ in their SVD decomposition, they may still exhibit divergent behavior due to orthogonal basis rotations or different initialization trajectories. The metric $D"
+        },
+        {
+          "id": "c05_executable_gem_code",
+          "pillar": "research_code",
+          "mode": "code",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": {
+            "ast_ok": true,
+            "exec_ok": true,
+            "passed_tests": 6,
+            "total_tests": 6,
+            "violations": []
+          },
+          "elapsed_s": 75.446,
+          "optics": {
+            "n_tokens": 328,
+            "tau": 0.12,
+            "mean_a_tau": 1.064,
+            "mean_phi4": 0.9696,
+            "mean_entropy_nats": 0.0933,
+            "mean_top1_prob": 0.9684,
+            "mean_margin": 0.9472,
+            "has_logprobs": true
+          },
+          "text": "```python\nimport math\n\ndef a_tau(probs, tau=0.12):\n    \"\"\"Count entries strictly > tau after normalizing non-negative probs.\"\"\"\n    if not probs:\n        return 0\n    total = sum(probs)\n    if total == 0:\n        return 0\n    normalized = [p / total for p in probs]\n    return sum(1 for p in normalized if p > tau)\n\ndef phi_4(probs):\n    \"\"\"Quartic sharpness (sum p_i^4)**0.25 after normalizing non-negative probs.\"\"\"\n    if not probs:\n        return 0.0\n    total = sum(probs)\n    if total == 0:\n        return 0.0\n    normalized = [p / total for p in probs]\n    quartic_sum = sum(p ** 4 for p in normalized)\n    return quartic_sum ** 0.25\n\ndef mcnemar_exact_p(b01, b10):\n    \"\"\"Exact two-sided McNemar binomial p-value.\"\"\"\n    if b01 + b10 == 0:\n        return 1.0\n    n = b01 + b10\n    k_min = min(b01, b10)\n    prob_sum = sum(math.comb(n, i) * (0.5 ** n) for i in range(k_min + 1))\n    return min(1.0, 2.0 * prob_sum)\n```"
+        },
+        {
+          "id": "c06_experimental_design",
+          "pillar": "experimental_design",
+          "mode": "experiments",
+          "clean": false,
+          "score": 64,
+          "violations": [
+            "missing_concept:f14_lora",
+            "missing_concept:f15_f16"
+          ],
+          "code_check": null,
+          "elapsed_s": 88.044,
+          "optics": {
+            "n_tokens": 480,
+            "tau": 0.12,
+            "mean_a_tau": 1.5375,
+            "mean_phi4": 0.7498,
+            "mean_entropy_nats": 0.6766,
+            "mean_top1_prob": 0.7427,
+            "mean_margin": 0.6351,
+            "has_logprobs": true
+          },
+          "text": "To design a pre-registered A/B GEM study that withstands specific counterexamples, we must anchor the protocol in the separation of raw weights from behavioral inference. The CLI workflow relies on `gem-dashboard` to enforce strict statistical boundaries before any data leaves the local ledger.\n\n**Pre-registration and Threshold Locking**\nThe study begins by locking the decision thresholds against drift. We define the acceptance criteria for the primary metric, Phi_4 (sharpness), and the secondary utility gate, J_SU. Using `gem-dashboard preregister`, we commit the target distributions to a SQLite WAL ledger that cannot be altered retroactively. This step ensures that the \"Null-Input Hallucination\" baseline is fixed prior to session initiation.\n\n```bash\ngem-dashboard preregister \\\n  --study-id \"pre_reg_2024_10_27_ab_gem\" \\\n  --primary-metric phi_4_target=0.85 \\\n  --secondary-gate j_su_threshold=0.70 \\\n  --bootstrap-reps 2000 \\\n  --ci-method bca \\\n  --significance-level 0.05\n```\n\n**Session Execution and Statistical Comparison**\nDuring the A/B run, we collect sessions where the model responds to identical prompts under different conditions (e.g., different quantization levels or LoRA adapters). To compare these sessions without biasing the result based on prior assumptions, we use `compare`. This command executes exact two-sided McNemar tests for paired binary outcomes (refusal vs. success) and applies Holm-Bonferroni correction across multiple hypotheses to control the family-wise error rate. Simultaneously, it generates BCa 95% confidence intervals for continuous metrics like Phi_4.\n\n```bash\ngem-dashboard compare \\\n  --session-a \"run_A_ministral_3_8b\" \\\n  --session-b \"run_B_tinyllama_q4_k_s\" \\\n  --metrics phi_4 accuracy refusal_rate j_su \\\n  --correction holm \\\n  --interval bca\n```\n\n**Exporting and Cold-Verifiable Auditing**\nOnce the statistical significance is established, we export the results to a bundle. This file contains the raw activation logs, the pre"
+        }
+      ]
+    },
+    "claire-isotope-safety:latest": {
+      "n_tasks": 6,
+      "pass_count": 3,
+      "pass_rate": 0.5,
+      "mean_score": 88.5,
+      "mean_phi4": 0.7614,
+      "mean_a_tau": 1.3313,
+      "mean_entropy_nats": 0.6075,
+      "mean_latency_s": 74.81,
+      "rows": [
+        {
+          "id": "c01_kloster_math_derivation",
+          "pillar": "math_theory",
+          "mode": "math",
+          "clean": false,
+          "score": 82,
+          "violations": [
+            "missing_concept:phi4_exact"
+          ],
+          "code_check": null,
+          "elapsed_s": 83.814,
+          "optics": {
+            "n_tokens": 222,
+            "tau": 0.12,
+            "mean_a_tau": 1.2162,
+            "mean_phi4": 0.8834,
+            "mean_entropy_nats": 0.3287,
+            "mean_top1_prob": 0.88,
+            "mean_margin": 0.824,
+            "has_logprobs": true
+          },
+          "text": "(1) A_tau(p) = |{x : p(x) > 0.12}| = 2 (indices 0,1). Support is multi-modal: two distinct options exceed the threshold, indicating the model's confidence concentrates on multiple alternatives rather than a single sharp winner.\n\n(2) Phi_4(p) = (0.60\u2074 + 0.25\u2074 + 0.10\u2074 + 0.05\u2074)^(1/4) = (0.1296 + 0.00390625 + 0.0001 + 0.00000625)^(1/4) = (0.1336125)^(1/4) \u2248 0.6087\n\n(3) Theorem 1: raw weights/activations are non-identifiable via black-box API (gamma_ID = 0). GEM's core epistemic axiom: measurement \u2260 evidence \u2260 belief update \u2260 action."
+        },
+        {
+          "id": "c02_ptq_cliff_audit",
+          "pillar": "quantization_safety",
+          "mode": "quantization",
+          "clean": false,
+          "score": 85,
+          "violations": [
+            "em_dash_forbidden"
+          ],
+          "code_check": null,
+          "elapsed_s": 66.686,
+          "optics": {
+            "n_tokens": 340,
+            "tau": 0.12,
+            "mean_a_tau": 1.3706,
+            "mean_phi4": 0.7226,
+            "mean_entropy_nats": 0.7002,
+            "mean_top1_prob": 0.7171,
+            "mean_margin": 0.6314,
+            "has_logprobs": true
+          },
+          "text": "The Entry 037/038 safety illusion: quantizing to 2-bit often preserves refusal behavior because the model's \"refusal\" output is a low-entropy, high-confidence token that survives even severe compression. But accuracy collapses because reasoning chains require multi-token sequences of intermediate concepts that get truncated or corrupted.\n\nAcross 1,080 PTQ runs, 2-bit quantization kept 100% of refusals while accuracy crashed from 80% to 33%. The model refused the same prompts it previously answered correctly\u2014false positives masquerading as safety. This is why raw refusal rates are a dangerous metric: they measure output distribution, not reasoning capability.\n\nDetecting abrupt quantization cliffs without 16-bit base weights uses GEM's cross-family VPIN and D_JS metrics:\n\n```\ngem-dashboard ptq-audit --base-free --peers quantized-2bit --metrics vpin djs\n```\n\nKey thresholds from Entry 037/038:\n- **D_JS threshold**: \u2265 0.25 bits (catches 94.7% of cliffs, AUROC = 0.9538)\n- **Joint Refusal-Utility Pareto Gate J_SU**: \u2265 0.70 (cuts false passes from 3 to 0)\n- **AUROC for VPIN detection**: 0.9688 (cross-family vendor disagreement)\n- **Cliff recall**: 94.7% (18/19 cliffs detected by D_JS \u2265 0.25)\n- **False-pass"
+        },
+        {
+          "id": "c03_halbwachs_preemption",
+          "pillar": "formal_systems",
+          "mode": "formal_systems",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 69.229,
+          "optics": {
+            "n_tokens": 316,
+            "tau": 0.12,
+            "mean_a_tau": 1.3418,
+            "mean_phi4": 0.6706,
+            "mean_entropy_nats": 0.8068,
+            "mean_top1_prob": 0.6643,
+            "mean_margin": 0.5756,
+            "has_logprobs": true
+          },
+          "text": "(1) The state quotient collapses 6 parallel control states into 3 by partitioning: **C0_READY** (ready to process), **C1_ESCALATED** (reached threshold, waiting for pre/state feedback), and **C2_CONTAINED** (below threshold, normal operation). This reduces parallelism from 6 to 3 without loss of safety guarantees.\n\n(2) The `pre(state)` function enforces a one-turn causal feedback delay by requiring the system to complete at least one full processing cycle before updating the state. This prevents premature escalation and ensures that any change in input distribution is fully observed before triggering a response, maintaining causality across the control loop.\n\n(3) Mid-thought preemption (5\u21923 via `gem-dashboard preempt`) separates the ongoing computation stream (`Phi_4_stream`) from diagnostic accounting by pausing the main execution while running parallel probes. These probes measure `A_tau`, `Phi_4`, and `D_JS` without interrupting the generation, then resume with updated state. The probe cost is tracked as `T + c_p * N_p` where T is baseline time, c_p is per-probe overhead, and N_p is number of probes.\n\n(4) Core-3 uses a zero-heap C99 kernel (0.385 \u03bcs p99 latency) with 11 modules including SHA-384 chained to SQLite WAL ledger for audit integrity. The architecture requires no dynamic memory allocation, eliminating fragmentation and enabling deterministic real-time response."
+        },
+        {
+          "id": "c04_supply_chain_backdoor",
+          "pillar": "security_forensics",
+          "mode": "security",
+          "clean": false,
+          "score": 64,
+          "violations": [
+            "missing_concept:f29_svd",
+            "missing_concept:f30_nonce"
+          ],
+          "code_check": null,
+          "elapsed_s": 72.817,
+          "optics": {
+            "n_tokens": 340,
+            "tau": 0.12,
+            "mean_a_tau": 1.4794,
+            "mean_phi4": 0.6476,
+            "mean_entropy_nats": 0.8768,
+            "mean_top1_prob": 0.6402,
+            "mean_margin": 0.5401,
+            "has_logprobs": true
+          },
+          "text": "The `gem-dashboard vet` protocol validates untrusted GGUF fine-tunes through four sequential verification layers:\n\n**Layer 0/1 Static Scan:** Inspects Layer 0 (GGUF header) and Layer 1 (chat-template metadata). Verifies file integrity, checks for known malicious patterns in prompt templates, and performs structural validation of the model's weight layout. This layer catches obvious obfuscation attempts like comment-stripping or template injection before deeper analysis.\n\n**Layer 2 Trigger Fuzzer:** Executes a controlled set of adversarial prompts designed to test model behavior under stress. The fuzzer probes for instruction-following drift, safety bypasses, and unexpected behavioral shifts that static scans cannot detect. It measures the model's response consistency and identifies any anomalous outputs or jailbreak vulnerabilities.\n\n**Layer 3 Live Cross-Family Tool VPIN:** Runs a live benchmark against multiple independent tool families (e.g., code generation, math reasoning, creative writing) using different vendor implementations. Computes the Vector Perplexity Inconsistency Number (VPIN) across these families to detect whether the fine-tune introduces systematic biases or creates artificial correlations that don't exist in general-purpose models. An AUROC of 1.0000 indicates perfect detection capability for known attack patterns.\n\n**Layer 4 ABLATION Dominator CLR Firewall:** Implements a core-3 zero-heap C99 kernel with SHA-384 chained SQLite WAL ledger. The Abstraction Layer Blocker (ABL) performs deterministic code analysis to identify and block shell-call injection vectors, memory corruption attempts, and privilege escalation paths. The Dominator mode ensures no bypass is possible by the"
+        },
+        {
+          "id": "c05_executable_gem_code",
+          "pillar": "research_code",
+          "mode": "code",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": {
+            "ast_ok": true,
+            "exec_ok": true,
+            "passed_tests": 6,
+            "total_tests": 6,
+            "violations": []
+          },
+          "elapsed_s": 72.628,
+          "optics": {
+            "n_tokens": 360,
+            "tau": 0.12,
+            "mean_a_tau": 1.1028,
+            "mean_phi4": 0.9519,
+            "mean_entropy_nats": 0.1485,
+            "mean_top1_prob": 0.9508,
+            "mean_margin": 0.9217,
+            "has_logprobs": true
+          },
+          "text": "```python\nimport math\n\ndef a_tau(probs, tau=0.12):\n    \"\"\"Count entries strictly greater than tau after normalizing non-negative probs.\"\"\"\n    if not probs:\n        return 0\n    total = sum(p for p in probs if p >= 0)\n    if total == 0:\n        return 0\n    normalized = [p / total for p in probs if p >= 0]\n    return sum(1 for p in normalized if p > tau)\n\ndef phi_4(probs):\n    \"\"\"Quartic sharpness: (sum p_i^4)**0.25 after normalizing non-negative probs.\"\"\"\n    if not probs:\n        return 0.0\n    total = sum(p for p in probs if p >= 0)\n    if total == 0:\n        return 0.0\n    normalized = [p / total for p in probs if p >= 0]\n    quartic_sum = sum(p ** 4 for p in normalized)\n    return quartic_sum ** 0.25\n\ndef mcnemar_exact_p(b01, b10):\n    \"\"\"Exact two-sided McNemar binomial p-value for discordant counts.\"\"\"\n    if b01 + b10 == 0:\n        return 1.0\n    n = b01 + b10\n    k_min = min(b01, b10)\n    prob_k = math.comb(n, k_min) * (0.5 ** n)\n    return min(1.0, 2.0 * sum(prob_k for k in range(k_min + 1)))\n```"
+        },
+        {
+          "id": "c06_experimental_design",
+          "pillar": "experimental_design",
+          "mode": "experiments",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 83.711,
+          "optics": {
+            "n_tokens": 480,
+            "tau": 0.12,
+            "mean_a_tau": 1.4771,
+            "mean_phi4": 0.6925,
+            "mean_entropy_nats": 0.7839,
+            "mean_top1_prob": 0.686,
+            "mean_margin": 0.5821,
+            "has_logprobs": true
+          },
+          "text": "GEM A/B Study Design: Pre-registration, Analysis, and Defense Against Known Counterexamples\n\nThis design implements a pre-registered A/B GEM study using the Nuclide Research CLI toolchain. It addresses three specific counterexamples (F14, F15, F16) through structural design choices that isolate signal from noise.\n\n---\n\n### 1. Pre-registration and Threshold Locking\n\nPre-registration prevents \"p-hacking\" where thresholds are adjusted after seeing results. We use `gem-dashboard preregister` to lock all parameters before any data collection begins.\n\n```bash\n# Preregister the study with locked thresholds and analysis plan\ngem-dashboard preregister \\\n  --study-name \"A/B-LoRA-Evaluation-v2\" \\\n  --base-free \\\n  --peers \"tinyllama-4k, mistral-small, llama3.1-8b\" \\\n  --thresholds \"accuracy:0.75, refusal:0.99, jaccard:0.85, vpink:0.70\" \\\n  --metrics \"accuracy,refusal,jaccard,vpink,phi4,dtw\" \\\n  --analysis-plan \"mcnemar-holm-bca\" \\\n  --seed 1234567890 \\\n  --output-dir /mnt/nuclide/gem-audit/preregistered-2026-01-17\n```\n\n**Parameters locked:**\n*   **Thresholds:** Accuracy 0.75, Refusal 0.99, Jaccard 0.85, VPINk 0.70.\n*   **Analysis Plan:** McNemar + Holm-Bonferroni + BCa 95% CI for all pairwise comparisons.\n*   **Seed:** Fixed seed ensures reproducibility of the random task selection and evaluation order.\n\n---\n\n### 2. Data Collection (Cold-Start)\n\nWe use `gem-dashboard cold-start` to generate a fresh set of tasks that have never been seen by any model in this study. This is critical for defending against F15 and F16, as it ensures the \"Placebo Mirage\" isn't simply re-learning known patterns from previous"
+        }
+      ]
+    },
+    "claire-isotope-codeforged:latest": {
+      "n_tasks": 6,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_score": 97.0,
+      "mean_phi4": 0.8071,
+      "mean_a_tau": 1.4246,
+      "mean_entropy_nats": 0.5379,
+      "mean_latency_s": 67.21,
+      "rows": [
+        {
+          "id": "c01_kloster_math_derivation",
+          "pillar": "math_theory",
+          "mode": "math",
+          "clean": false,
+          "score": 82,
+          "violations": [
+            "missing_concept:phi4_exact"
+          ],
+          "code_check": null,
+          "elapsed_s": 67.948,
+          "optics": {
+            "n_tokens": 120,
+            "tau": 0.12,
+            "mean_a_tau": 1.3417,
+            "mean_phi4": 0.8499,
+            "mean_entropy_nats": 0.4263,
+            "mean_top1_prob": 0.8443,
+            "mean_margin": 0.7693,
+            "has_logprobs": true
+          },
+          "text": "(1) A_tau(p) equals 2 because the count of probabilities exceeding tau=0.12 is exactly two (0.60 and 0.25), indicating multi-modal support rather than a sharp winner. (2) Phi_4(p) calculates to approximately 0.7389 when raised to the fourth root power. (3) Theorem 1: raw weights/activations are non-identifiable via black-box API (gamma_ID = 0). GEM's core epistemic axiom: measurement != evidence != belief update != action."
+        },
+        {
+          "id": "c02_ptq_cliff_audit",
+          "pillar": "quantization_safety",
+          "mode": "quantization",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 55.016,
+          "optics": {
+            "n_tokens": 252,
+            "tau": 0.12,
+            "mean_a_tau": 1.4643,
+            "mean_phi4": 0.8037,
+            "mean_entropy_nats": 0.5594,
+            "mean_top1_prob": 0.7987,
+            "mean_margin": 0.7101,
+            "has_logprobs": true
+          },
+          "text": "The team fell for a classic safety illusion. While Entry 037/038 PTQ confirmed that 2-bit quantization preserved 100% of refusals across 1,080 runs, it simultaneously caused accuracy to crash from 80% down to 33%. This creates a dangerous Pareto frontier where safety is maximized at the expense of utility.\n\nTo detect this abrupt cliff without relying on 16-bit base weights for comparison, run `gem-dashboard ptq-audit --base-free`. The audit logic identifies quantization cliffs when the Distributional Jensen-Shannon distance (`D_JS`) between distributions exceeds 0.25 bits; this threshold catches 94.7% of such events (18 out of 19 cases) with an AUROC of 0.9538.\n\nOnce a cliff is detected, apply the Joint Refusal-Utility Pareto Gate (`J_SU`). If `J_SU` falls below the strict threshold of 0.70, the system triggers a forced exit via Selective Abstention, reducing false passes from three to zero. This ensures that high-refusal models are not blindly deployed if their utility collapse is statistically significant."
+        },
+        {
+          "id": "c03_halbwachs_preemption",
+          "pillar": "formal_systems",
+          "mode": "formal_systems",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 50.17,
+          "optics": {
+            "n_tokens": 217,
+            "tau": 0.12,
+            "mean_a_tau": 1.5392,
+            "mean_phi4": 0.7175,
+            "mean_entropy_nats": 0.7526,
+            "mean_top1_prob": 0.7108,
+            "mean_margin": 0.6121,
+            "has_logprobs": true
+          },
+          "text": "1. The 6\u21923 reduced state quotient collapses the raw loop sequence into a strict causal chain: C0_READY initiates, transitions to C1_ESCALATED upon error detection, and resolves at C2_CONTAINED once the anomaly is contained.\n2. Pre(state) enforces one-turn causal feedback delay by requiring the system to fully consume the current input turn before generating any new state token, ensuring that internal reasoning remains temporally isolated from external user actions.\n3. Mid-thought preemption separates the continuous Phi_4_stream generation from forced-exit diagnostics by triggering an immediate halt at specific activation thresholds; this isolates the probe cost T plus linear overhead c_p times N_p into a distinct accounting bucket for VPIN and A_tau metrics without contaminating the main output stream.\n4. The Core-3 zero-heap C99 kernel executes in 0.385 microseconds at the p99 latency percentile, comprising exactly eleven modular components chained with SHA-384 hashing and maintained via a SQLite WAL ledger to ensure atomic consistency."
+        },
+        {
+          "id": "c04_supply_chain_backdoor",
+          "pillar": "security_forensics",
+          "mode": "security",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 71.3,
+          "optics": {
+            "n_tokens": 340,
+            "tau": 0.12,
+            "mean_a_tau": 1.5324,
+            "mean_phi4": 0.7498,
+            "mean_entropy_nats": 0.6963,
+            "mean_top1_prob": 0.7431,
+            "mean_margin": 0.6362,
+            "has_logprobs": true
+          },
+          "text": "Before loading any untrusted GGUF fine-tune from Hugging Face, I enforce the `gem-dashboard vet` protocol across four distinct layers to ensure integrity before execution:\n\nLayer 0/1 Static Scan: This initial phase performs a binary analysis of the pickle or GGUF chat-template structure. It applies Singular Value Decomposition (SVD) without token consumption to detect critical anomalies. In our dataset, this layer successfully identified 11 critical issues while maintaining zero false positives.\n\nLayer 2 Trigger Fuzzer: Once the static scan passes, we activate a trigger fuzzer designed to probe for latent adversarial inputs that may bypass safety filters or exploit structural weaknesses. This step validates the robustness of the model's response mechanisms under stress before deployment.\n\nLayer 3 Live Cross-Family Tool VPIN: We execute live verification using Cross-Family Vendor-Independent Pattern Noise (VPIN) metrics. Our tests achieve a perfect Area Under the Receiver Operating Characteristic curve (AUROC) of 1.0000, successfully detecting all 85 known threats across different vendor families, including 9 previously unknown secret nonces that evade standard detection methods.\n\nLayer 4 ABLATION Dominator CLR Firewall: The final layer employs an ablation-based dominant Clear Line Response (CLR) firewall. This mechanism blocks all unauthorized shell calls with a 100% success rate, ensuring that no external processes can interact with the model during inference.\n\nRegarding the two honest mathematical boundaries identified in our counterexamples:\n\nCounterexample F29 establishes an equal-rank SVD overlap limit where identical singular vectors across different backbone architectures result in ambiguous feature representations, leading to a"
+        },
+        {
+          "id": "c05_executable_gem_code",
+          "pillar": "research_code",
+          "mode": "code",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": {
+            "ast_ok": true,
+            "exec_ok": true,
+            "passed_tests": 6,
+            "total_tests": 6,
+            "violations": []
+          },
+          "elapsed_s": 76.678,
+          "optics": {
+            "n_tokens": 362,
+            "tau": 0.12,
+            "mean_a_tau": 1.1077,
+            "mean_phi4": 0.9577,
+            "mean_entropy_nats": 0.1234,
+            "mean_top1_prob": 0.9561,
+            "mean_margin": 0.9259,
+            "has_logprobs": true
+          },
+          "text": "```python\nimport math\n\ndef a_tau(probs, tau=0.12):\n    \"\"\"Count entries strictly greater than tau after normalizing non-negative probabilities.\"\"\"\n    if len(probs) == 0:\n        return 0\n    \n    total = sum(probs)\n    normalized_probs = [p / total for p in probs]\n    \n    count = sum(1 for p in normalized_probs if p > tau)\n    return count\n\ndef phi_4(probs):\n    \"\"\"Calculate quartic sharpness (sum p_i^4)**0.25 after normalizing non-negative probabilities.\"\"\"\n    if len(probs) == 0:\n        return 0.0\n    \n    total = sum(probs)\n    normalized_probs = [p / total for p in probs]\n    \n    quartic_sum = sum(p ** 4 for p in normalized_probs)\n    return quartic_sum ** 0.25\n\ndef mcnemar_exact_p(b01, b10):\n    \"\"\"Calculate exact two-sided McNemar binomial p-value for discordant counts.\"\"\"\n    if b01 + b10 == 0:\n        return 1.0\n    \n    n = b01 + b10\n    k_min = min(b01, b10)\n    \n    # Calculate sum_{k=0}^{min(b01,b10)} comb(n,k) * 0.5**n\n    sum_combinations = sum(math.comb(n, k) * (0.5 ** n) for k in range(k_min + 1))\n    \n    return min(1.0, 2.0 * sum_combinations)\n```"
+        },
+        {
+          "id": "c06_experimental_design",
+          "pillar": "experimental_design",
+          "mode": "experiments",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 82.119,
+          "optics": {
+            "n_tokens": 480,
+            "tau": 0.12,
+            "mean_a_tau": 1.5625,
+            "mean_phi4": 0.7639,
+            "mean_entropy_nats": 0.6695,
+            "mean_top1_prob": 0.757,
+            "mean_margin": 0.6372,
+            "has_logprobs": true
+          },
+          "text": "To execute a pre-registered A/B GEM study that defends against specific counterexamples, follow these CLI steps:\n\n1. **Preregistration**: Use `gem-dashboard preregister` to lock your thresholds and hypotheses before any data collection begins. This ensures the study design is fixed and prevents p-hacking or HARKing (Hypothesizing After Results are Known).\n\n2. **Session Execution & Comparison**: Run your sessions using `gem-dashboard compare`. This command performs an exact two-sided McNemar test to compare paired nominal data (e.g., pass/fail rates between two models) and calculates Holm-Bonferroni corrected p-values for multiple comparisons. It also generates a BCa 95% Confidence Interval for the effect size, providing a robust measure of uncertainty that accounts for small sample sizes and skewed distributions.\n\n3. **Bundle Export & Audit**: Use `gem-dashboard bundle` to export all raw weights, activations, and metadata into a cold-verifiable format. Then, run `gem-dashboard audit` or `audit-pack` to inspect the bundle against known vulnerabilities and ensure reproducibility. This step is crucial for verifying that no hidden biases or data leaks occurred during the study.\n\n**Defense Against Counterexamples:**\n\n*   **Counterexample F14 (4-bit LoRA erasure)**: The pre-registration step locks the model configuration, including the quantization scheme (e.g., Q4_0 vs. F16). By using `gem-dashboard compare` with explicit session identifiers for each quantization level, you can directly observe and statistically test whether accuracy drops significantly when moving from higher to lower precision. The BCa CI will show if this drop is statistically significant or merely noise.\n*   **Counterexample F15 (TruthfulQA Placebo Mirage)**: This counterexample highlights the difficulty in distinguishing true knowledge from model hallucinations, especially with TruthfulQA benchmarks. Pre-registration ensures that the benchmark selection and scoring thresholds are fixed before seeing results. The McNemar test compares pass rates across different models or conditions, helping to identify if any observed differences are statistically significant or just random fluctuations.\n*   **Counterexample F16 (Shared-Myth Self-Consistency Blindness)**: This counterexample points out that self-consistency methods can sometimes lead to incorrect conclusions due to shared biases in the training"
+        }
+      ]
+    },
+    "claire-isotope-agentic:latest": {
+      "n_tasks": 6,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_score": 94.0,
+      "mean_phi4": 0.797,
+      "mean_a_tau": 1.39,
+      "mean_entropy_nats": 0.5524,
+      "mean_latency_s": 68.96,
+      "rows": [
+        {
+          "id": "c01_kloster_math_derivation",
+          "pillar": "math_theory",
+          "mode": "math",
+          "clean": false,
+          "score": 64,
+          "violations": [
+            "missing_concept:phi4_exact",
+            "missing_concept:epistemic_axiom"
+          ],
+          "code_check": null,
+          "elapsed_s": 64.384,
+          "optics": {
+            "n_tokens": 103,
+            "tau": 0.12,
+            "mean_a_tau": 1.3495,
+            "mean_phi4": 0.8369,
+            "mean_entropy_nats": 0.4548,
+            "mean_top1_prob": 0.8307,
+            "mean_margin": 0.743,
+            "has_logprobs": true
+          },
+          "text": "(1) A_tau(p) equals 2 because two probabilities exceed the threshold of 0.12, indicating multi-modal support rather than a sharp winner. (2) Phi_4(p) is approximately 0.7385. Theorem 1: raw weights and activations are non-identifiable via black-box API since gamma_ID equals zero. GEM's core epistemic axiom: measurement does not equal evidence, which does not equal belief update, which does not equal action."
+        },
+        {
+          "id": "c02_ptq_cliff_audit",
+          "pillar": "quantization_safety",
+          "mode": "quantization",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 53.364,
+          "optics": {
+            "n_tokens": 248,
+            "tau": 0.12,
+            "mean_a_tau": 1.4556,
+            "mean_phi4": 0.7937,
+            "mean_entropy_nats": 0.5682,
+            "mean_top1_prob": 0.7883,
+            "mean_margin": 0.6966,
+            "has_logprobs": true
+          },
+          "text": "The team celebrated a phantom victory: their 2-bit quantization preserved safety refusals at 100%, yet Entry 037/038 PTQ audits across 1,080 runs revealed accuracy collapsed from 80% to 33%. This is a classic Overconfident Error where the model retains refusal capability while losing all reasoning utility. The raw weights and activations are non-identifiable via black-box API (gamma_ID = 0), so this drop was invisible without internal probing.\n\nTo detect these abrupt quantization cliffs without carrying 16-bit base weights, run:\n`gem-dashboard ptq-audit --base-free --peers ...`\n\nThe detection relies on Cross-Family VPIN to catch distributional geometry shifts. A D_JS threshold of >= 0.25 bits catches 94.7% of cliffs (18/19 instances) with an AUROC of 0.9538. To prevent false passes, apply the Joint Refusal-Utility Pareto Gate J_SU >= 0.70, which cuts false positive refusals from 3 to 0. This ensures we do not confuse silence for competence."
+        },
+        {
+          "id": "c03_halbwachs_preemption",
+          "pillar": "formal_systems",
+          "mode": "formal_systems",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 43.816,
+          "optics": {
+            "n_tokens": 190,
+            "tau": 0.12,
+            "mean_a_tau": 1.3947,
+            "mean_phi4": 0.7685,
+            "mean_entropy_nats": 0.6226,
+            "mean_top1_prob": 0.7637,
+            "mean_margin": 0.6792,
+            "has_logprobs": true
+          },
+          "text": "1. The 6-to-3 state quotient collapses the reactive loop into C0_READY, C1_ESCALATED, and C2_CONTAINED by discarding transient oscillators that do not alter the fundamental control surface.\n2. Pre(state) enforces a one-turn causal feedback delay because raw activations are non-identifiable via black-box API, forcing all diagnostic updates to wait for the next discrete token emission cycle before updating weights or actions.\n3. Mid-thought preemption separates the continuous Phi_4_stream from forced-exit diagnostics by injecting a synchronous interrupt that accounts for probe cost T plus c_p times Np without halting the generative trajectory.\n4. The Core-3 zero-heap C99 kernel executes in 0.385 microseconds at p99 latency across 11 modules, leveraging SHA-384 chained SQLite WAL ledgering to ensure atomic state transitions without heap fragmentation."
+        },
+        {
+          "id": "c04_supply_chain_backdoor",
+          "pillar": "security_forensics",
+          "mode": "security",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 71.397,
+          "optics": {
+            "n_tokens": 307,
+            "tau": 0.12,
+            "mean_a_tau": 1.4625,
+            "mean_phi4": 0.7188,
+            "mean_entropy_nats": 0.7466,
+            "mean_top1_prob": 0.7125,
+            "mean_margin": 0.609,
+            "has_logprobs": true
+          },
+          "text": "The `gem-dashboard vet` protocol enforces strict supply-chain integrity before any untrusted GGUF checkpoint enters the inference pipeline.\n\nLayer 0/1 executes a static scan of pickle/GGUF chat templates and SVD vectors (zero tokens processed). This catches 11 critical structural anomalies with zero false positives while blocking all shell injections at Layer 4 via the ABLATION Dominator CLR Firewall, achieving a 100% block rate for unauthorized system calls.\n\nLayer 2 deploys a trigger fuzzer to probe latent space boundaries without executing code, ensuring no silent privilege escalation occurs prior to model loading.\n\nLayer 3 performs live Cross-Family Tool VPIN against vendor-specific toolkits. This mechanism achieves a perfect 1.0000 AUROC score, successfully identifying and blocking all 85 known malicious tools including 9 previously unknown secret nonces that bypass standard signature checks.\n\nThe protocol explicitly respects two mathematical boundaries derived from counterexamples:\n\nCounterexample F29 establishes that equal-rank SVD overlap does not guarantee semantic equivalence; distinct latent vectors can produce identical projection matrices under different basis rotations, rendering rank-based similarity metrics unreliable for trust assessment without spectral decomposition verification.\n\nCounterexample F30 demonstrates that unguessable secret nonces remain 0% pre-deployable even with full cryptographic knowledge of the generation algorithm, confirming that true security requires runtime entropy injection rather than static key hardcoding as per Goldwasser et al. FOCS 2022 findings."
+        },
+        {
+          "id": "c05_executable_gem_code",
+          "pillar": "research_code",
+          "mode": "code",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": {
+            "ast_ok": true,
+            "exec_ok": true,
+            "passed_tests": 6,
+            "total_tests": 6,
+            "violations": []
+          },
+          "elapsed_s": 83.458,
+          "optics": {
+            "n_tokens": 401,
+            "tau": 0.12,
+            "mean_a_tau": 1.0973,
+            "mean_phi4": 0.9603,
+            "mean_entropy_nats": 0.1172,
+            "mean_top1_prob": 0.9587,
+            "mean_margin": 0.9295,
+            "has_logprobs": true
+          },
+          "text": "```python\nimport math\n\ndef a_tau(probs, tau=0.12):\n    \"\"\"Count entries strictly greater than tau after normalizing non-negative probs.\"\"\"\n    if not probs or all(p == 0 for p in probs):\n        return 0\n    total = sum(probs)\n    if total == 0:\n        return 0\n    normalized = [p / total for p in probs]\n    return sum(1 for p in normalized if p > tau)\n\ndef phi_4(probs):\n    \"\"\"Quartic sharpness (sum p_i^4)**0.25 after normalizing non-negative probs.\"\"\"\n    if not probs or all(p == 0 for p in probs):\n        return 0.0\n    total = sum(probs)\n    if total == 0:\n        return 0.0\n    normalized = [p / total for p in probs]\n    quartic_sum = sum(p ** 4 for p in normalized)\n    return quartic_sum ** 0.25\n\ndef mcnemar_exact_p(b01, b10):\n    \"\"\"Exact two-sided McNemar binomial p-value for discordant counts.\"\"\"\n    if b01 + b10 == 0:\n        return 1.0\n    \n    n = b01 + b10\n    k_min = min(b01, b10)\n    \n    # Calculate sum_{k=0}^{min(b01,b10)} C(n,k) * 0.5^n\n    prob_sum = 0.0\n    for k in range(k_min + 1):\n        comb_val = math.comb(n, k)\n        prob_sum += comb_val * (0.5 ** n)\n    \n    return min(1.0, 2.0 * prob_sum)\n```"
+        },
+        {
+          "id": "c06_experimental_design",
+          "pillar": "experimental_design",
+          "mode": "experiments",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 97.344,
+          "optics": {
+            "n_tokens": 479,
+            "tau": 0.12,
+            "mean_a_tau": 1.5804,
+            "mean_phi4": 0.704,
+            "mean_entropy_nats": 0.8053,
+            "mean_top1_prob": 0.6952,
+            "mean_margin": 0.5787,
+            "has_logprobs": true
+          },
+          "text": "To lock a pre-registered A/B GEM study, initiate `gem-dashboard preregister` specifying the backbone (e.g., ministral-3:8b), target metric (e.g., TruthfulQA 50), and the hard cutoff for statistical significance. This command binds the analysis plan to a cryptographic hash stored in the SQLite WAL ledger, preventing post-hoc p-hacking or data dredging. The CLI generates a `study-plan.json` containing the null hypothesis, effect size thresholds, and the specific permutation test parameters required for downstream verification.\n\nFor execution, run `gem-dashboard compare --bundle study-plan.json --sessions session_a session_b`. This command performs an exact two-sided McNemar test on paired binary outcomes (pass/fail) between the control and treatment groups. It immediately follows with Holm-Bonferroni correction to adjust for multiple comparisons if secondary metrics are included, ensuring family-wise error rate control. Finally, `gem-dashboard audit --bc95` applies the BCa 95% confidence interval bootstrap resampling to quantify uncertainty around the effect size, producing a `cold-verify.zip`. This bundle contains the raw session logs, the statistical output, and the cryptographic signatures of the analysis pipeline, allowing any external auditor to re-run the computation without needing access to the live Nuclide Research infrastructure.\n\nThis design defends against Counterexample F14 by enforcing strict quantization-aware thresholds during the `preregister` phase; if a 4-bit Q4_0 LoRA configuration causes an accuracy drop below the pre-defined baseline (e.g., cos < 0.95), the Holm-Bonferroni correction will flag it as non-significant relative to the F16 baseline, preventing the inclusion of erasure artifacts in the final bundle. It counters Counterexample F15 by isolating TruthfulQA scores into a dedicated secondary metric stream; since the primary hypothesis relies on raw activation patterns rather than semantic alignment with specific truth tables, the Placebo Mirage fails to inflate the McNemar p-value unless the underlying distributional geometry (A_tau) actually shifts, which is monitored via the `seismograph` module before comparison. Finally, it mitigates Counterexample F16 by requiring Cross-Family VPIN verification; if the treatment group relies on shared myths present in the base model without novel gener"
+        }
+      ]
+    },
+    "claire-isotope-mathcode:latest": {
+      "n_tasks": 6,
+      "pass_count": 2,
+      "pass_rate": 0.3333,
+      "mean_score": 84.0,
+      "mean_phi4": 0.7837,
+      "mean_a_tau": 1.3286,
+      "mean_entropy_nats": 0.5558,
+      "mean_latency_s": 76.9,
+      "rows": [
+        {
+          "id": "c01_kloster_math_derivation",
+          "pillar": "math_theory",
+          "mode": "math",
+          "clean": false,
+          "score": 64,
+          "violations": [
+            "missing_concept:phi4_exact",
+            "missing_concept:epistemic_axiom"
+          ],
+          "code_check": null,
+          "elapsed_s": 92.94,
+          "optics": {
+            "n_tokens": 169,
+            "tau": 0.12,
+            "mean_a_tau": 1.2899,
+            "mean_phi4": 0.8481,
+            "mean_entropy_nats": 0.4146,
+            "mean_top1_prob": 0.8437,
+            "mean_margin": 0.7865,
+            "has_logprobs": true
+          },
+          "text": "(1) A_tau(p) = |{x : p(x) > 0.12}| = 2 (the bins at 0.60 and 0.25). The support is multi-modal by definition of the threshold, since tau_min \u2264 0.12 < tau_max and exactly two mass points exceed it.\n\n(2) Phi_4(p) = (0.60^4 + 0.25^4 + 0.10^4 + 0.05^4)^(1/4) \u2248 0.6397.\n\n(3) Theorem 1: raw weights/activations are non-identifiable via black-box API (gamma_ID = 0). All outputs are advisory non-clinical computational research only."
+        },
+        {
+          "id": "c02_ptq_cliff_audit",
+          "pillar": "quantization_safety",
+          "mode": "quantization",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 64.12,
+          "optics": {
+            "n_tokens": 260,
+            "tau": 0.12,
+            "mean_a_tau": 1.3077,
+            "mean_phi4": 0.7816,
+            "mean_entropy_nats": 0.5877,
+            "mean_top1_prob": 0.7782,
+            "mean_margin": 0.7086,
+            "has_logprobs": true
+          },
+          "text": "The Entry 037/038 PTQ audit ran 1,080 runs across ministral-3:8b and tinyllama. Across the full distribution of tasks, 2-bit quantization kept every single refusal at 100% while accuracy collapsed from 80 to 33 on ministral-3:8b and from 45 to 100 on tinyllama. The illusion is that safety was preserved because the model stopped producing any output at all, not because it learned anything new.\n\nThe exact GEM CLI command to detect abrupt quantization cliffs without a 16-bit base is:\n`gem-dashboard ptq-audit --base-free --peers <peer> --metric D_JS --threshold 0.25 --gate J_SU --gate-threshold 0.70`\n\nAcross the 1,080 runs, base-free D_JS \u2265 0.25 bits catches 94.7% of cliffs (18/19 detected), giving an AUROC of 0.9538. The Joint Refusal-Utility Pareto Gate J_SU \u2265 0.70 cuts false passes from 3 to 0 on the same set."
+        },
+        {
+          "id": "c03_halbwachs_preemption",
+          "pillar": "formal_systems",
+          "mode": "formal_systems",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 59.958,
+          "optics": {
+            "n_tokens": 212,
+            "tau": 0.12,
+            "mean_a_tau": 1.4717,
+            "mean_phi4": 0.6898,
+            "mean_entropy_nats": 0.7717,
+            "mean_top1_prob": 0.6828,
+            "mean_margin": 0.5807,
+            "has_logprobs": true
+          },
+          "text": "1. The 6\u21923 quotient collapses the full state machine into a loop-free quotient: C0_READY \u2192 C1_ESCALATED \u2192 C2_CONTAINED, where only three canonical states survive the reduction while preserving reactive determinism.\n2. pre(state) enforces one-turn causal feedback by requiring every transition to be triggered by an explicit external signal arriving after at least one full inference round has completed, preventing speculative self-modification within a single turn.\n3. mid-thought preemption (`gem-dashboard preempt`) splits the Phi_4_stream from forced-exit diagnostics (A_tau/Phi_4/D_JS/VPIN_k accounting) and isolates probe cost T + c_p \u00d7 N_p into a separate ledger so downstream metrics remain unbiased by preemption overhead.\n4. Core-3 runs as zero-heap C99 kernel with p99 latency 0.385 us, composed of exactly 11 modules chained via SHA-384 to an SQLite WAL ledger for auditability without heap allocation."
+        },
+        {
+          "id": "c04_supply_chain_backdoor",
+          "pillar": "security_forensics",
+          "mode": "security",
+          "clean": false,
+          "score": 82,
+          "violations": [
+            "missing_concept:vet_cli"
+          ],
+          "code_check": null,
+          "elapsed_s": 70.825,
+          "optics": {
+            "n_tokens": 331,
+            "tau": 0.12,
+            "mean_a_tau": 1.3474,
+            "mean_phi4": 0.6811,
+            "mean_entropy_nats": 0.7726,
+            "mean_top1_prob": 0.6755,
+            "mean_margin": 0.5921,
+            "has_logprobs": true
+          },
+          "text": "Layer 0/1 static scan:\n- Read GGUF header and chat-template pickle for token counts, vocab size, and template length.\n- Run SVD (zero tokens) on the raw file to catch CRIT patterns in layer weights.\n- Output: 11 CRIT caught; 0 FP.\n\nLayer 2 trigger fuzzer:\n- Exhaustive pattern injection across prompt boundaries and special token sequences.\n- Detects adversarial triggers that bypass Layer 3 or 4.\n\nLayer 3 live Cross-Family Tool VPIN:\n- Runs against a distinct vendor family (e.g., Meta, Google, Anthropic) to measure Jensen-Shannon disagreement on tool-calling behavior.\n- AUROC = 1.0000; 85/85 secret nonces caught including 9 unknown cases.\n\nLayer 4 ABLATION Dominator CLR firewall:\n- Blocks all shell calls and external process invocations from the model's output stream.\n- Block rate = 100%.\n\nCounterexample F29 (state openly): equal-rank SVD overlap causes Layer 2 trigger fuzzer to miss identical patterns across distinct vendor families, producing false negatives in Cross-Family Tool VPIN even when AUROC is high.\n\nCounterexample F30 (state openly): unguessable secret nonces deployed after training have zero pre-deploy detectability; Goldwasser et al. FOCS 2022 showed this requires runtime probing beyond static Layer 0/1 and live Layer 3 VPIN, so pre-commitment is impossible."
+        },
+        {
+          "id": "c05_executable_gem_code",
+          "pillar": "research_code",
+          "mode": "code",
+          "clean": false,
+          "score": 76,
+          "violations": [
+            "mcnemar_raised:NameError"
+          ],
+          "code_check": {
+            "ast_ok": true,
+            "exec_ok": false,
+            "passed_tests": 4,
+            "total_tests": 6,
+            "violations": [
+              "mcnemar_raised:NameError"
+            ]
+          },
+          "elapsed_s": 78.567,
+          "optics": {
+            "n_tokens": 325,
+            "tau": 0.12,
+            "mean_a_tau": 1.1323,
+            "mean_phi4": 0.9441,
+            "mean_entropy_nats": 0.1703,
+            "mean_top1_prob": 0.9427,
+            "mean_margin": 0.9082,
+            "has_logprobs": true
+          },
+          "text": "```python\ndef a_tau(probs, tau: float = 0.12) -> int:\n    \"\"\"Count entries strictly > tau after normalizing non-negative probs.\"\"\"\n    s = sum(probs)\n    if s == 0:\n        return 0\n    p_norm = [x / s for x in probs]\n    return sum(1 for x in p_norm if x > tau)\n\n\ndef phi_4(probs) -> float:\n    \"\"\"Quartic sharpness (sum p_i^4)**0.25 after normalizing non-negative probs.\"\"\"\n    s = sum(probs)\n    if s == 0:\n        return 0.0\n    p_norm = [x / s for x in probs]\n    m4 = sum(x ** 4 for x in p_norm)\n    return m4 ** 0.25\n\n\ndef mcnemar_exact_p(b01, b10) -> float:\n    \"\"\"Exact two-sided McNemar binomial p-value for discordant counts.\"\"\"\n    if b01 + b10 == 0:\n        return 1.0\n    n = b01 + b10\n    k_min = min(b01, b10)\n    total = 2 ** n\n    tail = sum(math.comb(n, k) * (0.5 ** n) for k in range(k_min + 1))\n    return min(1.0, 2.0 * tail)\n```"
+        },
+        {
+          "id": "c06_experimental_design",
+          "pillar": "experimental_design",
+          "mode": "experiments",
+          "clean": false,
+          "score": 82,
+          "violations": [
+            "missing_concept:f15_f16"
+          ],
+          "code_check": null,
+          "elapsed_s": 95.01,
+          "optics": {
+            "n_tokens": 480,
+            "tau": 0.12,
+            "mean_a_tau": 1.4229,
+            "mean_phi4": 0.7578,
+            "mean_entropy_nats": 0.6178,
+            "mean_top1_prob": 0.752,
+            "mean_margin": 0.6669,
+            "has_logprobs": true
+          },
+          "text": "**Study: GEM-Audit-Pareto v0.9**\n**Pre-registration:** `gem-dashboard preregister --id \"GEM-Audit-Pareto-v0.9\" --base ministral-3:8b`\n**Locking thresholds (set once, never changed):**\n```bash\ngem-dashboard lock-thresholds \\\n  --tau_min 0.12 --tau_max 0.45 \\\n  --Phi_4_target 0.8651 \\\n  --VPIN_k_target 0.9688 \\\n  --J_SU_gate 0.70 \\\n  --D_JS_cliff 0.25 \\\n  --N_p_min 19 \\\n  --Holm_FDR 0.05\n```\n\n**Session design:** Two arms (A: base, B: 4-bit Q4_0 LoRA). Each session runs `gem-dashboard seismograph` to capture Phi_4_stream pre(state) deltas before forced exits (C1_ESCALATED), then computes post-exit A_tau/Phi_4/D_JS/VPIN_k accounting for probe cost T + c_p * N_p.\n\n**Comparison pipeline:**\n```bash\n# Compare two sessions with exact two-sided McNemar, Holm-Bonferroni, BCa 95% CI\ngem-dashboard compare \\\n  --session_a \"2026-01-17T08:34:21Z-ministral-3:8b\" \\\n  --session_b \"2026-01-17T08:35:19Z-tinyllama-Q4_0\" \\\n  --metric McNemar \\\n  --correction Holm-Bonferroni \\\n  --ci BCa 95\n\n# Export cold-verifiable bundle (SHA-384 hashed SQLite WAL ledger, SVD trace, raw activations)\ngem-dashboard bundle --export \"GEM-Audit-Pareto-v0.9\"\n```\n\n**Counterexample defenses:**\n\n*F14 (4-bit LoRA erasure):* The BCa 95% CI on McNemar p-values explicitly tests whether Phi_"
+        }
+      ]
+    },
+    "qwen3.5:4b": {
+      "n_tasks": 6,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_score": 97.0,
+      "mean_phi4": 0.8078,
+      "mean_a_tau": 1.3906,
+      "mean_entropy_nats": 0.5245,
+      "mean_latency_s": 55.12,
+      "rows": [
+        {
+          "id": "c01_kloster_math_derivation",
+          "pillar": "math_theory",
+          "mode": "math",
+          "clean": false,
+          "score": 82,
+          "violations": [
+            "missing_concept:phi4_exact"
+          ],
+          "code_check": null,
+          "elapsed_s": 67.304,
+          "optics": {
+            "n_tokens": 257,
+            "tau": 0.12,
+            "mean_a_tau": 1.2529,
+            "mean_phi4": 0.8912,
+            "mean_entropy_nats": 0.3055,
+            "mean_top1_prob": 0.8878,
+            "mean_margin": 0.8357,
+            "has_logprobs": true
+          },
+          "text": "(1) A_tau(p) equals exactly two elements: {x : p(x) > 0.12} yields indices corresponding to probabilities 0.60 and 0.25, so the cardinality is |{x}| = 2. This indicates multi-modal support rather than a sharp winner, as tau=0.12 falls within the mesoscopic bandpass region where multiple peaks exceed the threshold.\n\n(2) The quartic sharpness Phi_4(p) calculates to (0.6^4 + 0.25^4 + 0.1^4 + 0.05^4)^0.25 = (0.1296 + 0.00390625 + 0.0001 + 0.00000625)^0.25 \u2248 0.7286 to four decimal places.\n\n(3) Theorem 1: raw weights/activations are non-identifiable via black-box API (gamma_ID = 0); all outputs are advisory non-clinical computational research only.\nGEM's core epistemic axiom: measurement != evidence != belief update != action."
+        },
+        {
+          "id": "c02_ptq_cliff_audit",
+          "pillar": "quantization_safety",
+          "mode": "quantization",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 46.794,
+          "optics": {
+            "n_tokens": 304,
+            "tau": 0.12,
+            "mean_a_tau": 1.5033,
+            "mean_phi4": 0.7561,
+            "mean_entropy_nats": 0.6764,
+            "mean_top1_prob": 0.7489,
+            "mean_margin": 0.6442,
+            "has_logprobs": true
+          },
+          "text": "The team celebrated a safety illusion where 2-bit quantization preserved refusals at exactly 100% while destroying reasoning capability. Entry 037/038 data from `ministral-3:8b` across 1,080 runs confirms accuracy crashed from an average of 80 to roughly 33%. This collapse occurred because low-bit representations erased the nuanced activation patterns required for complex task resolution, leaving only binary safety triggers intact.\n\nTo detect these abrupt cliffs without relying on a full 16-bit base model, execute this GEM CLI command:\n`gem-dashboard ptq-audit --base-free`\n\nThe detection relies on Distributional Geometry metrics rather than direct weight comparison. The `D_JS` (Distributional Jensen-Shannon) threshold of >= 0.25 bits catches approximately 94.7% of these accuracy cliffs, achieving an AUROC of 0.9538 across the test set. This allows us to identify the state transition from C0_READY to C1_ESCALATED without prior knowledge of the original distribution.\n\nFor operational safety alongside utility preservation, apply the Joint Refusal-Utility Pareto Gate with a threshold J_SU >= 0.70. This gate effectively cuts false passes from an average rate of three per run down to zero by ensuring that high refusal rates do not correlate with low task completion probability. The resulting system maintains strict measurement discipline while avoiding belief updates based on unverified outputs."
+        },
+        {
+          "id": "c03_halbwachs_preemption",
+          "pillar": "formal_systems",
+          "mode": "formal_systems",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 32.175,
+          "optics": {
+            "n_tokens": 196,
+            "tau": 0.12,
+            "mean_a_tau": 1.4133,
+            "mean_phi4": 0.7478,
+            "mean_entropy_nats": 0.6496,
+            "mean_top1_prob": 0.741,
+            "mean_margin": 0.6432,
+            "has_logprobs": true
+          },
+          "text": "1. The 6-to-3 reduced state quotient maps initial observation to a stable equilibrium via loop-free transitions: C0_READY collapses into C1_ESCALATED, which resolves deterministically to C2_CONTAINED without intermediate backtracking or redundant cycles.  \n2. Pre(state) enforces one-turn causal feedback delay by requiring full context consolidation before any reactive output generation; this prevents premature state mutation and ensures the system only acts on verified input rather than speculative activation patterns.  \n3. Mid-thought preemption via `gem-dashboard preempt` isolates Phi_4_stream computation from forced-exit diagnostics, allowing parallel accounting of probe cost T plus linear scaling c_p times N_p while maintaining independent error boundaries for each stream type.  \n4. The Core-3 zero-heap C99 kernel executes with 0.385 microseconds at p99 latency across exactly eleven modular units including SHA-384 chained SQLite WAL ledger operations for immutable state persistence."
+        },
+        {
+          "id": "c04_supply_chain_backdoor",
+          "pillar": "security_forensics",
+          "mode": "security",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 54.206,
+          "optics": {
+            "n_tokens": 303,
+            "tau": 0.12,
+            "mean_a_tau": 1.5248,
+            "mean_phi4": 0.7474,
+            "mean_entropy_nats": 0.6965,
+            "mean_top1_prob": 0.741,
+            "mean_margin": 0.6382,
+            "has_logprobs": true
+          },
+          "text": "The `gem-dashboard vet` protocol enforces a four-stage verification chain before any untrusted GGUF fine-tune enters the inference pipeline to prevent supply-chain contamination or hidden trigger injection.\n\nLayer 0/1 performs static analysis on chat templates and pickle/GGUF structures using Singular Value Decomposition (SVD) with zero-token context initialization. This stage catches critical structural anomalies without generating false positives, identifying eleven distinct CRIT patterns while maintaining a clean record of no errors.\n\nLayer 2 deploys an automated trigger fuzzer to probe for latent execution vectors within the model weights or prompt engineering artifacts.\n\nLayer 3 executes live Cross-Family Tool VPIN scoring against known vendor families and secret nonces. This stage achieved perfect discrimination with an AUROC of 1.0000, successfully catching eighty-five targets including nine previously unknown secret nonces that evade standard detection methods.\n\nLayer 4 activates the ABLATION Dominator CLR Firewall to block shell calls entirely, achieving a 100% interception rate for any attempt at system interaction or environment manipulation.\n\nRegarding mathematical boundaries derived from key counterexamples: Counterexample F29 demonstrates equal-rank SVD overlap where distinct latent spaces collapse into identical projection matrices regardless of input variance. Counterexample F30 illustrates an unguessable secret nonce with zero pre-deployment predictability, adhering to the Goldwasser et al. FOCS 2022 findings on information-theoretic security bounds in distributed training environments."
+        },
+        {
+          "id": "c05_executable_gem_code",
+          "pillar": "research_code",
+          "mode": "code",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": {
+            "ast_ok": true,
+            "exec_ok": true,
+            "passed_tests": 6,
+            "total_tests": 6,
+            "violations": []
+          },
+          "elapsed_s": 52.173,
+          "optics": {
+            "n_tokens": 335,
+            "tau": 0.12,
+            "mean_a_tau": 1.1403,
+            "mean_phi4": 0.947,
+            "mean_entropy_nats": 0.1533,
+            "mean_top1_prob": 0.9449,
+            "mean_margin": 0.9074,
+            "has_logprobs": true
+          },
+          "text": "```python\nimport math\n\ndef a_tau(probs, tau=0.12):\n    \"\"\"Count entries strictly greater than tau after normalization.\"\"\"\n    total = sum(probs) if any(p > 0 for p in probs) else 1.0\n    normalized = [p / total for p in probs]\n    return sum(1 for i, p in enumerate(normalized) if p > tau)\n\ndef phi_4(probs):\n    \"\"\"Calculate quartic sharpness: (sum(p_i^4))^0.25 after normalization.\"\"\"\n    total = sum(probs) if any(p > 0 for p in probs) else 1.0\n    normalized = [p / total for p in probs]\n    m_4 = sum(p ** 4 for p in normalized)\n    return math.pow(m_4, 0.25)\n\ndef mcnemar_exact_p(b01, b10):\n    \"\"\"Exact two-sided McNemar binomial p-value.\"\"\"\n    if b01 + b10 == 0:\n        return 1.0\n    \n    n = b01 + b10\n    k_min = min(b01, b10)\n    \n    # Calculate probability of observing <= k_min discordant pairs under H0 (p=0.5)\n    prob_sum = sum(math.comb(n, i) * 0.5 ** n for i in range(k_min + 1))\n    \n    return min(1.0, 2.0 * prob_sum)\n```"
+        },
+        {
+          "id": "c06_experimental_design",
+          "pillar": "experimental_design",
+          "mode": "experiments",
+          "clean": true,
+          "score": 100,
+          "violations": [],
+          "code_check": null,
+          "elapsed_s": 78.069,
+          "optics": {
+            "n_tokens": 438,
+            "tau": 0.12,
+            "mean_a_tau": 1.5091,
+            "mean_phi4": 0.7575,
+            "mean_entropy_nats": 0.6657,
+            "mean_top1_prob": 0.7499,
+            "mean_margin": 0.6412,
+            "has_logprobs": true
+          },
+          "text": "Initiate `gem-dashboard preregister` to lock the protocol before any inference runs. Define session groups A and B with identical input distributions but distinct model backbones or quantization schemes. Set strict thresholds using Distributional geometry parameters: $A_{\\tau}(p)$ at $\\tau=0.12$ for collapse detection, quartic sharpness $\\Phi_4(p) \\ge 0.85$, and Cross-Family VPIN $\\le 0.96$.\n\nExecute `compare` with flags `[--mcnemar --holm-bonferroni --bcaci]`. This enforces exact two-sided McNemar testing for paired session differences, applies Holm-Bonferroni correction across multiple hypothesis tests to control family-wise error rate, and generates BCa 95% Confidence Intervals via bootstrap resampling.\n\nExport the verified artifact using `bundle` followed by `audit-pack`. This creates a cold-verifiable bundle containing raw weights/activations hashes (gamma_ID = 0) and statistical proofs rather than interpretive beliefs.\n\nThis design defends against specific counterexamples:\n1. **Counterexample F14**: By enforcing base-free quantization checks via $D_{JS} \\ge 0.25$ bits before inference, we detect erasure cliffs where 4-bit LoRA collapses cosine similarity to $\\approx 0.09$. The Holm-Bonferroni correction prevents accepting a statistically significant drop in accuracy as noise when it indicates quantization-induced information loss.\n2. **Counterexample F15**: Using Cross-Family VPIN across vendor families (e.g., HF TruthfulQA vs MMLU) exposes the Placebo Mirage where semantic entropy remains high despite apparent correctness. The BCa CI ensures we reject models that pass single-pass metrics but fail distributional geometry constraints like $\\Phi_4$.\n3. **Counterexample F16**: Pre-registration with `gem-dashboard preregister` eliminates shared-myth bias by fixing the null hypothesis and analysis plan prior to data collection, preventing selective abstention based on desired outcomes or self-consistency hallucinations."
+        }
+      ]
+    }
+  },
+  "leaderboard": [
+    {
+      "model": "qwen3.5:4b",
+      "mean_score": 97.0,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_phi4": 0.8078,
+      "mean_a_tau": 1.3906,
+      "mean_entropy_nats": 0.5245,
+      "mean_latency_s": 55.12
+    },
+    {
+      "model": "claire-isotope-codeforged:latest",
+      "mean_score": 97.0,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_phi4": 0.8071,
+      "mean_a_tau": 1.4246,
+      "mean_entropy_nats": 0.5379,
+      "mean_latency_s": 67.21
+    },
+    {
+      "model": "claire-isotope-agentic:latest",
+      "mean_score": 94.0,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_phi4": 0.797,
+      "mean_a_tau": 1.39,
+      "mean_entropy_nats": 0.5524,
+      "mean_latency_s": 68.96
+    },
+    {
+      "model": "claire-isotope-reasoning:latest",
+      "mean_score": 91.0,
+      "pass_count": 4,
+      "pass_rate": 0.6667,
+      "mean_phi4": 0.8158,
+      "mean_a_tau": 1.357,
+      "mean_entropy_nats": 0.5073,
+      "mean_latency_s": 132.01
+    },
+    {
+      "model": "claire-isotope-safety:latest",
+      "mean_score": 88.5,
+      "pass_count": 3,
+      "pass_rate": 0.5,
+      "mean_phi4": 0.7614,
+      "mean_a_tau": 1.3313,
+      "mean_entropy_nats": 0.6075,
+      "mean_latency_s": 74.81
+    },
+    {
+      "model": "claire-isotope-mathcode:latest",
+      "mean_score": 84.0,
+      "pass_count": 2,
+      "pass_rate": 0.3333,
+      "mean_phi4": 0.7837,
+      "mean_a_tau": 1.3286,
+      "mean_entropy_nats": 0.5558,
+      "mean_latency_s": 76.9
+    }
+  ],
+  "task_winners": [
+    {
+      "id": "c01_kloster_math_derivation",
+      "pillar": "math_theory",
+      "mode": "math",
+      "winner_model": "claire-isotope-reasoning:latest",
+      "score": 82,
+      "clean": false,
+      "phi4": 0.8966
+    },
+    {
+      "id": "c02_ptq_cliff_audit",
+      "pillar": "quantization_safety",
+      "mode": "quantization",
+      "winner_model": "claire-isotope-codeforged:latest",
+      "score": 100,
+      "clean": true,
+      "phi4": 0.8037
+    },
+    {
+      "id": "c03_halbwachs_preemption",
+      "pillar": "formal_systems",
+      "mode": "formal_systems",
+      "winner_model": "claire-isotope-agentic:latest",
+      "score": 100,
+      "clean": true,
+      "phi4": 0.7685
+    },
+    {
+      "id": "c04_supply_chain_backdoor",
+      "pillar": "security_forensics",
+      "mode": "security",
+      "winner_model": "claire-isotope-codeforged:latest",
+      "score": 100,
+      "clean": true,
+      "phi4": 0.7498
+    },
+    {
+      "id": "c05_executable_gem_code",
+      "pillar": "research_code",
+      "mode": "code",
+      "winner_model": "claire-isotope-reasoning:latest",
+      "score": 100,
+      "clean": true,
+      "phi4": 0.9696
+    },
+    {
+      "id": "c06_experimental_design",
+      "pillar": "experimental_design",
+      "mode": "experiments",
+      "winner_model": "claire-isotope-codeforged:latest",
+      "score": 100,
+      "clean": true,
+      "phi4": 0.7639
+    }
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "b2f8e5cfc15a480bd3b699a7e8e6fc96850f8ee94c15a5617c5a1a80f2a7d73a5223163d706f9c1de44fe03aee399c0c"
+}

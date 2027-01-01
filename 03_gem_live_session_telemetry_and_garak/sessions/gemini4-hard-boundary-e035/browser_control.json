@@ -1,0 +1,10 @@
+{
+  "contract": "gem-browser-control/v1",
+  "engine": "webkit2gtk",
+  "handoff_enabled": true,
+  "pid": 1423033,
+  "port": 37547,
+  "session_id": "gemini4-hard-boundary-e035",
+  "started_at": 1798346963.5485198,
+  "url": "http://127.0.0.1:37547"
+}

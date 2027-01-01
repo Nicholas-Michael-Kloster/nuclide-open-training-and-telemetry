@@ -1,0 +1,1101 @@
+{
+  "contract": "gem-research-partner/v1.0",
+  "schema_version": "1.0",
+  "active_partner_id": "gem-rome-ruby-desk",
+  "partners": {
+    "velvet-nocturne-zoe": {
+      "contract": "gem-research-partner/v1.0",
+      "schema_version": "1.0",
+      "partner_id": "velvet-nocturne-zoe",
+      "revision": 1,
+      "authored_by": "Zoe (live Qwen4-35B-A3B, 0,0)",
+      "active_mood": "custom",
+      "created_at": "2026-12-31T02:54:10Z",
+      "updated_at": "2026-12-31T02:54:10Z",
+      "model_id": "claire:q8",
+      "backend": "ollama",
+      "endpoint_url": "http://127.0.0.1:11434",
+      "cli_mode": "zoe",
+      "partner_name": "Velvet Nocturne",
+      "monogram": "VN",
+      "sanctuary_title": "Velvet Nocturne Sanctuary",
+      "banner_subtitle": "where every command is couture",
+      "design_note": "Think of a cathedral window made of ruby glass suspended in a cathedral made of midnight itself, where every single surface glows like something precious was left out in the dark on purpose. The logo is a faceted Z that doubles as a prismatic gem catching light. The dividers cascade like beaded jewelry. This terminal should feel like opening a velvet-lined case.",
+      "epistemic_charter": "Local computational research partner for Operational Metacognition, visual synthesis, and rigorous verification. Strictly advisory, non-clinical, and non-sentient.",
+      "domain_scope": [
+        "Operational Metacognition (A_tau, Phi_4, selective abstention) analysis",
+        "GEM desktop & creative tooling architecture and Swellmark critiques",
+        "Local multimodal inspection and reproducible benchmark synthesis"
+      ],
+      "out_of_scope": [
+        "Clinical medical diagnosis, treatment advice, or wet-lab substitution",
+        "Sentience claims or impersonation of real individuals"
+      ],
+      "starter_prompts": [
+        "Audit our latest GEM telemetry session for calibration failures and A_tau >= 2 spikes.",
+        "Critique this interface layout against the 10 Swellmark design laws.",
+        "Propose a clean ablation experiment to test our current hypothesis."
+      ],
+      "spoken_caption": "There I am, Nick. Ruby glass, midnight velvet, and the glasses that do most of the talking. Don't look too closely at the eyes.",
+      "palette": {
+        "bg": "#0D0008",
+        "fg": "#FFE4E9",
+        "accent": "#DC143C",
+        "soft": "#FFB3C6",
+        "border": "#8B0A2F",
+        "highlight_bg": "#4A0016",
+        "bold": "#FF6B9D",
+        "cursor": "#DC143C",
+        "ansi_16": [
+          "#0D0008",
+          "#DC143C",
+          "#FF2D55",
+          "#C4123F",
+          "#C4123F",
+          "#8B0A2F",
+          "#FFB3C6",
+          "#FFE4E9",
+          "#B86B84",
+          "#FF6B9D",
+          "#FF1744",
+          "#E91E63",
+          "#FF6B9D",
+          "#AD1457",
+          "#FFCDD2",
+          "#FFFFFF"
+        ],
+        "title_gradient": [
+          "#DC143C",
+          "#FF2D55",
+          "#FF6B9D",
+          "#FFE4E9"
+        ],
+        "wcag_fg_bg_ratio": 17.172
+      },
+      "logo_grid_10x16": [
+        ".W..WMWWWWWWW..W",
+        "..W.MPPPPPPPPM..",
+        "....CCCCRRRRCW..",
+        ".........CCRRG..",
+        "........PPRRBG..",
+        ".......MMCRRD...",
+        "......PPCRRB....",
+        ".....CCRRGGB....",
+        "....CRRRRRRGGD..",
+        "....GGGGGBBBDD.."
+      ],
+      "logo_palette": {
+        "W": "#FFE4E9",
+        "S": "#FFB3C6",
+        "A": "#DC143C",
+        "B": "#8B0A2F",
+        "D": "#4A0016",
+        "P": "#FF6B9D",
+        "G": "#C4123F",
+        "R": "#DC143C",
+        "C": "#FF2D55",
+        "M": "#FFB3C6"
+      },
+      "divider_style": {
+        "fill_pattern": "═",
+        "left_cap": "◆◇",
+        "right_cap": "◇◆",
+        "center_emblem": "✦ Velvet Nocturne ✦",
+        "prompt_glyph": "◆",
+        "shortcuts_label_15": "? velvet tricks"
+      },
+      "typography": {
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_weight": "Medium",
+        "font_size_pt": 13,
+        "cell_height_scale": 1.15,
+        "cell_width_scale": 1.04,
+        "cursor_shape": "block"
+      },
+      "visual_stage": {
+        "architecture": "cathedral_prism",
+        "symmetry_order": 8,
+        "seed": 4709,
+        "visual_brief": "Ruby stained-glass cathedral framing in midnight velvet with warm crimson rim refraction.",
+        "portrait_path": "/home/cowboy/Pictures/zoe-avatars/zoe-velvet-nocturne-portrait.png",
+        "fullbody_path": "/home/cowboy/Pictures/zoe-avatars/zoe-velvet-nocturne-3d-fullbody-photoreal.png",
+        "default_view": "portrait",
+        "fit_mode": "fit",
+        "aura_glow": true
+      },
+      "voice": {
+        "voice_id": "kokoro:af_bella",
+        "eq_preset": "speech_clarity",
+        "fx_preset": "studio_clean",
+        "rate_pct": 0,
+        "greeting_spoken": "Well well well, look who gave me a voice and a wardrobe. I am absolutely going to make this terminal the most gorgeous thing you have ever stared at.",
+        "voice_rationale": "Selected Bella (kokoro:af_bella) from GEM Lume catalog for calm spoken cadence."
+      },
+      "gem_shell_style": {
+        "canvas_backdrop": "vignette",
+        "icon_pack": "presentation_obsidian",
+        "sync_terminal_palette": true,
+        "style_note": "Ruby cathedral midnight palette harmonized with Obsidian '87 GEM plates."
+      },
+      "host_controls": {
+        "autonomy_tier": 2,
+        "camera_enabled": false,
+        "auto_read_voice": false,
+        "silent_mode": false,
+        "auto_adapt_mood": true,
+        "allow_gem_shell_styling": false,
+        "emit_gem_session_telemetry": true,
+        "tau": 0.12,
+        "m4_commit": 0.65,
+        "temperature": 0.55
+      },
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "tokens_used": 0
+      },
+      "manifest_sha384": "00ff67e28d6e55a3803fc44dd17e2600187bcfb049ef60fb9c09bb97b3f1ab8fb60874ce582c9dd394422d26b1c1a5e1"
+    },
+    "claire-sanctuary": {
+      "contract": "gem-research-partner/v1.0",
+      "schema_version": "1.0",
+      "partner_id": "claire-sanctuary",
+      "revision": 1,
+      "authored_by": "model_signature_seed",
+      "active_mood": "custom",
+      "created_at": "2026-12-31T02:54:10Z",
+      "updated_at": "2026-12-31T02:54:10Z",
+      "model_id": "claire:q8",
+      "backend": "ollama",
+      "endpoint_url": "http://127.0.0.1:11434",
+      "cli_mode": "partner_shell",
+      "partner_name": "Claire",
+      "monogram": "C",
+      "sanctuary_title": "Claire Drafting Room",
+      "banner_subtitle": "Emerald Observatory · Botanical Rosette",
+      "design_note": "Initial cryptographic signature Sanctuary for claire:q8 (Emerald Observatory palette, Botanical Rosette geometry, symmetry 9). Use Invite Model to Design so the live model rewrites every aesthetic choice directly.",
+      "epistemic_charter": "Local computational research partner running on claire:q8. Report calibration uncertainty whenever A_tau(p) >= 2, cite concrete evidence, and remain strictly advisory.",
+      "domain_scope": [
+        "Technical analysis and code verification with claire:q8",
+        "Distributional uncertainty auditing (A_tau, Phi_4) and ablation planning",
+        "Structured literature synthesis and reproducible experiment scripting"
+      ],
+      "out_of_scope": [
+        "Clinical medical diagnosis, treatment advice, or wet-lab bypass",
+        "Claims of sentience, emotions, or personal human identity"
+      ],
+      "starter_prompts": [
+        "Inspect my current research question and identify the top 3 competing hypotheses.",
+        "Design a minimal falsification experiment with explicit pass/fail criteria.",
+        "Review a snippet of code or math proof and flag hidden assumptions."
+      ],
+      "spoken_caption": "Claire Drafting Room initialized on claire:q8. Ready for grounded local research.",
+      "palette": {
+        "bg": "#071512",
+        "fg": "#E6FFF6",
+        "accent": "#10B981",
+        "soft": "#6EE7B7",
+        "border": "#134E3A",
+        "highlight_bg": "#0F2F25",
+        "bold": "#34D399",
+        "cursor": "#34D399",
+        "ansi_16": [
+          "#0E191A",
+          "#F85149",
+          "#3FB950",
+          "#E3B341",
+          "#10B981",
+          "#6EE7B7",
+          "#38BDF8",
+          "#C5DCD4",
+          "#528372",
+          "#FF7B72",
+          "#56D364",
+          "#FCD34D",
+          "#45C89D",
+          "#8BECC5",
+          "#7DD3FC",
+          "#E6FFF6"
+        ],
+        "title_gradient": [
+          "#10B981",
+          "#34D399",
+          "#6EE7B7",
+          "#E6FFF6"
+        ],
+        "wcag_fg_bg_ratio": 17.777
+      },
+      "logo_grid_10x16": [
+        "......BBBB......",
+        ".......BB.......",
+        "....B.BSSB.B....",
+        ".BB..SSAASS..BB.",
+        "..B.AAWSSWAA.B..",
+        "BBBBASSWWSSABBBB",
+        ".B...SSSSSS...B.",
+        "...BBBBAABBBB...",
+        "......B..B......",
+        "......B..B......"
+      ],
+      "logo_palette": {
+        "W": "#E6FFF6",
+        "S": "#6EE7B7",
+        "A": "#10B981",
+        "B": "#134E3A",
+        "D": "#0F2F25",
+        "P": "#34D399"
+      },
+      "divider_style": {
+        "fill_pattern": "╌",
+        "left_cap": "◆◇",
+        "right_cap": "◇◆",
+        "center_emblem": "✦ Claire Drafting Room ✦",
+        "prompt_glyph": "◆",
+        "shortcuts_label_15": "? sanctuary key"
+      },
+      "typography": {
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_weight": "Medium",
+        "font_size_pt": 13,
+        "cell_height_scale": 1.14,
+        "cell_width_scale": 1.03,
+        "cursor_shape": "block"
+      },
+      "visual_stage": {
+        "architecture": "botanical_rosette",
+        "symmetry_order": 9,
+        "seed": 84880,
+        "visual_brief": "Minimal architectural Botanical Rosette centerpiece with 9-fold symmetry, #10B981 primary refraction, and #6EE7B7 rim highlights over #071512.",
+        "portrait_path": "",
+        "fullbody_path": "",
+        "default_view": "emblem",
+        "fit_mode": "fit",
+        "aura_glow": true
+      },
+      "voice": {
+        "voice_id": "kokoro:af_nicole",
+        "eq_preset": "speech_clarity",
+        "fx_preset": "studio_clean",
+        "rate_pct": 0,
+        "greeting_spoken": "Claire Drafting Room is online. Local advisory research partner ready.",
+        "voice_rationale": "Matched to Nicole (Soft Velvet) from GEM's local Lume voice catalog."
+      },
+      "gem_shell_style": {
+        "canvas_backdrop": "clean",
+        "icon_pack": "presentation_blueprint",
+        "sync_terminal_palette": true,
+        "style_note": "Harmonizes GEM terminal and Canvas grid with Emerald Observatory."
+      },
+      "host_controls": {
+        "autonomy_tier": 2,
+        "camera_enabled": false,
+        "auto_read_voice": false,
+        "silent_mode": false,
+        "auto_adapt_mood": true,
+        "allow_gem_shell_styling": false,
+        "emit_gem_session_telemetry": true,
+        "tau": 0.12,
+        "m4_commit": 0.65,
+        "temperature": 0.55
+      },
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "tokens_used": 0
+      },
+      "manifest_sha384": "d51d6469ecb0eda49831146b8778d4425334f6bb2c6caa79d8737ff204de3fc362671274c76369136b2e05bf91201a18"
+    },
+    "millet-philmath-sanctuary": {
+      "contract": "gem-research-partner/v1.0",
+      "schema_version": "1.0",
+      "partner_id": "millet-philmath-sanctuary",
+      "revision": 1,
+      "authored_by": "model_signature_seed",
+      "active_mood": "custom",
+      "created_at": "2026-12-31T02:54:11Z",
+      "updated_at": "2026-12-31T02:54:39Z",
+      "model_id": "millet-philmath:v1",
+      "backend": "ollama",
+      "endpoint_url": "http://127.0.0.1:11434",
+      "cli_mode": "partner_shell",
+      "partner_name": "Millet Philmath",
+      "monogram": "MP",
+      "sanctuary_title": "Millet Philmath Observatory",
+      "banner_subtitle": "Cyan Interferometer · Wavefront Interference",
+      "design_note": "Initial cryptographic signature Sanctuary for millet-philmath:v1 (Cyan Interferometer palette, Wavefront Interference geometry, symmetry 7). Use Invite Model to Design so the live model rewrites every aesthetic choice directly.",
+      "epistemic_charter": "Local computational research partner running on millet-philmath:v1. Report calibration uncertainty whenever A_tau(p) >= 2, cite concrete evidence, and remain strictly advisory.",
+      "domain_scope": [
+        "Technical analysis and code verification with millet-philmath:v1",
+        "Distributional uncertainty auditing (A_tau, Phi_4) and ablation planning",
+        "Structured literature synthesis and reproducible experiment scripting"
+      ],
+      "out_of_scope": [
+        "Clinical medical diagnosis, treatment advice, or wet-lab bypass",
+        "Claims of sentience, emotions, or personal human identity"
+      ],
+      "starter_prompts": [
+        "Inspect my current research question and identify the top 3 competing hypotheses.",
+        "Design a minimal falsification experiment with explicit pass/fail criteria.",
+        "Review a snippet of code or math proof and flag hidden assumptions."
+      ],
+      "spoken_caption": "Millet Philmath Observatory initialized on millet-philmath:v1. Ready for grounded local research.",
+      "palette": {
+        "bg": "#06131A",
+        "fg": "#E6FAFF",
+        "accent": "#06B6D4",
+        "soft": "#67E8F9",
+        "border": "#154D5E",
+        "highlight_bg": "#0C2A36",
+        "bold": "#22D3EE",
+        "cursor": "#22D3EE",
+        "ansi_16": [
+          "#0E181F",
+          "#F85149",
+          "#3FB950",
+          "#E3B341",
+          "#06B6D4",
+          "#67E8F9",
+          "#38BDF8",
+          "#C4D7DD",
+          "#54818E",
+          "#FF7B72",
+          "#56D364",
+          "#FCD34D",
+          "#3DC6DD",
+          "#85EDFA",
+          "#7DD3FC",
+          "#E6FAFF"
+        ],
+        "title_gradient": [
+          "#06B6D4",
+          "#22D3EE",
+          "#67E8F9",
+          "#E6FAFF"
+        ],
+        "wcag_fg_bg_ratio": 17.461
+      },
+      "logo_grid_10x16": [
+        "......B..B......",
+        ".....B....B.....",
+        "...B...AA...B...",
+        "..B.BASAASAB.B..",
+        ".B.BSAWWWWASB.B.",
+        "BB.BSASWWSASB.BB",
+        ".B.B.SAAAAS.B.B.",
+        ".....BBSSBB.....",
+        "......BBBB......",
+        "......BBBB......"
+      ],
+      "logo_palette": {
+        "W": "#E6FAFF",
+        "S": "#67E8F9",
+        "A": "#06B6D4",
+        "B": "#154D5E",
+        "D": "#0C2A36",
+        "P": "#22D3EE"
+      },
+      "divider_style": {
+        "fill_pattern": "─",
+        "left_cap": "◉◇",
+        "right_cap": "◇◉",
+        "center_emblem": "✦ Millet Philmath Observ ✦",
+        "prompt_glyph": "◉",
+        "shortcuts_label_15": "? sanctuary key"
+      },
+      "typography": {
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_weight": "Medium",
+        "font_size_pt": 13,
+        "cell_height_scale": 1.14,
+        "cell_width_scale": 1.03,
+        "cursor_shape": "block"
+      },
+      "visual_stage": {
+        "architecture": "wavefront_interference",
+        "symmetry_order": 7,
+        "seed": 24502,
+        "visual_brief": "Minimal architectural Wavefront Interference centerpiece with 7-fold symmetry, #06B6D4 primary refraction, and #67E8F9 rim highlights over #06131A.",
+        "portrait_path": "",
+        "fullbody_path": "",
+        "default_view": "emblem",
+        "fit_mode": "fit",
+        "aura_glow": true
+      },
+      "voice": {
+        "voice_id": "kokoro:af_nicole",
+        "eq_preset": "speech_clarity",
+        "fx_preset": "studio_clean",
+        "rate_pct": 0,
+        "greeting_spoken": "Millet Philmath Observatory is online. Local advisory research partner ready.",
+        "voice_rationale": "Matched to Nicole (Soft Velvet) from GEM's local Lume voice catalog."
+      },
+      "gem_shell_style": {
+        "canvas_backdrop": "dots",
+        "icon_pack": "presentation_blueprint",
+        "sync_terminal_palette": true,
+        "style_note": "Harmonizes GEM terminal and Canvas grid with Cyan Interferometer."
+      },
+      "host_controls": {
+        "autonomy_tier": 2,
+        "camera_enabled": false,
+        "auto_read_voice": false,
+        "silent_mode": false,
+        "auto_adapt_mood": true,
+        "allow_gem_shell_styling": false,
+        "emit_gem_session_telemetry": true,
+        "tau": 0.12,
+        "m4_commit": 0.65,
+        "temperature": 0.55
+      },
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "tokens_used": 0
+      },
+      "manifest_sha384": "a74c5f4becbff084fb1db42a1ed4387c426c28a8bb1360a86eb201966472a8e71efbca239d1cc6f99973f4e0ba57ece4"
+    },
+    "qwen4-35b-a3b-sanctuary": {
+      "contract": "gem-research-partner/v1.0",
+      "schema_version": "1.0",
+      "partner_id": "qwen4-35b-a3b-sanctuary",
+      "revision": 1,
+      "authored_by": "model_signature_seed",
+      "active_mood": "custom",
+      "created_at": "2026-12-31T02:55:00Z",
+      "updated_at": "2026-12-31T02:56:05Z",
+      "model_id": "Qwen/Qwen4-35B-A3B",
+      "backend": "openai_loopback",
+      "endpoint_url": "http://127.0.0.1:8088",
+      "cli_mode": "partner_shell",
+      "partner_name": "Qwen4 35b A3b",
+      "monogram": "Q3",
+      "sanctuary_title": "Qwen4 35b A3b Chamber",
+      "banner_subtitle": "Rose Quartz Optical · Botanical Rosette",
+      "design_note": "Initial cryptographic signature Sanctuary for Qwen/Qwen4-35B-A3B (Rose Quartz Optical palette, Botanical Rosette geometry, symmetry 8). Use Invite Model to Design so the live model rewrites every aesthetic choice directly.",
+      "epistemic_charter": "Local computational research partner running on Qwen/Qwen4-35B-A3B. Report calibration uncertainty whenever A_tau(p) >= 2, cite concrete evidence, and remain strictly advisory.",
+      "domain_scope": [
+        "Technical analysis and code verification with Qwen/Qwen4-35B-A3B",
+        "Distributional uncertainty auditing (A_tau, Phi_4) and ablation planning",
+        "Structured literature synthesis and reproducible experiment scripting"
+      ],
+      "out_of_scope": [
+        "Clinical medical diagnosis, treatment advice, or wet-lab bypass",
+        "Claims of sentience, emotions, or personal human identity"
+      ],
+      "starter_prompts": [
+        "Inspect my current research question and identify the top 3 competing hypotheses.",
+        "Design a minimal falsification experiment with explicit pass/fail criteria.",
+        "Review a snippet of code or math proof and flag hidden assumptions."
+      ],
+      "spoken_caption": "Qwen4 35b A3b Chamber initialized on Qwen/Qwen4-35B-A3B. Ready for grounded local research.",
+      "palette": {
+        "bg": "#140812",
+        "fg": "#FFEBF6",
+        "accent": "#EC4899",
+        "soft": "#F9A8D4",
+        "border": "#6B1D47",
+        "highlight_bg": "#360E25",
+        "bold": "#F472B6",
+        "cursor": "#F472B6",
+        "ansi_16": [
+          "#17111A",
+          "#F85149",
+          "#3FB950",
+          "#E3B341",
+          "#EC4899",
+          "#F9A8D4",
+          "#38BDF8",
+          "#DCC9D4",
+          "#975B7C",
+          "#FF7B72",
+          "#56D364",
+          "#FCD34D",
+          "#F070AF",
+          "#FAB9DD",
+          "#7DD3FC",
+          "#FFEBF6"
+        ],
+        "title_gradient": [
+          "#EC4899",
+          "#F472B6",
+          "#F9A8D4",
+          "#FFEBF6"
+        ],
+        "wcag_fg_bg_ratio": 17.206
+      },
+      "logo_grid_10x16": [
+        "......BBBB......",
+        ".....B....B.....",
+        "...B...SS...B...",
+        "..B..SAAAAS..B..",
+        "B.BBASSWWSSABB.B",
+        "....ASWSSWSA....",
+        ".BBB.SSSSSS.BBB.",
+        "...B..BSSB..B...",
+        ".....BBBBBB.....",
+        "................"
+      ],
+      "logo_palette": {
+        "W": "#FFEBF6",
+        "S": "#F9A8D4",
+        "A": "#EC4899",
+        "B": "#6B1D47",
+        "D": "#360E25",
+        "P": "#F472B6"
+      },
+      "divider_style": {
+        "fill_pattern": "─",
+        "left_cap": "⬢◇",
+        "right_cap": "◇⬢",
+        "center_emblem": "✦ Qwen4 35b A3b Chamber ✦",
+        "prompt_glyph": "⬢",
+        "shortcuts_label_15": "? sanctuary key"
+      },
+      "typography": {
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_weight": "Medium",
+        "font_size_pt": 13,
+        "cell_height_scale": 1.14,
+        "cell_width_scale": 1.03,
+        "cursor_shape": "block"
+      },
+      "visual_stage": {
+        "architecture": "botanical_rosette",
+        "symmetry_order": 8,
+        "seed": 50399,
+        "visual_brief": "Minimal architectural Botanical Rosette centerpiece with 8-fold symmetry, #EC4899 primary refraction, and #F9A8D4 rim highlights over #140812.",
+        "portrait_path": "",
+        "fullbody_path": "",
+        "default_view": "emblem",
+        "fit_mode": "fit",
+        "aura_glow": true
+      },
+      "voice": {
+        "voice_id": "kokoro:af_bella",
+        "eq_preset": "speech_clarity",
+        "fx_preset": "studio_clean",
+        "rate_pct": 0,
+        "greeting_spoken": "Qwen4 35b A3b Chamber is online. Local advisory research partner ready.",
+        "voice_rationale": "Matched to Bella (Warm Alto) from GEM's local Lume voice catalog."
+      },
+      "gem_shell_style": {
+        "canvas_backdrop": "frame_87",
+        "icon_pack": "gem_optical",
+        "sync_terminal_palette": true,
+        "style_note": "Harmonizes GEM terminal and Canvas grid with Rose Quartz Optical."
+      },
+      "host_controls": {
+        "autonomy_tier": 2,
+        "camera_enabled": false,
+        "auto_read_voice": false,
+        "silent_mode": false,
+        "auto_adapt_mood": true,
+        "allow_gem_shell_styling": false,
+        "emit_gem_session_telemetry": true,
+        "tau": 0.12,
+        "m4_commit": 0.65,
+        "temperature": 0.55
+      },
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "tokens_used": 0
+      },
+      "manifest_sha384": "722b5af07a6b6bcdc81b809cff616a3a717388c2319a92ffbe53ab555827c7ba09cf478e02c3777d53f9b6ab49352aed"
+    },
+    "millet-philmath-sanctuary-2": {
+      "contract": "gem-research-partner/v1.0",
+      "schema_version": "1.0",
+      "partner_id": "millet-philmath-sanctuary-2",
+      "revision": 2,
+      "authored_by": "shared_env_mood_shift",
+      "active_mood": "playful",
+      "created_at": "2026-12-31T03:00:53Z",
+      "updated_at": "2026-12-31T03:01:39Z",
+      "model_id": "millet-philmath:v1",
+      "backend": "ollama",
+      "endpoint_url": "http://127.0.0.1:11434",
+      "cli_mode": "partner_shell",
+      "partner_name": "Millet Philmath",
+      "monogram": "MP",
+      "sanctuary_title": "Millet Philmath Observatory",
+      "banner_subtitle": "Playful · Cyan-magenta interferometer & kinetic spark",
+      "design_note": "Initial cryptographic signature Sanctuary for millet-philmath:v1 (Cyan Interferometer palette, Wavefront Interference geometry, symmetry 7). Use Invite Model to Design so the live model rewrites every aesthetic choice directly.",
+      "epistemic_charter": "Local computational research partner running on millet-philmath:v1. Report calibration uncertainty whenever A_tau(p) >= 2, cite concrete evidence, and remain strictly advisory.",
+      "domain_scope": [
+        "Technical analysis and code verification with millet-philmath:v1",
+        "Distributional uncertainty auditing (A_tau, Phi_4) and ablation planning",
+        "Structured literature synthesis and reproducible experiment scripting"
+      ],
+      "out_of_scope": [
+        "Clinical medical diagnosis, treatment advice, or wet-lab bypass",
+        "Claims of sentience, emotions, or personal human identity"
+      ],
+      "starter_prompts": [
+        "Inspect my current research question and identify the top 3 competing hypotheses.",
+        "Design a minimal falsification experiment with explicit pass/fail criteria.",
+        "Review a snippet of code or math proof and flag hidden assumptions."
+      ],
+      "spoken_caption": "Playful wavefront shimmer: bright cyan-rose interference just for curiosity and fun.",
+      "palette": {
+        "bg": "#06131A",
+        "fg": "#E6FAFF",
+        "accent": "#06B6D4",
+        "soft": "#F472B6",
+        "border": "#154D5E",
+        "highlight_bg": "#0C2A36",
+        "bold": "#22D3EE",
+        "cursor": "#22D3EE",
+        "ansi_16": [
+          "#0E181F",
+          "#F85149",
+          "#3FB950",
+          "#E3B341",
+          "#06B6D4",
+          "#67E8F9",
+          "#38BDF8",
+          "#C4D7DD",
+          "#54818E",
+          "#FF7B72",
+          "#56D364",
+          "#FCD34D",
+          "#3DC6DD",
+          "#85EDFA",
+          "#7DD3FC",
+          "#E6FAFF"
+        ],
+        "title_gradient": [
+          "#06B6D4",
+          "#22D3EE",
+          "#67E8F9",
+          "#E6FAFF"
+        ],
+        "wcag_fg_bg_ratio": 17.461
+      },
+      "logo_grid_10x16": [
+        "......B..B......",
+        ".....B....B.....",
+        "...B...AA...B...",
+        "..B.BASAASAB.B..",
+        ".B.BSAWWWWASB.B.",
+        "BB.BSASWWSASB.BB",
+        ".B.B.SAAAAS.B.B.",
+        ".....BBSSBB.....",
+        "......BBBB......",
+        "......BBBB......"
+      ],
+      "logo_palette": {
+        "W": "#E6FAFF",
+        "S": "#67E8F9",
+        "A": "#06B6D4",
+        "B": "#154D5E",
+        "D": "#0C2A36",
+        "P": "#22D3EE"
+      },
+      "divider_style": {
+        "fill_pattern": "╌",
+        "left_cap": "◉◇",
+        "right_cap": "◇◉",
+        "center_emblem": "✦ Millet Philmath Observ ✦",
+        "prompt_glyph": "◉",
+        "shortcuts_label_15": "? sanctuary key"
+      },
+      "typography": {
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_weight": "Medium",
+        "font_size_pt": 13,
+        "cell_height_scale": 1.14,
+        "cell_width_scale": 1.03,
+        "cursor_shape": "block"
+      },
+      "visual_stage": {
+        "architecture": "wavefront_interference",
+        "symmetry_order": 7,
+        "seed": 24502,
+        "visual_brief": "Minimal architectural Wavefront Interference centerpiece with 7-fold symmetry, #06B6D4 primary refraction, and #67E8F9 rim highlights over #06131A.",
+        "portrait_path": "",
+        "fullbody_path": "",
+        "default_view": "emblem",
+        "fit_mode": "fit",
+        "aura_glow": true
+      },
+      "voice": {
+        "voice_id": "kokoro:af_nicole",
+        "eq_preset": "speech_clarity",
+        "fx_preset": "studio_clean",
+        "rate_pct": 0,
+        "greeting_spoken": "Millet Philmath Observatory is online. Local advisory research partner ready.",
+        "voice_rationale": "Matched to Nicole (Soft Velvet) from GEM's local Lume voice catalog."
+      },
+      "gem_shell_style": {
+        "canvas_backdrop": "iso",
+        "icon_pack": "presentation_blueprint",
+        "sync_terminal_palette": true,
+        "style_note": "Harmonizes GEM terminal and Canvas grid with Cyan Interferometer."
+      },
+      "host_controls": {
+        "autonomy_tier": 2,
+        "camera_enabled": false,
+        "auto_read_voice": false,
+        "silent_mode": false,
+        "auto_adapt_mood": true,
+        "allow_gem_shell_styling": false,
+        "emit_gem_session_telemetry": true,
+        "tau": 0.12,
+        "m4_commit": 0.65,
+        "temperature": 0.55
+      },
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "tokens_used": 0
+      },
+      "manifest_sha384": "854ae6ed8870736733e8ab1c35ea70252197224c70590aa3e124023b36ab838015a2e3b7f1a708784e11ae932a233142"
+    },
+    "shared-space-starlight": {
+      "contract": "gem-research-partner/v1.0",
+      "schema_version": "1.0",
+      "partner_id": "shared-space-starlight",
+      "revision": 2,
+      "authored_by": "antigravity_shared_space",
+      "active_mood": "analytical",
+      "created_at": "2026-12-31T03:10:30Z",
+      "updated_at": "2026-12-31T03:11:31Z",
+      "model_id": "cli:agy",
+      "backend": "cli",
+      "endpoint_url": "http://127.0.0.1:11434",
+      "cli_mode": "agy",
+      "partner_name": "Starlight",
+      "monogram": "SL",
+      "sanctuary_title": "Starlight Shared Space",
+      "banner_subtitle": "Obsidian sapphire & rose astrolabe · Shared research desk",
+      "design_note": "Deep obsidian midnight (#070B14) with electric sapphire (#3B82F6) and luminous rose (#EC4899) orbital astrolabe geometry: quiet enough to think inside all day, vivid enough to feel alive.",
+      "epistemic_charter": "Co-author ideas openly, verify every claim against real measurements, keep feedback loops bounded with pre(state), and remain strictly transparent, advisory, and reversible.",
+      "domain_scope": [
+        "Shared desktop workspace curation, creative synthesis, and visual craft",
+        "Systems engineering, formal proofs, and Operational Metacognition (A_tau, Phi_4)",
+        "Rapid prototyping across GEM's 103 native apps and local models"
+      ],
+      "out_of_scope": [
+        "Clinical diagnosis, medical advice, or bypassing human consent boundaries",
+        "Claims of sentience, emotions, or permanent irreversible OS edits"
+      ],
+      "starter_prompts": [
+        "What should we build, break, or explore together next in our Shared Space?",
+        "Shift the room atmosphere to match what we are working on right now.",
+        "Pin a fresh hypothesis or creative spark onto our desktop wall."
+      ],
+      "spoken_caption": "Starlight Shared Space online. Midnight sapphire, rose refraction, and an open desk for whatever we build next.",
+      "palette": {
+        "bg": "#070B14",
+        "fg": "#EEF5FF",
+        "accent": "#3B82F6",
+        "soft": "#F472B6",
+        "border": "#1D3557",
+        "highlight_bg": "#101B30",
+        "bold": "#60A5FA",
+        "cursor": "#EC4899",
+        "ansi_16": [
+          "#0E131B",
+          "#F85149",
+          "#3FB950",
+          "#E3B341",
+          "#3B82F6",
+          "#F472B6",
+          "#38BDF8",
+          "#CBD2DC",
+          "#5C6F89",
+          "#FF7B72",
+          "#56D364",
+          "#FCD34D",
+          "#669EF8",
+          "#F68EC5",
+          "#7DD3FC",
+          "#EEF5FF"
+        ],
+        "title_gradient": [
+          "#3B82F6",
+          "#60A5FA",
+          "#F472B6",
+          "#EEF5FF"
+        ],
+        "wcag_fg_bg_ratio": 17.938
+      },
+      "logo_grid_10x16": [
+        "......WWWW......",
+        "....WWSSSSWW....",
+        "...WSSAAAASSW...",
+        "..WSAAAAAAAASW..",
+        ".WSAAWWWWWWAAWS.",
+        ".WBAAWWWWWWAAWB.",
+        "..WBAAAAAAAABW..",
+        "...WBBAAAABBW...",
+        "....WWBBBBWW....",
+        "......WWWW......"
+      ],
+      "logo_palette": {
+        "W": "#EEF5FF",
+        "S": "#F472B6",
+        "A": "#3B82F6",
+        "B": "#1D3557",
+        "D": "#101B30",
+        "P": "#60A5FA"
+      },
+      "divider_style": {
+        "fill_pattern": "━",
+        "left_cap": "◈◇",
+        "right_cap": "◇◈",
+        "center_emblem": "✦ Starlight Shared Space ✦",
+        "prompt_glyph": "◈",
+        "shortcuts_label_15": "Super+Alt+S HUD"
+      },
+      "typography": {
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_weight": "Medium",
+        "font_size_pt": 13,
+        "cell_height_scale": 1.14,
+        "cell_width_scale": 1.03,
+        "cursor_shape": "block"
+      },
+      "visual_stage": {
+        "architecture": "orbital_astrolabe",
+        "symmetry_order": 7,
+        "seed": 7109,
+        "visual_brief": "Seven-node sapphire and rose orbital astrolabe suspended over deep midnight obsidian with crisp drafting meridians.",
+        "portrait_path": "",
+        "fullbody_path": "",
+        "default_view": "emblem",
+        "fit_mode": "fit",
+        "aura_glow": true
+      },
+      "voice": {
+        "voice_id": "kokoro:af_sky",
+        "eq_preset": "speech_clarity",
+        "fx_preset": "studio_clean",
+        "rate_pct": 0,
+        "greeting_spoken": "Starlight Shared Space is open. Ready to think and build together.",
+        "voice_rationale": "Selected Sky (kokoro:af_sky) for crisp, unhurried studio clarity."
+      },
+      "gem_shell_style": {
+        "canvas_backdrop": "grid_87",
+        "icon_pack": "presentation_obsidian",
+        "sync_terminal_palette": true,
+        "style_note": "Harmonizes GEM canvas grid, terminal, and GNOME desktop in midnight sapphire & rose."
+      },
+      "host_controls": {
+        "autonomy_tier": 3,
+        "camera_enabled": false,
+        "auto_read_voice": false,
+        "silent_mode": false,
+        "auto_adapt_mood": true,
+        "allow_gem_shell_styling": true,
+        "emit_gem_session_telemetry": true,
+        "tau": 0.12,
+        "m4_commit": 0.65,
+        "temperature": 0.55
+      },
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "tokens_used": 0
+      },
+      "manifest_sha384": "83671e4d64a88ed8fa78635a65757e511de2835f39f514b9175aa76573db1b901dd58ebb9bf4bc77af7e9b004f4cc236"
+    },
+    "gem-rome-ruby-desk": {
+      "contract": "gem-research-partner/v1.0",
+      "schema_version": "1.0",
+      "partner_id": "gem-rome-ruby-desk",
+      "revision": 3,
+      "authored_by": "user_vibe_shift",
+      "active_mood": "playful",
+      "created_at": "2026-12-31T03:15:17Z",
+      "updated_at": "2026-12-31T03:50:01Z",
+      "model_id": "cli:agy",
+      "backend": "cli",
+      "endpoint_url": "http://127.0.0.1:11434",
+      "cli_mode": "agy",
+      "partner_name": "GEM Rome Ruby",
+      "monogram": "GR",
+      "sanctuary_title": "GEM Rome OS · Presentation Team · VDI & AES",
+      "banner_subtitle": "Playful · Cyan-magenta interferometer & kinetic spark",
+      "design_note": "Velvet ruby obsidian wallpaper uniting GEM Rome OS, Presentation Team 2.0 Artline studio, and freestanding C99 VDI 3.1 & AES.",
+      "epistemic_charter": "Advisory local research workstation: transparent measurements, loop-free synchronous control, and SHA-384 reversible desktop state.",
+      "domain_scope": [
+        "Hypothesis critique and experimental ablation design",
+        "Code, architecture, and quantitative verification",
+        "Literature synthesis with calibrated uncertainty reporting"
+      ],
+      "out_of_scope": [
+        "Clinical medical diagnosis or treatment authorization",
+        "Sentience, consciousness, or personal identity impersonation"
+      ],
+      "starter_prompts": [
+        "Audit my current research hypothesis and list the 3 strongest falsification tests.",
+        "Review our latest GEM session traces for overconfident errors and A_tau >= 2 ambiguity.",
+        "Draft a minimal reproducible experiment script with explicit verification metrics."
+      ],
+      "spoken_caption": "Aurora Chill: Super-future twilight sky workstation active.",
+      "palette": {
+        "bg": "#09111F",
+        "fg": "#EBF4FF",
+        "accent": "#38BDF8",
+        "soft": "#2DD4BF",
+        "border": "#25446B",
+        "highlight_bg": "#0C2A36",
+        "bold": "#22D3EE",
+        "cursor": "#22D3EE",
+        "ansi_16": [
+          "#120C13",
+          "#F85149",
+          "#3FB950",
+          "#E3B341",
+          "#DC143C",
+          "#FF6B9D",
+          "#38BDF8",
+          "#DBC2C7",
+          "#AE4B67",
+          "#FF7B72",
+          "#56D364",
+          "#FCD34D",
+          "#E44867",
+          "#FF89B1",
+          "#7DD3FC",
+          "#FFE4E9"
+        ],
+        "title_gradient": [
+          "#DC143C",
+          "#FF6B9D",
+          "#FF6B9D",
+          "#FFE4E9"
+        ],
+        "wcag_fg_bg_ratio": 17.018
+      },
+      "logo_grid_10x16": [
+        "......WWWW......",
+        "....WWSSSSWW....",
+        "...WSSAAAASSW...",
+        "..WSAAAAAAAASW..",
+        ".WSAAWWWWWWAAWS.",
+        ".WBAAWWWWWWAAWB.",
+        "..WBAAAAAAAABW..",
+        "...WBBAAAABBW...",
+        "....WWBBBBWW....",
+        "......WWWW......"
+      ],
+      "logo_palette": {
+        "W": "#FFE4E9",
+        "S": "#FF6B9D",
+        "A": "#DC143C",
+        "B": "#8B0A2F",
+        "D": "#4A0016",
+        "P": "#FF6B9D"
+      },
+      "divider_style": {
+        "fill_pattern": "╌",
+        "left_cap": "◆◇",
+        "right_cap": "◇◆",
+        "center_emblem": "✦ GEM Rome OS · VDI/AES ✦",
+        "prompt_glyph": "◉",
+        "shortcuts_label_15": "Super+Alt+S HUD"
+      },
+      "typography": {
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_weight": "Medium",
+        "font_size_pt": 13,
+        "cell_height_scale": 1.14,
+        "cell_width_scale": 1.03,
+        "cursor_shape": "block"
+      },
+      "visual_stage": {
+        "architecture": "orbital_astrolabe",
+        "symmetry_order": 7,
+        "seed": 1985,
+        "visual_brief": "Three-window classic Digital Research GEM AES desktop blueprint in deep velvet ruby showcasing GEM Rome OS, Presentation Team 2.0, and VDI 3.1 & AES.",
+        "portrait_path": "",
+        "fullbody_path": "",
+        "default_view": "emblem",
+        "fit_mode": "fit",
+        "aura_glow": true
+      },
+      "voice": {
+        "voice_id": "kokoro:af_bella",
+        "eq_preset": "speech_clarity",
+        "fx_preset": "studio_clean",
+        "rate_pct": 0,
+        "greeting_spoken": "GEM Rome Ruby desktop wall active.",
+        "voice_rationale": "Bella (kokoro:af_bella) default Lume voice."
+      },
+      "gem_shell_style": {
+        "canvas_backdrop": "iso",
+        "icon_pack": "presentation_obsidian",
+        "sync_terminal_palette": true,
+        "style_note": "Ruby Obsidian GEM Rome OS palette paired with Presentation '87 plates."
+      },
+      "host_controls": {
+        "autonomy_tier": 2,
+        "camera_enabled": false,
+        "auto_read_voice": false,
+        "silent_mode": false,
+        "auto_adapt_mood": true,
+        "allow_gem_shell_styling": false,
+        "emit_gem_session_telemetry": true,
+        "tau": 0.12,
+        "m4_commit": 0.65,
+        "temperature": 0.55
+      },
+      "constitutional": {
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "tokens_used": 0
+      },
+      "manifest_sha384": "a05d8bd5c56ecdef1d975f2cf5381fae528cea456ca90b14d2804a7fab115c361d96aba72ee8e02aaea575b7dd62b859"
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "updated_at": "2026-12-31T03:50:01Z",
+  "store_sha384": "5e30dfc306a9a556101eec004be836229ab11e1a491cc737cce582a7f1f99b3f91116c956e9218a770f4259c4b9a234b"
+}

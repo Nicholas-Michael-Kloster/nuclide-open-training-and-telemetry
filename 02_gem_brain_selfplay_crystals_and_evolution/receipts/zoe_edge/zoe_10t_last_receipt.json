@@ -1,0 +1,99 @@
+{
+  "ok": true,
+  "contract": "zoe-10t-kronecker-csk4-aags/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "binary": "/home/cowboy/.cache/zoe_edge/zoe_10t_engine_scalar",
+  "rung_requested": "1B",
+  "sweep_requested": 256,
+  "threads_requested": 2,
+  "elapsed_ms": 20.46,
+  "isa_backend": "iso_c99_scalar",
+  "crc_backend": "c99_lut256",
+  "rungs": [
+    {
+      "rung": "rung1_1B",
+      "status": "PASS",
+      "experts": 1000,
+      "d_out": 1000,
+      "d_in": 1000,
+      "params_per_expert": 1000000,
+      "virtual_params": 1000000000,
+      "physical_params": 589160,
+      "physical_fp32_mib": 2.25,
+      "param_compression_x": 1697.33,
+      "flop_reduction_per_expert_x": 10.41,
+      "router": {
+        "exact_target_hit": true,
+        "sharp_a_tau": 1,
+        "sharp_phi4": 0.847623,
+        "sharp_top1_prob": 0.847623,
+        "flat_noise_abstain": true,
+        "flat_phi4": 0.015625
+      },
+      "dense_oracle": {
+        "passed": true,
+        "expert_i": 7,
+        "expert_j": 13,
+        "max_abs_err": 7.153e-07,
+        "rel_l2_err": 5.57e-07,
+        "dense_ms": 3.24,
+        "fast_ms": 0.0487,
+        "speedup_x": 66.48
+      },
+      "aags_loop": {
+        "passed": true,
+        "v_initial": 60.976964,
+        "v_steps": [
+          4.098596,
+          0.216182,
+          0.014531,
+          0.000977
+        ],
+        "v_final": 0.000977,
+        "contraction_ratio_x": 62431.84,
+        "cosine_before": 0.367967,
+        "cosine_after": 0.999998,
+        "max_djs_accepted": 6e-06,
+        "poison_djs_observed": 0.937194,
+        "monotone_descent_ok": true,
+        "poison_blocked_ok": true,
+        "l0_zero_drift_ok": true,
+        "crc32c_tamper_rejected": true,
+        "keystones_grown": 1
+      },
+      "sweep": {
+        "experts_executed": 256,
+        "virtual_param_ops": 256000000,
+        "physical_macs": 24580096,
+        "elapsed_sec": 0.0082,
+        "virtual_tparams_per_sec": 0.031,
+        "physical_gflops": 5.98,
+        "experts_per_sec": 31140.9,
+        "digest_crc32c": "2a98bb98",
+        "threads_used": 2,
+        "isa_backend": "iso_c99_scalar",
+        "crc_backend": "c99_lut256"
+      }
+    }
+  ],
+  "counterexample_f19": {
+    "confirmed": true,
+    "dim_m": 100,
+    "dim_n": 100,
+    "isotropic_residual_sq_frac": 0.962679,
+    "theoretical_flat_floor_frac": 0.99,
+    "structured_residual_sq_frac": 5.274e-08
+  },
+  "shannon_honest_note": "10,000,000,000,000 (10T) is exact compositional Product-Key Kronecker + Rank-8 + CSK4 virtual operator capacity backed by 58,628,000 physical FP32 parameters (223.65 MiB) in RAM (170,566.96x algebraic compression). Unstructured dense 10T weights cannot fit in 30 GiB RAM by Shannon's bound (Theorem B37), and unstructured isotropic noise hits the Van Loan-Pitsianis residual floor (Counterexample F19 / Theorem B39).",
+  "receipt_sha384": "adedf766cdf6a5e1129aeeea83ecd18ae78e20843e86fad10e9ad27ecfa463bfee3a22c3857c0909b1cb29c0ba79a343",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  }
+}

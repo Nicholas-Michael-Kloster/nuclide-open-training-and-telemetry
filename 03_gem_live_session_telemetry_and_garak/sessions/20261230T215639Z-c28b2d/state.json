@@ -1,0 +1,14 @@
+{
+  "agent": "shell",
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/20261230T215639Z-c28b2d/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261230T215639Z-c28b2d/events.jsonl",
+  "revision": 3,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261230T215639Z-c28b2d",
+  "session_id": "20261230T215639Z-c28b2d",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

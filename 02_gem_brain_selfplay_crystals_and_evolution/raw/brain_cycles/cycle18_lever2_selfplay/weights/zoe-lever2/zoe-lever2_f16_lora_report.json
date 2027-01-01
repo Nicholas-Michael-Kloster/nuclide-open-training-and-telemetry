@@ -1,0 +1,374 @@
+{
+  "ok": true,
+  "contract": "gem-mixed-f16-lora-studio/v1.0",
+  "timestamp_utc": "2026-12-31T18:48:27Z",
+  "wall_s": 1086.48,
+  "mode": "train_and_patch",
+  "partner_id": "zoe-lever2",
+  "name": "zoe-lever2",
+  "role_label": "Zoe Sovereign Lever-2 Zero-Label D_K Self-Play F16 Specialist",
+  "desk_motto": "Zero-label cross-family D_K self-play -> KL+Phi4 Mixed-F16 LoRA -> C99 CSPC .CPW.",
+  "architecture": "qwen2",
+  "vendor_family": "qwen",
+  "base_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+  "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/zoe-lever2-f16-lora.npz",
+  "out_gguf": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/zoe-lever2-qwen2-mixed-f16.gguf",
+  "out_sha384": "8eab3c91d12a7c3557a4b8cb96adfca4b9980b622d93340334de104d4207092abe437148de0fcd54efd7b23abe77ed8b",
+  "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/Modelfile.zoe-lever2_f16_lora",
+  "ollama_latest": "zoe-lever2:latest",
+  "ollama_v": "zoe-lever2:f16-lora",
+  "active_tag": "zoe-lever2:latest",
+  "rank": 8,
+  "alpha": 16.0,
+  "permute_llama_qk": false,
+  "disk_budget": {
+    "ok": true,
+    "target_dir": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2",
+    "mount_probe": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay",
+    "free_bytes": 98490744832,
+    "free_gb": 91.73,
+    "total_gb": 914.78,
+    "required_bytes": 1559067507,
+    "required_gb": 1.45,
+    "shortfall_bytes": 0,
+    "shortfall_gb": 0.0,
+    "breakdown": {
+      "max_isotope_bytes": 397807936,
+      "download_bytes": 79561588,
+      "master_q8_bytes": 405764095,
+      "quant_bytes": 0,
+      "reserve_bytes": 1073741824,
+      "required_bytes": 1559067507,
+      "required_gb": 1.45
+    },
+    "suggested_pool": null,
+    "remediation": "Disk budget OK (91.73 GB free >= 1.45 GB required on /home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay)."
+  },
+  "supply_chain_criticals": 0,
+  "dataset_report": {
+    "ok": true,
+    "contract": "gem-mixed-f16-lora-studio/v1.0",
+    "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/lever2_dk_selfplay_corpus.jsonl",
+    "pair_count": 47,
+    "duplicate_prompts": 0,
+    "em_dash_rows": 0,
+    "secret_hits": [],
+    "avg_words_per_pair": 122.5,
+    "est_tokens_per_pair": 165,
+    "dataset_sha384": "0a7b4b08a95b8db251df25d904a03456dee6f15eee1c01663f42fc8f3296742e00e2023668b5f58de279cabfca06fbca",
+    "errors": []
+  },
+  "train_report": {
+    "ok": true,
+    "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/zoe-lever2-f16-lora.npz",
+    "hf_model_id": "/home/cowboy/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/7ae557604adf67be50417f59c2c2f167def9a775",
+    "n_pairs": 47,
+    "ambiguous_pair_count": 4,
+    "lever3_dual_regime_active": true,
+    "n_wrapped_projections": 12,
+    "layer_indices": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_ce": 1.85602,
+        "train_kl": 0.00819,
+        "train_phi4_pen": 0.005881,
+        "mean_train_phi4": 0.72172,
+        "train_total": 1.60054,
+        "train_a_tilde_pen": 0.032421,
+        "mean_ambig_a_tilde": 1.63828,
+        "mean_ambig_phi4": 0.64773
+      },
+      {
+        "epoch": 2,
+        "train_ce": 1.45639,
+        "train_kl": 0.10117,
+        "train_phi4_pen": 0.005888,
+        "mean_train_phi4": 0.74327,
+        "train_total": 1.23991,
+        "train_a_tilde_pen": 0.032563,
+        "mean_ambig_a_tilde": 1.63474,
+        "mean_ambig_phi4": 0.64641
+      },
+      {
+        "epoch": 3,
+        "train_ce": 1.07167,
+        "train_kl": 0.26552,
+        "train_phi4_pen": 0.005722,
+        "mean_train_phi4": 0.75595,
+        "train_total": 0.92418,
+        "train_a_tilde_pen": 0.032902,
+        "mean_ambig_a_tilde": 1.61924,
+        "mean_ambig_phi4": 0.64137
+      }
+    ],
+    "train_s": 1073.47
+  },
+  "f14_audit": {
+    "ok": true,
+    "contract": "gem-mixed-f16-lora-studio/v1.0",
+    "gguf_patch_contract": "gem-gguf-mixed-f16/v2.2",
+    "base_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+    "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/zoe-lever2-f16-lora.npz",
+    "architecture": "qwen2",
+    "audited_tensors": 12,
+    "total_adapter_tensors": 12,
+    "missing_in_base": [],
+    "mean_q4_0_cos_retention": 0.155318,
+    "mean_f16_cos_retention": 0.999948,
+    "f14_erasure_tensors": 12,
+    "recommend_mixed_f16": true,
+    "items": [
+      {
+        "tensor": "blk.20.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000546,
+        "q4_0_cos_retention": 0.277104,
+        "f16_cos_retention": 0.999968,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.20.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000355,
+        "q4_0_cos_retention": 0.111004,
+        "f16_cos_retention": 0.99992,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.20.attn_v.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.000618,
+        "q4_0_cos_retention": 0.145113,
+        "f16_cos_retention": 0.999966,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.21.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000577,
+        "q4_0_cos_retention": 0.286701,
+        "f16_cos_retention": 0.999969,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.21.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000364,
+        "q4_0_cos_retention": 0.158695,
+        "f16_cos_retention": 0.999926,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.21.attn_v.weight",
+        "source_ggml_type": 8,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.000619,
+        "q4_0_cos_retention": 0.084129,
+        "f16_cos_retention": 0.999949,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.22.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000485,
+        "q4_0_cos_retention": 0.106047,
+        "f16_cos_retention": 0.999957,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.22.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000422,
+        "q4_0_cos_retention": 0.141059,
+        "f16_cos_retention": 0.999946,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.22.attn_v.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.0006,
+        "q4_0_cos_retention": 0.089471,
+        "f16_cos_retention": 0.999954,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.23.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000539,
+        "q4_0_cos_retention": 0.254172,
+        "f16_cos_retention": 0.999969,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.23.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000342,
+        "q4_0_cos_retention": 0.122239,
+        "f16_cos_retention": 0.99991,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.23.attn_v.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.000506,
+        "q4_0_cos_retention": 0.088077,
+        "f16_cos_retention": 0.999945,
+        "f14_erasure_detected": true
+      }
+    ],
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "4628691b311be30711ce533acf14622efdefafc0b4a7ec960aef8db7c53de83c68675997a4c74861def542b9968f0b78"
+  },
+  "patch_receipt": {
+    "contract": "gem-gguf-mixed-f16/v2.2",
+    "patched_tensors": 12,
+    "total_tensors": 290,
+    "mean_f16_cos_retention": 0.999949,
+    "min_f16_cos_retention": 0.999911,
+    "gguf_bytes": 406796608,
+    "constitutional": {
+      "axiom": "measurement != evidence != belief update != action",
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "external_actions": 0,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "b48cd63ad97996124dda2be8801e53e2892e4ee213a3089316e2b0e9d043d133b752789b4a39ce5bbe404d6e74617e5b"
+  },
+  "standalone_adapter": {
+    "write_receipt": {
+      "contract": "gem-gguf-mixed-f16/v2.2",
+      "adapter_name": "zoe-lever2-f16-lora",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/zoe-lever2-qwen2-lora-f16.gguf",
+      "architecture": "qwen2",
+      "rank": 8,
+      "alpha": 16.0,
+      "precision": "F16",
+      "tensor_count": 24,
+      "file_size_bytes": 297536,
+      "file_sha384": "15c18245bd924cb73e7e8a7336744e1ae292139fb565f0de3d6681c0871b02d0ba8ad175e4d0e63b559d5d8d1002890e",
+      "constitutional": {
+        "axiom": "measurement != evidence != belief update != action",
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "external_actions": 0,
+        "tokens_used": 0
+      },
+      "receipt_sha384": "b8a1ae6d87899825d023e5ff7c1349310dc41c0d2985110de883be782ce8ba05ab45e6ca50d5b87ea18065881b91c165"
+    },
+    "verify_receipt": {
+      "ok": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/zoe-lever2-qwen2-lora-f16.gguf",
+      "architecture": "qwen2",
+      "alpha": 16.0,
+      "pair_count": 12,
+      "tensor_count": 24,
+      "ranks": [
+        8
+      ],
+      "all_f16": true,
+      "zero_chat_template": true,
+      "file_size_bytes": 297536,
+      "file_sha384": "15c18245bd924cb73e7e8a7336744e1ae292139fb565f0de3d6681c0871b02d0ba8ad175e4d0e63b559d5d8d1002890e",
+      "errors": []
+    },
+    "ok": true
+  },
+  "registrations": {
+    "v": {
+      "ok": true,
+      "tag": "zoe-lever2:f16-lora",
+      "modelfile": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/Modelfile.zoe-lever2_f16-lora",
+      "modelfile_sha384": "1ff9a90f9748cca4efae642bef2d6f99197cbda2783c5beddb2d827e8993715048e53ff93e926dc7a11e8b97de7b8971"
+    },
+    "latest": {
+      "ok": true,
+      "tag": "zoe-lever2:latest",
+      "modelfile": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_selfplay/weights/zoe-lever2/Modelfile.zoe-lever2_latest",
+      "modelfile_sha384": "66548c869b6fd13c7669bf5fc2b78e516097fe81a3c5c3001c4f55812d8da24fd4a5c0a82cadd7470b650800bb9c1de1"
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "3b5166e038cbeab8d46d338503870f91fe4e4f4d33a8885c969618a897d563b07db0fe16c2986fbf78aad4b2bc321c84"
+}

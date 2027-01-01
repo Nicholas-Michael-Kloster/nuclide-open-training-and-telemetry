@@ -1,0 +1,37 @@
+{
+  "agent": "shell",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/20261224T010209Z-ce8b48/events.jsonl",
+  "last_proprioception": {
+    "a_tau": 1,
+    "dk": 0.0,
+    "halbwachs": "C0_READY",
+    "k_band": null,
+    "phi4": 0.97,
+    "receipt_sha384": "883dd3902a6933f467fc7b15552f6fb2294012e0b9cd9712015666d9dfa94e83f853b941959ed7f481ac0b5d20e80dfe",
+    "tension": 0.03,
+    "turn": 5,
+    "vpin": 0.03
+  },
+  "revision": 1788,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "delta": "",
+    "done": true,
+    "event_sha384": "90c633a1a83ff40a6aed6e5aa18a325237948534d7e847f8e03c4047148cc945136d9eb77dfe509436fc244c47821e04",
+    "phase": "TARGET_TOKEN",
+    "prev_sha384": "6058766972330c5e1b57281e2f897d0456b2b0f7e6c2a61dc3461230d2ec3e804e9586b688b30fc77ebb6421bb4b3159",
+    "seq": 945,
+    "thinking_delta": "",
+    "token_index": 1,
+    "top_logprobs": null,
+    "ts": "2026-12-24T01:19:01.610151Z"
+  },
+  "selected_seq": 945,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/20261224T010209Z-ce8b48",
+  "session_id": "20261224T010209Z-ce8b48",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

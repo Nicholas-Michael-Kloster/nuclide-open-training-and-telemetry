@@ -1,0 +1,118 @@
+{
+  "contract": "nuclide-gem-n-cycle17-full314-marathon/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "utc": "2027-01-01T01:24:18Z",
+  "oracle_queries_during_inference": 0,
+  "l0_base_djs_drift": 0.0,
+  "shards_completed": 1,
+  "shards_target": 7,
+  "gsm8k": {
+    "total": 25,
+    "arm_a_passed": 11,
+    "arm_a_pct": 44.0,
+    "arm_a_ci95": [
+      0.2667,
+      0.6293
+    ],
+    "arm_b_passed": 23,
+    "arm_b_pct": 92.0,
+    "arm_b_ci95": [
+      0.7503,
+      0.9778
+    ],
+    "lift_pp": 48.0,
+    "b01_wins": 12,
+    "b10_losses": 0,
+    "mcnemar_p": 0.00048828125
+  },
+  "humaneval": {
+    "total": 25,
+    "arm_a_passed": 19,
+    "arm_a_pct": 76.0,
+    "arm_a_ci95": [
+      0.5657,
+      0.885
+    ],
+    "arm_b_passed": 25,
+    "arm_b_pct": 100.0,
+    "arm_b_ci95": [
+      0.8668,
+      1.0
+    ],
+    "lift_pp": 24.0,
+    "b01_wins": 6,
+    "b10_losses": 0,
+    "mcnemar_p": 0.03125
+  },
+  "combined": {
+    "total": 50,
+    "arm_a_passed": 30,
+    "arm_a_pct": 60.0,
+    "arm_a_ci95": [
+      0.4618,
+      0.7239
+    ],
+    "arm_b_passed": 48,
+    "arm_b_pct": 96.0,
+    "arm_b_ci95": [
+      0.8654,
+      0.989
+    ],
+    "lift_pp": 36.0,
+    "b01_wins": 18,
+    "b10_losses": 0,
+    "mcnemar_p": 7.62939453125e-06,
+    "total_items": 50
+  },
+  "selective_wake_parent": {
+    "sleep_calm_items": 29,
+    "phi4_wake_items": 21,
+    "phi4_compute_saved_pct": 58.0
+  },
+  "adversarial_critique": {
+    "gsm_critiqued": 4,
+    "he_repaired": 9,
+    "mistral_invocations": 12,
+    "synth_edge_asserts_total": 51
+  },
+  "shard_summaries": [
+    {
+      "shard_id": 0,
+      "name": "shard_00_off000",
+      "offset": 0,
+      "total_items": 50,
+      "arm_a_passed": 30,
+      "arm_b_passed": 48,
+      "arm_b_pct": 96.0,
+      "b01_wins": 18,
+      "b10_losses": 0,
+      "blind_commit_sha384": "68ce1a2c14a5f29c545ad3b84c0744b4e859b7e793c02712eaa5b94bf38497eea3f990905243c6db6aec730aa6ae40f6"
+    }
+  ],
+  "aggregate_blind_commit_sha384": "29c31720f14e154823963075d8cdc446b8fb5890f44eeb9fac9e81e7b0e4f70d9c69c0c5a342cfddb4cf0f0c6ea97b8a",
+  "elapsed_sec_sum": 3578.861,
+  "vdi_4backends": {
+    "png_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle17_full314/cycle17_full314_vdi.png",
+    "png_bytes": 13531,
+    "pbm_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle17_full314/cycle17_full314_mono1.pbm",
+    "pbm_bytes": 64971,
+    "gem_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle17_full314/cycle17_full314.gem",
+    "gem_bytes": 2594,
+    "gem_records": 75,
+    "svg_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle17_full314/cycle17_full314.svg",
+    "svg_bytes": 5187,
+    "ellipse_count": 0,
+    "all_4_backends_verified": true
+  },
+  "sha384": "0941ee4a703a08ed9efb879579a8e624583a21e2faa188555ceee445cc0e68de8142378ab198f1034dc7215d655a201c"
+}

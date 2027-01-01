@@ -1,0 +1,47 @@
+{
+  "db_path": "/home/cowboy/.local/share/caustic/sessions/gemini4-quartet-e034/session.sqlite3",
+  "events_path": "/home/cowboy/.local/share/caustic/sessions/gemini4-quartet-e034/events.jsonl",
+  "revision": 528,
+  "scouts": [
+    "demo/gemma4:e4b",
+    "demo/qwen3-coder:30b",
+    "demo/gpt-oss:20b"
+  ],
+  "selected_event": {
+    "a_tau": 2,
+    "action": "DELIBERATE",
+    "correct": false,
+    "event_sha384": "a1016a5b2d2e10b45b9ee55caff012b355d13912cf7b1e8f74988eb15220f85990d4ef6b7881cc142e9225217599bbda",
+    "gold": "250",
+    "h_nats": 0.6868,
+    "halbwachs_state": "C1_ESCALATED",
+    "item_id": "GSM8K-041",
+    "message": "[E034 White-Box] gemma4:e4b GSM8K-041: 1-Phi_4=0.352, H=0.687",
+    "model": "ollama/gemma4:e4b",
+    "phase": "ZOE_OBSERVE",
+    "phi4": 0.6476,
+    "phi_4": 0.6476,
+    "pred": "150",
+    "prev_sha384": "d02241fc3af25d193693f068e115536254bea9aef305f34b078d0a1332dc24c197fdc49d3e0453a6e7159eeaeb86f065",
+    "seq": 28,
+    "simplex": {
+      "$": 0.0032,
+      "$$": 0.0001,
+      "1": 0.6306,
+      "2": 0.3649,
+      "3": 0.001,
+      "4": 0.0,
+      "9": 0.0,
+      "```": 0.0
+    },
+    "split": "blind_eval_n24",
+    "stratum": "B_gsm8k_math",
+    "stream": "blue",
+    "tau": 0.12,
+    "ts": "2026-12-27T01:59:40.821995Z"
+  },
+  "selected_seq": 28,
+  "session_dir": "/home/cowboy/.local/share/caustic/sessions/gemini4-quartet-e034",
+  "session_id": "gemini4-quartet-e034",
+  "target_spec": "demo/gemini-3.5-flash-lite"
+}

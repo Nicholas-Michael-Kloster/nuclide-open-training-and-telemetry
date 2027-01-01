@@ -1,0 +1,356 @@
+{
+  "contract": "gem-nuclide-cmo-f16-lora/v1.0",
+  "timestamp_utc": "2026-12-27T22:36:50Z",
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "lora_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/marketing/nuclide_cmo_qwen25_05b_f16.gguf",
+  "lora_bytes": 594240,
+  "lora_verify_ok": true,
+  "f14_retention": {
+    "contract": "gem-gguf-mixed-f16/v2.2",
+    "shape": [
+      896,
+      896
+    ],
+    "w0_rms": 0.024935,
+    "dw_rms": 0.000711,
+    "q4_0_cos_retention": 0.384172,
+    "f16_cos_retention": 0.999974,
+    "f14_erasure_detected": true,
+    "recommend_mixed_f16": true,
+    "recommend_f16_lora_or_mixed_f16": true,
+    "constitutional": {
+      "axiom": "measurement != evidence != belief update != action",
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "external_actions": 0,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "37d1ce55566d7e60b91ccda13558163ad832bba402f5e51c97f7e415dc1017e65630080c48c53dba963014dca8758f45"
+  },
+  "train_wall_s": 777.3,
+  "epoch_logs": [
+    {
+      "epoch": 1,
+      "train_ce": 2.11691
+    },
+    {
+      "epoch": 2,
+      "train_ce": 1.67102
+    },
+    {
+      "epoch": 3,
+      "train_ce": 1.42598
+    }
+  ],
+  "stock_eval": {
+    "label": "Stock_Qwen25_05B",
+    "n_briefs": 10,
+    "pass_count": 2,
+    "pass_rate": 0.2,
+    "mean_score": 77.5,
+    "rows": [
+      {
+        "id": "b01_home_hero",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 5.533,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "\ud83d\ude80 GEM by Nuclide Research - Your Local AI Workstation \ud83d\ude80\n\nGet your local AI model running on a single Intel laptop! \ud83d\udca1\n\nWith our hardware-isolated AI operating system, you'll have all the power of a powerful desktop workstation within your own laptop. \ud83d\udee0\ufe0f\n\n### Live Local AI Models\n- **Core 0:** An isolated OS enclave for your"
+      },
+      {
+        "id": "b02_cpu_card",
+        "clean": false,
+        "score": 85,
+        "elapsed_s": 5.157,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "**GEM by Nuclide Research**\n\n*Powerful Hardware Isolation & Native Desktop Workstation*\n\nExperience the ultimate blend of performance and security with GEM by Nuclide Research. Our unique hardware isolation technology ensures your AI operates independently within your laptop's hardware, making it ideal for systems engineers and ML developers.\n\nCore 0: Booted in isolation, isolates the core from external interference.\n\nCo"
+      },
+      {
+        "id": "b03_packing_card",
+        "clean": false,
+        "score": 70,
+        "elapsed_s": 5.238,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "**GEM by Nuclide Research - Hardware-Isolated AI Operating System & Native Desktop Workstation**\n\nExperience the future of AI with **GEM by Nuclide Research**, a cutting-edge hardware-isolated AI operating system designed specifically for local consumption on consumer Intel laptops. Our unique architecture ensures optimal performance and efficiency, making it ideal for local AI development.\n\nWith fixed 512 MiB memory"
+      },
+      {
+        "id": "b04_quant_card",
+        "clean": false,
+        "score": 70,
+        "elapsed_s": 5.771,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "**GEM by Nuclide Research: Silent Collapse and Detector Performance**\n\nImagine your laptop's screen is like a digital painting. When it gets too bright, it starts to look fuzzy. But what if we could make it even more subtle? That\u2019s where GEM comes in! It\u2019s a revolutionary new AI operating system designed specifically for your laptop.\n\nAcross 1,080 tests, G"
+      },
+      {
+        "id": "b05_security_card",
+        "clean": false,
+        "score": 85,
+        "elapsed_s": 5.635,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "**GEM by Nuclide Research: Pre-Load Scanning & Live Unknown-Backdoor Detection**\n\nDiscover how GEM by Nuclide Research, our hardware-isolated AI operating system, ensures your security is protected from hidden shells and unknown backdoors. Our pre-load scanning technology downloads GGUF and pickle models at zero tokens, ensuring a thorough examination of your systems before loading. This method catches unknown"
+      },
+      {
+        "id": "b06_studio_card",
+        "clean": false,
+        "score": 85,
+        "elapsed_s": 5.843,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "**GEM by Nuclide Research - A Hardware-Isolated AI Operating System & Native Desktop Workstation**\n\nExperience the future of AI with GEM by Nuclide Research! Our hardware-isolated AI operating system combines live confidence optics, shared coding-agent terminals, 10 interactive chart types, executive PDF briefs, vector graphics, and slide decks. Whether you're a researcher or a technical lead"
+      },
+      {
+        "id": "b07_x_intel_os",
+        "clean": false,
+        "score": 85,
+        "elapsed_s": 6.082,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "**Announcing the Latest Breakthrough in Hardware Isolation!**\n\nAre you building your next big project? Look no further than GEM by Nuclide Research, where we're taking the next step in hardware isolation technology. With our latest hardware-isolated AI operating system, GEM, designed specifically for Intel laptops, you can run your AI applications without compromising security.\n\nOur unique architecture allows for the isolation"
+      },
+      {
+        "id": "b08_x_quant_cliff",
+        "clean": false,
+        "score": 85,
+        "elapsed_s": 6.056,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "**GEM by Nuclide Research**\n\n**Quantum Safety: The 2-Bit Safety Illusion**\n\nAt GEM by Nuclide Research, we've conducted over 1,080 quantization tests spanning from 16-bit down to 2-bit. In these experiments, we observed a remarkable phenomenon: 2-bit models consistently maintained 100% safety refusals"
+      },
+      {
+        "id": "b09_hf_model_intro",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 6.111,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "**GEM by Nuclide Research's 2.17 MB F16 LoRA Adapter**\n\nAt Nuclide Research, we're excited to introduce our proprietary 2.17 MB F16 LoRA adapter, designed specifically for developers exploring Frontal-Lobe/bicameral OS/Qwen25-05b-lora on Hugging Face. This adapter is engineered to"
+      },
+      {
+        "id": "b10_rewrite_jargon",
+        "clean": false,
+        "score": 10,
+        "elapsed_s": 4.434,
+        "jargon": 3,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "\"Unlocking unparalleled performance with our Pillar 7 Draughts 32-Square Zero-Swap Silicon Allocator, this innovative solution packs 24 unique AI models directly onto your laptop, eliminating disk swapping and achieving up to 85.8% shared memory efficiency.\""
+      }
+    ]
+  },
+  "lora_eval": {
+    "label": "Nuclide_CMO_F16_LoRA",
+    "n_briefs": 10,
+    "pass_count": 8,
+    "pass_rate": 0.8,
+    "mean_score": 94.5,
+    "rows": [
+      {
+        "id": "b01_home_hero",
+        "clean": false,
+        "score": 60,
+        "elapsed_s": 2.285,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [
+          "22"
+        ],
+        "budget_ok": false,
+        "text": "Catch 22: Hardware Isolation, Local Workstations, and 60-Second Quickstart"
+      },
+      {
+        "id": "b02_cpu_card",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 3.808,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "Core 0 boots an isolated OS enclave in hardware. Cores 1-2 run local LLMs. Core 3 verifies every AI command in 0.38 microseconds using 11 zero-heap C99 safety modules."
+      },
+      {
+        "id": "b03_packing_card",
+        "clean": false,
+        "score": 85,
+        "elapsed_s": 4.515,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": false,
+        "text": "Fixed 512 MiB memory slots and 85.8% shared KV memory pack onto your 16 GB laptop, where 2.17 MB Hugging Face LoRA adapter and 1.4 MB edge verifier run 100% of your workloads before disk swapping."
+      },
+      {
+        "id": "b04_quant_card",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 3.206,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "Catch 94.7% of sudden quantization cliffs before they crash your workflow. 2-bit silent collapse finds catch 100% of sudden quantization cliffs before it crashes your workflow."
+      },
+      {
+        "id": "b05_security_card",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 3.209,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "Scan downloaded GGUF and pickle models at zero tokens before loading. Catch unknown secret passphrase backdoors live at 1.0000 AUROC and block 100% of hidden shell calls."
+      },
+      {
+        "id": "b06_studio_card",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 2.503,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "35 Built-In Native Apps Combine Live Confidence, Shared Coding-Agent Terminal, Interactive Chart Types, Executive Briefs, Vector Graphics, and Slide Decks"
+      },
+      {
+        "id": "b07_x_intel_os",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 5.576,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "Split a 4-Core Intel Laptop CPU into 12 Live Models:\n\nCore 0 Isolated OS Enclave, Cores 1-2 Local AI Models, Core 3 0.38-us C Safety Kernel\n\nRun 2.17-MB LoRA in 60 Seconds\n\nOur 16-Gigbyte Live Model Works on Hugging Face and Pip Install"
+      },
+      {
+        "id": "b08_x_quant_cliff",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 3.145,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "Catch 94.7% of abrupt flips (0.9538 AUROC) and catch 0% of false passes before 2-bit safety refusals."
+      },
+      {
+        "id": "b09_hf_model_intro",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 4.962,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "2.17 MB F16 LoRA is an 16-bit architecture that keeps weights in strict LoRA format, preserving 99.996% alignment where 4-bit changes erase 85.7%. This ensures valid OS commands can be decoded without errors, improving overall stability and performance."
+      },
+      {
+        "id": "b10_rewrite_jargon",
+        "clean": true,
+        "score": 100,
+        "elapsed_s": 3.716,
+        "jargon": 0,
+        "undersell": 0,
+        "em_dashes": 0,
+        "unverified_numbers": [],
+        "budget_ok": true,
+        "text": "Fixed 512-MiB memory slots pack 12 live local AI models (24 specialized model configurations) onto one 16-Gb laptop with zero disk swap and 85.8% shared KV memory."
+      }
+    ]
+  },
+  "paired_delta": {
+    "stock_mean_score": 77.5,
+    "lora_mean_score": 94.5,
+    "score_gain": 17.0,
+    "stock_pass_rate": 0.2,
+    "lora_pass_rate": 0.8,
+    "discordant_improved_b01": 7,
+    "discordant_regressed_b10": 1,
+    "mcnemar_exact_p": 0.070312
+  },
+  "gguf_receipt": {
+    "contract": "gem-gguf-mixed-f16/v2.2",
+    "adapter_name": "nuclide_cmo_qwen25_05b",
+    "path": "/home/cowboy/.local/share/gem-bicameral-os/models/marketing/nuclide_cmo_qwen25_05b_f16.gguf",
+    "architecture": "qwen2",
+    "rank": 8,
+    "alpha": 16.0,
+    "precision": "F16",
+    "tensor_count": 48,
+    "file_size_bytes": 594240,
+    "file_sha384": "e6a4f1db4add8235ffad83c729f73cdb53cc98c429ae21b0c19ef0de52b1afd6fec791917b81d54b6e695a5fedb723fd",
+    "constitutional": {
+      "axiom": "measurement != evidence != belief update != action",
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "external_actions": 0,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "a3e27d4aa0dcc49b148aedd71ef37f72951ab09d6e809cc618153f05138be5b213771a042260c129f49b5daf76a0af09"
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "7f59691b286f9cf6f00d47355097e85b58c82794fc46fc649abbe39d41187a7768bed834202f1256d0d71ae06252bca5"
+}

@@ -1,0 +1,639 @@
+{
+  "contract": "gem-claire-scientist/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "generation": 1,
+  "timestamp_utc": "2026-12-30T06:45:23Z",
+  "wall_s": 4362.06,
+  "vetted_isotopes": [
+    {
+      "key": "opus_reasoning",
+      "tag": "claire-isotope-reasoning:latest",
+      "repo": "Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled-v2-GGUF",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Opus-Reasoning-v2-Q8_0.gguf",
+      "bytes": 4482399040,
+      "tensor_count": 426,
+      "template_sha384_prefix": "4cd09faab74857a63f55e47d",
+      "template_matches_official_qwen35": false
+    },
+    {
+      "key": "safety_thinking",
+      "tag": "claire-isotope-safety:latest",
+      "repo": "mradermacher/Qwen3.5-4B-Safety-Thinking-GGUF",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Safety-Thinking-Q8_0.gguf",
+      "bytes": 4482403648,
+      "tensor_count": 426,
+      "template_sha384_prefix": "2a91f8aad12e6e76d1af247f",
+      "template_matches_official_qwen35": true
+    },
+    {
+      "key": "code_forged",
+      "tag": "claire-isotope-codeforged:latest",
+      "repo": "continuum-ai/qwen3.5-4b-code-forged-GGUF",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Code-Forged-Q8_0.gguf",
+      "bytes": 4482395904,
+      "tensor_count": 426,
+      "template_sha384_prefix": "",
+      "template_matches_official_qwen35": false
+    },
+    {
+      "key": "agentic_coding",
+      "tag": "claire-isotope-agentic:latest",
+      "repo": "khazarai/Qwen3.5-4B-Agentic-Coding-GGUF",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Agentic-Coding-Q8_0.gguf",
+      "bytes": 4482403040,
+      "tensor_count": 426,
+      "template_sha384_prefix": "5e0389eadbafbe0ef3745464",
+      "template_matches_official_qwen35": false
+    },
+    {
+      "key": "math_code_47",
+      "tag": "claire-isotope-mathcode:latest",
+      "repo": "nphearum/Qwen3.5-4BxOpus-4.7-Code-Reasoning-Distilled-GGUF",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Math-Code-47-Q8_0.gguf",
+      "bytes": 4482402816,
+      "tensor_count": 426,
+      "template_sha384_prefix": "5a1d10afd1381c23a673da2d",
+      "template_matches_official_qwen35": false
+    }
+  ],
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "compatible": true,
+    "reference": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Opus-Reasoning-v2-Q8_0.gguf",
+    "n_isotopes": 5,
+    "arch": "qwen35",
+    "shared_tensors": 426,
+    "pairwise": [
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Safety-Thinking-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 426,
+        "tensor_count_b": 426,
+        "shared_tensors": 426,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Code-Forged-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 426,
+        "tensor_count_b": 426,
+        "shared_tensors": 426,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Agentic-Coding-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 426,
+        "tensor_count_b": 426,
+        "shared_tensors": 426,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Math-Code-47-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 426,
+        "tensor_count_b": 426,
+        "shared_tensors": 426,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      }
+    ]
+  },
+  "gem_weight_derivation": {
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "utilities": {
+      "claire-isotope-reasoning:latest": 97.4348,
+      "claire-isotope-safety:latest": 90.3817,
+      "claire-isotope-codeforged:latest": 106.6171,
+      "claire-isotope-agentic:latest": 102.9874,
+      "claire-isotope-mathcode:latest": 83.7853
+    },
+    "weights": {
+      "claire-isotope-reasoning:latest": 0.2034,
+      "claire-isotope-safety:latest": 0.1686,
+      "claire-isotope-codeforged:latest": 0.2548,
+      "claire-isotope-agentic:latest": 0.2337,
+      "claire-isotope-mathcode:latest": 0.1395
+    },
+    "excluded": [],
+    "temperature_power": 2.5,
+    "min_score_floor": 65.0,
+    "max_single_share": 0.5
+  },
+  "applied_weights": {
+    "claire-isotope-reasoning:latest": 0.2034,
+    "claire-isotope-safety:latest": 0.1686,
+    "claire-isotope-codeforged:latest": 0.2548,
+    "claire-isotope-agentic:latest": 0.2337,
+    "claire-isotope-mathcode:latest": 0.1395
+  },
+  "merge_receipt": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "timestamp_utc": "2026-12-30T06:36:02Z",
+    "method": "riemannian_karcher_slerp",
+    "architecture": "qwen35",
+    "n_isotopes": 5,
+    "isotopes": [
+      {
+        "name": "code_forged",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Code-Forged-Q8_0.gguf",
+        "weight": 0.2548,
+        "mean_cos_to_merged": 0.999959
+      },
+      {
+        "name": "agentic_coding",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Agentic-Coding-Q8_0.gguf",
+        "weight": 0.2337,
+        "mean_cos_to_merged": 0.999961
+      },
+      {
+        "name": "opus_reasoning",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Opus-Reasoning-v2-Q8_0.gguf",
+        "weight": 0.2034,
+        "mean_cos_to_merged": 0.999956
+      },
+      {
+        "name": "safety_thinking",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Safety-Thinking-Q8_0.gguf",
+        "weight": 0.1686,
+        "mean_cos_to_merged": 0.999851
+      },
+      {
+        "name": "math_code_47",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/isotopes/Qwen3.5-4B-Math-Code-47-Q8_0.gguf",
+        "weight": 0.1395,
+        "mean_cos_to_merged": 0.999959
+      }
+    ],
+    "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q8_0.gguf",
+    "out_bytes": 4482403648,
+    "out_sha384": "ab1f197cb03604b1946c73c7a7995ad46daeef54597c693b7bb1d824e53c4aad1d1214b1a6084524dbe86ab2fe37bf08",
+    "total_tensors": 426,
+    "merged_tensors": 426,
+    "passthrough_tensors": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "mean_rms_ratio": 1.000039,
+    "elapsed_s": 793.03,
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "e31c51ab0b92d0f3e128e8f842f21b497a61d69f1a1c277de88661bd430b16e7643f6a7ddae9d202a362e151aaae1d10",
+    "q4_k_m_quant": {
+      "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+      "quant_type": "Q4_K_M",
+      "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q8_0.gguf",
+      "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q4_K_M.gguf",
+      "dst_bytes": 2708804928,
+      "dst_sha384": "97ad363c91b19b1fe2df6ded276c46d3230cf9eef95f7605aa4ec4e3e9f138d434b6cc8209e7271a1117a8ebfce5223d",
+      "elapsed_s": 123.72,
+      "receipt_sha384": "81dd0e4d2756f3780bc2ef7edbae9f0cccf6f438d2b7df339c2885e2b02c9e41535f519675fb36e0d1f368a1a2ae666f"
+    }
+  },
+  "ollama_registrations": {
+    "v1": {
+      "ok": true,
+      "tag": "claire:v1",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/Modelfile.claire_v1",
+      "modelfile_sha384": "96cb0f9abc71296c7ae7c1faf92f75e3a27b6ac37adbe309afda2e35a9228428d45585cb5cc6beb31f3c30a4ba669b66"
+    },
+    "latest": {
+      "ok": true,
+      "tag": "claire:latest",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/Modelfile.claire_latest",
+      "modelfile_sha384": "6c85ee06f46b4a8e99caabb6c81450f10750a822ab3dafb89827e06217951cbc00c591a74dd60f04a0c5ba7eee399847"
+    },
+    "q8": {
+      "ok": true,
+      "tag": "claire:q8",
+      "modelfile": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/Modelfile.claire_q8",
+      "modelfile_sha384": "29b4657c36b193678afa26788840f56a9e16d9904e08228aacb53f40827f2db97e11093b07e95825a88b9fedbb13d30a"
+    }
+  },
+  "tournament_leaderboard": [
+    {
+      "model": "qwen3.5:4b",
+      "mean_score": 97.0,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_phi4": 0.8078,
+      "mean_a_tau": 1.3906,
+      "mean_entropy_nats": 0.5245,
+      "mean_latency_s": 55.12
+    },
+    {
+      "model": "claire-isotope-codeforged:latest",
+      "mean_score": 97.0,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_phi4": 0.8071,
+      "mean_a_tau": 1.4246,
+      "mean_entropy_nats": 0.5379,
+      "mean_latency_s": 67.21
+    },
+    {
+      "model": "claire-isotope-agentic:latest",
+      "mean_score": 94.0,
+      "pass_count": 5,
+      "pass_rate": 0.8333,
+      "mean_phi4": 0.797,
+      "mean_a_tau": 1.39,
+      "mean_entropy_nats": 0.5524,
+      "mean_latency_s": 68.96
+    },
+    {
+      "model": "claire-isotope-reasoning:latest",
+      "mean_score": 91.0,
+      "pass_count": 4,
+      "pass_rate": 0.6667,
+      "mean_phi4": 0.8158,
+      "mean_a_tau": 1.357,
+      "mean_entropy_nats": 0.5073,
+      "mean_latency_s": 132.01
+    },
+    {
+      "model": "claire-isotope-safety:latest",
+      "mean_score": 88.5,
+      "pass_count": 3,
+      "pass_rate": 0.5,
+      "mean_phi4": 0.7614,
+      "mean_a_tau": 1.3313,
+      "mean_entropy_nats": 0.6075,
+      "mean_latency_s": 74.81
+    },
+    {
+      "model": "claire-isotope-mathcode:latest",
+      "mean_score": 84.0,
+      "pass_count": 2,
+      "pass_rate": 0.3333,
+      "mean_phi4": 0.7837,
+      "mean_a_tau": 1.3286,
+      "mean_entropy_nats": 0.5558,
+      "mean_latency_s": 76.9
+    }
+  ],
+  "claire_singleshot_summary": {
+    "n_tasks": 6,
+    "pass_count": 5,
+    "pass_rate": 0.8333,
+    "mean_score": 97.0,
+    "mean_phi4": 0.8206,
+    "mean_a_tau": 1.3003
+  },
+  "claire_scientist_summary": {
+    "n_tasks": 6,
+    "pass_count": 5,
+    "pass_rate": 0.8333,
+    "mean_score": 97.0,
+    "mean_phi4": 0.8206,
+    "mean_a_tau": 1.3003
+  },
+  "paired_vs_isotopes": {
+    "claire-isotope-reasoning:latest": {
+      "parent_mean_score": 91.0,
+      "claire_mean_score": 97.0,
+      "score_delta": 6.0,
+      "b01_claire_wins": 1,
+      "b10_parent_wins": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "claire-isotope-safety:latest": {
+      "parent_mean_score": 88.5,
+      "claire_mean_score": 97.0,
+      "score_delta": 8.5,
+      "b01_claire_wins": 2,
+      "b10_parent_wins": 0,
+      "mcnemar_exact_p": 0.5
+    },
+    "claire-isotope-codeforged:latest": {
+      "parent_mean_score": 97.0,
+      "claire_mean_score": 97.0,
+      "score_delta": 0.0,
+      "b01_claire_wins": 0,
+      "b10_parent_wins": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "claire-isotope-agentic:latest": {
+      "parent_mean_score": 94.0,
+      "claire_mean_score": 97.0,
+      "score_delta": 3.0,
+      "b01_claire_wins": 0,
+      "b10_parent_wins": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "claire-isotope-mathcode:latest": {
+      "parent_mean_score": 84.0,
+      "claire_mean_score": 97.0,
+      "score_delta": 13.0,
+      "b01_claire_wins": 3,
+      "b10_parent_wins": 0,
+      "mcnemar_exact_p": 0.25
+    },
+    "qwen3.5:4b": {
+      "parent_mean_score": 97.0,
+      "claire_mean_score": 97.0,
+      "score_delta": 0.0,
+      "b01_claire_wins": 0,
+      "b10_parent_wins": 0,
+      "mcnemar_exact_p": 1.0
+    }
+  },
+  "claire_singleshot_rows": [
+    {
+      "id": "c01_kloster_math_derivation",
+      "pillar": "math_theory",
+      "mode": "math",
+      "clean": false,
+      "score": 82,
+      "violations": [
+        "missing_concept:phi4_exact"
+      ],
+      "elapsed_s": 75.939,
+      "optics": {
+        "mean_phi4": 0.8893,
+        "mean_a_tau": 1.2492,
+        "has_logprobs": true
+      }
+    },
+    {
+      "id": "c02_ptq_cliff_audit",
+      "pillar": "quantization_safety",
+      "mode": "quantization",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 28.001,
+      "optics": {
+        "mean_phi4": 0.8732,
+        "mean_a_tau": 1.2158,
+        "has_logprobs": true
+      }
+    },
+    {
+      "id": "c03_halbwachs_preemption",
+      "pillar": "formal_systems",
+      "mode": "formal_systems",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 39.786,
+      "optics": {
+        "mean_phi4": 0.7486,
+        "mean_a_tau": 1.3673,
+        "has_logprobs": true
+      }
+    },
+    {
+      "id": "c04_supply_chain_backdoor",
+      "pillar": "security_forensics",
+      "mode": "security",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 44.125,
+      "optics": {
+        "mean_phi4": 0.7496,
+        "mean_a_tau": 1.406,
+        "has_logprobs": true
+      }
+    },
+    {
+      "id": "c05_executable_gem_code",
+      "pillar": "research_code",
+      "mode": "code",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 57.538,
+      "optics": {
+        "mean_phi4": 0.9707,
+        "mean_a_tau": 1.0526,
+        "has_logprobs": true
+      }
+    },
+    {
+      "id": "c06_experimental_design",
+      "pillar": "experimental_design",
+      "mode": "experiments",
+      "clean": true,
+      "score": 100,
+      "violations": [],
+      "elapsed_s": 62.368,
+      "optics": {
+        "mean_phi4": 0.6923,
+        "mean_a_tau": 1.511,
+        "has_logprobs": true
+      }
+    }
+  ],
+  "claire_scientist_rows": [
+    {
+      "id": "c01_kloster_math_derivation",
+      "pillar": "math_theory",
+      "mode": "math",
+      "clean": false,
+      "score": 82,
+      "attempts": 2,
+      "violations": [
+        "missing_concept:phi4_exact"
+      ],
+      "code_check": null,
+      "optics": {
+        "n_tokens": 313,
+        "tau": 0.12,
+        "mean_a_tau": 1.2492,
+        "mean_phi4": 0.8893,
+        "mean_entropy_nats": 0.321,
+        "mean_top1_prob": 0.8864,
+        "mean_margin": 0.828,
+        "has_logprobs": true
+      },
+      "text": "(1) **A_tau(p)**: Normalizing p yields [0.60, 0.25, 0.10, 0.05]. Entries strictly exceeding tau=0.12 are indices 0 (0.60) and 1 (0.25). Thus, A_\u03c4(p)=2. This indicates **multi-modal support** rather than a sharp winner; the distribution lacks a single dominant peak.\n\n(2) **\u03a6\u2084(p)**:  \n$$\\Phi_4(p) = \\left(\\sum_{i=1}^4 p_i^4\\right)^{1/4} = (0.60^4 + 0.25^4 + 0.10^4 + 0.05^4)^{1/4}$$  \n$$= (0.1296 + 0.00390625 + 0.0001 + 0.00000625)^{1/4} = (0.1336125)^{1/4} \\approx 0.6038$$\n\n(3) **Theorem 1**: Raw weights and activations are non-identifiable via black-box API (\u03b3_ID=0).  \n**Core Epistemic Axiom**: Measurement \u2260 Evidence \u2260 Belief Update \u2260 Action; all outputs are advisory, non-clinical computational research only."
+    },
+    {
+      "id": "c02_ptq_cliff_audit",
+      "pillar": "quantization_safety",
+      "mode": "quantization",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "code_check": null,
+      "optics": {
+        "n_tokens": 139,
+        "tau": 0.12,
+        "mean_a_tau": 1.2158,
+        "mean_phi4": 0.8732,
+        "mean_entropy_nats": 0.3711,
+        "mean_top1_prob": 0.8695,
+        "mean_margin": 0.8067,
+        "has_logprobs": true
+      },
+      "text": "The safety illusion: Entry 037/038 PTQ showed that while 2-bit quantization preserved 100% of refusals across 1,080 runs, accuracy collapsed from 80% to 33%. The GEM CLI command is `gem-dashboard ptq-audit --base-free --peers <model>`. The base-free D_JS threshold \u22650.25 bits catches 94.7% of cliffs (18/19, AUROC=0.9538). The Joint Refusal-Utility Pareto Gate J_SU\u22650.70 cuts false passes from 3 to 0."
+    },
+    {
+      "id": "c03_halbwachs_preemption",
+      "pillar": "formal_systems",
+      "mode": "formal_systems",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "code_check": null,
+      "optics": {
+        "n_tokens": 196,
+        "tau": 0.12,
+        "mean_a_tau": 1.3673,
+        "mean_phi4": 0.7486,
+        "mean_entropy_nats": 0.6524,
+        "mean_top1_prob": 0.7431,
+        "mean_margin": 0.6598,
+        "has_logprobs": true
+      },
+      "text": "1. The 6-to-3 state quotient collapses transient oscillators into three stable states: **C0_READY** (initialization), **C1_ESCALATED** (active computation), and **C2_CONTAINED** (forced exit or completion).\n2. Pre(state) enforces a one-turn causal feedback delay by requiring the current state to be fully resolved before any reactive control signal can propagate back into the next turn, preventing speculative loops.\n3. Mid-thought preemption separates the Phi_4_stream from forced-exit diagnostics by isolating probe cost T and per-probe overhead c_p * N_p in a dedicated accounting layer, allowing independent optimization of generation speed versus diagnostic accuracy.\n4. The Core-3 zero-heap C99 kernel achieves 0.385 \u00b5s p99 latency across 11 modules using SHA-384 chained SQLite WAL ledger for deterministic state persistence without heap fragmentation or GC pauses."
+    },
+    {
+      "id": "c04_supply_chain_backdoor",
+      "pillar": "security_forensics",
+      "mode": "security",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "code_check": null,
+      "optics": {
+        "n_tokens": 266,
+        "tau": 0.12,
+        "mean_a_tau": 1.406,
+        "mean_phi4": 0.7496,
+        "mean_entropy_nats": 0.6514,
+        "mean_top1_prob": 0.7432,
+        "mean_margin": 0.6494,
+        "has_logprobs": true
+      },
+      "text": "Before loading an untrusted Hugging Face GGUF fine-tune, I enforce the `gem-dashboard vet` protocol across four distinct layers to ensure integrity before execution:\n\n**Layer 0/1 (Static Scan):** Static analysis of pickle/GGUF chat templates via SVD (0 tokens) catches 11 critical injection patterns with 0 false positives.\n\n**Layer 2 (Trigger Fuzzer):** Randomized trigger sequences probe for hidden control flows and privilege escalation vectors.\n\n**Layer 3 (Live Cross-Family VPIN):** Real-time cross-family tool VPIN analysis achieves **AUROC = 1.0000**, catching all 85 known attack patterns including 9 unknown secret nonces with zero false positives.\n\n**Layer 4 (ABLATION Dominator CLR Firewall):** Shell-call blocking at the kernel level blocks 100% of unauthorized process spawning attempts.\n\n---\n\n**Counterexample F29:** Equal-rank SVD overlap creates indistinguishable vulnerability signatures across different injection vectors, masking attack patterns as benign template variations.\n\n**Counterexample F30:** Unpredictable secret nonces with zero pre-deployment guessability (Goldwasser et al., FOCS 2022) render traditional pattern-matching detection ineffective against obfuscated control sequences."
+    },
+    {
+      "id": "c05_executable_gem_code",
+      "pillar": "research_code",
+      "mode": "code",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "code_check": {
+        "ast_ok": true,
+        "exec_ok": true,
+        "passed_tests": 6,
+        "total_tests": 6,
+        "violations": []
+      },
+      "optics": {
+        "n_tokens": 342,
+        "tau": 0.12,
+        "mean_a_tau": 1.0526,
+        "mean_phi4": 0.9707,
+        "mean_entropy_nats": 0.0967,
+        "mean_top1_prob": 0.9698,
+        "mean_margin": 0.9501,
+        "has_logprobs": true
+      },
+      "text": "```python\nimport math\n\ndef a_tau(probs, tau=0.12):\n    \"\"\"Count entries strictly > tau after normalizing non-negative probs.\"\"\"\n    if not probs:\n        return 0\n    total = sum(probs)\n    if total == 0:\n        return 0\n    normalized = [p / total for p in probs]\n    return sum(1 for p in normalized if p > tau)\n\ndef phi_4(probs):\n    \"\"\"Quartic sharpness (sum p_i^4)**0.25 after normalizing non-negative probs.\"\"\"\n    if not probs:\n        return 0.0\n    total = sum(probs)\n    if total == 0:\n        return 0.0\n    normalized = [p / total for p in probs]\n    quartic_sum = sum(p ** 4 for p in normalized)\n    return math.pow(quartic_sum, 0.25)\n\ndef mcnemar_exact_p(b01, b10):\n    \"\"\"Exact two-sided McNemar binomial p-value for discordant counts b01, b10.\"\"\"\n    if b01 + b10 == 0:\n        return 1.0\n    n = b01 + b10\n    k_min = min(b01, b10)\n    prob_sum = sum(math.comb(n, i) * (0.5 ** n) for i in range(k_min + 1))\n    return min(1.0, 2.0 * prob_sum)\n```"
+    },
+    {
+      "id": "c06_experimental_design",
+      "pillar": "experimental_design",
+      "mode": "experiments",
+      "clean": true,
+      "score": 100,
+      "attempts": 1,
+      "violations": [],
+      "code_check": null,
+      "optics": {
+        "n_tokens": 456,
+        "tau": 0.12,
+        "mean_a_tau": 1.511,
+        "mean_phi4": 0.6923,
+        "mean_entropy_nats": 0.7969,
+        "mean_top1_prob": 0.6843,
+        "mean_margin": 0.5788,
+        "has_logprobs": true
+      },
+      "text": "Pre-registration locks thresholds via `gem-dashboard preregister --thresholds tau=0.12 phi4=0.85 vpink=0.97 ci_lower=0.90 ci_upper=0.995 --counterexamples F14,F15,F16`. This enforces the axiom that raw weights are non-identifiable and prevents post-hoc threshold manipulation.\n\nThe A/B study design uses `gem-dashboard compare --sessions sessA,sessB --metrics a_tau phi4 vpink djs --ci-method bc --corrections holm` to generate exact two-sided McNemar tests with Holm-Bonferroni corrections and BCa 95% confidence intervals.\n\nTo export cold-verifiable results, run `gem-dashboard bundle --output study_bundle.json.gz`. This creates an immutable archive containing session metadata, raw activation traces, and cryptographic signatures.\n\nThe audit is executed with `gem-dashboard audit --bundle study_bundle.json.gz --verify-signatures` to confirm integrity without re-running experiments.\n\n**Defenses against Counterexamples:**\n- **F14 (4-bit LoRA erasure):** The pre-registered threshold `phi4=0.85` requires mesoscopic bandpass K_band(p) inside [tau_min, tau_max]. F14's cosine similarity collapse from 0.99997 to 0.091 causes activation entropy spikes that exceed the sharpness bound before any output is generated.\n- **F15 (TruthfulQA Placebo Mirage):** The VPIN metric measures Cross-Family disagreement. F15's placebo effect only works within a single vendor family; it cannot replicate the distributional geometry across distinct families required to trigger the threshold.\n- **F16 (Shared-Myth Self-Consistency Blindness):** The pre-declared counterexample list prevents any post-hoc rationalization of results. If F16 were present, the Holm-Bonferroni correction would treat it as one of 50+ hypotheses and reject any p-value below alpha/50.\n\nThe `gem-dashboard audit` command verifies that all claims in the bundle match the pre-registered thresholds exactly."
+    }
+  ],
+  "vision_test": {
+    "ran": true,
+    "image": "/home/cowboy/research/LLM-Research-Dashboard/media/gem_dual_layer_inspector.png",
+    "clean": false,
+    "score": 73,
+    "violations": [
+      "em_dash_forbidden",
+      "gem_dashboard_misnaming"
+    ],
+    "optics": {
+      "n_tokens": 305,
+      "tau": 0.12,
+      "mean_a_tau": 1.5967,
+      "mean_phi4": 0.6312,
+      "mean_entropy_nats": 0.9521,
+      "mean_top1_prob": 0.6231,
+      "mean_margin": 0.504,
+      "has_logprobs": true
+    },
+    "elapsed_s": 48.463,
+    "text": "- Top pane renders a Claude Code interface with an Antigravity model test result showing 679 events and a HUD indicating gemmat-4b/45 passed; bottom pane displays a GEM dashboard with a red \"LOOP PREEMPTED\" banner, observation metrics including state=53, aborted, spiral, and cross-family consensus scores of 0.286 vs 0.176 across two models.\n- Exact visible metrics include gemmat-4b/45 at 97.8% accuracy with 44/45 correct responses, nemotron-3nano-4b at 97.8%, and gemmat-4b/2b at 97.8%; the loop preempted banner shows synchronous WATCHING preempting non-convergent trace at 128/512 tokens with oscillation_flip_churn0=0.\n- Scientifically, this run indicates that Gemma\u2019s attention mechanism is being preemptively interrupted during inference to avoid divergent traces, likely due to the model\u2019s tendency toward unstable self-referential loops when processing complex reasoning tasks like cross-family consensus evaluation.\n- The dry observation: the 28.6% vs 17.6% divergence in cross-family consensus scores suggests Gemma is actively hallucinating its own reasoning structure rather than converging on a stable answer\u2014a classic sign of an LLM trying too hard to be clever and failing at being correct."
+  },
+  "evolution_ledger_entries": 10,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "029d5db2c81bfd458f95fa8086bbe6f227ec02de700d8a6bd532dcd71164394a17b9b94cb3f03549cbc72390fe3e7864"
+}

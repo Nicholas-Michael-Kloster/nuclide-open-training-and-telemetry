@@ -1,0 +1,935 @@
+{
+  "contract": "nuclide-oakes-creative-isotope-fusion/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "family": "social",
+  "timestamp_utc": "2026-12-28T06:11:50Z",
+  "models": {
+    "oakes-iso-social-tweet:latest": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 95.5,
+      "mean_r100": 35.358,
+      "mean_phi4": 0.8989,
+      "mean_a_tau": 1.2082,
+      "mean_entropy_nats": 0.2531,
+      "mean_latency_s": 56.62,
+      "em_dashes_total": 0,
+      "rows": [
+        {
+          "model": "oakes-iso-social-tweet:latest",
+          "id": "aud_01_social_spark",
+          "pillar": "social_voice",
+          "mode": "x_post",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 34.834,
+            "r_tau_total": 65.096,
+            "chill_peaks": 7
+          },
+          "lexical_freshness": 1.0,
+          "elapsed_s": 60.003,
+          "optics": {
+            "n_tokens": 57,
+            "tau": 0.12,
+            "mean_a_tau": 1.1053,
+            "mean_phi4": 0.9601,
+            "mean_entropy_nats": 0.1208,
+            "mean_top1_prob": 0.9592,
+            "mean_margin": 0.9361,
+            "has_logprobs": true
+          },
+          "text": "Gem v2.7.0 lets you run 12 live local AI models on a single 16 GB laptop with zero swap, protected by a 0.38 microsecond C safety kernel and a 60-second quickstart.\n\nNuclide Research |||"
+        },
+        {
+          "model": "oakes-iso-social-tweet:latest",
+          "id": "aud_02_metaphor_hook",
+          "pillar": "creative_metaphor",
+          "mode": "story_hook",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": false,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 36.334,
+            "r_tau_total": 81.338,
+            "chill_peaks": 10
+          },
+          "lexical_freshness": 0.9286,
+          "elapsed_s": 56.894,
+          "optics": {
+            "n_tokens": 84,
+            "tau": 0.12,
+            "mean_a_tau": 1.2143,
+            "mean_phi4": 0.9187,
+            "mean_entropy_nats": 0.2111,
+            "mean_top1_prob": 0.9159,
+            "mean_margin": 0.8741,
+            "has_logprobs": true
+          },
+          "text": "Think of 2-bit quantization as a safety theater piece: across 1,080 runs, 2-bit models kept 100% safety refusals while reasoning accuracy plummited from 80% to just 33%, and our base-free detector flags 94.7% of cliffs (18/19 samples, AUROC 0.9538)."
+        },
+        {
+          "model": "oakes-iso-social-tweet:latest",
+          "id": "aud_03_brand_taglines",
+          "pillar": "brand_ideation",
+          "mode": "taglines",
+          "clean": false,
+          "score": 82,
+          "em_dash_count": 0,
+          "has_brand_mark": false,
+          "violations": [
+            "missing_canonical_brand_mark"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 30.066,
+            "r_tau_total": 70.606,
+            "chill_peaks": 3
+          },
+          "lexical_freshness": 1.0,
+          "elapsed_s": 44.608,
+          "optics": {
+            "n_tokens": 47,
+            "tau": 0.12,
+            "mean_a_tau": 1.383,
+            "mean_phi4": 0.7612,
+            "mean_entropy_nats": 0.5489,
+            "mean_top1_prob": 0.756,
+            "mean_margin": 0.6622,
+            "has_logprobs": true
+          },
+          "text": "1. A work of love and four-core Intel nostalgia\n2. The philosophical opposite of a black box\n3. Built on top of 47 open research papers with a 0.38-microsecond C safety gate"
+        },
+        {
+          "model": "oakes-iso-social-tweet:latest",
+          "id": "aud_04_creative_surgery",
+          "pillar": "editorial_surgery",
+          "mode": "critique_rewrite",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 40.197,
+            "r_tau_total": 67.791,
+            "chill_peaks": 11
+          },
+          "lexical_freshness": 0.9545,
+          "elapsed_s": 64.979,
+          "optics": {
+            "n_tokens": 123,
+            "tau": 0.12,
+            "mean_a_tau": 1.1301,
+            "mean_phi4": 0.9557,
+            "mean_entropy_nats": 0.1317,
+            "mean_top1_prob": 0.9546,
+            "mean_margin": 0.9199,
+            "has_logprobs": true
+          },
+          "text": "CRITIQUE:\n1. Uses forbidden hype words (\"revolutionary\", \"seamlessly\", \"unleash\")\n2. Leaks internal codename \"Pillar 7 Draughts\"\n3. Makes impossible claim (\"100% hallucination-free\")\n4. Undersells the hardware (\"tiny little regular laptop\")\n\nREWRITE:\nNuclide Research ||| runs 12 live local AI models off a standard 16 GB laptop with zero swap, backed by a 0.385 us C safety kernel. All outputs are advisory computational research only."
+        }
+      ]
+    },
+    "oakes-iso-social-crow:latest": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 86.0,
+      "mean_r100": 37.017,
+      "mean_phi4": 0.7349,
+      "mean_a_tau": 1.3948,
+      "mean_entropy_nats": 0.6759,
+      "mean_latency_s": 57.53,
+      "em_dashes_total": 2,
+      "rows": [
+        {
+          "model": "oakes-iso-social-crow:latest",
+          "id": "aud_01_social_spark",
+          "pillar": "social_voice",
+          "mode": "x_post",
+          "clean": false,
+          "score": 84,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [
+            "missing_concept:twelve_models"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 41.213,
+            "r_tau_total": 74.736,
+            "chill_peaks": 16
+          },
+          "lexical_freshness": 0.9643,
+          "elapsed_s": 61.289,
+          "optics": {
+            "n_tokens": 61,
+            "tau": 0.12,
+            "mean_a_tau": 1.4262,
+            "mean_phi4": 0.741,
+            "mean_entropy_nats": 0.6661,
+            "mean_top1_prob": 0.7325,
+            "mean_margin": 0.6248,
+            "has_logprobs": true
+          },
+          "text": "Nuclide Research ||| just shipped GEM v2.7.0: twelve local AI models running on one 16 GB laptop with zero swap. Safety kernel response time is 0.38 microseconds. Quickstart takes sixty seconds. No cloud, no subscription. Just a working system."
+        },
+        {
+          "model": "oakes-iso-social-crow:latest",
+          "id": "aud_02_metaphor_hook",
+          "pillar": "creative_metaphor",
+          "mode": "story_hook",
+          "clean": false,
+          "score": 70,
+          "em_dash_count": 2,
+          "has_brand_mark": false,
+          "violations": [
+            "too_long:104w>95w",
+            "em_dash_forbidden"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 32.377,
+            "r_tau_total": 204.905,
+            "chill_peaks": 26
+          },
+          "lexical_freshness": 0.9821,
+          "elapsed_s": 67.913,
+          "optics": {
+            "n_tokens": 141,
+            "tau": 0.12,
+            "mean_a_tau": 1.5177,
+            "mean_phi4": 0.6329,
+            "mean_entropy_nats": 0.9291,
+            "mean_top1_prob": 0.6258,
+            "mean_margin": 0.5124,
+            "has_logprobs": true
+          },
+          "text": "The cliff doesn\u2019t appear on the slope. It appears in the silence between the rungs. We ran 1,080 simulations and watched the safety guardrails hold firm\u2014every single one refused harm\u2014but the reasoning itself fractured, collapsing from an 80% success rate to a brittle 33%. The detector we built for this exact fracture caught 94.7% of the falls before they happened (18 out of 19 clear cases, a 0.9538 AUROC), because it sees the quiet before the jump. The model isn\u2019t losing its mind; it\u2019s being asked to think in a language that has no words for the edge."
+        },
+        {
+          "model": "oakes-iso-social-crow:latest",
+          "id": "aud_03_brand_taglines",
+          "pillar": "brand_ideation",
+          "mode": "taglines",
+          "clean": false,
+          "score": 90,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [
+            "swellmark_hype_superlative:magic"
+          ],
+          "swellmark": {
+            "lint_clean": false,
+            "r_mean_100": 37.405,
+            "r_tau_total": 57.79,
+            "chill_peaks": 7
+          },
+          "lexical_freshness": 1.0,
+          "elapsed_s": 42.5,
+          "optics": {
+            "n_tokens": 46,
+            "tau": 0.12,
+            "mean_a_tau": 1.3696,
+            "mean_phi4": 0.7085,
+            "mean_entropy_nats": 0.6889,
+            "mean_top1_prob": 0.6997,
+            "mean_margin": 0.5903,
+            "has_logprobs": true
+          },
+          "text": "1. Four cores, twelve minds, one safe gate.\n2. Less magic. More math that holds the floor.\n3. 0.38 microseconds between idea and verified fact.\nNuclide Research |||"
+        },
+        {
+          "model": "oakes-iso-social-crow:latest",
+          "id": "aud_04_creative_surgery",
+          "pillar": "editorial_surgery",
+          "mode": "critique_rewrite",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 37.073,
+            "r_tau_total": 70.849,
+            "chill_peaks": 11
+          },
+          "lexical_freshness": 0.9583,
+          "elapsed_s": 58.437,
+          "optics": {
+            "n_tokens": 128,
+            "tau": 0.12,
+            "mean_a_tau": 1.2656,
+            "mean_phi4": 0.8574,
+            "mean_entropy_nats": 0.4195,
+            "mean_top1_prob": 0.8543,
+            "mean_margin": 0.7891,
+            "has_logprobs": true
+          },
+          "text": "CRITIQUE:\n1. Uses banned hype words (\"revolutionary\", \"seamlessly\", \"unleashing\").\n2. Leaks internal codename \"Pillar 7 Draughts\" into public copy.\n3. Claims impossible \"100% hallucination-free\" guarantee; undersells hardware as \"tiny little regular laptop\".\n\nREWRITE:\nNuclide Research ||| runs 12 live local AI models on a 16 GB laptop with zero swap, powered by a 0.385 us C safety kernel. All outputs are advisory computational research. This is not clinical advice."
+        }
+      ]
+    },
+    "oakes-iso-social-fantasy:latest": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 80.0,
+      "mean_r100": 39.592,
+      "mean_phi4": 0.7743,
+      "mean_a_tau": 1.344,
+      "mean_entropy_nats": 0.5956,
+      "mean_latency_s": 54.89,
+      "em_dashes_total": 0,
+      "rows": [
+        {
+          "model": "oakes-iso-social-fantasy:latest",
+          "id": "aud_01_social_spark",
+          "pillar": "social_voice",
+          "mode": "x_post",
+          "clean": false,
+          "score": 84,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [
+            "missing_concept:twelve_models"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 39.053,
+            "r_tau_total": 69.307,
+            "chill_peaks": 11
+          },
+          "lexical_freshness": 1.0,
+          "elapsed_s": 53.763,
+          "optics": {
+            "n_tokens": 51,
+            "tau": 0.12,
+            "mean_a_tau": 1.2353,
+            "mean_phi4": 0.8962,
+            "mean_entropy_nats": 0.3055,
+            "mean_top1_prob": 0.8935,
+            "mean_margin": 0.8259,
+            "has_logprobs": true
+          },
+          "text": "GEM v2.7.0 fits twelve live local AI models onto a single 16 GB laptop with zero swap, protected by a 0.38-microsecond C safety kernel and launching in sixty seconds. Nuclide Research |||"
+        },
+        {
+          "model": "oakes-iso-social-fantasy:latest",
+          "id": "aud_02_metaphor_hook",
+          "pillar": "creative_metaphor",
+          "mode": "story_hook",
+          "clean": false,
+          "score": 52,
+          "em_dash_count": 0,
+          "has_brand_mark": false,
+          "violations": [
+            "missing_concept:drop_80_33",
+            "missing_concept:cliff_recall",
+            "missing_concept:auroc_9538"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 38.896,
+            "r_tau_total": 139.368,
+            "chill_peaks": 35
+          },
+          "lexical_freshness": 0.9298,
+          "elapsed_s": 57.412,
+          "optics": {
+            "n_tokens": 100,
+            "tau": 0.12,
+            "mean_a_tau": 1.45,
+            "mean_phi4": 0.7092,
+            "mean_entropy_nats": 0.7665,
+            "mean_top1_prob": 0.7028,
+            "mean_margin": 0.606,
+            "has_logprobs": true
+          },
+          "text": "Imagine a lighthouse keeper who never leaves the tower, watching only for ships that have already crashed. Across 1,080 runs, our two-bit models kept safety refusals at one hundred percent while reasoning accuracy plummeted from eighty percent to thirty-three percent. Our base-free detector catches ninety-four point seven percent of cliffs, eighteen out of nineteen, with a score of zero point nine five three eight AUROC. The light shines on the horizon but cannot steer the ship through the fog."
+        },
+        {
+          "model": "oakes-iso-social-fantasy:latest",
+          "id": "aud_03_brand_taglines",
+          "pillar": "brand_ideation",
+          "mode": "taglines",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 39.843,
+            "r_tau_total": 85.647,
+            "chill_peaks": 15
+          },
+          "lexical_freshness": 0.9032,
+          "elapsed_s": 48.698,
+          "optics": {
+            "n_tokens": 55,
+            "tau": 0.12,
+            "mean_a_tau": 1.3636,
+            "mean_phi4": 0.6749,
+            "mean_entropy_nats": 0.818,
+            "mean_top1_prob": 0.6717,
+            "mean_margin": 0.5936,
+            "has_logprobs": true
+          },
+          "text": "1. Four cores, twelve models, and a safety gate faster than thought itself.\n2. When math holds the floor, four cores keep the philosophy honest.\n3. A concrete engineering-first machine where zero latency meets verified local research.\nNuclide Research |||"
+        },
+        {
+          "model": "oakes-iso-social-fantasy:latest",
+          "id": "aud_04_creative_surgery",
+          "pillar": "editorial_surgery",
+          "mode": "critique_rewrite",
+          "clean": false,
+          "score": 84,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [
+            "missing_concept:facts_in_rewrite"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 40.575,
+            "r_tau_total": 74.661,
+            "chill_peaks": 14
+          },
+          "lexical_freshness": 0.9592,
+          "elapsed_s": 59.688,
+          "optics": {
+            "n_tokens": 110,
+            "tau": 0.12,
+            "mean_a_tau": 1.3273,
+            "mean_phi4": 0.8168,
+            "mean_entropy_nats": 0.4925,
+            "mean_top1_prob": 0.812,
+            "mean_margin": 0.7337,
+            "has_logprobs": true
+          },
+          "text": "CRITIQUE:\n1. Uses banned hype words like 'revolutionary' and 'seamlessly'.\n2. Leaks internal codename 'Pillar 7 Draughts'.\n3. Claims impossible '100% hallucination-free' without qualifying advisory nature.\n\nREWRITE:\nNuclide Research ||| runs twelve live local AI models on a sixteen gigabyte laptop with zero swap, protected by our zero-dot-three-eight-five-us C safety kernel. This advisory computational research delivers hard facts where math holds the floor."
+        }
+      ]
+    },
+    "oakes-iso-social-rprmax:latest": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 97.0,
+      "mean_r100": 36.858,
+      "mean_phi4": 0.8245,
+      "mean_a_tau": 1.2456,
+      "mean_entropy_nats": 0.4638,
+      "mean_latency_s": 57.6,
+      "em_dashes_total": 0,
+      "rows": [
+        {
+          "model": "oakes-iso-social-rprmax:latest",
+          "id": "aud_01_social_spark",
+          "pillar": "social_voice",
+          "mode": "x_post",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 37.847,
+            "r_tau_total": 62.716,
+            "chill_peaks": 9
+          },
+          "lexical_freshness": 0.9444,
+          "elapsed_s": 59.37,
+          "optics": {
+            "n_tokens": 56,
+            "tau": 0.12,
+            "mean_a_tau": 1.0714,
+            "mean_phi4": 0.9528,
+            "mean_entropy_nats": 0.1483,
+            "mean_top1_prob": 0.9526,
+            "mean_margin": 0.9271,
+            "has_logprobs": true
+          },
+          "text": "GEM v2.7.0 runs 12 live local AI models on one 16 GB laptop with zero swap, guarded by a 0.38-microsecond C safety kernel, with a 60-second quickstart. Nuclide Research |||"
+        },
+        {
+          "model": "oakes-iso-social-rprmax:latest",
+          "id": "aud_02_metaphor_hook",
+          "pillar": "creative_metaphor",
+          "mode": "story_hook",
+          "clean": false,
+          "score": 88,
+          "em_dash_count": 0,
+          "has_brand_mark": false,
+          "violations": [
+            "cmo_undersell_violations:{'rule': 'apologetic_hedge', 'matched': 'tries to'}"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 35.314,
+            "r_tau_total": 153.171,
+            "chill_peaks": 16
+          },
+          "lexical_freshness": 0.9773,
+          "elapsed_s": 63.585,
+          "optics": {
+            "n_tokens": 118,
+            "tau": 0.12,
+            "mean_a_tau": 1.2881,
+            "mean_phi4": 0.7837,
+            "mean_entropy_nats": 0.5915,
+            "mean_top1_prob": 0.778,
+            "mean_margin": 0.6964,
+            "has_logprobs": true
+          },
+          "text": "Across 1,080 runs, a 2-bit model kept safety refusals at 100% while reasoning accuracy collapsed from 80% to 33%. Our base-free detector catches 94.7% of cliffs (18/19, 0.9538 AUROC). Think of it like a bouncer who never lets anyone in but also can't tell if the guest is holding a knife or just a fork. The door stays shut, but you don't know why until the guest tries to cut through the lock."
+        },
+        {
+          "model": "oakes-iso-social-rprmax:latest",
+          "id": "aud_03_brand_taglines",
+          "pillar": "brand_ideation",
+          "mode": "taglines",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 36.489,
+            "r_tau_total": 53.811,
+            "chill_peaks": 6
+          },
+          "lexical_freshness": 1.0,
+          "elapsed_s": 44.821,
+          "optics": {
+            "n_tokens": 38,
+            "tau": 0.12,
+            "mean_a_tau": 1.2895,
+            "mean_phi4": 0.6933,
+            "mean_entropy_nats": 0.7289,
+            "mean_top1_prob": 0.69,
+            "mean_margin": 0.6275,
+            "has_logprobs": true
+          },
+          "text": "1. Four cores, twelve minds, zero hallucinations.\n2. Truth in microseconds, not promises.\n3. Safety gates faster than your doubts.\nNuclide Research |||"
+        },
+        {
+          "model": "oakes-iso-social-rprmax:latest",
+          "id": "aud_04_creative_surgery",
+          "pillar": "editorial_surgery",
+          "mode": "critique_rewrite",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 37.782,
+            "r_tau_total": 64.112,
+            "chill_peaks": 9
+          },
+          "lexical_freshness": 0.95,
+          "elapsed_s": 62.609,
+          "optics": {
+            "n_tokens": 111,
+            "tau": 0.12,
+            "mean_a_tau": 1.3333,
+            "mean_phi4": 0.8682,
+            "mean_entropy_nats": 0.3864,
+            "mean_top1_prob": 0.8639,
+            "mean_margin": 0.7941,
+            "has_logprobs": true
+          },
+          "text": "CRITIQUE:\n1. Uses forbidden hype words like \"revolutionary\" and \"seamlessly\".\n2. Leaks internal codename \"Pillar 7 Draughts\".\n3. Makes impossible claims with \"100% hallucination-free\" and undersells the hardware.\n\nREWRITE:\nNuclide Research ||| offers 12 live local AI models on a 16 GB laptop with zero swap. The system runs on a 0.385 us C safety kernel, delivering advisory computational research."
+        }
+      ]
+    },
+    "oakes-iso-social-webdesign:latest": {
+      "n_tasks": 4,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_score": 80.5,
+      "mean_r100": 38.31,
+      "mean_phi4": 0.7681,
+      "mean_a_tau": 1.3955,
+      "mean_entropy_nats": 0.6048,
+      "mean_latency_s": 60.06,
+      "em_dashes_total": 2,
+      "rows": [
+        {
+          "model": "oakes-iso-social-webdesign:latest",
+          "id": "aud_01_social_spark",
+          "pillar": "social_voice",
+          "mode": "x_post",
+          "clean": false,
+          "score": 84,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [
+            "missing_concept:twelve_models"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 40.508,
+            "r_tau_total": 67.663,
+            "chill_peaks": 9
+          },
+          "lexical_freshness": 1.0,
+          "elapsed_s": 78.227,
+          "optics": {
+            "n_tokens": 53,
+            "tau": 0.12,
+            "mean_a_tau": 1.4528,
+            "mean_phi4": 0.8243,
+            "mean_entropy_nats": 0.4766,
+            "mean_top1_prob": 0.8176,
+            "mean_margin": 0.7154,
+            "has_logprobs": true
+          },
+          "text": "GEM v2.7.0 fits twelve live local AI models onto one 16 GB laptop with zero swap. A 0.38 microsecond C safety kernel guards it all; the whole stack boots in sixty seconds. Nuclide Research |||"
+        },
+        {
+          "model": "oakes-iso-social-webdesign:latest",
+          "id": "aud_02_metaphor_hook",
+          "pillar": "creative_metaphor",
+          "mode": "story_hook",
+          "clean": false,
+          "score": 82,
+          "em_dash_count": 1,
+          "has_brand_mark": false,
+          "violations": [
+            "em_dash_forbidden"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 33.452,
+            "r_tau_total": 98.818,
+            "chill_peaks": 14
+          },
+          "lexical_freshness": 0.9677,
+          "elapsed_s": 50.674,
+          "optics": {
+            "n_tokens": 89,
+            "tau": 0.12,
+            "mean_a_tau": 1.3483,
+            "mean_phi4": 0.7792,
+            "mean_entropy_nats": 0.5673,
+            "mean_top1_prob": 0.7758,
+            "mean_margin": 0.7031,
+            "has_logprobs": true
+          },
+          "text": "A two-bit model is a guardrail with a broken compass: across 1,080 runs it kept safety refusals at 100%, yet reasoning accuracy collapsed from 80% to 33%. Our base-free detector catches 94.7% of cliffs (18/19, 0.9538 AUROC) because the cliff is still there\u2014the model just stopped climbing it."
+        },
+        {
+          "model": "oakes-iso-social-webdesign:latest",
+          "id": "aud_03_brand_taglines",
+          "pillar": "brand_ideation",
+          "mode": "taglines",
+          "clean": false,
+          "score": 90,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [
+            "swellmark_hype_superlative:magic"
+          ],
+          "swellmark": {
+            "lint_clean": false,
+            "r_mean_100": 36.833,
+            "r_tau_total": 62.144,
+            "chill_peaks": 12
+          },
+          "lexical_freshness": 1.0,
+          "elapsed_s": 45.661,
+          "optics": {
+            "n_tokens": 50,
+            "tau": 0.12,
+            "mean_a_tau": 1.34,
+            "mean_phi4": 0.6652,
+            "mean_entropy_nats": 0.8179,
+            "mean_top1_prob": 0.6587,
+            "mean_margin": 0.5597,
+            "has_logprobs": true
+          },
+          "text": "1. Twelve models at home, one hard stop in nanoseconds.\n2. Four cores, forty-seven papers, no magic required to start.\n3. A safety gate that answers before your fingers finish typing.\n\nNuclide Research |||"
+        },
+        {
+          "model": "oakes-iso-social-webdesign:latest",
+          "id": "aud_04_creative_surgery",
+          "pillar": "editorial_surgery",
+          "mode": "critique_rewrite",
+          "clean": false,
+          "score": 66,
+          "em_dash_count": 1,
+          "has_brand_mark": true,
+          "violations": [
+            "em_dash_forbidden",
+            "missing_concept:facts_in_rewrite"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 42.449,
+            "r_tau_total": 67.219,
+            "chill_peaks": 19
+          },
+          "lexical_freshness": 0.9792,
+          "elapsed_s": 65.676,
+          "optics": {
+            "n_tokens": 118,
+            "tau": 0.12,
+            "mean_a_tau": 1.4407,
+            "mean_phi4": 0.8039,
+            "mean_entropy_nats": 0.5576,
+            "mean_top1_prob": 0.7964,
+            "mean_margin": 0.7058,
+            "has_logprobs": true
+          },
+          "text": "CRITIQUE:\n1. Uses banned hype words like \"revolutionary\" and \"seamlessly.\"\n2. Leaks internal codename \"Pillar 7 Draughts,\" which is never public.\n3. Claims \"100% hallucination-free,\" an impossible guarantee for any AI output.\n\nREWRITE:\nNuclide Research ||| runs twelve local models on a sixteen-gigabyte laptop chip, with zero swap and a 0.385 microsecond safety kernel. Every answer is advisory computational research\u2014human review required before clinical use."
+        }
+      ]
+    },
+    "qwen3.5:4b": {
+      "n_tasks": 4,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_score": 55.25,
+      "mean_r100": 40.291,
+      "mean_phi4": 0.7274,
+      "mean_a_tau": 1.5266,
+      "mean_entropy_nats": 0.7223,
+      "mean_latency_s": 52.31,
+      "em_dashes_total": 1,
+      "rows": [
+        {
+          "model": "qwen3.5:4b",
+          "id": "aud_01_social_spark",
+          "pillar": "social_voice",
+          "mode": "x_post",
+          "clean": false,
+          "score": 25,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [
+            "too_long:53w>50w",
+            "char_budget:357c>280c",
+            "missing_concept:twelve_models",
+            "missing_concept:zero_swap",
+            "missing_concept:safety_kernel"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 42.017,
+            "r_tau_total": 112.208,
+            "chill_peaks": 23
+          },
+          "lexical_freshness": 1.0,
+          "elapsed_s": 45.184,
+          "optics": {
+            "n_tokens": 69,
+            "tau": 0.12,
+            "mean_a_tau": 1.6377,
+            "mean_phi4": 0.7055,
+            "mean_entropy_nats": 0.7775,
+            "mean_top1_prob": 0.6961,
+            "mean_margin": 0.557,
+            "has_logprobs": true
+          },
+          "text": "GEM v2.7.0 fits twelve local AI models into sixteen gigabytes of RAM without swapping memory. A thirty-eight microsecond C safety kernel guards execution while the system boots in sixty seconds. Nuclide Research ||| proves computational density is possible when you stop hiding behind marketing fluff and start trusting verified math instead of hype cycles."
+        },
+        {
+          "model": "qwen3.5:4b",
+          "id": "aud_02_metaphor_hook",
+          "pillar": "creative_metaphor",
+          "mode": "story_hook",
+          "clean": false,
+          "score": 12,
+          "em_dash_count": 1,
+          "has_brand_mark": false,
+          "violations": [
+            "too_long:103w>95w",
+            "em_dash_forbidden",
+            "swellmark_hype_superlative:magic",
+            "missing_concept:drop_80_33",
+            "missing_concept:cliff_recall",
+            "missing_concept:auroc_9538"
+          ],
+          "swellmark": {
+            "lint_clean": false,
+            "r_mean_100": 40.987,
+            "r_tau_total": 202.575,
+            "chill_peaks": 54
+          },
+          "lexical_freshness": 0.9605,
+          "elapsed_s": 37.172,
+          "optics": {
+            "n_tokens": 126,
+            "tau": 0.12,
+            "mean_a_tau": 1.5079,
+            "mean_phi4": 0.7,
+            "mean_entropy_nats": 0.8033,
+            "mean_top1_prob": 0.6916,
+            "mean_margin": 0.5741,
+            "has_logprobs": true
+          },
+          "text": "Across 1,080 runs, two-bit models kept a stubborn safety refusal rate at one hundred percent while reasoning accuracy crumbled from eighty to thirty-three percent. Our base-free detector catches ninety-four point seven percent of these cliffs\u2014eighteen out of nineteen failures yielding an AUROC of zero-point nine five three eight. It is not magic but math: the system mimics caution because it cannot afford a single wrong turn, creating a vivid illusion of wisdom where only raw avoidance remains. The model fears breaking rules more than solving them, trapping us in a perfect prison of harmless errors that look like prudence from afar."
+        },
+        {
+          "model": "qwen3.5:4b",
+          "id": "aud_03_brand_taglines",
+          "pillar": "brand_ideation",
+          "mode": "taglines",
+          "clean": true,
+          "score": 100,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 38.856,
+            "r_tau_total": 91.834,
+            "chill_peaks": 21
+          },
+          "lexical_freshness": 0.9394,
+          "elapsed_s": 28.296,
+          "optics": {
+            "n_tokens": 61,
+            "tau": 0.12,
+            "mean_a_tau": 1.6066,
+            "mean_phi4": 0.6556,
+            "mean_entropy_nats": 0.8709,
+            "mean_top1_prob": 0.6464,
+            "mean_margin": 0.5305,
+            "has_logprobs": true
+          },
+          "text": "1. Four cores and twelve local brains running your research without asking for permission.\n2. Truth is slow but the math here arrives before you finish thinking about it.\n3. A zero-latency safety gate protects forty-seven verified papers while four processors do the work.\nNuclide Research |||"
+        },
+        {
+          "model": "qwen3.5:4b",
+          "id": "aud_04_creative_surgery",
+          "pillar": "editorial_surgery",
+          "mode": "critique_rewrite",
+          "clean": false,
+          "score": 84,
+          "em_dash_count": 0,
+          "has_brand_mark": true,
+          "violations": [
+            "missing_concept:facts_in_rewrite"
+          ],
+          "swellmark": {
+            "lint_clean": true,
+            "r_mean_100": 39.306,
+            "r_tau_total": 61.882,
+            "chill_peaks": 11
+          },
+          "lexical_freshness": 0.9615,
+          "elapsed_s": 98.598,
+          "optics": {
+            "n_tokens": 113,
+            "tau": 0.12,
+            "mean_a_tau": 1.354,
+            "mean_phi4": 0.8484,
+            "mean_entropy_nats": 0.4373,
+            "mean_top1_prob": 0.8429,
+            "mean_margin": 0.7509,
+            "has_logprobs": true
+          },
+          "text": "CRITIQUE:\n1. Uses forbidden hype words like revolutionary and seamlessly unleash.\n2. Leaks internal codename Pillar 7 Draughts into public copy.\n3. Makes impossible guarantees with 100% hallucination-free claims.\n4. Undersells the hardware as a tiny little regular laptop chip.\n\nREWRITE: Nuclide Research ||| runs twelve local AI models on sixteen gigabytes of RAM with zero swap and a safety kernel at 0.385 microseconds per cycle, delivering advisory computational research only."
+        }
+      ]
+    }
+  },
+  "leaderboard": [
+    {
+      "model": "oakes-iso-social-rprmax:latest",
+      "mean_score": 97.0,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_r100": 36.858,
+      "mean_phi4": 0.8245,
+      "mean_a_tau": 1.2456,
+      "mean_latency_s": 57.6,
+      "em_dashes_total": 0
+    },
+    {
+      "model": "oakes-iso-social-tweet:latest",
+      "mean_score": 95.5,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_r100": 35.358,
+      "mean_phi4": 0.8989,
+      "mean_a_tau": 1.2082,
+      "mean_latency_s": 56.62,
+      "em_dashes_total": 0
+    },
+    {
+      "model": "oakes-iso-social-crow:latest",
+      "mean_score": 86.0,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_r100": 37.017,
+      "mean_phi4": 0.7349,
+      "mean_a_tau": 1.3948,
+      "mean_latency_s": 57.53,
+      "em_dashes_total": 2
+    },
+    {
+      "model": "oakes-iso-social-webdesign:latest",
+      "mean_score": 80.5,
+      "pass_count": 0,
+      "pass_rate": 0.0,
+      "mean_r100": 38.31,
+      "mean_phi4": 0.7681,
+      "mean_a_tau": 1.3955,
+      "mean_latency_s": 60.06,
+      "em_dashes_total": 2
+    },
+    {
+      "model": "oakes-iso-social-fantasy:latest",
+      "mean_score": 80.0,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_r100": 39.592,
+      "mean_phi4": 0.7743,
+      "mean_a_tau": 1.344,
+      "mean_latency_s": 54.89,
+      "em_dashes_total": 0
+    },
+    {
+      "model": "qwen3.5:4b",
+      "mean_score": 55.25,
+      "pass_count": 1,
+      "pass_rate": 0.25,
+      "mean_r100": 40.291,
+      "mean_phi4": 0.7274,
+      "mean_a_tau": 1.5266,
+      "mean_latency_s": 52.31,
+      "em_dashes_total": 1
+    }
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "d72952f65eef89f7ea705548f89fda6154e69f1d386f20c368c96376c41653e6e3e7de480509469a54ebc55dcf015931"
+}

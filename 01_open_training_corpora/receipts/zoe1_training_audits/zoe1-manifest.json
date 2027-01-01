@@ -1,0 +1,137 @@
+{
+  "adapter_count": 5,
+  "adapters": [
+    {
+      "all_f16": true,
+      "alpha": 16.0,
+      "architecture": "qwen2",
+      "file_sha384": "016b5c6efcb3c75657c232cdb295867eb61e24247210d6b2db56339b5ac4eebc54d721c674b6c09a74e0a37478dbbe0e",
+      "file_size_bytes": 726432,
+      "filename": "zoe1_lora_zoe_core_f16.gguf",
+      "general_type": "adapter",
+      "has_zoe_metadata": true,
+      "id": "zoe_core",
+      "pair_count": 32,
+      "ranks": [
+        8
+      ],
+      "rel_path": "loras/qwen25_05b/zoe1_lora_zoe_core_f16.gguf",
+      "tensor_count": 64,
+      "zero_chat_template": true
+    },
+    {
+      "all_f16": true,
+      "alpha": 16.0,
+      "architecture": "qwen2",
+      "file_sha384": "b7a0ef0c34f71ff6cb509dace0a553ca53deadff59a695f7d6bb0526597768e4d727135f48f0a397a5dc762bbee12050",
+      "file_size_bytes": 726432,
+      "filename": "zoe1_lora_tool_router_f16.gguf",
+      "general_type": "adapter",
+      "has_zoe_metadata": true,
+      "id": "tool_router",
+      "pair_count": 32,
+      "ranks": [
+        8
+      ],
+      "rel_path": "loras/qwen25_05b/zoe1_lora_tool_router_f16.gguf",
+      "tensor_count": 64,
+      "zero_chat_template": true
+    },
+    {
+      "all_f16": true,
+      "alpha": 16.0,
+      "architecture": "qwen2",
+      "file_sha384": "c04012557745abf2a8f84c9310b8825eed28c667d0347a80673e22a79b8e3ff2b52bdabaccb9424cf8ec900777ee701f",
+      "file_size_bytes": 726432,
+      "filename": "zoe1_lora_9sisters_f16.gguf",
+      "general_type": "adapter",
+      "has_zoe_metadata": true,
+      "id": "9sisters",
+      "pair_count": 32,
+      "ranks": [
+        8
+      ],
+      "rel_path": "loras/qwen25_05b/zoe1_lora_9sisters_f16.gguf",
+      "tensor_count": 64,
+      "zero_chat_template": true
+    },
+    {
+      "all_f16": true,
+      "alpha": 16.0,
+      "architecture": "qwen2",
+      "file_sha384": "06ccd8e36d25815f4541e3a2b218d4dbf778a7923acf0c723c002a666075b224cfd1d538d4b1ef2338d83bba4f31120c",
+      "file_size_bytes": 726432,
+      "filename": "zoe1_lora_swellmark_f16.gguf",
+      "general_type": "adapter",
+      "has_zoe_metadata": true,
+      "id": "swellmark",
+      "pair_count": 32,
+      "ranks": [
+        8
+      ],
+      "rel_path": "loras/qwen25_05b/zoe1_lora_swellmark_f16.gguf",
+      "tensor_count": 64,
+      "zero_chat_template": true
+    },
+    {
+      "all_f16": true,
+      "alpha": 16.0,
+      "architecture": "qwen2",
+      "file_sha384": "168ce4711ae38dd013a41b4773f2a244fd914af9b2c4a03ab99cb8e56f9cd9b52bc470fc08d6744576dc037f76a7180e",
+      "file_size_bytes": 726432,
+      "filename": "zoe1_lora_lumen_voice_f16.gguf",
+      "general_type": "adapter",
+      "has_zoe_metadata": true,
+      "id": "lumen_voice",
+      "pair_count": 32,
+      "ranks": [
+        8
+      ],
+      "rel_path": "loras/qwen25_05b/zoe1_lora_lumen_voice_f16.gguf",
+      "tensor_count": 64,
+      "zero_chat_template": true
+    }
+  ],
+  "all_adapters_f16_verified": true,
+  "backbone_model": "gemma4:e4b",
+  "bundle_dir": "/home/cowboy/.local/share/zoe1",
+  "bundle_sha384": "ece7dbb5a14710215b185501c446c2948c92f984dbd71d8ce3993b8df2c7aabb2768adae7a04d6f840c64c27bfeee864",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "l5_agi_qualified": false,
+    "operational_metacognition_verified": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe1-model-bundle/v3.0",
+  "embed_receipt": null,
+  "epistemic_firewall": "measurement != evidence != belief update != action",
+  "gemma4_e4b_recipe_sha384": "a07812ef1d6e45f4c48c69d59345e79ff3680ec2fb5137ff3f643b445d1b4f3b7d85dfdbd3c6102b442b85aa0c7cef16",
+  "lora_subdir": "qwen25_05b",
+  "packaging_mode": "hot_swappable_f16_lora_bank",
+  "runtime_manifest_sha384": "7d1ddc6ba307c514de38ddd8d99932172cc4c5602fe48169e802409f76398389e098339608822a1eb1820dcaa91a7e53",
+  "sealed_utc": "2026-12-27T03:31:18.406989+00:00",
+  "ties_f14_verification": {
+    "f14_erasure_detected": true,
+    "f16_cos_retention": 0.999938,
+    "q4_0_cos_retention": 0.060857,
+    "ties_density": 0.5,
+    "ties_n_models": 5,
+    "ties_nonzero_fraction": 0.966858
+  },
+  "voice_genome_present": true,
+  "voice_genome_sha384": "a9dab4b1ac150b6413e850b6de02fac0aa2bd4c55ac4d072c366c386bc367059773e1e23a36ccddbc479f5a185e01c43",
+  "voice_genome_summary": {
+    "active_body_voice": "zoe1-body",
+    "active_neural_voice": "zoe1-neural",
+    "contract": "zoe1-voice-self-design/v1.0",
+    "file_sha384": "a9dab4b1ac150b6413e850b6de02fac0aa2bd4c55ac4d072c366c386bc367059773e1e23a36ccddbc479f5a185e01c43",
+    "file_size_bytes": 7179,
+    "gemma4a_score_10": 9.0,
+    "human_recordings_used": 0,
+    "impersonates_person": false
+  }
+}

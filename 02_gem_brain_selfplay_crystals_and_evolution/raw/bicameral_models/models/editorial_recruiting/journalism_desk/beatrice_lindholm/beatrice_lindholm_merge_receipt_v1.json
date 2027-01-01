@@ -1,0 +1,60 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-28T11:37:19Z",
+  "method": "riemannian_karcher_slerp",
+  "architecture": "gemma2",
+  "n_isotopes": 4,
+  "isotopes": [
+    {
+      "name": "gemma2_it_anchor",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/isotopes/gemma-2-2b-it-Q8_0.gguf",
+      "weight": 0.2185,
+      "mean_cos_to_merged": 0.999949
+    },
+    {
+      "name": "gemma2_opus_prose",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/isotopes/Gemma-2-2B-Opus-Instruct.Q8_0.gguf",
+      "weight": 0.2581,
+      "mean_cos_to_merged": 0.999838
+    },
+    {
+      "name": "gemma2_mergebench_math",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/isotopes/MergeBench-gemma-2-2b-it_math-Q8_0.gguf",
+      "weight": 0.2753,
+      "mean_cos_to_merged": 0.999837
+    },
+    {
+      "name": "gemma2_tergel_math",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/isotopes/tergel-gemma-2-2b-it-math-fs-gpt4o-bon-Q8_0.gguf",
+      "weight": 0.2481,
+      "mean_cos_to_merged": 0.999939
+    }
+  ],
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/beatrice-brain-gemma2-2b-Q8_0.gguf",
+  "out_bytes": 2784495456,
+  "out_sha384": "a291aad4bb358d995db1ad70726d14c131f50afd33cd4c5ec6bcde479d4f5552420a3a9c2c8dbbbd4fb78e0495386215",
+  "total_tensors": 288,
+  "merged_tensors": 288,
+  "passthrough_tensors": 0,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_rms_ratio": 1.000087,
+  "elapsed_s": 335.93,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "51c514f8937e96c3a69d5f543ec1b7b00d21ead32b2def49bc2902dda16df1e66a48644b980150b834835a9a7f97851c",
+  "brain_q8_sha384": "a291aad4bb358d995db1ad70726d14c131f50afd33cd4c5ec6bcde479d4f5552420a3a9c2c8dbbbd4fb78e0495386215",
+  "brain_q4_sha384": "6adb2de78449b7e454ec1658115c73069bfc3dfffe4439bc718db0418fa21f7bb5b806185e10d8919622d14558437e05",
+  "brain_q8_bytes": 2784495456,
+  "brain_q4_bytes": 1708582752
+}

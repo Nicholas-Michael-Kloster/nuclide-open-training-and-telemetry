@@ -1,0 +1,45 @@
+{
+  "contract": "gem-explain-anything/v1",
+  "timestamp_unix": 1798623199.983,
+  "display_name": "Immutable Record Inspector (SHA-384)",
+  "attr_name": "",
+  "widget_class": "Label",
+  "selected_text": "",
+  "visible_text": "Inference & Gate Decision",
+  "tooltip_text": "",
+  "ancestor_trail": [
+    "Inference & Gate Decision",
+    "bp_record_inspector",
+    "bp_json_slot",
+    "bp_bottom_hpaned",
+    "bp_inspector_box"
+  ],
+  "ancestor_attrs": [
+    "bp_record_inspector",
+    "bp_json_slot",
+    "bp_bottom_hpaned",
+    "bp_inspector_box"
+  ],
+  "active_tab": "live",
+  "active_right_tab": "",
+  "session_id": "hf-safety-attestation-e036",
+  "event_count": 9305,
+  "event_row": {},
+  "sunburst_wedge": {},
+  "glossary_title": "Immutable Record Inspector (SHA-384)",
+  "glossary_summary": "Structured view of the exact fields hashed into the session's SHA-384 event chain, including model, probe, distributional metrics, gate action, and cryptographic digest.",
+  "glossary_source": "src/caustic/burp_inspector.py (AccordionInspector)",
+  "redacted_secret_hits": 0,
+  "redacted_secret_patterns": [],
+  "safety_invariants": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "redacted": true,
+    "external_actions": 0
+  }
+}

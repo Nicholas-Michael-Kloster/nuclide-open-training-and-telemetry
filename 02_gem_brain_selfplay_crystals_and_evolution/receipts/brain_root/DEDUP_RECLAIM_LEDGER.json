@@ -1,0 +1,532 @@
+{
+  "contract": "nuclide-cpm-mpm-compress/v2.0",
+  "operation": "dedup_reclaim",
+  "apply": true,
+  "generated_utc": "2026-12-31T07:28:16.464277+00:00",
+  "elapsed_sec": 567.025,
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "candidate_count": 50,
+  "processed_count": 50,
+  "skipped_count": 0,
+  "reclaimed_logical_bytes": 135452118912,
+  "reclaimed_logical_human": "126.15 GiB",
+  "disk_free_before_bytes": 2136178688,
+  "disk_free_before_human": "1.99 GiB",
+  "disk_free_after_bytes": 133573787648,
+  "disk_free_after_human": "124.40 GiB",
+  "disk_free_delta_bytes": 131437608960,
+  "disk_free_delta_human": "122.41 GiB",
+  "actions": [
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/marketing/marketing-voice-9b-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-4f917e109eaa19d901b8e437d31261e0d52522b80f2efbac1f89224f9b3b394c",
+      "size_bytes": 9786057536,
+      "size_human": "9.11 GiB",
+      "sha256": "4f917e109eaa19d901b8e437d31261e0d52522b80f2efbac1f89224f9b3b394c",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-4f917e109eaa19d901b8e437d31261e0d52522b80f2efbac1f89224f9b3b394c' '/home/cowboy/.local/share/gem-bicameral-os/models/marketing/marketing-voice-9b-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/foundation-sec-1.1-8b-instruct-q4_k_m.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-5813d725b38f0da1eac34486e44b70b0f728c2e2881c96873def69e76f8421ed",
+      "size_bytes": 4920780160,
+      "size_human": "4.58 GiB",
+      "sha256": "5813d725b38f0da1eac34486e44b70b0f728c2e2881c96873def69e76f8421ed",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-5813d725b38f0da1eac34486e44b70b0f728c2e2881c96873def69e76f8421ed' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/foundation-sec-1.1-8b-instruct-q4_k_m.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.cache/huggingface/hub/blobs/d8/d8b3de658dd56ef452640476151daff8debba7c9e70879d69fb9f1f819e08ac6",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-0db2ae2ec7f48fda475dcccfc0abc56d9dbf81f81f23d550b0bfba9b29990bc9",
+      "size_bytes": 4482403648,
+      "size_human": "4.17 GiB",
+      "sha256": "0db2ae2ec7f48fda475dcccfc0abc56d9dbf81f81f23d550b0bfba9b29990bc9",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-0db2ae2ec7f48fda475dcccfc0abc56d9dbf81f81f23d550b0bfba9b29990bc9' '/home/cowboy/.cache/huggingface/hub/blobs/d8/d8b3de658dd56ef452640476151daff8debba7c9e70879d69fb9f1f819e08ac6'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "size_bytes": 4482403648,
+      "size_human": "4.17 GiB",
+      "sha256": "46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-46db7e44e669f1245e75890bf509ab27c646bbdbf21179308644505b8e4ba44d' '/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/oakes-social-qwen35-4b-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-1d2a5ac7f4472cfabc709a2d11c11bbe4b02515df09fb27c4792077635d92411",
+      "size_bytes": 4482403648,
+      "size_human": "4.17 GiB",
+      "sha256": "1d2a5ac7f4472cfabc709a2d11c11bbe4b02515df09fb27c4792077635d92411",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-1d2a5ac7f4472cfabc709a2d11c11bbe4b02515df09fb27c4792077635d92411' '/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/oakes-social-qwen35-4b-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.cache/huggingface/hub/blobs/5b/5bc7eb31aea0b8e49f309de71be38ebfcdffceea5b2878e5d92f5d6834baef51",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-76156e787dfbc04dd948b20dbebe423d387a0d4bd4629274e14c93097b8cc677",
+      "size_bytes": 4482403040,
+      "size_human": "4.17 GiB",
+      "sha256": "76156e787dfbc04dd948b20dbebe423d387a0d4bd4629274e14c93097b8cc677",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-76156e787dfbc04dd948b20dbebe423d387a0d4bd4629274e14c93097b8cc677' '/home/cowboy/.cache/huggingface/hub/blobs/5b/5bc7eb31aea0b8e49f309de71be38ebfcdffceea5b2878e5d92f5d6834baef51'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-719e3b5bb24ec22bf68a7a703b33d1e4cde684962f71491ec956cdae10fcf0ff",
+      "size_bytes": 4482402848,
+      "size_human": "4.17 GiB",
+      "sha256": "719e3b5bb24ec22bf68a7a703b33d1e4cde684962f71491ec956cdae10fcf0ff",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-719e3b5bb24ec22bf68a7a703b33d1e4cde684962f71491ec956cdae10fcf0ff' '/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-Web-Designer-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-acfc79597c5d06e6a6c830ad68cf07639a453ad0cd486292ad0e99093b4e605d",
+      "size_bytes": 4482402848,
+      "size_human": "4.17 GiB",
+      "sha256": "acfc79597c5d06e6a6c830ad68cf07639a453ad0cd486292ad0e99093b4e605d",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-acfc79597c5d06e6a6c830ad68cf07639a453ad0cd486292ad0e99093b4e605d' '/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-3D-Coder-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-c30b02629456aa2bc32e522de0f58eb1aafd8518a7634128fed67d1486fc2a9a",
+      "size_bytes": 4482402816,
+      "size_human": "4.17 GiB",
+      "sha256": "c30b02629456aa2bc32e522de0f58eb1aafd8518a7634128fed67d1486fc2a9a",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-c30b02629456aa2bc32e522de0f58eb1aafd8518a7634128fed67d1486fc2a9a' '/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/Qwen3.5-4B-3D-Coder-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.cache/huggingface/hub/blobs/92/929e98835f347e49be00139192e5027a136c62230a672ed298bfb3cd2c07b58e",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-3ce6d39a4ab0ebaa68e1e5374fdf93723e9eb7301b2a3d107f5d8116a89eed21",
+      "size_bytes": 4482402816,
+      "size_human": "4.17 GiB",
+      "sha256": "3ce6d39a4ab0ebaa68e1e5374fdf93723e9eb7301b2a3d107f5d8116a89eed21",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-3ce6d39a4ab0ebaa68e1e5374fdf93723e9eb7301b2a3d107f5d8116a89eed21' '/home/cowboy/.cache/huggingface/hub/blobs/92/929e98835f347e49be00139192e5027a136c62230a672ed298bfb3cd2c07b58e'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.cache/huggingface/hub/blobs/df/df87744b5006027367657aa37ca5fd704d51616ef8074213bd733a18491e7c84",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-4ed7db07ceff31292978bd55c6e953b22d26167d26607c1066ec0e7ca118c77d",
+      "size_bytes": 4482399040,
+      "size_human": "4.17 GiB",
+      "sha256": "4ed7db07ceff31292978bd55c6e953b22d26167d26607c1066ec0e7ca118c77d",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-4ed7db07ceff31292978bd55c6e953b22d26167d26607c1066ec0e7ca118c77d' '/home/cowboy/.cache/huggingface/hub/blobs/df/df87744b5006027367657aa37ca5fd704d51616ef8074213bd733a18491e7c84'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.cache/huggingface/hub/blobs/f2/f294959d189a883ec810490dd1e490f008101ee64ec714f354b463a6dc0da131",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-c56465451bef33353a1f075d670d07bb11c11f60d4463c6bd4fb24f6155acd40",
+      "size_bytes": 4482395904,
+      "size_human": "4.17 GiB",
+      "sha256": "c56465451bef33353a1f075d670d07bb11c11f60d4463c6bd4fb24f6155acd40",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-c56465451bef33353a1f075d670d07bb11c11f60d4463c6bd4fb24f6155acd40' '/home/cowboy/.cache/huggingface/hub/blobs/f2/f294959d189a883ec810490dd1e490f008101ee64ec714f354b463a6dc0da131'"
+    },
+    {
+      "mode": "hardlink_same_uid",
+      "dup_path": "/home/cowboy/.cache/huggingface/hub/blobs/d9/d9b552bf8aa88193c86f5a92f90bc252afd508fa2d9ab80a764b58819318e12d",
+      "canon_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-document-writer.Q8_0.gguf",
+      "size_bytes": 4130403040,
+      "size_human": "3.85 GiB",
+      "sha256": "f3e209bb6861596ab2f5856938d3c594bac60af6655d6db9eae2f0cbd2b0c0ea",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-document-writer.Q8_0.gguf' '/home/cowboy/.cache/huggingface/hub/blobs/d9/d9b552bf8aa88193c86f5a92f90bc252afd508fa2d9ab80a764b58819318e12d'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-2287882fa48f4da8de8439fc309d849d642a1aed58e5408f42aa26dcf77cc38e",
+      "size_bytes": 4130402880,
+      "size_human": "3.85 GiB",
+      "sha256": "2287882fa48f4da8de8439fc309d849d642a1aed58e5408f42aa26dcf77cc38e",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-2287882fa48f4da8de8439fc309d849d642a1aed58e5408f42aa26dcf77cc38e' '/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian-brain-gemma3-4b-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-2c5fd73b4569f20ca1ca98994dac95716a951c439cf0576598b09178240238ca",
+      "size_bytes": 4130402176,
+      "size_human": "3.85 GiB",
+      "sha256": "2c5fd73b4569f20ca1ca98994dac95716a951c439cf0576598b09178240238ca",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-2c5fd73b4569f20ca1ca98994dac95716a951c439cf0576598b09178240238ca' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian-brain-gemma3-4b-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-d3aca434d70fca2582c10d3e6e2ea143aeedfc14a40559a77a9f16d5769ae06a",
+      "size_bytes": 3421899872,
+      "size_human": "3.19 GiB",
+      "sha256": "d3aca434d70fca2582c10d3e6e2ea143aeedfc14a40559a77a9f16d5769ae06a",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-d3aca434d70fca2582c10d3e6e2ea143aeedfc14a40559a77a9f16d5769ae06a' '/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet-brain-llama32-3b-Q8_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-633c5036f6426c12ee4ac617594becd95109e28be0c20f8e80223ee2b4b5c886",
+      "size_bytes": 3421895488,
+      "size_human": "3.19 GiB",
+      "sha256": "633c5036f6426c12ee4ac617594becd95109e28be0c20f8e80223ee2b4b5c886",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-633c5036f6426c12ee4ac617594becd95109e28be0c20f8e80223ee2b4b5c886' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet-brain-llama32-3b-Q8_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-a424b338232c5f5a00946c640f773bd3f6e36818a972f02755d78c4b48b88e89",
+      "size_bytes": 2708804928,
+      "size_human": "2.52 GiB",
+      "sha256": "a424b338232c5f5a00946c640f773bd3f6e36818a972f02755d78c4b48b88e89",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-a424b338232c5f5a00946c640f773bd3f6e36818a972f02755d78c4b48b88e89' '/home/cowboy/.local/share/gem-bicameral-os/models/claire/claire-brain-qwen35-4b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/oakes-social-qwen35-4b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-7c1e4271d802b92c81a5a47e223c504293fbd8a99fb72d0cfe04e2d278b1be01",
+      "size_bytes": 2708804928,
+      "size_human": "2.52 GiB",
+      "sha256": "7c1e4271d802b92c81a5a47e223c504293fbd8a99fb72d0cfe04e2d278b1be01",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-7c1e4271d802b92c81a5a47e223c504293fbd8a99fb72d0cfe04e2d278b1be01' '/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/oakes-social-qwen35-4b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-c9c3b990f3ef70f382e2ea75eb8c935ddc4619d4186afcc9a438431f531d8837",
+      "size_bytes": 2708804128,
+      "size_human": "2.52 GiB",
+      "sha256": "c9c3b990f3ef70f382e2ea75eb8c935ddc4619d4186afcc9a438431f531d8837",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-c9c3b990f3ef70f382e2ea75eb8c935ddc4619d4186afcc9a438431f531d8837' '/home/cowboy/.local/share/gem-bicameral-os/models/lauren/lauren-brain-qwen35-4b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "size_bytes": 2497281120,
+      "size_human": "2.33 GiB",
+      "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Qwen3-4B-Instruct-2507-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Phi-4-mini-instruct-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a",
+      "size_bytes": 2491874272,
+      "size_human": "2.32 GiB",
+      "sha256": "88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Phi-4-mini-instruct-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-87e7cd11f06d7bd9913ba59426e90367906a16692baa6b9b82151faa580beb60",
+      "size_bytes": 2489894720,
+      "size_human": "2.32 GiB",
+      "sha256": "87e7cd11f06d7bd9913ba59426e90367906a16692baa6b9b82151faa580beb60",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-87e7cd11f06d7bd9913ba59426e90367906a16692baa6b9b82151faa580beb60' '/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_muse_gemma3/oakes-muse-gemma3-4b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_gemma3_4b/gemma-3-4b-it-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19",
+      "size_bytes": 2489894016,
+      "size_human": "2.32 GiB",
+      "sha256": "04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_gemma3_4b/gemma-3-4b-it-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian-brain-gemma3-4b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-6c9f99eee62e1b813c8dc219a96faf8d5151c603fa311c3787f2691d22f53d64",
+      "size_bytes": 2489894016,
+      "size_human": "2.32 GiB",
+      "sha256": "6c9f99eee62e1b813c8dc219a96faf8d5151c603fa311c3787f2691d22f53d64",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-6c9f99eee62e1b813c8dc219a96faf8d5151c603fa311c3787f2691d22f53d64' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian-brain-gemma3-4b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Phi-3.5-mini-128k-instruct.Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-2fb25539bd4ee8b479aa27cd6c4ccadb25bbc305a266815611041d7898809112",
+      "size_bytes": 2393232384,
+      "size_human": "2.23 GiB",
+      "sha256": "2fb25539bd4ee8b479aa27cd6c4ccadb25bbc305a266815611041d7898809112",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-2fb25539bd4ee8b479aa27cd6c4ccadb25bbc305a266815611041d7898809112' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Phi-3.5-mini-128k-instruct.Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/granite-4.2-3b-HTML.Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-0cb2fdcd8a9cc0156c4791749b83c7dd72ff16ded0da5f57c22157bf9278e7d8",
+      "size_bytes": 2244011712,
+      "size_human": "2.09 GiB",
+      "sha256": "0cb2fdcd8a9cc0156c4791749b83c7dd72ff16ded0da5f57c22157bf9278e7d8",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-0cb2fdcd8a9cc0156c4791749b83c7dd72ff16ded0da5f57c22157bf9278e7d8' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/granite-4.2-3b-HTML.Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_ministral3_3b/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8",
+      "size_bytes": 2147023008,
+      "size_human": "2.00 GiB",
+      "sha256": "9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-9ed150d4367e68df0ac8e1540f6ddc65b42d0ee26378329d1ecbca60f93fc5f8' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_ministral3_3b/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-3fa0af8e1b4b5cafe7a8c318d4b00e38c0b12f90780c387948cee5f94668afaa",
+      "size_bytes": 2019378272,
+      "size_human": "1.88 GiB",
+      "sha256": "3fa0af8e1b4b5cafe7a8c318d4b00e38c0b12f90780c387948cee5f94668afaa",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-3fa0af8e1b4b5cafe7a8c318d4b00e38c0b12f90780c387948cee5f94668afaa' '/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_story_llama32/oakes-story-llama32-3b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/nadia_okafor/nadia-brain-llama32-3b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-9ad1c7f0819fd51159c2804fcb4f9fbfd0edbfaaa63bfa8fb02511c76bc2bc7e",
+      "size_bytes": 2019377696,
+      "size_human": "1.88 GiB",
+      "sha256": "9ad1c7f0819fd51159c2804fcb4f9fbfd0edbfaaa63bfa8fb02511c76bc2bc7e",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-9ad1c7f0819fd51159c2804fcb4f9fbfd0edbfaaa63bfa8fb02511c76bc2bc7e' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/nadia_okafor/nadia-brain-llama32-3b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet-brain-llama32-3b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-70824ac36afa0a89f87ef48aa65fdb8b451054a336fab19b223be6c6b51d299a",
+      "size_bytes": 2019373888,
+      "size_human": "1.88 GiB",
+      "sha256": "70824ac36afa0a89f87ef48aa65fdb8b451054a336fab19b223be6c6b51d299a",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-70824ac36afa0a89f87ef48aa65fdb8b451054a336fab19b223be6c6b51d299a' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet-brain-llama32-3b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_hermes3_3b/Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-91776fe0f6cd7483d9d5e06162fdd1f8f0262c15ced269791b4d96a655e8a5a2",
+      "size_bytes": 2019373888,
+      "size_human": "1.88 GiB",
+      "sha256": "91776fe0f6cd7483d9d5e06162fdd1f8f0262c15ced269791b4d96a655e8a5a2",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-91776fe0f6cd7483d9d5e06162fdd1f8f0262c15ced269791b4d96a655e8a5a2' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_hermes3_3b/Hermes-3-Llama-3.2-3B.Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-32f0014400ca1c1f81e7fb5befa9b9af476ba967dcbf92bad27409228c57c5b4",
+      "size_bytes": 1929902496,
+      "size_human": "1.80 GiB",
+      "sha256": "32f0014400ca1c1f81e7fb5befa9b9af476ba967dcbf92bad27409228c57c5b4",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-32f0014400ca1c1f81e7fb5befa9b9af476ba967dcbf92bad27409228c57c5b4' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Qwen2.5-Coder-3B-Instruct-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Llama-3.2-3B-Instruct-Q4_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-4d491003bf6b470e4d04233824c5c939b76d6c81974ba17a3ff207343e1d8e85",
+      "size_bytes": 1921909280,
+      "size_human": "1.79 GiB",
+      "sha256": "4d491003bf6b470e4d04233824c5c939b76d6c81974ba17a3ff207343e1d8e85",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-4d491003bf6b470e4d04233824c5c939b76d6c81974ba17a3ff207343e1d8e85' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Llama-3.2-3B-Instruct-Q4_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/SmolLM3-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-8334b850b7bd46238c16b0c550df2138f0889bf433809008cc17a8b05761863e",
+      "size_bytes": 1915305312,
+      "size_human": "1.78 GiB",
+      "sha256": "8334b850b7bd46238c16b0c550df2138f0889bf433809008cc17a8b05761863e",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-8334b850b7bd46238c16b0c550df2138f0889bf433809008cc17a8b05761863e' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/SmolLM3-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/beatrice-brain-gemma2-2b-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-c4958203d6bc1b1c3c6673cf763dba0f1f22835c7a2824dc4d619081fc7d4f3d",
+      "size_bytes": 1708582752,
+      "size_human": "1.59 GiB",
+      "sha256": "c4958203d6bc1b1c3c6673cf763dba0f1f22835c7a2824dc4d619081fc7d4f3d",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-c4958203d6bc1b1c3c6673cf763dba0f1f22835c7a2824dc4d619081fc7d4f3d' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/journalism_desk/beatrice_lindholm/beatrice-brain-gemma2-2b-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/granite-3.3-2b-instruct-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+      "size_bytes": 1545303328,
+      "size_human": "1.44 GiB",
+      "sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/granite-3.3-2b-instruct-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/OpenCoder-1.5B-Instruct-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-71beed694780502465417f398b6f1639cb78ecf1f65508bc813fc5103dd9ae06",
+      "size_bytes": 1417775200,
+      "size_human": "1.32 GiB",
+      "sha256": "71beed694780502465417f398b6f1639cb78ecf1f65508bc813fc5103dd9ae06",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-71beed694780502465417f398b6f1639cb78ecf1f65508bc813fc5103dd9ae06' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/OpenCoder-1.5B-Instruct-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-f3bdf9cf31dee4b57ae4e455a1cb0d01b5c2c1b50d72d3112141c195506c2840",
+      "size_bytes": 1117321312,
+      "size_human": "1.04 GiB",
+      "sha256": "f3bdf9cf31dee4b57ae4e455a1cb0d01b5c2c1b50d72d3112141c195506c2840",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-f3bdf9cf31dee4b57ae4e455a1cb0d01b5c2c1b50d72d3112141c195506c2840' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/SmolLM2-1.7B-Instruct-Q4_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-99b866e77adee858930244229afa833dbe3372a7bf122905ea506119c6911ae8",
+      "size_bytes": 993874912,
+      "size_human": "947.8 MiB",
+      "sha256": "99b866e77adee858930244229afa833dbe3372a7bf122905ea506119c6911ae8",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-99b866e77adee858930244229afa833dbe3372a7bf122905ea506119c6911ae8' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/SmolLM2-1.7B-Instruct-Q4_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_eng_ml_qwen25_coder_15b_f16lora.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-7bca0e12aadbeed1a3ff821ab442f804c38b3b78b8ff6c4f841f0ac3ee08ba26",
+      "size_bytes": 966928672,
+      "size_human": "922.1 MiB",
+      "sha256": "7bca0e12aadbeed1a3ff821ab442f804c38b3b78b8ff6c4f841f0ac3ee08ba26",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-7bca0e12aadbeed1a3ff821ab442f804c38b3b78b8ff6c4f841f0ac3ee08ba26' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_eng_ml_qwen25_coder_15b_f16lora.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_pmm_2_qwen25_15b_f16lora.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-ecc3546626bac63fc6cb4fb419385467de64585a1d67e7506162bd5c3095e1de",
+      "size_bytes": 966928640,
+      "size_human": "922.1 MiB",
+      "sha256": "ecc3546626bac63fc6cb4fb419385467de64585a1d67e7506162bd5c3095e1de",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-ecc3546626bac63fc6cb4fb419385467de64585a1d67e7506162bd5c3095e1de' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_pmm_2_qwen25_15b_f16lora.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Yi-Coder-1.5B-Chat-Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-61c72ab3dd56a15b8a3aee30f55e180675daa87d04219e8afc32e8852c175f32",
+      "size_bytes": 963674304,
+      "size_human": "919.0 MiB",
+      "sha256": "61c72ab3dd56a15b8a3aee30f55e180675daa87d04219e8afc32e8852c175f32",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-61c72ab3dd56a15b8a3aee30f55e180675daa87d04219e8afc32e8852c175f32' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Yi-Coder-1.5B-Chat-Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Qwen2.5-Coder-1.5B-Instruct-Q4_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-1165e56fbe4751906354a065e0d1d84e7db0352750929d6fe508fd0565f650a4",
+      "size_bytes": 937535776,
+      "size_human": "894.1 MiB",
+      "sha256": "1165e56fbe4751906354a065e0d1d84e7db0352750929d6fe508fd0565f650a4",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-1165e56fbe4751906354a065e0d1d84e7db0352750929d6fe508fd0565f650a4' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Qwen2.5-Coder-1.5B-Instruct-Q4_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Qwen2.5-1.5B-Instruct-Q4_0.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+      "size_bytes": 937535744,
+      "size_human": "894.1 MiB",
+      "sha256": "a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-a5ab77ebbd1d6d70250ff415339935bebac619b7acc508f71545f08231369dc1' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/Qwen2.5-1.5B-Instruct-Q4_0.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/mmproj-BF16.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-afb3947b2f87ddd0cd8c9371d5337a30bac1b56d279d2778837797c738b6e7cc",
+      "size_bytes": 851251328,
+      "size_human": "811.8 MiB",
+      "sha256": "afb3947b2f87ddd0cd8c9371d5337a30bac1b56d279d2778837797c738b6e7cc",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-afb3947b2f87ddd0cd8c9371d5337a30bac1b56d279d2778837797c738b6e7cc' '/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/mmproj-BF16.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.cache/huggingface/hub/blobs/d5/d5ee5b2a67a4f49e7e2510a4464aee7d898bc215293a87e351f853447ece8b56",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-afb3947b2f87ddd0cd8c9371d5337a30bac1b56d279d2778837797c738b6e7cc",
+      "size_bytes": 851251328,
+      "size_human": "811.8 MiB",
+      "sha256": "afb3947b2f87ddd0cd8c9371d5337a30bac1b56d279d2778837797c738b6e7cc",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-afb3947b2f87ddd0cd8c9371d5337a30bac1b56d279d2778837797c738b6e7cc' '/home/cowboy/.cache/huggingface/hub/blobs/d5/d5ee5b2a67a4f49e7e2510a4464aee7d898bc215293a87e351f853447ece8b56'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/llama-3.2-1b-code-documentation-q4_k_m.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-bdab737be5592129bd706f061f43911842f84eac73bd3cc1cc22e1c76aae97c9",
+      "size_bytes": 807690144,
+      "size_human": "770.3 MiB",
+      "sha256": "bdab737be5592129bd706f061f43911842f84eac73bd3cc1cc22e1c76aae97c9",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-bdab737be5592129bd706f061f43911842f84eac73bd3cc1cc22e1c76aae97c9' '/home/cowboy/.local/share/gem-bicameral-os/models/hiring/candidates/llama-3.2-1b-code-documentation-q4_k_m.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/marketing/tanpo-marketing.Q4_K_M.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-8f5120393a1703fb973f5033d8ced5c6548940ec345a8aa4f7ccc8787d24852c",
+      "size_bytes": 730895232,
+      "size_human": "697.0 MiB",
+      "sha256": "8f5120393a1703fb973f5033d8ced5c6548940ec345a8aa4f7ccc8787d24852c",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-8f5120393a1703fb973f5033d8ced5c6548940ec345a8aa4f7ccc8787d24852c' '/home/cowboy/.local/share/gem-bicameral-os/models/marketing/tanpo-marketing.Q4_K_M.gguf'"
+    },
+    {
+      "mode": "symlink_to_ollama",
+      "dup_path": "/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/mmproj-Qwen3.5-4B-BF16.gguf",
+      "canon_path": "/usr/share/ollama/.ollama/models/blobs/sha256-ae08d9d7eceb8f2d0672d61b5e6aa78b611f2942b55ed71d21414980cc454b91",
+      "size_bytes": 675568768,
+      "size_human": "644.3 MiB",
+      "sha256": "ae08d9d7eceb8f2d0672d61b5e6aa78b611f2942b55ed71d21414980cc454b91",
+      "applied": true,
+      "restore_cmd": "cp --remove-destination '/usr/share/ollama/.ollama/models/blobs/sha256-ae08d9d7eceb8f2d0672d61b5e6aa78b611f2942b55ed71d21414980cc454b91' '/home/cowboy/.local/share/gem-bicameral-os/models/lauren/teachers/mmproj-Qwen3.5-4B-BF16.gguf'"
+    }
+  ],
+  "skipped": [],
+  "sha384": "6fc261f762b4fabf0202f4e2d4e99c7ec6b3d81382fba59513792c147133ee65774caae730cf0c6fb8bc07174795316c"
+}

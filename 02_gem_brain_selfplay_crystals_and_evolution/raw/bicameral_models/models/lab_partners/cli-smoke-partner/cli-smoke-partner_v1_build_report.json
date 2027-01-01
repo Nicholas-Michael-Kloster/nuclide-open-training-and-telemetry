@@ -1,0 +1,184 @@
+{
+  "ok": true,
+  "contract": "gem-isotope-fusion-studio/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-30T23:36:14Z",
+  "wall_s": 0.0,
+  "partner_id": "cli-smoke-partner",
+  "name": "CLI Smoke Partner",
+  "role_label": "Adversarial Reviewer & Fact Auditor",
+  "desk_motto": "Check the denominator, flag unsupported leaps, and surface the sharpest counterexample first.",
+  "is_lab_partner": true,
+  "archetype_id": "skeptical_reviewer",
+  "generation": 1,
+  "architecture": "qwen35",
+  "vendor_family": "qwen",
+  "ollama_latest": "gem-partner-cli-smoke-partner:latest",
+  "ollama_v": "gem-partner-cli-smoke-partner:v1",
+  "ollama_q8": "gem-partner-cli-smoke-partner:q8",
+  "ollama_prefusion": "gem-partner-cli-smoke-partner:pre-fusion",
+  "active_tag": "gem-partner-cli-smoke-partner:v1",
+  "promoted_to_latest": false,
+  "vision_attached": false,
+  "mmproj_path": "",
+  "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner/Modelfile.cli-smoke-partner_v1",
+  "weights_dir": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner",
+  "runtime_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner/cli-smoke-partner-brain-qwen35-v1-Q8_0.gguf",
+  "master_q8_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner/cli-smoke-partner-brain-qwen35-v1-Q8_0.gguf",
+  "disk_budget": {
+    "ok": true,
+    "target_dir": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner",
+    "mount_probe": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner",
+    "free_bytes": 550580224,
+    "free_gb": 0.51,
+    "total_gb": 914.78,
+    "required_bytes": 4195055,
+    "required_gb": 0.0,
+    "shortfall_bytes": 0,
+    "shortfall_gb": 0.0,
+    "breakdown": {
+      "max_isotope_bytes": 736,
+      "download_bytes": 0,
+      "master_q8_bytes": 751,
+      "quant_bytes": 0,
+      "reserve_bytes": 4194304,
+      "required_bytes": 4195055,
+      "required_gb": 0.0
+    },
+    "suggested_pool": null,
+    "remediation": "Disk budget OK (0.51 GB free >= 0.00 GB required on /home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner)."
+  },
+  "llama_quantize": {
+    "found": true,
+    "path": "/home/cowboy/bin/llama.cpp/x64/llama-b13171/llama-quantize",
+    "source": "user_llama_cpp_dir",
+    "searched": [
+      "PATH:llama-quantize",
+      "PATH:quantize",
+      "/home/cowboy/.local/bin/llama-quantize",
+      "/home/cowboy/bin/llama-quantize",
+      "/home/cowboy/.local/share/llama.cpp/llama-quantize",
+      "/home/cowboy/.local/share/gem-bicameral-os/bin/llama-quantize",
+      "/opt/homebrew/bin/llama-quantize",
+      "/usr/local/bin/llama-quantize",
+      "/usr/bin/llama-quantize",
+      "scan:/home/cowboy/bin/llama.cpp"
+    ],
+    "install_hint": ""
+  },
+  "preregistration_path": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner/PREREGISTRATION_v1.json",
+  "preregistration_sha384": "af667b7975c81d5369dfdebbdb5a73889a668fe0a375b3b66607ccc1c253dc189d3c473fcb875cda41bf4203a30b1486",
+  "applied_weights": {
+    "cli-a": 0.5,
+    "cli-b": 0.5
+  },
+  "weight_derivation": {
+    "mode": "equal_offline",
+    "weights": {
+      "cli-a": 0.5,
+      "cli-b": 0.5
+    },
+    "excluded": []
+  },
+  "merge_receipt": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "timestamp_utc": "2026-12-30T23:36:14Z",
+    "method": "slerp",
+    "architecture": "qwen35",
+    "n_isotopes": 2,
+    "isotopes": [
+      {
+        "name": "cli-a",
+        "path": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_a.gguf",
+        "weight": 0.5,
+        "mean_cos_to_merged": 0.680127
+      },
+      {
+        "name": "cli-b",
+        "path": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_b.gguf",
+        "weight": 0.5,
+        "mean_cos_to_merged": 0.675895
+      }
+    ],
+    "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/lab_partners/cli-smoke-partner/cli-smoke-partner-brain-qwen35-v1-Q8_0.gguf",
+    "out_bytes": 736,
+    "out_sha384": "ca61738db0a10e4f57dd419db5a7dd63c1455a96aa2fe863b0632dac973154593345006944a0d4cad37d048d852cabda",
+    "total_tensors": 2,
+    "merged_tensors": 2,
+    "passthrough_tensors": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "mean_rms_ratio": 1.023753,
+    "elapsed_s": 0.0,
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "f7cd0773f1c1fbc4db4dcd809a1f1ff3ec00a4a986262b1a3e2a72a8295d401bc89463dde7ca872070040c058dfe4d55",
+    "quantization": {
+      "skipped": true,
+      "quant_type": "Q8_0"
+    }
+  },
+  "pre_eval": {},
+  "post_eval": {},
+  "promotion_gate": {
+    "all_passed": true,
+    "hold_reasons": [],
+    "gate_checks": {
+      "zero_nan_inf": true
+    },
+    "mcnemar": {
+      "n_paired": 0,
+      "b01_post_wins": 0,
+      "b10_pre_wins": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "pre_mean_score": 0.0,
+    "post_mean_score": 0.0,
+    "delta_score": 0.0,
+    "pre_pass_count": 0,
+    "post_pass_count": 0,
+    "n_tasks": 0
+  },
+  "registrations": {},
+  "runtime_params": {
+    "temperature": 0.25,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.07,
+    "num_ctx": 2048,
+    "supports_vision": false
+  },
+  "cgem_params": {
+    "tau": 0.12,
+    "temperature_power": 2.5,
+    "min_score_floor": 65.0,
+    "max_single_share": 0.55,
+    "karcher_iters": 3,
+    "dot_threshold": 0.9995,
+    "stream_row_chunk": 2048,
+    "quant_type": "Q4_K_M"
+  },
+  "system_prompt": "You are a Skeptical Methodologist and Fact Auditor lab partner in GEM. Verify denominators, sample sizes, paired statistics, and honest failure boundaries before praising any result. Use exact Frontier AI Lab terminology (Overconfident Error, Selective Abstention, Cross-Family Discordance). Enforce the axiom: measurement != evidence != belief update != action. Write clear, direct plain English with zero hype superlatives and zero U+2014 em dashes.",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "6fb3e3c97292f0e10a19623260a2e8a9754567fe0b4c9dd80b9805474c87b1083f3c3ff17983cd20a61b89438824314a"
+}

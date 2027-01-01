@@ -1,0 +1,66 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-28T05:03:34Z",
+  "method": "riemannian_karcher_slerp",
+  "architecture": "gemma3",
+  "n_isotopes": 4,
+  "isotopes": [
+    {
+      "name": "gemma3_qat_calibrated",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-qat-Q8_0.gguf",
+      "weight": 0.3526,
+      "mean_cos_to_merged": 0.999894
+    },
+    {
+      "name": "gemma3_it_anchor",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "weight": 0.2512,
+      "mean_cos_to_merged": 0.999894
+    },
+    {
+      "name": "gemma3_claude_prose",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-claude.Q8_0.gguf",
+      "weight": 0.2459,
+      "mean_cos_to_merged": 0.999521
+    },
+    {
+      "name": "gemma3_doc_writer",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-document-writer.Q8_0.gguf",
+      "weight": 0.1503,
+      "mean_cos_to_merged": 0.999877
+    }
+  ],
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian-brain-gemma3-4b-Q8_0.gguf",
+  "out_bytes": 4130402176,
+  "out_sha384": "3c8f5d68c9aaecd8f275ccde304ebccd4b5c2298fdfad7c5e646edaecf0275259aa183139d3c754b6b628ca2169b9b7c",
+  "total_tensors": 444,
+  "merged_tensors": 444,
+  "passthrough_tensors": 0,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_rms_ratio": 1.025348,
+  "elapsed_s": 1964.53,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "9a306ea0639246964a98dbd0d48413cb8f626fbc9ce4d8c60c2bcf4ba61ef1bb5f256422cb78d9fb59bc43171d9852bb",
+  "q4_k_m_quant": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "quant_type": "Q4_K_M",
+    "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian-brain-gemma3-4b-Q8_0.gguf",
+    "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/julian-brain-gemma3-4b-Q4_K_M.gguf",
+    "dst_bytes": 2489894016,
+    "dst_sha384": "c23cf51c0ccde3f4622dbff962b9091cbf77eba33e8e9bc9ede45b3090633f3ccb576439badb88c0b8e13b7c7f6db632",
+    "elapsed_s": 232.11,
+    "receipt_sha384": "82b7563abbd09cc23cc1cd3b7a04ae22a89c749234596e92ce53a59928ff78346e5cb07bb2cabb63fe11e5c737cebca3"
+  }
+}

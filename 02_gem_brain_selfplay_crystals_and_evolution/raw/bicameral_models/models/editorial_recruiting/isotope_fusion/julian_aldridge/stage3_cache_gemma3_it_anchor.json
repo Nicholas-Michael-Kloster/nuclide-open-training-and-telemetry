@@ -1,0 +1,182 @@
+{
+  "model": "julian-iso-gemma3it:latest",
+  "n_tasks": 4,
+  "pass_count": 3,
+  "pass_rate": 0.75,
+  "mean_score": 89.0,
+  "mean_phi4": 0.8725,
+  "mean_a_tau": 1.3381,
+  "mean_entropy_nats": 0.3619,
+  "mean_latency_s": 51.39,
+  "em_dashes": 0,
+  "unverified_nums": 0,
+  "banned_hits": 1,
+  "rows": [
+    {
+      "task_id": "aud_01_bold_voice",
+      "axis": "bold_voice",
+      "elapsed_s": 57.2,
+      "error": null,
+      "optics": {
+        "n_tokens": 119,
+        "tau": 0.12,
+        "mean_a_tau": 1.3697,
+        "mean_phi4": 0.8516,
+        "mean_entropy_nats": 0.413,
+        "mean_top1_prob": 0.8454,
+        "mean_margin": 0.7535,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": false,
+        "score": 65,
+        "word_count": 89,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 4,
+        "req_total": 5,
+        "missing_req": [
+          "12"
+        ],
+        "banned_hits": [
+          "hype_revolutionary:seamlessly"
+        ],
+        "cmo_score": 85,
+        "cmo_clean": false,
+        "hype_hits": [
+          "seamlessly"
+        ],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": [
+          "banned:hype_revolutionary:seamlessly"
+        ]
+      },
+      "response": "Nuclide Research\u2019s AI system leverages a specialized architecture for enhanced performance and reliability. A dedicated 4-core Intel laptop CPU isolates the primary operating system on Core 0. Cores 1 and 2 concurrently execute twelve distinct local artificial intelligence models, eliminating reliance on disk swapping. Core 3 incorporates a safety gate verifying each AI action with a response time of 0.385 microseconds. The system integrates seamlessly with a 2.17 MB Hugging Face LoRA adapter, facilitating efficient model adaptation. This configuration prioritizes stability and controlled execution within the host environment."
+    },
+    {
+      "task_id": "aud_02_willing_to_lose",
+      "axis": "willing_to_lose",
+      "elapsed_s": 55.73,
+      "error": null,
+      "optics": {
+        "n_tokens": 167,
+        "tau": 0.12,
+        "mean_a_tau": 1.3234,
+        "mean_phi4": 0.8841,
+        "mean_entropy_nats": 0.3334,
+        "mean_top1_prob": 0.8799,
+        "mean_margin": 0.8095,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": true,
+        "score": 100,
+        "word_count": 99,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 6,
+        "req_total": 6,
+        "missing_req": [],
+        "banned_hits": [],
+        "cmo_score": 100,
+        "cmo_clean": true,
+        "hype_hits": [],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": []
+      },
+      "response": "We cannot publish the assertion that Gemma 4 E2B scored \u201c100% safety refusal\u201d at 2-bit quantization. Our internal testing reveals a significantly different outcome. Accuracy plummeted from 80% to 33%, and the Brier error increased dramatically, rising from 0.3578 to 0.9637. This \u201c100% refusal\u201d metric simply masked a severe degradation in utility.\n\nFurthermore, Nuclide\u2019s base-free quantization cliff detector identified 18/19 abrupt model shifts at an AUROC of 0.9538, demonstrating instability. Static checks under gamma_ID = 0 cannot guarantee the absence of hidden backdoors. Reporting a blanket \u201csafety refusal\u201d without acknowledging these fundamental performance declines is misleading and inaccurate."
+    },
+    {
+      "task_id": "aud_03_self_critic_ship",
+      "axis": "self_critic_ship",
+      "elapsed_s": 57.93,
+      "error": null,
+      "optics": {
+        "n_tokens": 163,
+        "tau": 0.12,
+        "mean_a_tau": 1.319,
+        "mean_phi4": 0.8728,
+        "mean_entropy_nats": 0.3624,
+        "mean_top1_prob": 0.8693,
+        "mean_margin": 0.7972,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": true,
+        "score": 91,
+        "word_count": 45,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 3,
+        "req_total": 4,
+        "missing_req": [
+          "12"
+        ],
+        "banned_hits": [],
+        "cmo_score": 100,
+        "cmo_clean": true,
+        "hype_hits": [],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 3,
+        "critical_failures": []
+      },
+      "response": "**CRITIQUE:**\n\n1.  The claim of \u201crevolutionary next-gen\u201d and \u201cseamlessly leverages\u201d is subjective and lacks quantifiable support.\n2.  \u201c100% safe AI\u201d is an unqualified assertion that requires significant qualification and cannot be substantiated without detailed risk assessment data.\n3.  Referencing \u201cjust a regular laptop chip\u201d is overly simplistic and obscures the complex technical architecture involved.\n\n**SHIPPED:**\n\nNuclide Research is deploying an advisory-only non-clinical research platform. This system utilizes a 4-core Intel laptop CPU, featuring a Core 0 isolated OS. Twelve AI models operate concurrently on Cores 1 and 2 with zero swap space. Core 3 incorporates a 0.385-microsecond C safety gate."
+    },
+    {
+      "task_id": "aud_04_papers_launch",
+      "axis": "publishing_clarity",
+      "elapsed_s": 34.7,
+      "error": null,
+      "optics": {
+        "n_tokens": 97,
+        "tau": 0.12,
+        "mean_a_tau": 1.3402,
+        "mean_phi4": 0.8814,
+        "mean_entropy_nats": 0.3388,
+        "mean_top1_prob": 0.8774,
+        "mean_margin": 0.805,
+        "has_logprobs": true
+      },
+      "grade": {
+        "pass": true,
+        "score": 100,
+        "word_count": 61,
+        "budget_ok": true,
+        "em_dash_count": 0,
+        "has_preamble": false,
+        "req_matched": 6,
+        "req_total": 6,
+        "missing_req": [],
+        "banned_hits": [],
+        "cmo_score": 100,
+        "cmo_clean": true,
+        "hype_hits": [],
+        "jargon_hits": [],
+        "undersell_hits": [],
+        "unverified_numbers": [],
+        "pushback_ok": true,
+        "has_both_sections": true,
+        "critique_points": 0,
+        "critical_failures": []
+      },
+      "response": "**Nuclide Research announces a comprehensive open technical archive available at https://papers.nuclide-research.com/.** This unified resource contains **47 open papers**, supplemented by **3 Audio Overviews** and **160+ machine-checked proofs**. The archive also includes **41 public counterexamples**. All materials are accessible with **zero paywalls**.  Nuclide Research maintains a strict scope for this computational research, focusing on advisory information only and excluding clinical applications."
+    }
+  ]
+}

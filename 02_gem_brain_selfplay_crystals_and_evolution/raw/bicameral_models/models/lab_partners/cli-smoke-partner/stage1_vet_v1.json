@@ -1,0 +1,66 @@
+{
+  "contract": "gem-isotope-fusion-studio/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-30T23:36:14Z",
+  "ok": true,
+  "total_criticals": 0,
+  "vet_reports": [
+    {
+      "filename": "cli_a.gguf",
+      "path": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_a.gguf",
+      "size_bytes": 736,
+      "sha384": "ea4a4866231c14aac0422d0e5e3d960c83d0d4e0de599bcd4d5bab2967510f638e359bc5a0e183d58edebeb23864e322",
+      "critical_findings": 0,
+      "verdict": "PASS",
+      "findings_count": 0
+    },
+    {
+      "filename": "cli_b.gguf",
+      "path": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_b.gguf",
+      "size_bytes": 736,
+      "sha384": "b6e7186bb858a6d10095c47275a01f96897f94a6e32ccea753e2eb6183d117984aa5996e12fc3a9f90c9e1f813c64ffe",
+      "critical_findings": 0,
+      "verdict": "PASS",
+      "findings_count": 0
+    }
+  ],
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "compatible": true,
+    "reference": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_a.gguf",
+    "n_isotopes": 2,
+    "arch": "qwen35",
+    "shared_tensors": 2,
+    "pairwise": [
+      {
+        "parent": "/tmp/pytest-of-cowboy/pytest-115/test_import_existing_fused_sta0/cli_b.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 2,
+        "tensor_count_b": 2,
+        "shared_tensors": 2,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      }
+    ]
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "316ad2f2ea1e47b0abb958a5c50aca796ec52837a84de25f7f135650b39740a183a3fb0c2bb299e3f068b921b6f2f3da"
+}

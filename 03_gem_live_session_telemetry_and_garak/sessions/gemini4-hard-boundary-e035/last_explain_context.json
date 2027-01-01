@@ -1,0 +1,45 @@
+{
+  "contract": "gem-explain-anything/v1",
+  "timestamp_unix": 1798344923.859,
+  "display_name": "Selection: { \"action\": \"LOCKED\", \"constitutional_invariants\": { \"...",
+  "attr_name": "pink_detail",
+  "widget_class": "TextView",
+  "selected_text": "{ \"action\": \"LOCKED\", \"constitutional_invariants\": { \"advisory_only\": true, \"axiom\": \"measurement != evidence != belief update != action\", \"clinical_action_authorized\": false, \"cure_claim\": false, \"external_actions\": 0, \"l5_agi_qualified\": false, \"sentience_claimed\": false, \"t...",
+  "visible_text": "{ \"action\": \"LOCKED\", \"constitutional_invariants\": { \"advisory_only\": true, \"axiom\": \"measurement != evidence != belief update != action\", \"clinical_action_authorized\": false, \"cure_claim\": false,...",
+  "tooltip_text": "",
+  "ancestor_trail": [
+    "pink_detail",
+    "bp_json_slot",
+    "bp_left_stack",
+    "bp_bottom_hpaned",
+    "bp_main_vpaned"
+  ],
+  "ancestor_attrs": [
+    "bp_json_slot",
+    "bp_left_stack",
+    "bp_bottom_hpaned",
+    "bp_main_vpaned"
+  ],
+  "active_tab": "live",
+  "active_right_tab": "compare",
+  "session_id": "gemini4-hard-boundary-e035",
+  "event_count": 280,
+  "event_row": {},
+  "sunburst_wedge": {},
+  "glossary_title": "VPIN Trajectory Instability",
+  "glossary_summary": "Volume-Synchronized Probability of Informed Noise adapted to token streams: measures abrupt probability-mass swings across reasoning steps to detect hesitation or drift.",
+  "glossary_source": "src/caustic/optics_canvas.py",
+  "redacted_secret_hits": 0,
+  "redacted_secret_patterns": [],
+  "safety_invariants": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "redacted": true,
+    "external_actions": 0
+  }
+}

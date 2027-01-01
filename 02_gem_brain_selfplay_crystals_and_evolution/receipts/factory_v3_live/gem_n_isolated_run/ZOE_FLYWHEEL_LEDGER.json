@@ -1,0 +1,71 @@
+{
+  "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "created_utc": "2026-12-31T22:47:37Z",
+  "updated_utc": "2026-12-31T22:55:13Z",
+  "active_version": 0,
+  "active_tag": "zoe-brain:latest",
+  "active_version_tag": "",
+  "backbone_arch": "",
+  "backbone_anchor_path": "",
+  "active_q8_path": "",
+  "active_q4_path": "",
+  "versions": [],
+  "cycles": [],
+  "harvested_repos": [],
+  "usage_gaps": [
+    {
+      "utc": "2026-12-31T22:47:37Z",
+      "domain": "creative",
+      "a_tau": 3,
+      "phi4": 0.7881,
+      "decision_gate": "GATHER_MORE",
+      "triggered_gap": true
+    },
+    {
+      "utc": "2026-12-31T22:50:30Z",
+      "domain": "creative",
+      "a_tau": 4,
+      "phi4": 0.8778,
+      "decision_gate": "GATHER_MORE",
+      "triggered_gap": true
+    },
+    {
+      "utc": "2026-12-31T22:52:34Z",
+      "domain": "creative",
+      "a_tau": 4,
+      "phi4": 0.8181,
+      "decision_gate": "GATHER_MORE",
+      "triggered_gap": true
+    },
+    {
+      "utc": "2026-12-31T22:55:13Z",
+      "domain": "creative",
+      "a_tau": 3,
+      "phi4": 0.8557,
+      "decision_gate": "GATHER_MORE",
+      "triggered_gap": true
+    }
+  ],
+  "gap_domain_counts": {
+    "coding": 0,
+    "reasoning": 0,
+    "math": 0,
+    "science": 0,
+    "creative": 4,
+    "systems": 0
+  },
+  "hf_bytes_harvested_total": 0,
+  "nvme_bytes_evicted_total": 0,
+  "cpw_bytes_stored_total": 0,
+  "ledger_sha384": "28111ee63adf8ae28f5c6ec2eb4eadcaacfc708206e55814579fb26fba684164dfe19ddf7427bca49635c2bbab04f335"
+}

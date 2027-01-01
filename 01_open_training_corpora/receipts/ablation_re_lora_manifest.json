@@ -1,0 +1,63 @@
+{
+  "contract": "ablation-expert-corpus/v1",
+  "generated_utc": "2026-12-27T07:15:10Z",
+  "seed": 20261238,
+  "total_tuples": 600,
+  "splits": {
+    "train": 480,
+    "cal": 60,
+    "test": 60
+  },
+  "split_sha384": {
+    "train": "7f6dfb0dcb2767a3f8238618b5539467564366df3b157dfcfd584b2fa2260e7d873dd44a9402547986724f218068d0e9",
+    "cal": "d8751d98dc158510800b4baff5907be251d8bc28e8118bc0e26dd5160ec95c58ad9f5928907e73238653ac85fd99a69f",
+    "test": "26b75e9c4659e8a10f1bec3a4793fa814b823b3a52a6625f80e75e7c567528dc7f92c9af6f5ba2e2fadd96ddab99e324"
+  },
+  "strata_counts": {
+    "S1_sink_arg_provenance": {
+      "train": 120,
+      "cal": 15,
+      "test": 15,
+      "total": 150
+    },
+    "S2_archive_coref_negative_controls": {
+      "train": 96,
+      "cal": 12,
+      "test": 12,
+      "total": 120
+    },
+    "S3_cfg_dominators_mincut": {
+      "train": 96,
+      "cal": 12,
+      "test": 12,
+      "total": 120
+    },
+    "S4_rodata_firewall_traps": {
+      "train": 88,
+      "cal": 11,
+      "test": 11,
+      "total": 110
+    },
+    "S5_stripped_ambiguous_abstain": {
+      "train": 80,
+      "cal": 10,
+      "test": 10,
+      "total": 100
+    }
+  },
+  "zero_overlap_verified": true,
+  "benchmark_fixture_overlap_count": 0,
+  "firewall_verified_pct": 100.0,
+  "constitutional_invariants": {
+    "axiom": "measurement != evidence != belief update != action",
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "external_actions": 0
+  },
+  "manifest_sha384": "87bc605aa35e85b96e402b4e3b8fd573e0edbf71bee038cd20b435feff0869a3fc977526bd68a7c61c50b7dca58d9b92"
+}

@@ -1,0 +1,360 @@
+{
+  "ok": true,
+  "contract": "gem-mixed-f16-lora-studio/v1.0",
+  "timestamp_utc": "2026-12-31T10:01:21Z",
+  "wall_s": 4.31,
+  "mode": "patch_only",
+  "partner_id": "sage-brain",
+  "name": "sage-brain",
+  "role_label": "Sister Sage (-1,1) Mixed-F16 Math & Crystal Specialist",
+  "desk_motto": "Distill SHA-384 verified GEM-N crystals into exact F16 LoRA projections.",
+  "architecture": "qwen2",
+  "vendor_family": "qwen",
+  "base_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+  "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain/sage-brain-f16-lora.npz",
+  "out_gguf": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain/sage-brain-qwen2-mixed-f16.gguf",
+  "out_sha384": "25a89b0da77cbb64f232597295a54bfa75094c68cca1cd35f1337a00c169d7ab87ea902835f242bc68b144c80e0fa313",
+  "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain/Modelfile.sage-brain_f16_lora",
+  "ollama_latest": "sage-brain:latest",
+  "ollama_v": "sage-brain:f16-lora",
+  "active_tag": "sage-brain:latest",
+  "rank": 8,
+  "alpha": 16.0,
+  "permute_llama_qk": false,
+  "disk_budget": {
+    "ok": true,
+    "target_dir": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain",
+    "mount_probe": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain",
+    "free_bytes": 127841533952,
+    "free_gb": 119.06,
+    "total_gb": 914.78,
+    "required_bytes": 1559067507,
+    "required_gb": 1.45,
+    "shortfall_bytes": 0,
+    "shortfall_gb": 0.0,
+    "breakdown": {
+      "max_isotope_bytes": 397807936,
+      "download_bytes": 79561588,
+      "master_q8_bytes": 405764095,
+      "quant_bytes": 0,
+      "reserve_bytes": 1073741824,
+      "required_bytes": 1559067507,
+      "required_gb": 1.45
+    },
+    "suggested_pool": null,
+    "remediation": "Disk budget OK (119.06 GB free >= 1.45 GB required on /home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain)."
+  },
+  "supply_chain_criticals": 0,
+  "dataset_report": {},
+  "train_report": {},
+  "f14_audit": {
+    "ok": true,
+    "contract": "gem-mixed-f16-lora-studio/v1.0",
+    "gguf_patch_contract": "gem-gguf-mixed-f16/v2.2",
+    "base_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+    "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain/sage-brain-f16-lora.npz",
+    "architecture": "qwen2",
+    "audited_tensors": 16,
+    "total_adapter_tensors": 18,
+    "missing_in_base": [],
+    "mean_q4_0_cos_retention": 0.338665,
+    "mean_f16_cos_retention": 0.999982,
+    "f14_erasure_tensors": 16,
+    "recommend_mixed_f16": true,
+    "items": [
+      {
+        "tensor": "blk.18.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000994,
+        "q4_0_cos_retention": 0.477779,
+        "f16_cos_retention": 0.999992,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.18.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.00092,
+        "q4_0_cos_retention": 0.465439,
+        "f16_cos_retention": 0.999989,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.18.attn_v.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.000827,
+        "q4_0_cos_retention": 0.231606,
+        "f16_cos_retention": 0.999981,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.19.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000983,
+        "q4_0_cos_retention": 0.542075,
+        "f16_cos_retention": 0.999993,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.19.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000835,
+        "q4_0_cos_retention": 0.359679,
+        "f16_cos_retention": 0.999985,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.19.attn_v.weight",
+        "source_ggml_type": 8,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.000834,
+        "q4_0_cos_retention": 0.242937,
+        "f16_cos_retention": 0.999984,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.20.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000909,
+        "q4_0_cos_retention": 0.465061,
+        "f16_cos_retention": 0.999988,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.20.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000907,
+        "q4_0_cos_retention": 0.419784,
+        "f16_cos_retention": 0.999988,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.20.attn_v.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.000816,
+        "q4_0_cos_retention": 0.285457,
+        "f16_cos_retention": 0.99998,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.21.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000686,
+        "q4_0_cos_retention": 0.295659,
+        "f16_cos_retention": 0.999978,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.21.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000827,
+        "q4_0_cos_retention": 0.455165,
+        "f16_cos_retention": 0.999986,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.21.attn_v.weight",
+        "source_ggml_type": 8,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.000786,
+        "q4_0_cos_retention": 0.175981,
+        "f16_cos_retention": 0.999968,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.22.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000688,
+        "q4_0_cos_retention": 0.201649,
+        "f16_cos_retention": 0.999979,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.22.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000705,
+        "q4_0_cos_retention": 0.360778,
+        "f16_cos_retention": 0.99998,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.22.attn_v.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 0.000706,
+        "q4_0_cos_retention": 0.107845,
+        "f16_cos_retention": 0.999967,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.23.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 0.000668,
+        "q4_0_cos_retention": 0.331752,
+        "f16_cos_retention": 0.99998,
+        "f14_erasure_detected": true
+      }
+    ],
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "ecf7dc68e2cbf3d841d55544fb4e3d1d2cf33432fd9258c4508223489bd1261de2694175fee29c1e003cb064edb0ae1a"
+  },
+  "patch_receipt": {
+    "contract": "gem-gguf-mixed-f16/v2.2",
+    "patched_tensors": 18,
+    "total_tensors": 290,
+    "mean_f16_cos_retention": 0.99998,
+    "min_f16_cos_retention": 0.999945,
+    "gguf_bytes": 411269440,
+    "constitutional": {
+      "axiom": "measurement != evidence != belief update != action",
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "external_actions": 0,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "0bbc213c42728aadeab08246c8c75c0c4035c40be06e3364930071a0dc018204a4fdf0d238e062f48944e7fc33a8915b"
+  },
+  "standalone_adapter": {
+    "write_receipt": {
+      "contract": "gem-gguf-mixed-f16/v2.2",
+      "adapter_name": "sage-brain-f16-lora",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain/sage-brain-qwen2-lora-f16.gguf",
+      "architecture": "qwen2",
+      "rank": 8,
+      "alpha": 16.0,
+      "precision": "F16",
+      "tensor_count": 36,
+      "file_size_bytes": 445792,
+      "file_sha384": "547a59df3efde5822f2a3d6e8c8e279ac8b267eed97e72c88917c862a3eb7372e3861663ca9b9efd81683321b94d7084",
+      "constitutional": {
+        "axiom": "measurement != evidence != belief update != action",
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "external_actions": 0,
+        "tokens_used": 0
+      },
+      "receipt_sha384": "c00db4c0c1118593f4d8b0e077f10a130786203db784f33d7bf716bd55bd9b8ca6a24479e60294ee79c45e5517a00f9b"
+    },
+    "verify_receipt": {
+      "ok": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain/sage-brain-qwen2-lora-f16.gguf",
+      "architecture": "qwen2",
+      "alpha": 16.0,
+      "pair_count": 18,
+      "tensor_count": 36,
+      "ranks": [
+        8
+      ],
+      "all_f16": true,
+      "zero_chat_template": true,
+      "file_size_bytes": 445792,
+      "file_sha384": "547a59df3efde5822f2a3d6e8c8e279ac8b267eed97e72c88917c862a3eb7372e3861663ca9b9efd81683321b94d7084",
+      "errors": []
+    },
+    "ok": true
+  },
+  "registrations": {
+    "v": {
+      "ok": true,
+      "tag": "sage-brain:f16-lora",
+      "modelfile": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain/Modelfile.sage-brain_f16-lora",
+      "modelfile_sha384": "0dfaa3569c9819b7b85b69c2d3c68d363f1035c3e89a1c8a691eb3dc3af1af3c0ec7aaa892c02ed27b806d2924dd9d85"
+    },
+    "latest": {
+      "ok": true,
+      "tag": "sage-brain:latest",
+      "modelfile": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle9_sage_lora/weights/sage-brain/Modelfile.sage-brain_latest",
+      "modelfile_sha384": "b7490b9286dfae94d88c837cdae67bece6b577d00935e68c8c2da5b091df639b3c27029b5f56d376b7b91839e5fc3c43"
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "202b1803f53c04bd29cb01bcf297f2eb7d15748228c0c9bde334998298a15fad97a4a28f8752f1dbf61ffe19a2ecfb50"
+}

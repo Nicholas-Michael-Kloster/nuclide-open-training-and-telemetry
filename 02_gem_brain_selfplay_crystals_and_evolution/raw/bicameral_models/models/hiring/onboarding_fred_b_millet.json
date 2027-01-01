@@ -1,0 +1,32 @@
+{
+  "schema": "nuclide-staff-onboarding/v1",
+  "created_utc": "2026-12-27T23:45:04.993266+00:00",
+  "name": "Fred B. Millet",
+  "education": "Creative Writing, Yale University",
+  "title": "Director of Research Communications & Digital Publishing",
+  "department": "Research Communications, Digital Publishing & DevRel",
+  "reports_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research)",
+  "hiring_recruiter": "Marianne Moore (Technical Recruiter, room 8e114098-62fb-4caf-8397-cece17e97a9e)",
+  "conversation_id": "602a45e8-060d-4eb7-bbda-2a33daea66ad",
+  "honeycomb_room": "fred-b-millet",
+  "sister_seat": "sage (-1,1)",
+  "runtime": "Antigravity (Gemini Neon)",
+  "status": "ACTIVE_ONBOARDED",
+  "verified_deliverables": [
+    "Unified Hub-and-Spoke Research Portal live across www.nuclide-research.com (v2.23.0, fd4e9a0, CI GREEN) and papers.nuclide-research.com (371557cf, GitHub Pages 19/19 HTTP 200)",
+    "47 open technical papers indexed and SHA-256 verified in research-papers (f364915, 325 checks OK) and searchable <4.90 MB PDFs with Google Scholar Highwire Press tags and inline PDF.js reader",
+    "Pushed standalone flexos-formal-verification (74890ae, 8 proofs + 4 counterexamples) and kildall-frontier drdos-341 paper (8d48fb2, 4 proofs)",
+    "Published 3 inline HTML5 Audio Overviews from Google Drive (23:33, 22:32, 8:25) and synced Entry 037, Entry 038, and RESEARCH_INDEX.md to Live-Research-Vault",
+    "Deployed Cloudflare Edge Worker (392040c2) with 9 bespoke 1200x630 social share cards, 4 /research/* deep-link unfurl routes, and dual-sitemap robots.txt"
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "receipt_sha384": "04f6c5f65ebe7a22a1b47a53dee33fabe7ffef39f676fa4c5a9d7b628f3c3acfa1efc1549ad8991a4498f3987e6a7731"
+}

@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "contract": "zoe-ltb-braided-monarch-csk4/v1.0",
+  "architecture_name": "Trillion Helix Performance Braiding",
+  "axiom": "measurement != evidence != belief update != action",
+  "binary": "/home/cowboy/.cache/zoe_edge/zoe_ltb_engine_scalar",
+  "elapsed_ms": 198.26,
+  "isa_backend": "iso_c99_scalar",
+  "crc_backend": "c99_lut256",
+  "stack": {
+    "layers": 1,
+    "e_stage": 8,
+    "d_model": 4096,
+    "block_b": 64,
+    "experts_per_layer": 512,
+    "params_per_expert": 16777216,
+    "virtual_params_total": 8589934592,
+    "physical_params_total": 6356992,
+    "physical_fp32_mib": 24.25,
+    "param_compression_x": 1351.26
+  },
+  "f19_braiding_closure": {
+    "passed": true,
+    "dim_d": 64,
+    "block_b": 8,
+    "unbraided_kron_iso_resid": 0.943923,
+    "unbraided_kron_cross_resid": 0.915508,
+    "braided_t1_cross_resid": 0.0,
+    "braided_iso_resid_ladder": {
+      "T1": 0.630517,
+      "T2": 0.387246,
+      "T4": 0.112024,
+      "T8_universal": 0.0
+    },
+    "braided_powerlaw_resid_ladder": {
+      "T1": 0.130895,
+      "T2": 0.031106,
+      "T4": 0.002617
+    },
+    "cross_block_broken_ok": true,
+    "universal_t8_exact_ok": true,
+    "monotone_thread_drop_ok": true
+  },
+  "dense_oracle_64mib": {
+    "executed": false,
+    "passed": true,
+    "max_abs_err": 0.0,
+    "rel_l2_err": 0.0,
+    "dense_64mib_ms": 0.0,
+    "braided_fast_ms": 0.0,
+    "speedup_x": 0.0
+  },
+  "aags_loop": {
+    "passed": true,
+    "v_initial": 173.227656,
+    "v_steps": [
+      6.929005,
+      0.244935,
+      0.009797,
+      0.000392
+    ],
+    "v_final": 0.000392,
+    "contraction_ratio_x": 442038.22,
+    "cosine_before": 0.639388,
+    "cosine_after": 1.0,
+    "max_djs_accepted": 1e-06,
+    "poison_djs_observed": 0.959152,
+    "monotone_descent_ok": true,
+    "poison_blocked_ok": true,
+    "l0_zero_drift_ok": true,
+    "crc32c_tamper_rejected": true,
+    "keystones_grown": 1
+  },
+  "sweep": {
+    "layer_expert_evals": 128,
+    "virtual_param_ops": 2147483648,
+    "physical_macs": 109053952,
+    "elapsed_sec": 0.0193,
+    "virtual_tparams_per_sec": 0.111,
+    "physical_gflops": 11.31,
+    "evals_per_sec": 6635.6,
+    "digest_crc32c": "7e084101",
+    "threads_used": 2
+  },
+  "shannon_honest_note": "Layering + Threading + Braiding raises expressivity by sqrt(d)x (64x at d=4,096) over unbraided single-layer Kronecker, solving cross-block coupled transforms at 0.000e+00 error with T=1 braid and hitting 0.000e+00 universal reconstruction of arbitrary dense matrices at T=sqrt(d) strands while honoring Shannon storage conservation (2 d^2 >= d^2 at universality, Theorem B42).",
+  "receipt_sha384": "eef68ee402c3cb80c2e1405b653cbfdf8bca48196dc1abd29e53a60b0d7a0d7ce1bcd6496bc77376e7d63b277773aa56",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  }
+}

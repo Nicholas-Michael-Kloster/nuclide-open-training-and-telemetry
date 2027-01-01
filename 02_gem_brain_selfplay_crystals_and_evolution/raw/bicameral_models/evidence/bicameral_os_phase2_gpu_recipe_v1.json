@@ -1,0 +1,32 @@
+{
+  "contract": "gem-bicameral-os-phase2-gpu-recipe/v1.0",
+  "generated_utc": "2026-12-27T16:20:46Z",
+  "hardware": "1x 24 GiB VRAM GPU (~35 min)",
+  "phase1_gguf_sha384": "3cb685a86a77a7a9579b76d1db5c221781831550061059f9142b7fb37bf8ebe821f64ce205c91758961583ae3bb7178c",
+  "cross_family_pair": [
+    {
+      "role": "scout",
+      "model": "google/gemma-4-E4B-it",
+      "ollama": "gemma4:e4b",
+      "rank": 16,
+      "precision": "F16_GGUF"
+    },
+    {
+      "role": "witness",
+      "model": "ibm-granite/granite-4.0-micro",
+      "ollama": "granite4:3b",
+      "rank": 16,
+      "precision": "F16_GGUF"
+    }
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  }
+}

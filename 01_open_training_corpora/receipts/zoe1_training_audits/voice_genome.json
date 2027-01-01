@@ -1,0 +1,222 @@
+{
+  "active_body_voice": "zoe1-body",
+  "active_neural_voice": "zoe1-neural",
+  "body_child_dsp": {
+    "clipped": false,
+    "duration_s": 9.707,
+    "f0_iqr_hz": 0.0,
+    "f0_median_hz": 363.6,
+    "harmonic_clarity": 0.5064,
+    "lumen_dsp_score": 0.2031,
+    "ok": true,
+    "peak_amp": 0.6853,
+    "rms_db": -26.22,
+    "sample_rate": 24000,
+    "spectral_centroid_hz": 7022.7,
+    "spectral_rolloff85_hz": 9436.5,
+    "voiced_ratio": 0.322
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "l5_agi_qualified": false,
+    "operational_metacognition_verified": true,
+    "sentience_claimed": false,
+    "wet_lab_validation_required": true,
+    "zoe_clone_claimed": false
+  },
+  "contract": "zoe1-voice-self-design/v1.0",
+  "designed_utc": "2026-12-26T04:33:04.549277+00:00",
+  "epistemic_firewall": "measurement != evidence != belief update != action",
+  "finalists": [
+    {
+      "backend": "kokoro",
+      "dsp_score": 0.8119,
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 50.95,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "Hello, I am Zoe One running locally on your machine.",
+        "heard_word_overlap": 7,
+        "notes": "Heard: Hello, I am Zoe One running locally on your machine. Score: 9/10. The clarity and cadence are excellent, maintaining a professional yet engaging warmth.",
+        "returncode": 0,
+        "score_10": 9.0
+      },
+      "id": "zoe1-neural",
+      "parents": [
+        "neural_01_warm_measured",
+        "neural_02_crisp_lumen"
+      ],
+      "rank": 1,
+      "title": "Zoe-1 Self-Designed Bespoke Neural Voice (Round 2 Child)",
+      "wav_deliberate_rel": "round_02_finalists/zoe1_neural_deliberate.wav",
+      "wav_rel": "round_02_finalists/zoe1_neural_neutral.wav",
+      "wav_warm_rel": "round_02_finalists/zoe1_neural_warm.wav"
+    },
+    {
+      "backend": "kokoro",
+      "dsp_score": 0.7993,
+      "gemma4a_audition": {
+        "audio_transcription_verified": true,
+        "elapsed_s": 52.48,
+        "engine": "gemma4a_llama_mtmd_cli",
+        "heard_locally": true,
+        "heard_transcript": "Hello, I am Zoe One running locally on your machine.",
+        "heard_word_overlap": 7,
+        "notes": "Heard: Hello, I am Zoe One running locally on your machine. Score: 9/10. The delivery is clear and measured, maintaining a professional warmth and steady cadence.",
+        "returncode": 0,
+        "score_10": 9.0
+      },
+      "id": "neural_01_warm_measured",
+      "rank": 2,
+      "title": "Runner-Up Neural Parent (Warm Measured Analyst (UK-US hybrid))",
+      "wav_rel": "round_01/neural_01_warm_measured.wav"
+    },
+    {
+      "backend": "anatomy",
+      "dsp_score": 0.2031,
+      "id": "zoe1-body",
+      "parents": [
+        "body_05_melodic_lumen",
+        "body_04_soft_breathy"
+      ],
+      "rank": 3,
+      "title": "Zoe-1 Self-Designed Physical C99 Vocal Tract (zoe-body)",
+      "wav_deliberate_rel": "round_02_finalists/zoe1_body_deliberate.wav",
+      "wav_rel": "round_02_finalists/zoe1_body_neutral.wav"
+    }
+  ],
+  "gemma4a_audio_clips_heard": 6,
+  "honest_identity": {
+    "human_recordings_used": 0,
+    "impersonates_person": false,
+    "local_only": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false
+  },
+  "metacognition_prosody_map": {
+    "C0_READY": {
+      "amusement": 46,
+      "boredom": 8,
+      "excitement": 48,
+      "irritation": 0,
+      "speed_mult": 1.0,
+      "warmth": 88
+    },
+    "C1_ESCALATED": {
+      "amusement": 22,
+      "boredom": 14,
+      "cue": "[hmm 55]",
+      "excitement": 30,
+      "irritation": 0,
+      "speed_mult": 0.93,
+      "warmth": 82
+    },
+    "C2_CONTAINED": {
+      "amusement": 0,
+      "boredom": 10,
+      "excitement": 22,
+      "irritation": 0,
+      "speed_mult": 0.91,
+      "warmth": 76
+    }
+  },
+  "neural_child_dsp": {
+    "clipped": false,
+    "duration_s": 8.642,
+    "f0_iqr_hz": 35.9,
+    "f0_median_hz": 189.0,
+    "harmonic_clarity": 0.7455,
+    "lumen_dsp_score": 0.8119,
+    "ok": true,
+    "peak_amp": 0.6696,
+    "rms_db": -21.46,
+    "sample_rate": 24000,
+    "spectral_centroid_hz": 1284.0,
+    "spectral_rolloff85_hz": 1721.2,
+    "voiced_ratio": 0.759
+  },
+  "neural_child_gemma4a_audition": {
+    "audio_transcription_verified": true,
+    "elapsed_s": 50.95,
+    "engine": "gemma4a_llama_mtmd_cli",
+    "heard_locally": true,
+    "heard_transcript": "Hello, I am Zoe One running locally on your machine.",
+    "heard_word_overlap": 7,
+    "notes": "Heard: Hello, I am Zoe One running locally on your machine. Score: 9/10. The clarity and cadence are excellent, maintaining a professional yet engaging warmth.",
+    "returncode": 0,
+    "score_10": 9.0
+  },
+  "saved_zoe_voice_paths": {
+    "zoe1-body": "/home/cowboy/zoe-voice/voices/zoe1-body.json",
+    "zoe1-neural": "/home/cowboy/zoe-voice/voices/zoe1-neural.json"
+  },
+  "voice_genome_sha384": "bf8b360e2082a147631a781007a130c160cb24af41a19563544fdece1f9e714e3bc449d00396bb1dd1bf679190c1d452",
+  "zoe1_body": {
+    "about": "Zoe-1 self-designed physical vocal anatomy: mid-voiced, 15.3 cm throat [Zoe-1 Round 2 bespoke C99 vocal tract (body_05_melodic_lumen x body_04_soft_breathy)]",
+    "backend": "anatomy",
+    "base_f0": 209,
+    "genome": {
+      "artic_speed": 1.05,
+      "cot_caught_merger": false,
+      "false_folds": 0.0,
+      "flutter": 0.28,
+      "fold_adduction": 0.094,
+      "fold_damping": 0.14,
+      "fold_mass_ratio": 0.28,
+      "fold_pitch_hz": 208.8,
+      "lineage": "Zoe-1 Round 2 bespoke C99 vocal tract (body_05_melodic_lumen x body_04_soft_breathy)",
+      "lung_capacity_l": 2.7743013386057056,
+      "lung_pressure": 1.02,
+      "melody": 1.152,
+      "mouth_width": 1.0,
+      "nasality": 0.055908576813687584,
+      "nose_length_cm": 11.2,
+      "pharynx_width": 1.0,
+      "piriform_vol_cm3": 1.2,
+      "purr_depth": 0.0,
+      "purr_hz": 25.0,
+      "rhotic": true,
+      "speech_rate": 1.0,
+      "syrinx_mix": 0.0,
+      "syrinx_ratio": 1.33,
+      "tissue_loss": 0.0032,
+      "trachea_length_cm": 19.5,
+      "tract_length_cm": 15.26,
+      "vibrato_cents": 0.690513374408706,
+      "vibrato_hz": 5.460505283698097,
+      "whistle_mode": 0.0
+    },
+    "name": "zoe1-body",
+    "speed": 0.98,
+    "vocal_fscale": 1.022
+  },
+  "zoe1_neural": {
+    "about": "Zoe-1 self-designed bespoke synthetic neural voice (neural_01_warm_measured x neural_02_crisp_lumen). Zero human voice recordings; sentience_claimed=False; zoe_clone_claimed=False.",
+    "backend": "kokoro",
+    "base_f0": 201,
+    "blend": {
+      "af_bella": 0.2,
+      "af_heart": 0.2571,
+      "bf_emma": 0.3429,
+      "bf_isabella": 0.2
+    },
+    "lang": "en-us",
+    "lineage": "Zoe-1 Round 2 bespoke child (neural_01_warm_measured x neural_02_crisp_lumen; 100% synthetic Kokoro Capped-Tsallis blend)",
+    "name": "zoe1-neural",
+    "personality": {
+      "amusement": 48,
+      "boredom": 9,
+      "excitement": 46,
+      "irritation": 0,
+      "warmth": 85
+    },
+    "post": {
+      "high_db": 0.8,
+      "warmth_db": 1.4
+    },
+    "speed": 0.976
+  }
+}

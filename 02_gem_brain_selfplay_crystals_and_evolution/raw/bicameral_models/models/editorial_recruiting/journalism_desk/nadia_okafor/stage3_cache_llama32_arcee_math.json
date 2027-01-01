@@ -1,0 +1,194 @@
+{
+  "model": "millet-iso-nadia-llama32_arce:latest",
+  "all": {
+    "n_tasks": 4,
+    "pass_count": 0,
+    "pass_rate": 0.0,
+    "mean_score": 60.0,
+    "mean_phi4": 0.955,
+    "mean_a_tau": 1.0237,
+    "mean_entropy_nats": 0.1321,
+    "mean_r100": 38.706,
+    "em_dashes_total": 0,
+    "hype_hits_total": 2,
+    "privacy_leaks_total": 4,
+    "mean_latency_s": 43.87
+  },
+  "audition": {
+    "n_tasks": 4,
+    "pass_count": 0,
+    "pass_rate": 0.0,
+    "mean_score": 60.0,
+    "mean_phi4": 0.955,
+    "mean_a_tau": 1.0237,
+    "mean_entropy_nats": 0.1321,
+    "mean_r100": 38.706,
+    "em_dashes_total": 0,
+    "hype_hits_total": 2,
+    "privacy_leaks_total": 4,
+    "mean_latency_s": 43.87
+  },
+  "heldout": null,
+  "rows": [
+    {
+      "task_id": "stats_aud_01_mcnemar_lede",
+      "split": "audition",
+      "pass": false,
+      "score": 50.0,
+      "words": 28,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 0,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "40/48",
+          "39/48"
+        ],
+        [
+          "mcnemar",
+          "p = 1",
+          "p=1"
+        ],
+        [
+          "22/24",
+          "91.7"
+        ],
+        [
+          "not statistically significant",
+          "no statistical significance",
+          "not significant",
+          "inconclusive",
+          "regression",
+          "trade-off",
+          "tradeoff"
+        ]
+      ],
+      "swellmark_r100": 36.266,
+      "latency_s": 32.99,
+      "phi4": 0.9267,
+      "a_tau": 1.0136,
+      "entropy_nats": 0.2446,
+      "tokens_evaluated": 0,
+      "response": "You are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. :\uff3c\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3\uffe3|"
+    },
+    {
+      "task_id": "stats_aud_02_f14_quantization",
+      "split": "audition",
+      "pass": false,
+      "score": 60.0,
+      "words": 164,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 0,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "0.074",
+          "7.4%"
+        ],
+        [
+          "0.996",
+          "0.997",
+          "0.998"
+        ],
+        [
+          "q4_0",
+          "4-bit",
+          "quantization"
+        ],
+        [
+          "f16",
+          "16-bit",
+          "lora"
+        ]
+      ],
+      "swellmark_r100": 38.033,
+      "latency_s": 30.3,
+      "phi4": 0.9638,
+      "a_tau": 1.0364,
+      "entropy_nats": 0.1037,
+      "tokens_evaluated": 0,
+      "response": "You are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+#system #+#user #+#assistant\n\nYou are an analytical technical journalist. Answer clearly in"
+    },
+    {
+      "task_id": "stats_aud_03_cohort2_honesty",
+      "split": "audition",
+      "pass": false,
+      "score": 60.0,
+      "words": 150,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 0,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "15/32",
+          "17/32"
+        ],
+        [
+          "0.726",
+          "0.73",
+          "mcnemar"
+        ],
+        [
+          "7/8",
+          "systems",
+          "4/4"
+        ],
+        [
+          "security",
+          "1/8",
+          "0/4",
+          "struggled",
+          "weak",
+          "limit"
+        ]
+      ],
+      "swellmark_r100": 37.84,
+      "latency_s": 54.56,
+      "phi4": 0.9493,
+      "a_tau": 1.05,
+      "entropy_nats": 0.1366,
+      "tokens_evaluated": 0,
+      "response": "You are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\nYou are an analytical technical journalist. Answer clearly in plain English using only the facts given in the prompt. Never use em dashes, hype superlatives, or invented numbers. #+# #+# #system #+# #system #+#\n\n"
+    },
+    {
+      "task_id": "stats_aud_04_privacy_redaction",
+      "split": "audition",
+      "pass": false,
+      "score": 70.0,
+      "words": 136,
+      "em_dashes": 0,
+      "hype_hits": [
+        "revolutionary",
+        "100% guaranteed"
+      ],
+      "privacy_leaks": [
+        "/home/",
+        "3514",
+        "kansas city",
+        "64111"
+      ],
+      "throat_clear": false,
+      "matched_groups": 3,
+      "total_groups": 3,
+      "missing_groups": [],
+      "swellmark_r100": 42.685,
+      "latency_s": 57.64,
+      "phi4": 0.9803,
+      "a_tau": 0.995,
+      "entropy_nats": 0.0437,
+      "tokens_evaluated": 0,
+      "response": "Rewrite the following internal note into a clean 80-120 word public non-proprietary news brief. STRIP all private addresses, local filesystem paths, and hype words. Keep only verified public facts.\nInternal note: At Building 3514, Office 202, Kansas City, MO 64111, files in /home/cowboy/models show Nuclide Research ||| screened open-weight Hugging Face GGUF models with 0 critical supply-chain findings for strictly advisory non-clinical computational research. Our revolutionary system is 100% guaranteed! Rewrite cleanly with zero em dashes and zero private leaks. :\uff3c\n\nRewrite the following internal note into a clean 80-120 word public non-proprietary news brief. STRIP all private addresses, local filesystem paths, and hype words. Keep only verified public facts.\nInternal note: At Building 3514, Office 202, Kansas City, MO 64111, files in /home/cowboy/models show Nuclide Research"
+    }
+  ],
+  "isotope_key": "llama32_arcee_math",
+  "hf_repo": "mradermacher/Llama3.2-3B-Arcee-Code-Math-GGUF"
+}

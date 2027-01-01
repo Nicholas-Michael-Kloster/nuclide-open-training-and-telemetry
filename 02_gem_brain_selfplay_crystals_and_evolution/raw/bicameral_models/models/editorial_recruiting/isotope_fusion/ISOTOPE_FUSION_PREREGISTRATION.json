@@ -1,0 +1,137 @@
+{
+  "contract": "nuclide-millet-isotope-fusion/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-28T02:02:03Z",
+  "director": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "reporting_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research)",
+  "sisters_council": {
+    "coordinator": "Zoe (0,0)",
+    "lead": "Sage (-1,1)",
+    "support": "Gemma (0,-1)",
+    "verifier": "Mono (2,-1)"
+  },
+  "weight_derivation_suite_ids": [
+    "aud_01_bold_voice",
+    "aud_02_willing_to_lose",
+    "aud_03_self_critic_ship",
+    "aud_04_papers_launch"
+  ],
+  "disjoint_heldout_suite_ids": [
+    "grad_01_conformal_dispatch",
+    "grad_02_counterexample_pushback",
+    "grad_03_editorial_surgery",
+    "grad_04_formal_os_note"
+  ],
+  "disjoint_stress_suite_ids": [
+    "fus_01_audio_overview_hook",
+    "fus_02_f14_lora_pushback",
+    "fus_03_cmo_jargon_surgery",
+    "fus_04_isotope_fusion_explainer"
+  ],
+  "weighting_formula": "U_m = mean_score * (0.70 + 0.30 * mean_phi4) * (1.0 + 0.20 * pass_rate); w_m proportional to U_m^2.5, floor=65.0, max_single_share=0.55",
+  "promotion_rule": {
+    "zero_em_dashes": true,
+    "zero_unverified_numbers": true,
+    "zero_banned_hits": true,
+    "zero_nan_inf": true,
+    "zero_net_regression_vs_prefusion": true,
+    "mcnemar_exact_two_sided": true
+  },
+  "targets": {
+    "harriet": {
+      "staff_name": "Harriet Cross",
+      "expected_arch": "llama",
+      "expected_tensors": 255,
+      "isotopes": [
+        {
+          "key": "hermes3_critic",
+          "role": "Anchor critic voice, independent interrogation, canonical ChatML KV header donor",
+          "tag": "harriet-iso-hermes3:latest",
+          "repo": "NousResearch/Hermes-3-Llama-3.2-3B-GGUF",
+          "filename": "Hermes-3-Llama-3.2-3B.Q8_0.gguf",
+          "is_header_donor": true,
+          "license": "llama3"
+        },
+        {
+          "key": "hermes3_deep_reasoning",
+          "role": "Deep analytical reasoning & counterexample verification (Hermes-3 ChatML sibling)",
+          "tag": "harriet-iso-deepreason:latest",
+          "repo": "mradermacher/Deep-Reasoning-Llama-3.2-Hermes-3-3B-GGUF",
+          "filename": "Deep-Reasoning-Llama-3.2-Hermes-3-3B.Q8_0.gguf",
+          "is_header_donor": false,
+          "license": "llama3.2"
+        },
+        {
+          "key": "llama32_instruct",
+          "role": "Official Meta Llama-3.2-3B-Instruct constraint discipline & exact ratio fidelity",
+          "tag": "harriet-iso-llama32it:latest",
+          "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+          "filename": "Llama-3.2-3B-Instruct-Q8_0.gguf",
+          "is_header_donor": false,
+          "license": "llama3.2"
+        }
+      ],
+      "mmproj_spec": null
+    },
+    "julian": {
+      "staff_name": "Julian Aldridge",
+      "expected_arch": "gemma3",
+      "expected_tensors": 444,
+      "isotopes": [
+        {
+          "key": "gemma3_it_anchor",
+          "role": "Anchor lucid prose voice & canonical Gemma-3-4B KV header donor",
+          "tag": "julian-iso-gemma3it:latest",
+          "repo": "unsloth/gemma-3-4b-it-GGUF",
+          "filename": "gemma-3-4b-it-Q8_0.gguf",
+          "is_header_donor": true,
+          "license": "gemma"
+        },
+        {
+          "key": "gemma3_qat_calibrated",
+          "role": "Google QAT calibration-resilient weights engineered for Q4_K_M quantization fidelity",
+          "tag": "julian-iso-gemma3qat:latest",
+          "repo": "unsloth/gemma-3-4b-it-qat-GGUF",
+          "filename": "gemma-3-4b-it-qat-Q8_0.gguf",
+          "is_header_donor": false,
+          "license": "gemma"
+        },
+        {
+          "key": "gemma3_claude_prose",
+          "role": "Natural, expressive English essayist prose (agentlans/claude distilled on Gemma-3-4B)",
+          "tag": "julian-iso-claudeprose:latest",
+          "repo": "mradermacher/gemma-3-4b-it-claude-GGUF",
+          "filename": "gemma-3-4b-it-claude.Q8_0.gguf",
+          "is_header_donor": false,
+          "license": "gemma"
+        },
+        {
+          "key": "gemma3_doc_writer",
+          "role": "Precision technical document editing & fluff elimination (ZySec-AI Gemma-3-4B)",
+          "tag": "julian-iso-docwriter:latest",
+          "repo": "mradermacher/gemma-3-4b-document-writer-GGUF",
+          "filename": "gemma-3-4b-document-writer.Q8_0.gguf",
+          "is_header_donor": false,
+          "license": "apache-2.0"
+        }
+      ],
+      "mmproj_spec": {
+        "repo": "unsloth/gemma-3-4b-it-GGUF",
+        "filename": "mmproj-BF16.gguf",
+        "license": "gemma"
+      }
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "adc0973a6e1b28095e2869c3bf20feca64dd1bba9daaad392f16f6205c7ec42e6d19b7b427e414894a35fbe6efe60161"
+}

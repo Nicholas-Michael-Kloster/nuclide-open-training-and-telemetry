@@ -1,0 +1,289 @@
+{
+  "ok": true,
+  "contract": "gem-mixed-f16-lora-studio/v1.0",
+  "timestamp_utc": "2026-12-31T23:41:52Z",
+  "wall_s": 2160.49,
+  "mode": "train_and_patch",
+  "partner_id": "zoe-lever2-v2",
+  "name": "zoe-lever2-v2",
+  "role_label": "Zoe Sovereign Lever-2 Zero-Label D_K Self-Play F16 Specialist",
+  "desk_motto": "Zero-label cross-family D_K self-play -> KL+Phi4 Mixed-F16 LoRA -> C99 CSPC .CPW.",
+  "architecture": "qwen2",
+  "vendor_family": "qwen",
+  "base_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+  "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-f16-lora.npz",
+  "out_gguf": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-qwen2-mixed-f16.gguf",
+  "out_sha384": "e18c3a269dabc642b9445f35fae78a480f7074c621a68e41a3a217187a23d0f4b2d8b831b3b481782f8d83d8918303ff",
+  "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/Modelfile.zoe-lever2-v2_f16_lora",
+  "ollama_latest": "zoe-lever2-v2:latest",
+  "ollama_v": "zoe-lever2-v2:f16-lora",
+  "active_tag": "zoe-lever2-v2:latest",
+  "rank": 8,
+  "alpha": 16.0,
+  "permute_llama_qk": false,
+  "disk_budget": {
+    "ok": true,
+    "target_dir": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2",
+    "mount_probe": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2",
+    "free_bytes": 97111945216,
+    "free_gb": 90.44,
+    "total_gb": 914.78,
+    "required_bytes": 1559067507,
+    "required_gb": 1.45,
+    "shortfall_bytes": 0,
+    "shortfall_gb": 0.0,
+    "breakdown": {
+      "max_isotope_bytes": 397807936,
+      "download_bytes": 79561588,
+      "master_q8_bytes": 405764095,
+      "quant_bytes": 0,
+      "reserve_bytes": 1073741824,
+      "required_bytes": 1559067507,
+      "required_gb": 1.45
+    },
+    "suggested_pool": null,
+    "remediation": "Disk budget OK (90.44 GB free >= 1.45 GB required on /home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2)."
+  },
+  "supply_chain_criticals": 0,
+  "dataset_report": {
+    "ok": true,
+    "contract": "gem-mixed-f16-lora-studio/v1.0",
+    "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/lever2_dk_selfplay_corpus.jsonl",
+    "pair_count": 19,
+    "duplicate_prompts": 0,
+    "em_dash_rows": 0,
+    "secret_hits": [],
+    "avg_words_per_pair": 124.9,
+    "est_tokens_per_pair": 169,
+    "dataset_sha384": "9f9e84feb4db329f99892ae9375be3eedf537bf662a08c663cdf5ba74b8b94137d0e4d533ac7e5920a771bafda5d9c5c",
+    "errors": []
+  },
+  "train_report": {
+    "ok": true,
+    "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-f16-lora.npz",
+    "hf_model_id": "/home/cowboy/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/7ae557604adf67be50417f59c2c2f167def9a775",
+    "n_pairs": 19,
+    "ambiguous_pair_count": 4,
+    "lever3_dual_regime_active": true,
+    "n_wrapped_projections": 6,
+    "layer_indices": [
+      22,
+      23
+    ],
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_ce": 1.26896,
+        "train_kl": 0.00025,
+        "train_phi4_pen": 0.011043,
+        "mean_train_phi4": 0.80055,
+        "train_total": 0.62994,
+        "train_a_tilde_pen": 0.081216,
+        "mean_ambig_a_tilde": 1.63275,
+        "mean_ambig_phi4": 0.65116
+      },
+      {
+        "epoch": 2,
+        "train_ce": 1.26584,
+        "train_kl": 0.00037,
+        "train_phi4_pen": 0.011002,
+        "mean_train_phi4": 0.79993,
+        "train_total": 0.62639,
+        "train_a_tilde_pen": 0.079631,
+        "mean_ambig_a_tilde": 1.64165,
+        "mean_ambig_phi4": 0.64813
+      }
+    ],
+    "train_s": 2107.39
+  },
+  "f14_audit": {
+    "ok": true,
+    "contract": "gem-mixed-f16-lora-studio/v1.0",
+    "gguf_patch_contract": "gem-gguf-mixed-f16/v2.2",
+    "base_gguf": "/usr/share/ollama/.ollama/models/blobs/sha256-c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+    "npz_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-f16-lora.npz",
+    "architecture": "qwen2",
+    "audited_tensors": 6,
+    "total_adapter_tensors": 6,
+    "missing_in_base": [],
+    "mean_q4_0_cos_retention": 0.074107,
+    "mean_f16_cos_retention": 0.995436,
+    "f14_erasure_tensors": 6,
+    "recommend_mixed_f16": true,
+    "items": [
+      {
+        "tensor": "blk.22.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 4.9e-05,
+        "q4_0_cos_retention": 0.070394,
+        "f16_cos_retention": 0.995812,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.22.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 4.6e-05,
+        "q4_0_cos_retention": 0.07393,
+        "f16_cos_retention": 0.99552,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.22.attn_v.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 5.4e-05,
+        "q4_0_cos_retention": 0.082305,
+        "f16_cos_retention": 0.994315,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.23.attn_output.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 5.2e-05,
+        "q4_0_cos_retention": 0.071937,
+        "f16_cos_retention": 0.996787,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.23.attn_q.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          896,
+          896
+        ],
+        "dw_rms": 4.6e-05,
+        "q4_0_cos_retention": 0.072884,
+        "f16_cos_retention": 0.995127,
+        "f14_erasure_detected": true
+      },
+      {
+        "tensor": "blk.23.attn_v.weight",
+        "source_ggml_type": 6,
+        "shape": [
+          128,
+          896
+        ],
+        "dw_rms": 5.3e-05,
+        "q4_0_cos_retention": 0.073191,
+        "f16_cos_retention": 0.995054,
+        "f14_erasure_detected": true
+      }
+    ],
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "f8b0361507b73dc48be474094df3415aac970c4a686a5ef8c132603f6e931d3e749f0843e069bce16dbb57e58ff5f203"
+  },
+  "patch_receipt": {
+    "contract": "gem-gguf-mixed-f16/v2.2",
+    "patched_tensors": 6,
+    "total_tensors": 290,
+    "mean_f16_cos_retention": 0.995476,
+    "min_f16_cos_retention": 0.994388,
+    "gguf_bytes": 402323776,
+    "constitutional": {
+      "axiom": "measurement != evidence != belief update != action",
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "external_actions": 0,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "be250b69e2a82d404cda803c82f83a0099ec5d500e9113c11164ae36b94cc43e1ae3c534bbd1ca29f85f2c5f3b4931a9"
+  },
+  "standalone_adapter": {
+    "write_receipt": {
+      "contract": "gem-gguf-mixed-f16/v2.2",
+      "adapter_name": "zoe-lever2-v2-f16-lora",
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-qwen2-lora-f16.gguf",
+      "architecture": "qwen2",
+      "rank": 8,
+      "alpha": 16.0,
+      "precision": "F16",
+      "tensor_count": 12,
+      "file_size_bytes": 149248,
+      "file_sha384": "4ce5496fd666c931d77fc72b097eaccad4dfacc263096d9077d7738bafb1356ef5dd8808818b79907cca9ebe2bbb0b78",
+      "constitutional": {
+        "axiom": "measurement != evidence != belief update != action",
+        "advisory_only": true,
+        "clinical_action_authorized": false,
+        "cure_claim": false,
+        "wet_lab_validation_required": true,
+        "sentience_claimed": false,
+        "zoe_clone_claimed": false,
+        "l5_agi_qualified": false,
+        "external_actions": 0,
+        "tokens_used": 0
+      },
+      "receipt_sha384": "e025acb0ee0b4371ccf0944e53b61ddbbf2ad1ee4250a1eb8aeee6701c32a90cd7e4189f85b3393de0590996fc2a8a33"
+    },
+    "verify_receipt": {
+      "ok": true,
+      "path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/zoe-lever2-v2-qwen2-lora-f16.gguf",
+      "architecture": "qwen2",
+      "alpha": 16.0,
+      "pair_count": 6,
+      "tensor_count": 12,
+      "ranks": [
+        8
+      ],
+      "all_f16": true,
+      "zero_chat_template": true,
+      "file_size_bytes": 149248,
+      "file_sha384": "4ce5496fd666c931d77fc72b097eaccad4dfacc263096d9077d7738bafb1356ef5dd8808818b79907cca9ebe2bbb0b78",
+      "errors": []
+    },
+    "ok": true
+  },
+  "registrations": {
+    "v": {
+      "ok": true,
+      "tag": "zoe-lever2-v2:f16-lora",
+      "modelfile": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/Modelfile.zoe-lever2-v2_f16-lora",
+      "modelfile_sha384": "4c827aaaa21cc3c0f81171086d85a46d623b0582220d2dbaa06db3632fde7b6f7cb7050e080665b598ce0f70fbfd1fb2"
+    },
+    "latest": {
+      "ok": true,
+      "tag": "zoe-lever2-v2:latest",
+      "modelfile": "/home/cowboy/.local/share/gem-cpm-mpm-brain/cycle18_lever2_v2/weights/zoe-lever2-v2/Modelfile.zoe-lever2-v2_latest",
+      "modelfile_sha384": "f1d2c01cd37a7a13d66580e3f2eda99e9f97d29d0e173b08f64ced083dde61fb18c77f77b8c2bc09cd2f5635bc5c343d"
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "5e07bec52966edcf681d844343f3417a5e2903f788aa3b1ec1f36ba305577d59c6734803524560d420b9f190d312a520"
+}

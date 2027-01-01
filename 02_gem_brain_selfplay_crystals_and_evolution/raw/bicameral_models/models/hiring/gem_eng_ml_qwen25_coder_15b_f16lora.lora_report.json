@@ -1,0 +1,62 @@
+{
+  "contract": "nuclide-eng-course-f16-lora/v1.0",
+  "timestamp_utc": "2026-12-28T05:44:15Z",
+  "candidate_id": "eng-qwen25-coder-15b-q4",
+  "hf_pytorch_id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "src_q4_0_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/eng_candidates/Qwen2.5-Coder-1.5B-Instruct-Q4_0.gguf",
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_eng_ml_qwen25_coder_15b_f16lora.gguf",
+  "out_gguf_sha384": "744621e21ee6001c778b1df172d90f849e7977126b7c566817df8e4b7f1e870f5f54c609d36edbcff48b34dc5376a88f",
+  "lora_npz": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_eng_ml_qwen25_coder_15b_f16lora.lora.npz",
+  "rank": 8,
+  "alpha": 16.0,
+  "n_last_layers": 4,
+  "epochs": 2,
+  "train_wall_s": 258.11,
+  "train_ce_start": 1.98287,
+  "train_ce_end": 1.96166,
+  "epoch_logs": [
+    {
+      "epoch": 1,
+      "train_ce": 1.98287
+    },
+    {
+      "epoch": 2,
+      "train_ce": 1.96166
+    }
+  ],
+  "patched_tensors": 12,
+  "f14_q4_0_mean_cos": 0.074105,
+  "f14_f16_mean_cos": 0.99834,
+  "patch_receipt": {
+    "contract": "gem-gguf-mixed-f16/v2.2",
+    "patched_tensors": 12,
+    "total_tensors": 338,
+    "mean_f16_cos_retention": 0.99834,
+    "min_f16_cos_retention": 0.99664,
+    "gguf_bytes": 966928672,
+    "constitutional": {
+      "axiom": "measurement != evidence != belief update != action",
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "external_actions": 0,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "4375957f4a7af9f6449e6f2da4623c15352a4e46c2be77fe3f9603119d68be3a967418de031b62dcc7f813457911ed8b"
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "57499953f77eb8f642d25e14669da557efd1b8a9f8866ee914150509848df81eccf2c41b3a0da5478fc7b3a716b39d89"
+}

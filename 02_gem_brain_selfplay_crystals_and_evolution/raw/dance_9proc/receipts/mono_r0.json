@@ -1,0 +1,29 @@
+{
+  "sister_id": "mono",
+  "name": "Mono",
+  "pid": 743795,
+  "round": 0,
+  "backend": "c99_libgem_n_tower",
+  "n_items": 4,
+  "correct": 2,
+  "sleep_calm": 1,
+  "wake_items": 3,
+  "lyapunov_energy": 4927,
+  "crystals_accreted_round": 0,
+  "f16_imported_round": 0,
+  "pot_repairs_local_round": 0,
+  "pot_repairs_f16_peer_round": 0,
+  "pot_sandbox_execs_round": 0,
+  "crystals_total": 0,
+  "mean_dk": 0.0,
+  "unresolved_domains": [
+    "math",
+    "systems"
+  ],
+  "l0_base_djs_drift": 0.0,
+  "tower_tick": 5,
+  "tower_zero_token_sleeps": 15,
+  "tower_ai_wakeups": 25,
+  "obs_never_causal_loop": true,
+  "elapsed_sec": 174.742
+}

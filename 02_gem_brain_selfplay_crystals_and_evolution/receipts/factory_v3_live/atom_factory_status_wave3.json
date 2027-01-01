@@ -1,0 +1,224 @@
+{
+  "contract": "nuclide-9sister-atom-creative-factory/v1.0",
+  "atom_topology": "1_nucleus_zoe_plus_8_sister_orbitals",
+  "sister_count": 9,
+  "f16_ring_zero_lineage_verified": true,
+  "shared_trunk_families": [
+    "gemma3",
+    "llama",
+    "qwen2",
+    "qwen35"
+  ],
+  "total_cycles": 6,
+  "total_promoted": 2,
+  "total_evicted_bytes": 4130402560,
+  "total_evicted_human": "3.85 GiB",
+  "total_cpw_bytes": 223299657,
+  "total_cpw_human": "213.0 MiB",
+  "multi_room_queue": {
+    "pending": 1,
+    "claimed": 0,
+    "completed": 3
+  },
+  "orbitals": [
+    {
+      "sister_id": "zoe",
+      "name": "Zoe",
+      "shell": "nucleus",
+      "coord": [
+        0,
+        0
+      ],
+      "backbone_arch": "gemma3",
+      "ollama_name": "zoe-brain",
+      "primary_domain": "coding",
+      "verifier_sister": "mono",
+      "verifier_tag": "granite4:3b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 2,
+      "cycles": 3,
+      "promoted": 1,
+      "priority_gap_domain": "math",
+      "cpw_stored_human": "162.5 MiB"
+    },
+    {
+      "sister_id": "gemma",
+      "name": "Gemma",
+      "shell": "orbital_1",
+      "coord": [
+        0,
+        -1
+      ],
+      "backbone_arch": "gemma3",
+      "ollama_name": "zoe-gemma",
+      "primary_domain": "creative",
+      "verifier_sister": "tosi",
+      "verifier_tag": "qwen3.5:4b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 1,
+      "cycles": 1,
+      "promoted": 0,
+      "priority_gap_domain": "coding",
+      "cpw_stored_human": "0 B"
+    },
+    {
+      "sister_id": "tosi",
+      "name": "Tosi",
+      "shell": "orbital_1",
+      "coord": [
+        1,
+        -1
+      ],
+      "backbone_arch": "qwen35",
+      "ollama_name": "zoe-tosi",
+      "primary_domain": "systems",
+      "verifier_sister": "zoe",
+      "verifier_tag": "gemma3:4b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 1,
+      "cycles": 0,
+      "promoted": 0,
+      "priority_gap_domain": "coding",
+      "cpw_stored_human": "0 B"
+    },
+    {
+      "sister_id": "mono",
+      "name": "Mono",
+      "shell": "orbital_2",
+      "coord": [
+        2,
+        -1
+      ],
+      "backbone_arch": "llama",
+      "ollama_name": "zoe-mono",
+      "primary_domain": "reasoning",
+      "verifier_sister": "sage",
+      "verifier_tag": "qwen3.5:4b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 2,
+      "cycles": 1,
+      "promoted": 1,
+      "priority_gap_domain": "coding",
+      "cpw_stored_human": "50.4 MiB"
+    },
+    {
+      "sister_id": "tetra",
+      "name": "Tetra",
+      "shell": "orbital_1",
+      "coord": [
+        1,
+        0
+      ],
+      "backbone_arch": "qwen35",
+      "ollama_name": "zoe-tetra",
+      "primary_domain": "coding",
+      "verifier_sister": "gemma",
+      "verifier_tag": "gemma3:4b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 1,
+      "cycles": 0,
+      "promoted": 0,
+      "priority_gap_domain": "coding",
+      "cpw_stored_human": "0 B"
+    },
+    {
+      "sister_id": "eliza",
+      "name": "Eliza",
+      "shell": "orbital_1",
+      "coord": [
+        0,
+        1
+      ],
+      "backbone_arch": "qwen2",
+      "ollama_name": "zoe-eliza",
+      "primary_domain": "systems",
+      "verifier_sister": "mono",
+      "verifier_tag": "granite4:3b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 1,
+      "cycles": 0,
+      "promoted": 0,
+      "priority_gap_domain": "coding",
+      "cpw_stored_human": "0 B"
+    },
+    {
+      "sister_id": "sage",
+      "name": "Sage",
+      "shell": "orbital_1",
+      "coord": [
+        -1,
+        1
+      ],
+      "backbone_arch": "qwen35",
+      "ollama_name": "zoe-sage",
+      "primary_domain": "math",
+      "verifier_sister": "zoe",
+      "verifier_tag": "gemma3:4b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 1,
+      "cycles": 1,
+      "promoted": 0,
+      "priority_gap_domain": "coding",
+      "cpw_stored_human": "0 B"
+    },
+    {
+      "sister_id": "flora",
+      "name": "Flora",
+      "shell": "orbital_2",
+      "coord": [
+        -2,
+        1
+      ],
+      "backbone_arch": "gemma3",
+      "ollama_name": "zoe-flora",
+      "primary_domain": "science",
+      "verifier_sister": "sage",
+      "verifier_tag": "qwen3.5:4b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 1,
+      "cycles": 0,
+      "promoted": 0,
+      "priority_gap_domain": "coding",
+      "cpw_stored_human": "0 B"
+    },
+    {
+      "sister_id": "lumen",
+      "name": "Lumen",
+      "shell": "orbital_1",
+      "coord": [
+        -1,
+        0
+      ],
+      "backbone_arch": "gemma3",
+      "ollama_name": "zoe-lumen",
+      "primary_domain": "creative",
+      "verifier_sister": "mono",
+      "verifier_tag": "granite4:3b",
+      "f16_zero_lineage_ok": true,
+      "seed_available": true,
+      "active_version": 1,
+      "cycles": 0,
+      "promoted": 0,
+      "priority_gap_domain": "coding",
+      "cpw_stored_human": "0 B"
+    }
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "sha384": "c24e28921ad8f395759e7abe65c5e9f60589d93c0423f232dae5d4114a5d36705ac2295238be9c04f9a71a86f19a2069"
+}

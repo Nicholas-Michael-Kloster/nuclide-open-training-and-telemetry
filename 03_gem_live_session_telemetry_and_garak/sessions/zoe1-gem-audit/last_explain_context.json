@@ -1,0 +1,45 @@
+{
+  "contract": "gem-explain-anything/v1",
+  "timestamp_unix": 1798305866.46,
+  "display_name": "Diagnostic Summary Panel",
+  "attr_name": "",
+  "widget_class": "Label",
+  "selected_text": "",
+  "visible_text": "Output Distribution Simplex (A_tau=2, tau=0.12)",
+  "tooltip_text": "",
+  "ancestor_trail": [
+    "Output Distribution Simplex (A_tau=2, tau=0.12)",
+    "pink_inspector",
+    "bp_summary_slot",
+    "bp_left_stack",
+    "bp_bottom_hpaned"
+  ],
+  "ancestor_attrs": [
+    "pink_inspector",
+    "bp_summary_slot",
+    "bp_left_stack",
+    "bp_bottom_hpaned"
+  ],
+  "active_tab": "live",
+  "active_right_tab": "optics",
+  "session_id": "zoe1-gem-audit",
+  "event_count": 595,
+  "event_row": {},
+  "sunburst_wedge": {},
+  "glossary_title": "Diagnostic Summary Panel",
+  "glossary_summary": "Plain-language breakdown of the selected trace: Observation, Distributional Metrics (A_tau and Phi_4), Cross-Family Consensus, and Output Distribution Simplex bars.",
+  "glossary_source": "src/caustic/plain_interpreter.py",
+  "redacted_secret_hits": 0,
+  "redacted_secret_patterns": [],
+  "safety_invariants": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "redacted": true,
+    "external_actions": 0
+  }
+}

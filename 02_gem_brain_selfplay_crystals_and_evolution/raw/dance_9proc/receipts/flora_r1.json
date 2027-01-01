@@ -1,0 +1,28 @@
+{
+  "sister_id": "flora",
+  "name": "Flora",
+  "pid": 743799,
+  "round": 1,
+  "backend": "c99_libgem_n_tower",
+  "n_items": 4,
+  "correct": 3,
+  "sleep_calm": 1,
+  "wake_items": 3,
+  "lyapunov_energy": 2591,
+  "crystals_accreted_round": 2,
+  "f16_imported_round": 0,
+  "pot_repairs_local_round": 1,
+  "pot_repairs_f16_peer_round": 1,
+  "pot_sandbox_execs_round": 5,
+  "crystals_total": 2,
+  "mean_dk": 0.041661,
+  "unresolved_domains": [
+    "systems"
+  ],
+  "l0_base_djs_drift": 0.0,
+  "tower_tick": 10,
+  "tower_zero_token_sleeps": 21,
+  "tower_ai_wakeups": 59,
+  "obs_never_causal_loop": true,
+  "elapsed_sec": 158.753
+}

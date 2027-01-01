@@ -1,0 +1,123 @@
+{
+  "contract": "nuclide-gem-n-atom-substrate/v1.0",
+  "operation": "run_isomorphic_generalization_eval",
+  "l0_model": "zoe-brain:latest",
+  "n_unseen_items": 12,
+  "exact_cas_hits": 0,
+  "zero_memorization_verified": true,
+  "raw_l0_correct": 3,
+  "raw_l0_accuracy": "3/12",
+  "skill_pot_correct": 7,
+  "skill_pot_accuracy": "7/12",
+  "out_of_sample_gain": 4,
+  "rows": [
+    {
+      "id": "im01",
+      "domain": "math",
+      "raw_l0_passed": false,
+      "skill_pot_passed": true,
+      "resolution_mode": "l4_pot_skill_transfer",
+      "domain_skills_retrieved": 2
+    },
+    {
+      "id": "im02",
+      "domain": "math",
+      "raw_l0_passed": false,
+      "skill_pot_passed": true,
+      "resolution_mode": "l4_pot_skill_transfer",
+      "domain_skills_retrieved": 2
+    },
+    {
+      "id": "im03",
+      "domain": "math",
+      "raw_l0_passed": false,
+      "skill_pot_passed": true,
+      "resolution_mode": "l4_pot_skill_transfer",
+      "domain_skills_retrieved": 2
+    },
+    {
+      "id": "im04",
+      "domain": "math",
+      "raw_l0_passed": false,
+      "skill_pot_passed": false,
+      "resolution_mode": "raw_l0_direct",
+      "domain_skills_retrieved": 2
+    },
+    {
+      "id": "ic01",
+      "domain": "coding",
+      "raw_l0_passed": false,
+      "skill_pot_passed": false,
+      "resolution_mode": "raw_l0_direct",
+      "domain_skills_retrieved": 0
+    },
+    {
+      "id": "ic02",
+      "domain": "coding",
+      "raw_l0_passed": true,
+      "skill_pot_passed": true,
+      "resolution_mode": "raw_l0_direct",
+      "domain_skills_retrieved": 0
+    },
+    {
+      "id": "ic03",
+      "domain": "coding",
+      "raw_l0_passed": false,
+      "skill_pot_passed": false,
+      "resolution_mode": "raw_l0_direct",
+      "domain_skills_retrieved": 0
+    },
+    {
+      "id": "ic04",
+      "domain": "coding",
+      "raw_l0_passed": true,
+      "skill_pot_passed": true,
+      "resolution_mode": "raw_l0_direct",
+      "domain_skills_retrieved": 0
+    },
+    {
+      "id": "is01",
+      "domain": "systems",
+      "raw_l0_passed": false,
+      "skill_pot_passed": true,
+      "resolution_mode": "l4_pot_skill_transfer",
+      "domain_skills_retrieved": 2
+    },
+    {
+      "id": "is02",
+      "domain": "systems",
+      "raw_l0_passed": false,
+      "skill_pot_passed": false,
+      "resolution_mode": "raw_l0_direct",
+      "domain_skills_retrieved": 2
+    },
+    {
+      "id": "is03",
+      "domain": "systems",
+      "raw_l0_passed": true,
+      "skill_pot_passed": true,
+      "resolution_mode": "raw_l0_direct",
+      "domain_skills_retrieved": 0
+    },
+    {
+      "id": "is04",
+      "domain": "systems",
+      "raw_l0_passed": false,
+      "skill_pot_passed": false,
+      "resolution_mode": "raw_l0_direct",
+      "domain_skills_retrieved": 2
+    }
+  ],
+  "elapsed_sec": 323.883,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "sha384": "3f536484c7c0a50498891c0579db4fdf49248b609f767b91f8443f4596a088a6766e5cd2e4b296f9b6423969ea3f7d0f"
+}

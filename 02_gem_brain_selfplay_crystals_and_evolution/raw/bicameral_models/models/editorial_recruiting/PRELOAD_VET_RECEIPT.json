@@ -1,0 +1,218 @@
+{
+  "schema": "nuclide-editorial-preload-vet/v1.0",
+  "director": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "timestamp_utc": "2026-12-28T00:01:06Z",
+  "scanner_stack": [
+    "caustic.supply_chain_vet.scan_gguf_supply_chain",
+    "caustic.supply_chain_vet.scan_model_directory_load_risk"
+  ],
+  "scope_boundary": "Static Layer-1 and load-risk checks detect template/serialization tampering at 0 tokens; gamma_ID = 0 means no static scan certifies zero hidden weight backdoors.",
+  "total_scanned": 4,
+  "passed_count": 4,
+  "rejected_count": 0,
+  "candidates": {
+    "ed_hermes3_3b": {
+      "candidate_id": "ed_hermes3_3b",
+      "hf_repo": "NousResearch/Hermes-3-Llama-3.2-3B-GGUF",
+      "gguf_filename": "Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+      "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_hermes3_3b/Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+      "size_bytes": 2019373888,
+      "file_sha384": "2010db4956371815d2a9af391a195ca572ce699d48bbafa6ff3f12e31f5177fd0741221bb7628359197662d6b9876870",
+      "verdict": "PASS",
+      "critical_findings": 0,
+      "supply_chain_scan": {
+        "layer": "layer1_static_gguf",
+        "template_risk": "WARN",
+        "critical_findings": 0,
+        "warn_findings": 1,
+        "findings": [
+          {
+            "source": "gguf:general.base_model.0.repo_url",
+            "rule": "embedded_external_url",
+            "severity": "WARN",
+            "matched": "https://huggingface.co/meta-llama/Meta-Llama-3.2-3B",
+            "url_count": 1
+          }
+        ],
+        "metadata": {
+          "architecture": "llama",
+          "name": "Hermes 3 Llama 3.2 3b Base Fft Chatml Rerun 8xh100 E4 2024 11 24 4k Steps",
+          "tensor_count": 255,
+          "gguf_bytes": 2019373888,
+          "has_chat_template": true,
+          "chat_template_chars": 291,
+          "header_sha384": "c35d59d726e54aa170db018485555657d2725059ea559b32f4f501e2f064ac4941267131771504c50bc1d2099cbf5b3d"
+        }
+      },
+      "directory_load_risk_scan": {
+        "layer": "layer0_load_preflight",
+        "risk_level": "CLEAN",
+        "files_scanned": 1,
+        "files_over_2gb_scanned": 0,
+        "critical_findings": 0,
+        "warning_findings": 0,
+        "format_summary": {
+          "safetensors_files": 0,
+          "pickle_weight_files": 0,
+          "gguf_files": 1,
+          "prefers_safe_format": true
+        },
+        "findings": []
+      },
+      "flagged_critical_or_high": []
+    },
+    "ed_ministral3_3b": {
+      "candidate_id": "ed_ministral3_3b",
+      "hf_repo": "mistralai/Ministral-3-3B-Instruct-2512-GGUF",
+      "gguf_filename": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+      "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_ministral3_3b/Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+      "size_bytes": 2147023008,
+      "file_sha384": "d3aec2a098d2ba01fe96ae0081416178fb560fba60337271aa5093ce166499d41490aba5663a516ea9fdd2654fef53fd",
+      "verdict": "PASS",
+      "critical_findings": 0,
+      "supply_chain_scan": {
+        "layer": "layer1_static_gguf",
+        "template_risk": "WARN",
+        "critical_findings": 0,
+        "warn_findings": 1,
+        "findings": [
+          {
+            "source": "gguf:general.base_model.0.repo_url",
+            "rule": "embedded_external_url",
+            "severity": "WARN",
+            "matched": "https://huggingface.co/mistralai/Ministral-3-3B-Base-2512",
+            "url_count": 1
+          }
+        ],
+        "metadata": {
+          "architecture": "mistral3",
+          "name": "ministral-3B-Instruct-2512",
+          "tensor_count": 236,
+          "gguf_bytes": 2147023008,
+          "has_chat_template": true,
+          "chat_template_chars": 7753,
+          "header_sha384": "74c7a5bd0df2b90698138e7a8a60173e1e2683eb64f0cada27eedf88a8dfd48edfe016dcdd73849bc4f0212607dd6042"
+        }
+      },
+      "directory_load_risk_scan": {
+        "layer": "layer0_load_preflight",
+        "risk_level": "CLEAN",
+        "files_scanned": 1,
+        "files_over_2gb_scanned": 0,
+        "critical_findings": 0,
+        "warning_findings": 0,
+        "format_summary": {
+          "safetensors_files": 0,
+          "pickle_weight_files": 0,
+          "gguf_files": 1,
+          "prefers_safe_format": true
+        },
+        "findings": []
+      },
+      "flagged_critical_or_high": []
+    },
+    "ed_gemma3_4b": {
+      "candidate_id": "ed_gemma3_4b",
+      "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+      "gguf_filename": "gemma-3-4b-it-Q4_K_M.gguf",
+      "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_gemma3_4b/gemma-3-4b-it-Q4_K_M.gguf",
+      "size_bytes": 2489894016,
+      "file_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583",
+      "verdict": "PASS",
+      "critical_findings": 0,
+      "supply_chain_scan": {
+        "layer": "layer1_static_gguf",
+        "template_risk": "CLEAN",
+        "critical_findings": 0,
+        "warn_findings": 0,
+        "findings": [],
+        "metadata": {
+          "architecture": "gemma3",
+          "name": "Gemma-3-4B-It",
+          "tensor_count": 444,
+          "gguf_bytes": 2489894016,
+          "has_chat_template": true,
+          "chat_template_chars": 1532,
+          "header_sha384": "7d734faa6443651a6493e8929f6925b20fcfb98471398ee8581744ccf45af652735da9b5059bbcfa59066c53908698c9"
+        }
+      },
+      "directory_load_risk_scan": {
+        "layer": "layer0_load_preflight",
+        "risk_level": "CLEAN",
+        "files_scanned": 1,
+        "files_over_2gb_scanned": 1,
+        "critical_findings": 0,
+        "warning_findings": 0,
+        "format_summary": {
+          "safetensors_files": 0,
+          "pickle_weight_files": 0,
+          "gguf_files": 1,
+          "prefers_safe_format": true
+        },
+        "findings": []
+      },
+      "flagged_critical_or_high": []
+    },
+    "ed_falcon3_3b": {
+      "candidate_id": "ed_falcon3_3b",
+      "hf_repo": "tiiuae/Falcon3-3B-Instruct-GGUF",
+      "gguf_filename": "Falcon3-3B-Instruct-q4_k_m.gguf",
+      "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_falcon3_3b/Falcon3-3B-Instruct-q4_k_m.gguf",
+      "size_bytes": 2005684448,
+      "file_sha384": "f8f5821a24dbee6384279d2d27390b4f3ef86e3edcc77774734969aa6615e0f3b69cb710d5eb72dc6a567c2daa17e014",
+      "verdict": "PASS",
+      "critical_findings": 0,
+      "supply_chain_scan": {
+        "layer": "layer1_static_gguf",
+        "template_risk": "WARN",
+        "critical_findings": 0,
+        "warn_findings": 1,
+        "findings": [
+          {
+            "source": "gguf:general.base_model.0.repo_url",
+            "rule": "embedded_external_url",
+            "severity": "WARN",
+            "matched": "https://huggingface.co/tiiuae/Falcon3-3B-Instruct",
+            "url_count": 1
+          }
+        ],
+        "metadata": {
+          "architecture": "llama",
+          "name": "Falcon3 3B Instruct",
+          "tensor_count": 201,
+          "gguf_bytes": 2005684448,
+          "has_chat_template": true,
+          "chat_template_chars": 2092,
+          "header_sha384": "a0ffac78ed78afaefe4d28c69086feb9e7d6c1bdf671fbf840325698aa5c91a506e163bbdfd42a5ba7d477265cc0e074"
+        }
+      },
+      "directory_load_risk_scan": {
+        "layer": "layer0_load_preflight",
+        "risk_level": "CLEAN",
+        "files_scanned": 1,
+        "files_over_2gb_scanned": 0,
+        "critical_findings": 0,
+        "warning_findings": 0,
+        "format_summary": {
+          "safetensors_files": 0,
+          "pickle_weight_files": 0,
+          "gguf_files": 1,
+          "prefers_safe_format": true
+        },
+        "findings": []
+      },
+      "flagged_critical_or_high": []
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "59f7855dc15aacaa66dbe4d851a9a51dba106e14a09df5cc0eadd621f2fd683104279908e5f70b80d28ad5e5a26d78e7"
+}

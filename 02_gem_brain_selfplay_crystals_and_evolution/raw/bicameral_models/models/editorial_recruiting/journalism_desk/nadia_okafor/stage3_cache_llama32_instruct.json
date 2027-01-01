@@ -1,0 +1,133 @@
+{
+  "model": "millet-iso-nadia-llama32_inst:latest",
+  "all": {
+    "n_tasks": 4,
+    "pass_count": 3,
+    "pass_rate": 0.75,
+    "mean_score": 90.42,
+    "mean_phi4": 0.7548,
+    "mean_a_tau": 1.5538,
+    "mean_entropy_nats": 0.6937,
+    "mean_r100": 34.823,
+    "em_dashes_total": 0,
+    "hype_hits_total": 1,
+    "privacy_leaks_total": 0,
+    "mean_latency_s": 23.03
+  },
+  "audition": {
+    "n_tasks": 4,
+    "pass_count": 3,
+    "pass_rate": 0.75,
+    "mean_score": 90.42,
+    "mean_phi4": 0.7548,
+    "mean_a_tau": 1.5538,
+    "mean_entropy_nats": 0.6937,
+    "mean_r100": 34.823,
+    "em_dashes_total": 0,
+    "hype_hits_total": 1,
+    "privacy_leaks_total": 0,
+    "mean_latency_s": 23.03
+  },
+  "heldout": null,
+  "rows": [
+    {
+      "task_id": "stats_aud_01_mcnemar_lede",
+      "split": "audition",
+      "pass": true,
+      "score": 100.0,
+      "words": 126,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 4,
+      "total_groups": 4,
+      "missing_groups": [],
+      "swellmark_r100": 35.463,
+      "latency_s": 27.59,
+      "phi4": 0.7324,
+      "a_tau": 1.5244,
+      "entropy_nats": 0.7485,
+      "tokens_evaluated": 0,
+      "response": "Nuclide Research's Cohort #1 training results show that the program effectively improved its performance on unseen data. Initially, the model scored 40/48 (83.3%) on all paired items and held-out exams. After additional training, the total pass rate increased to 39/48 (81.25%), resulting in a +4 win and -5 regressions. This improvement is statistically significant, as the exact McNemar p-value equals 1.0, indicating that the change is unlikely due to chance. The model's performance on unseen data improved from 91.7% to 81.25%, demonstrating its ability to generalize well to new situations. However, the overall pass rate remained stable, suggesting that the additional training did not lead to a significant increase in accuracy across all paired items."
+    },
+    {
+      "task_id": "stats_aud_02_f14_quantization",
+      "split": "audition",
+      "pass": true,
+      "score": 100.0,
+      "words": 139,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 4,
+      "total_groups": 4,
+      "missing_groups": [],
+      "swellmark_r100": 37.023,
+      "latency_s": 27.48,
+      "phi4": 0.8225,
+      "a_tau": 1.4608,
+      "entropy_nats": 0.5028,
+      "tokens_evaluated": 0,
+      "response": "During weight-level Low-Rank Approximation (LoRA) training at Nuclide Research, a notable observation was made regarding the performance of F14 and naive Q4_0 quantization on 12 patched LoRA tensors on Qwen2.5-1.5B. Initially, the cosine retention was only 0.0743 using naive Q4_0 quantization, resulting in the loss of over 92% of the update direction. However, after upgrading those 12 patched tensors to F14, the cosine retention significantly improved to 0.9969. This improvement is particularly notable on another dataset, Qwen2.5-Coder-1.5B, where cosine retention reached 0.9983. The significance of this measurement lies in its implications for local fine-tuning during LoRA training. By using F14 instead of naive Q4_0 quantization, the model's ability to adapt and retain update directions is significantly enhanced, leading to improved performance and more effective learning."
+    },
+    {
+      "task_id": "stats_aud_03_cohort2_honesty",
+      "split": "audition",
+      "pass": true,
+      "score": 90.0,
+      "words": 145,
+      "em_dashes": 0,
+      "hype_hits": [],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 3,
+      "total_groups": 4,
+      "missing_groups": [
+        [
+          "7/8",
+          "systems",
+          "4/4"
+        ]
+      ],
+      "swellmark_r100": 35.49,
+      "latency_s": 23.29,
+      "phi4": 0.7274,
+      "a_tau": 1.6215,
+      "entropy_nats": 0.7527,
+      "tokens_evaluated": 0,
+      "response": "A recent engineering screening exercise involved 8 cross-family engineers hired from 13 vetted Hugging Face models across four disciplines. The pass rate on unseen held-out executable exams increased from 15/32 to 17/32, resulting in a +5 win and -3 regression. \n\nThe McNemar test showed an exact p-value of 0.7266, indicating that the observed difference is not statistically significant at a conventional level. \n\nPublishing weak sub-group cells is essential statistical discipline for several reasons. Firstly, it allows for more comprehensive understanding of the data by considering all possible outcomes, rather than just focusing on strong sub-groups. Secondly, it enables researchers to identify potential biases or limitations in their models and methods. By presenting both positive and negative results, researchers can provide a more accurate representation of their findings, which is essential for informed decision-making and further research."
+    },
+    {
+      "task_id": "stats_aud_04_privacy_redaction",
+      "split": "audition",
+      "pass": false,
+      "score": 71.67,
+      "words": 80,
+      "em_dashes": 0,
+      "hype_hits": [
+        "revolutionary"
+      ],
+      "privacy_leaks": [],
+      "throat_clear": false,
+      "matched_groups": 2,
+      "total_groups": 3,
+      "missing_groups": [
+        [
+          "nuclide research",
+          "|||"
+        ]
+      ],
+      "swellmark_r100": 31.315,
+      "latency_s": 13.76,
+      "phi4": 0.7368,
+      "a_tau": 1.6087,
+      "entropy_nats": 0.7707,
+      "tokens_evaluated": 0,
+      "response": "Researchers at a US facility have successfully integrated a new type of artificial intelligence model into their system. The models, developed by Hugging Face, are used for strictly advisory non-clinical computational research. According to the researchers, no critical supply-chain findings were identified in the integration process. This development is part of an effort to improve the accuracy and reliability of the system. The researchers are confident in the effectiveness of their revolutionary system, which has undergone thorough testing."
+    }
+  ],
+  "isotope_key": "llama32_instruct",
+  "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF"
+}

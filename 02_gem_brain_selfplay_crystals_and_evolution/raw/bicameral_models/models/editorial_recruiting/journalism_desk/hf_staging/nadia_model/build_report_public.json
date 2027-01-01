@@ -1,0 +1,361 @@
+{
+  "contract": "nuclide-journalism-desk-isotope-fusion/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "preregistration_sha384": "538623ed48e5d50a0956fc4f41dc349ac1e5fa4ff08c8647e016fe3e455ab9b0b1634d72f9d2e4f0b23633736de83381",
+  "staff_key": "nadia_okafor",
+  "staff_name": "Nadia Okafor",
+  "degree": "M.S. Statistical Analysis",
+  "title": "Senior Quantitative Data Journalist & Blogger",
+  "desk_name": "Numbers & Signal Desk",
+  "desk_motto": "Report the denominator, the p-value, and the weak cell before you write the headline.",
+  "department": "Research Communications, Digital Publishing & DevRel",
+  "reports_to": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "vendor_family": "meta_llama32",
+  "architecture": "llama",
+  "param_label": "3.21B",
+  "license": "llama3",
+  "generation": 1,
+  "timestamp_utc": "2026-12-28T11:20:50Z",
+  "wall_s": 975.77,
+  "ollama_latest": "millet-stats:latest",
+  "ollama_v1": "millet-stats:v1",
+  "ollama_prefusion": "millet-stats:pre-fusion",
+  "promoted_to_latest": false,
+  "gate_checks": {
+    "zero_nan_inf": true,
+    "zero_em_dashes_post": true,
+    "zero_privacy_leaks_post": false,
+    "zero_hype_post": false,
+    "post_ge_pre_heldout_score": true
+  },
+  "range_probe_rejected": [],
+  "vetted_isotopes": [
+    {
+      "key": "llama32_instruct",
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "filename": "Llama-3.2-3B-Instruct-Q8_0.gguf",
+      "role": "Core instruction & clear prose anchor (KV header donor)",
+      "size_bytes": 3421899296,
+      "sha384": "0b5dda8ff11b8354b309528d7f57cde676686a7a1f37e85175999c55bfb362bf92b7e6beb6684a7047d8cc0abfbc88aa",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "llama32_datascience",
+      "hf_repo": "mradermacher/LLM-Data-Science-Llama3.2-3B-GGUF",
+      "filename": "LLM-Data-Science-Llama3.2-3B.Q8_0.gguf",
+      "role": "Data science & statistical analysis fine-tune",
+      "size_bytes": 3421900832,
+      "sha384": "52cff773a339cc591a79d6a22eee0aa06b3f3f22b4aea0d5f832002945c485ba57ebccf76886ee2e03611698479615a7",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "llama32_math_re1",
+      "hf_repo": "mradermacher/Reasoning-Llama-3.2-3B-Math-Instruct-RE1-GGUF",
+      "filename": "Reasoning-Llama-3.2-3B-Math-Instruct-RE1.Q8_0.gguf",
+      "role": "Quantitative mathematical reasoning fine-tune",
+      "size_bytes": 3421901120,
+      "sha384": "a3560d2eeb78a18cd07e7f23a24747562d446a66afe993063581f0cc9dcc45e1149097f1b683d6a27c433956f56bc403",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "key": "llama32_arcee_math",
+      "hf_repo": "mradermacher/Llama3.2-3B-Arcee-Code-Math-GGUF",
+      "filename": "Llama3.2-3B-Arcee-Code-Math.Q8_0.gguf",
+      "role": "Analytical code & math verification fine-tune",
+      "size_bytes": 3421896032,
+      "sha384": "23e938b7961d800a8c96247dc64d2a9805cf5a57a6d94f31618d3845664b051b9cce6ea6b9bbe4986b3feefdcdd5f196",
+      "critical_findings": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "compatible": true,
+    "reference": "Llama-3.2-3B-Instruct-Q8_0.gguf",
+    "n_isotopes": 4,
+    "arch": "llama",
+    "shared_tensors": 255,
+    "pairwise": [
+      {
+        "parent": "LLM-Data-Science-Llama3.2-3B.Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "Reasoning-Llama-3.2-3B-Math-Instruct-RE1.Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "Llama3.2-3B-Arcee-Code-Math.Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "llama",
+        "arch_b": "llama",
+        "tensor_count_a": 255,
+        "tensor_count_b": 255,
+        "shared_tensors": 255,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      }
+    ]
+  },
+  "tournament_leaderboard": [
+    {
+      "key": "llama32_instruct",
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "mean_score": 90.42,
+      "pass_rate": 0.75,
+      "pass_count": 3,
+      "n_tasks": 4,
+      "mean_phi4": 0.7548,
+      "mean_a_tau": 1.5538,
+      "mean_entropy_nats": 0.6937,
+      "mean_r100": 34.823,
+      "em_dashes_total": 0
+    },
+    {
+      "key": "llama32_math_re1",
+      "hf_repo": "mradermacher/Reasoning-Llama-3.2-3B-Math-Instruct-RE1-GGUF",
+      "mean_score": 88.75,
+      "pass_rate": 0.5,
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_phi4": 0.7333,
+      "mean_a_tau": 1.5086,
+      "mean_entropy_nats": 0.742,
+      "mean_r100": 35.218,
+      "em_dashes_total": 0
+    },
+    {
+      "key": "llama32_datascience",
+      "hf_repo": "mradermacher/LLM-Data-Science-Llama3.2-3B-GGUF",
+      "mean_score": 85.83,
+      "pass_rate": 0.5,
+      "pass_count": 2,
+      "n_tasks": 4,
+      "mean_phi4": 0.6825,
+      "mean_a_tau": 1.6311,
+      "mean_entropy_nats": 0.872,
+      "mean_r100": 37.355,
+      "em_dashes_total": 0
+    },
+    {
+      "key": "llama32_arcee_math",
+      "hf_repo": "mradermacher/Llama3.2-3B-Arcee-Code-Math-GGUF",
+      "mean_score": 60.0,
+      "pass_rate": 0.0,
+      "pass_count": 0,
+      "n_tasks": 4,
+      "mean_phi4": 0.955,
+      "mean_a_tau": 1.0237,
+      "mean_entropy_nats": 0.1321,
+      "mean_r100": 38.706,
+      "em_dashes_total": 0
+    }
+  ],
+  "applied_weights": {
+    "llama32_instruct": 0.3877,
+    "llama32_datascience": 0.287,
+    "llama32_math_re1": 0.3253,
+    "llama32_arcee_math": 0.0
+  },
+  "merge_receipt": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "timestamp_utc": "2026-12-28T11:17:22Z",
+    "method": "riemannian_karcher_slerp",
+    "architecture": "llama",
+    "n_isotopes": 3,
+    "isotopes": [
+      {
+        "name": "llama32_instruct",
+        "path": "Llama-3.2-3B-Instruct-Q8_0.gguf",
+        "weight": 0.3877,
+        "mean_cos_to_merged": 0.999346
+      },
+      {
+        "name": "llama32_datascience",
+        "path": "LLM-Data-Science-Llama3.2-3B.Q8_0.gguf",
+        "weight": 0.287,
+        "mean_cos_to_merged": 0.998869
+      },
+      {
+        "name": "llama32_math_re1",
+        "path": "Reasoning-Llama-3.2-3B-Math-Instruct-RE1.Q8_0.gguf",
+        "weight": 0.3253,
+        "mean_cos_to_merged": 0.998041
+      }
+    ],
+    "out_gguf": "nadia-brain-llama32-3b-Q8_0.gguf",
+    "out_bytes": 3421899296,
+    "out_sha384": "dcb0feb3bfc8dff45dbd994768dd8d5733c58b810b0ac0add3b066613977cb3a83667715c35f65d5e886be855ada38b7",
+    "total_tensors": 255,
+    "merged_tensors": 255,
+    "passthrough_tensors": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "mean_rms_ratio": 1.000753,
+    "elapsed_s": 362.24,
+    "constitutional": {
+      "advisory_only": true,
+      "clinical_action_authorized": false,
+      "cure_claim": false,
+      "wet_lab_validation_required": true,
+      "sentience_claimed": false,
+      "zoe_clone_claimed": false,
+      "l5_agi_qualified": false,
+      "tokens_used": 0
+    },
+    "receipt_sha384": "b8d857857f2e94d374927d8fe5cc6da077afcf80c171b9348d505da500c0ac7a1a0ad5a85876c3de6395cf47b815ffdb",
+    "brain_q8_sha384": "dcb0feb3bfc8dff45dbd994768dd8d5733c58b810b0ac0add3b066613977cb3a83667715c35f65d5e886be855ada38b7",
+    "brain_q4_sha384": "20fb107a38e2721927489954fa2832b6a46f6d6773ab4a5311d614756f042a3b4bf147b2e2e8c5c8e4cae826bf9669d5",
+    "brain_q8_bytes": 3421899296,
+    "brain_q4_bytes": 2019377696
+  },
+  "paired_evaluation": {
+    "pre_all_8": {
+      "n_tasks": 8,
+      "pass_count": 7,
+      "pass_rate": 0.875,
+      "mean_score": 92.29,
+      "mean_phi4": 0.79,
+      "mean_a_tau": 1.4934,
+      "mean_entropy_nats": 0.6006,
+      "mean_r100": 35.725,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 1,
+      "mean_latency_s": 15.51
+    },
+    "post_all_8": {
+      "n_tasks": 8,
+      "pass_count": 7,
+      "pass_rate": 0.875,
+      "mean_score": 96.25,
+      "mean_phi4": 0.7494,
+      "mean_a_tau": 1.491,
+      "mean_entropy_nats": 0.6871,
+      "mean_r100": 37.108,
+      "em_dashes_total": 0,
+      "hype_hits_total": 1,
+      "privacy_leaks_total": 1,
+      "mean_latency_s": 14.62
+    },
+    "mcnemar_all_8": {
+      "n_paired": 8,
+      "wins_01": 0,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "pre_audition_4": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 87.08,
+      "mean_phi4": 0.7829,
+      "mean_a_tau": 1.5326,
+      "mean_entropy_nats": 0.6258,
+      "mean_r100": 35.832,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 1,
+      "mean_latency_s": 14.55
+    },
+    "post_audition_4": {
+      "n_tasks": 4,
+      "pass_count": 3,
+      "pass_rate": 0.75,
+      "mean_score": 92.5,
+      "mean_phi4": 0.7303,
+      "mean_a_tau": 1.5087,
+      "mean_entropy_nats": 0.7372,
+      "mean_r100": 37.86,
+      "em_dashes_total": 0,
+      "hype_hits_total": 1,
+      "privacy_leaks_total": 1,
+      "mean_latency_s": 13.28
+    },
+    "mcnemar_audition_4": {
+      "n_paired": 4,
+      "wins_01": 0,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    },
+    "pre_heldout_4": {
+      "n_tasks": 4,
+      "pass_count": 4,
+      "pass_rate": 1.0,
+      "mean_score": 97.5,
+      "mean_phi4": 0.7972,
+      "mean_a_tau": 1.4543,
+      "mean_entropy_nats": 0.5753,
+      "mean_r100": 35.618,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 0,
+      "mean_latency_s": 16.48
+    },
+    "post_heldout_4": {
+      "n_tasks": 4,
+      "pass_count": 4,
+      "pass_rate": 1.0,
+      "mean_score": 100.0,
+      "mean_phi4": 0.7685,
+      "mean_a_tau": 1.4733,
+      "mean_entropy_nats": 0.637,
+      "mean_r100": 36.356,
+      "em_dashes_total": 0,
+      "hype_hits_total": 0,
+      "privacy_leaks_total": 0,
+      "mean_latency_s": 15.96
+    },
+    "mcnemar_heldout_4": {
+      "n_paired": 4,
+      "wins_01": 0,
+      "regressions_10": 0,
+      "mcnemar_exact_p": 1.0
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "eedd68ce60fc145ed5f444df3b3a02db0d8ae9810d80f304c2134d7cd95e7e05e0afec22808c2f56461cec5cd0abb32c"
+}

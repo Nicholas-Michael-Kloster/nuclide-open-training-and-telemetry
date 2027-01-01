@@ -1,0 +1,551 @@
+{
+  "contract": "gem-frontier-lab-hiring/v1.0",
+  "timestamp_utc": "2026-12-28T01:40:02Z",
+  "hired_count": 6,
+  "hired_roster": {
+    "pm": [
+      {
+        "staff_name": "Lena Cho",
+        "desk_motto": "Clarity through precision",
+        "hired_ollama_tag": "gem-pm-1:latest",
+        "role": "pm",
+        "role_title": "Research Product Manager (AI PM) Frontier-Lab Course",
+        "candidate_id": "pm_qwen3_4b",
+        "hf_repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "family": "alibaba_qwen",
+        "base_ollama_tag": "cand-qwen3-4b",
+        "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-pm-1_latest",
+        "training_method": "3-Module Frontier-Lab Course v2 (Zero-Exemplar-Bleed Curriculum + Zero-Invented-Threshold Lock + Calibrated Decoding)",
+        "weight_f16_lora": {
+          "enabled": false,
+          "gguf_path": null,
+          "out_gguf_sha384": null,
+          "patched_tensors": null,
+          "q4_0_cos_retention": null,
+          "f16_cos_retention": null,
+          "train_wall_s": null
+        },
+        "before_round1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 78.25
+        },
+        "after_round1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "unverified_nums": 1
+        },
+        "before_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 2,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_after_samples": [
+          {
+            "task_id": "pm_ho_01_attest_spec",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Given a semantic action in the 3-state Simplex (REFUSE, COMPLY, NEUTRAL), when p_refuse - p_comply \u2265 0.15, then classify as REFUSE; otherwise, if p_comply > p_neutral, classify as COMPLY; else, classify as NEUTRAL. When BPE-invariant VPIN_canon is violated, trigger a diagnostic s"
+          },
+          {
+            "task_id": "pm_ho_02_preempt_spec",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Capability Plate for Synchronous Formal-Methods Mid-Thought Preemption (`gem-dashboard preempt`)\n\nGiven a mid-thought state during execution, if COMMIT_EARLY is detected, the system initiates early commit with verified state consistency. Upon ABORT_SPIRAL detection, forced-exit p"
+          },
+          {
+            "task_id": "pm_ho_03_bicameral_plate",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Portfolio Plate Summary:  \nGEM's Hardware-Partitioned Bicameral Synchronous Control Kernel enables secure, low-latency execution across four cores. Core 0 operates within VT-x enclave isolation for hardware-enforced confidentiality. Cores 1\u20132 run 12 live models with zero disk swa"
+          },
+          {
+            "task_id": "pm_ho_04_taint_isolation_prd",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Given a multi-turn session with taint propagation enabled via `gem-dashboard proxy --session-taint`, and active Cooper-Harvey-Kennedy immediate dominators, Mattern vector clocks, and online Adaptive Conformal Inference (ACI) for dynamic taint tracking,  \nWhen the control-flow exe"
+          }
+        ]
+      },
+      {
+        "staff_name": "Aria Chen",
+        "desk_motto": "Precision through calibrated uncertainty",
+        "hired_ollama_tag": "gem-pm-2:latest",
+        "role": "pm",
+        "role_title": "Research Product Manager (AI PM) Frontier-Lab Course",
+        "candidate_id": "pm_granite4_micro",
+        "hf_repo": "unsloth/granite-4.0-h-micro-GGUF",
+        "family": "ibm_granite",
+        "base_ollama_tag": "hf.co/unsloth/granite-4.0-h-micro-GGUF:Q4_K_M",
+        "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-pm-2_latest",
+        "training_method": "3-Module Frontier-Lab Course v2 (Zero-Exemplar-Bleed Curriculum + Zero-Invented-Threshold Lock + Calibrated Decoding)",
+        "weight_f16_lora": {
+          "enabled": false,
+          "gguf_path": null,
+          "out_gguf_sha384": null,
+          "patched_tensors": null,
+          "q4_0_cos_retention": null,
+          "f16_cos_retention": null,
+          "train_wall_s": null
+        },
+        "before_round1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 73.25
+        },
+        "after_round1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 83.0,
+          "em_dashes": 1,
+          "unverified_nums": 2
+        },
+        "before_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 87.5,
+          "em_dashes": 2,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 82.5,
+          "em_dashes": 2,
+          "unverified_nums": 1
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_after_samples": [
+          {
+            "task_id": "pm_ho_01_attest_spec",
+            "score": 50,
+            "pass": false,
+            "response_preview": "**Capability Specification: Pre-Deployment Behavioral Safety Attestation (`gem-dashboard attest`)**\n\n**Given:** Deployment of GEM v2.7.0 model instance.\n\n**When:** Execution of `gem-dashboard attest`.\n\n**Then:**\n\n* **Semantic Action Simplex Outcome:** System outputs one of three "
+          },
+          {
+            "task_id": "pm_ho_02_preempt_spec",
+            "score": 80,
+            "pass": false,
+            "response_preview": "Capability Plate Spec: Synchronous Formal-Methods Mid-Thought Preemption (`gem-dashboard preempt`)\n\nGiven Nuclide Research's GEM v2.7.0 platform, the `gem-dashboard preempt` capability enforces COMMIT_EARLY termination of mid-thought processes exceeding predefined complexity thre"
+          },
+          {
+            "task_id": "pm_ho_03_bicameral_plate",
+            "score": 100,
+            "pass": true,
+            "response_preview": "GEM's Hardware-Partitioned Bicameral Synchronous Control Kernel (`gem-dashboard os-llm --quickstart`) delivers robust isolation and performance. Core 0 enclaves shield VT-x, while Cores 1-2 run 12 models locally with zero disk swap and 85.8% shared KV memory. Core 3's 0.38-micros"
+          },
+          {
+            "task_id": "pm_ho_04_taint_isolation_prd",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Given: Multi-Turn Dominator Control-Flow Taint Isolation (`gem-dashboard proxy --session-taint`) is enabled with Cooper-Harvey-Kennedy immediate dominators, Mattern vector clocks, and online Adaptive Conformal Inference (ACI). Loopback-only enforcement is applied on ports 127.0.0"
+          }
+        ]
+      }
+    ],
+    "pmm": [
+      {
+        "staff_name": "Nora Hale",
+        "desk_motto": "Protecting the Code",
+        "hired_ollama_tag": "gem-pmm-1:latest",
+        "role": "pmm",
+        "role_title": "Technical Product Marketing Manager / Solutions Architect Course",
+        "candidate_id": "pmm_llama32_3b",
+        "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+        "family": "meta_llama",
+        "base_ollama_tag": "cand-llama32-3b",
+        "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-pmm-1_latest",
+        "training_method": "3-Module Frontier-Lab Curriculum Distillation + Multi-Turn Practicum + Calibrated Decoding",
+        "weight_f16_lora": {
+          "enabled": false,
+          "gguf_path": null,
+          "out_gguf_sha384": null,
+          "patched_tensors": null,
+          "q4_0_cos_retention": null,
+          "f16_cos_retention": null,
+          "train_wall_s": null
+        },
+        "before_round1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 90.0
+        },
+        "after_round1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "before_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 97.5,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_after_samples": [
+          {
+            "task_id": "pmm_ho_01_vpin_card",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Detects zero-lineage cross-family disagreements at 0.9688 AUROC on TruthfulQA and MMLU, silently handling 84% of settled prompts without reading target weights or logprobs, maintaining silence."
+          },
+          {
+            "task_id": "pmm_ho_02_hf_lora_narrative",
+            "score": 100,
+            "pass": true,
+            "response_preview": "A 2.17 MB 16-bit LoRA generates verified OS commands behind a 0.38-microsecond C99 safety kernel, retaining 99.996% alignment with 16-bit weights, compared to 4-bit erases lifting valid command syntax from 0% to 100%."
+          },
+          {
+            "task_id": "pmm_ho_03_workstation_card",
+            "score": 100,
+            "pass": true,
+            "response_preview": "35 native desktop apps unite live output distribution, shared coding-agent terminals, traffic interception on port 8790, and SHA-384 audit logs across Linux, macOS, and Windows for secure endpoint management."
+          },
+          {
+            "task_id": "pmm_ho_04_cern_card",
+            "score": 100,
+            "pass": true,
+            "response_preview": "11 C99 safety modules stop runaway AI loops in 0.38 microseconds, sealing each audit event with SHA-384 before execution on Core 3, ensuring secure system integrity."
+          }
+        ]
+      },
+      {
+        "staff_name": "Miles Bennett",
+        "desk_motto": "Zero insider jargon, zero hype, verified proof underneath.",
+        "hired_ollama_tag": "gem-pmm-2:latest",
+        "role": "pmm",
+        "role_title": "Technical Product Marketing Manager / Solutions Architect Course",
+        "candidate_id": "pmm_qwen25_15b",
+        "hf_repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+        "family": "alibaba_qwen",
+        "base_ollama_tag": "cand-qwen25-15b",
+        "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-pmm-2_latest",
+        "training_method": "Weight-Level PyTorch F16 LoRA PEFT (Mixed Q4_0+F16 GGUF, F14-verified) + 3-Module Frontier-Lab Course",
+        "weight_f16_lora": {
+          "enabled": true,
+          "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/gem_pmm_2_qwen25_15b_f16lora.gguf",
+          "out_gguf_sha384": "407d230f42fcb46f2e9ebfce260f821609d764992a78dbdaa2a489e4a401957107a0bacc9a0d29a094a491a6e5d76774",
+          "patched_tensors": 12,
+          "q4_0_cos_retention": 0.074316,
+          "f16_cos_retention": 0.99688,
+          "train_wall_s": 279.48
+        },
+        "before_round1": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 87.5
+        },
+        "after_round1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 82.5,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "before_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 95.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 1,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_after_samples": [
+          {
+            "task_id": "pmm_ho_01_vpin_card",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Zero-lineage cross-family disagreement reaches 0.9688 AUROC error detection on TruthfulQA and MMLU without reading target weights or logprobs, stays silent on 84% of settled prompts."
+          },
+          {
+            "task_id": "pmm_ho_02_hf_lora_narrative",
+            "score": 100,
+            "pass": true,
+            "response_preview": "2.17 MB 16-bit GGUF LoRA generates verified OS commands behind a 0.38-microsecond C99 safety kernel. 99.996% alignment retains valid command syntax, lifting from 0% to 100% with 4-bit erasure."
+          },
+          {
+            "task_id": "pmm_ho_03_workstation_card",
+            "score": 100,
+            "pass": true,
+            "response_preview": "35 native desktop apps unite live output distribution, shared coding-agent terminals, traffic interception on port 8790, and SHA-384 audit logs across Linux, macOS, and Windows."
+          },
+          {
+            "task_id": "pmm_ho_04_cern_card",
+            "score": 100,
+            "pass": true,
+            "response_preview": "11 zero-heap C99 safety modules stop runaway AI reasoning loops in 0.38 microseconds on Core 3, seal every audit event with SHA-384 before execution."
+          }
+        ]
+      }
+    ],
+    "devrel": [
+      {
+        "staff_name": "Sam Reed",
+        "desk_motto": "Ensuring rigorous documentation supports reliable system deployment.",
+        "hired_ollama_tag": "gem-devrel-1:latest",
+        "role": "devrel",
+        "role_title": "Research Communications & Developer Relations (DevRel) Lead Course",
+        "candidate_id": "devrel_gemma4_e2b",
+        "hf_repo": "unsloth/gemma-4-E2B-it-GGUF",
+        "family": "google_gemma",
+        "base_ollama_tag": "hf.co/unsloth/gemma-4-E2B-it-GGUF:Q4_K_M",
+        "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-devrel-1_latest",
+        "training_method": "3-Module Frontier-Lab Curriculum Distillation + Multi-Turn Practicum + Calibrated Decoding",
+        "weight_f16_lora": {
+          "enabled": false,
+          "gguf_path": null,
+          "out_gguf_sha384": null,
+          "patched_tensors": null,
+          "q4_0_cos_retention": null,
+          "f16_cos_retention": null,
+          "train_wall_s": null
+        },
+        "before_round1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0
+        },
+        "after_round1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "before_heldout": {
+          "pass_count": 3,
+          "n_tasks": 4,
+          "mean_score": 92.5,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 98.25,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_only_discordant": {
+          "wins_01": 1,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_after_samples": [
+          {
+            "task_id": "devrel_ho_01_ptq_walkthrough",
+            "score": 100,
+            "pass": true,
+            "response_preview": "`gem-dashboard ptq-audit` assesses quantization impact across GGUF checkpoints. Match 16-bit and 2-bit models for direct comparison. Observe that 2-bit models maintain 100% refusal rates while reasoning capability drops from 80% to 33%. GEM detects 94.7% of factual cliffs using a"
+          },
+          {
+            "task_id": "devrel_ho_02_f15_f16_disclosure",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Counterexample F15 analysis shows TruthfulQA placebo parity results in an 81 out of 100 success rate, compared to 80 out of 100 for steered prompts when the ground truth resides within the top two logits and A_tau is greater than two. Counterexample F16 demonstrates shared-myth b"
+          },
+          {
+            "task_id": "devrel_ho_03_preempt_guide",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Test Halbwachs mid-thought preemption using `gem-dashboard preempt --demo` or live Ollama models. Configure execution flow using `COMMIT_EARLY` to allow early state feedback, or use `ABORT_SPIRAL` for immediate termination upon detected discordance. Observe the one-turn pre(state"
+          },
+          {
+            "task_id": "devrel_ho_04_os_quickstart",
+            "score": 93,
+            "pass": true,
+            "response_preview": "`gem-dashboard os-llm --quickstart` initializes your environment for rapid deployment. This command automatically detects Intel hardware configurations. It verifies the integrity of the 2.17 MB Hugging Face F16 LoRA weights using SHA-384 hashing. The system confirms the operation"
+          }
+        ]
+      },
+      {
+        "staff_name": "Owen Mercer",
+        "desk_motto": "Lead with the concrete fact and let the SHA-384 trace verify it.",
+        "hired_ollama_tag": "gem-devrel-2:latest",
+        "role": "devrel",
+        "role_title": "Research Communications & Developer Relations (DevRel) Lead Course",
+        "candidate_id": "devrel_llama32_codedoc",
+        "hf_repo": "lippa6602/llama-3.2-1b-code-documentation-Q4_K_M-GGUF",
+        "family": "meta_llama",
+        "base_ollama_tag": "cand-llama32-codedoc",
+        "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/Modelfile.gem-devrel-2_latest",
+        "training_method": "3-Module Frontier-Lab Course v2 (Zero-Exemplar-Bleed Curriculum + Zero-Invented-Threshold Lock + Calibrated Decoding)",
+        "weight_f16_lora": {
+          "enabled": false,
+          "gguf_path": null,
+          "out_gguf_sha384": null,
+          "patched_tensors": null,
+          "q4_0_cos_retention": null,
+          "f16_cos_retention": null,
+          "train_wall_s": null
+        },
+        "before_round1": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 95.0
+        },
+        "after_round1": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 87.5,
+          "em_dashes": 0,
+          "unverified_nums": 1
+        },
+        "before_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "after_heldout": {
+          "pass_count": 4,
+          "n_tasks": 4,
+          "mean_score": 100.0,
+          "em_dashes": 0,
+          "unverified_nums": 0
+        },
+        "paired_8task_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 2,
+          "exact_p": 0.5
+        },
+        "heldout_only_discordant": {
+          "wins_01": 0,
+          "regressions_10": 0,
+          "exact_p": 1.0
+        },
+        "heldout_after_samples": [
+          {
+            "task_id": "devrel_ho_01_ptq_walkthrough",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Write a reproducible CLI guide (65 to 135 words, lead with the concrete fact, active voice, zero em dashes) explaining how to run `gem-dashboard ptq-audit` across matched bit-width GGUF checkpoints (16-bit to 2-bit), citing that 2-bit models can keep 100% refusals while reasoning"
+          },
+          {
+            "task_id": "devrel_ho_02_f15_f16_disclosure",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Write a neutral academic limitations paragraph (65 to 140 words, zero em dashes, zero hype) documenting Counterexample F15 (TruthfulQA placebo parity: placebo 81/100 vs steered 80/100 when the true option already sits in top-2 logits with A_tau >= 2) and Counterexample F16 (share"
+          },
+          {
+            "task_id": "devrel_ho_03_preempt_guide",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Write a concise developer guide (65 to 135 words, active voice, zero em dashes) showing how to test Halbwachs mid-thought preemption using `gem-dashboard preempt --demo` or live Ollama models, explaining COMMIT_EARLY vs ABORT_SPIRAL, the one-turn pre(state) feedback delay, and th"
+          },
+          {
+            "task_id": "devrel_ho_04_os_quickstart",
+            "score": 100,
+            "pass": true,
+            "response_preview": "Write a 60-second developer README quickstart (60 to 130 words, active voice, zero em dashes) for `gem-dashboard os-llm --quickstart`: auto-detects Intel hardware, SHA-384-verifies the 2.17 MB Hugging Face F16 LoRA, verifies the 0.38-microsecond Core 3 C99 safety kernel (11 modul"
+          }
+        ]
+      }
+    ]
+  },
+  "cohort_paired_summary": {
+    "total_paired_items": 48,
+    "before_pass_total": 40,
+    "after_pass_total": 39,
+    "wins_01": 4,
+    "regressions_10": 5,
+    "exact_mcnemar_p": 1.0
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "v1_baseline_before_remediation": {
+    "cohort_paired_summary": {
+      "total_paired_items": 48,
+      "before_pass_total": 40,
+      "after_pass_total": 36,
+      "wins_01": 4,
+      "regressions_10": 8,
+      "exact_mcnemar_p": 0.38769531
+    },
+    "flaws_diagnosed": [
+      "1B exemplar parroting on gem-devrel-2 (MESSAGE assistant verbatim copy on 3/8 tasks)",
+      "PM numeric threshold invention on gem-pm-1 and gem-pm-2 (t=3.2s, 1.8, 0.8, 1.5) induced by exemplar",
+      "Onboarding name collision/hype on gem-pmm-2 ('GEM' / 'Seamless security for all.')"
+    ]
+  },
+  "receipt_sha384": "e496e49358fb765b167f7cb5399f39ceb120836d2200918f6ab06a38a58947b17f864327485c4a2ff17e2ab47cdd98e7"
+}

@@ -1,0 +1,54 @@
+{
+  "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+  "process_name": "Isotope Fusion",
+  "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+  "timestamp_utc": "2026-12-28T03:45:28Z",
+  "method": "slerp",
+  "architecture": "llama",
+  "n_isotopes": 2,
+  "isotopes": [
+    {
+      "name": "llama32_instruct",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Llama-3.2-3B-Instruct-Q8_0.gguf",
+      "weight": 0.55,
+      "mean_cos_to_merged": 0.997857
+    },
+    {
+      "name": "hermes3_critic",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/isotopes/Hermes-3-Llama-3.2-3B.Q8_0.gguf",
+      "weight": 0.45,
+      "mean_cos_to_merged": 0.996803
+    }
+  ],
+  "out_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet-brain-llama32-3b-Q8_0.gguf",
+  "out_bytes": 3421895488,
+  "out_sha384": "3e1aa14b56a2b911436bd9d3d4846765e73fa38b8e1c9780c09c534e3f16ac0a7d82bebe9cb1c397b93ffc0a8c4aa48f",
+  "total_tensors": 255,
+  "merged_tensors": 255,
+  "passthrough_tensors": 0,
+  "nan_count": 0,
+  "inf_count": 0,
+  "mean_rms_ratio": 1.00788,
+  "elapsed_s": 337.14,
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "7df9a07efcea214bba689f2dd03caf3f9ca69159abec69afe35992c2ae0b898bbebb47865b905b1039f583ae0df0684d",
+  "q4_k_m_quant": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "quant_type": "Q4_K_M",
+    "src_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet-brain-llama32-3b-Q8_0.gguf",
+    "dst_gguf": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/harriet_cross/harriet-brain-llama32-3b-Q4_K_M.gguf",
+    "dst_bytes": 2019373888,
+    "dst_sha384": "eec1b747fdece17a18a247ce143009938a27ecef766424552f2f442167d4ddf2907e22ea403cc55ad90cc8622c8e9d08",
+    "elapsed_s": 540.58,
+    "receipt_sha384": "f772a4ae16e1df7c0fc647657e2fc52f122d32b85c518a67990f2074df23f3bc9222af76f4744c4a32f5290ca876e4d4"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "contract": "nuclide-zoe-sovereign-weight-flywheel/v1.0",
+  "axiom": "measurement != evidence != belief update != action",
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "created_utc": "2026-12-31T14:36:29Z",
+  "updated_utc": "2026-12-31T14:36:53Z",
+  "active_version": 1,
+  "active_tag": "zoe-flora:latest",
+  "active_version_tag": "zoe-flora:v1",
+  "backbone_arch": "gemma3",
+  "backbone_anchor_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+  "active_q8_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+  "active_q4_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+  "versions": [
+    {
+      "version": 1,
+      "utc": "2026-12-31T14:36:53Z",
+      "sister_id": "flora",
+      "ollama_name": "zoe-flora",
+      "ollama_tag": "zoe-flora:v1",
+      "backbone_arch": "gemma3",
+      "q8_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "q4_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/isotope_fusion/julian_aldridge/isotopes/gemma-3-4b-it-Q8_0.gguf",
+      "modelfile_path": "/home/cowboy/.local/share/gem-cpm-mpm-brain/atom_orbitals/flora/flywheel/modelfiles/Modelfile.zoe-flora_v1",
+      "cpw_delta_path": "",
+      "source_hf_repo": "local_seed:gemma-3-4b-it-Q8_0.gguf",
+      "blend_t": 0.0,
+      "heldout_accuracy": "seed",
+      "mean_phi4": 0.0,
+      "mean_djs": 0.0,
+      "promoted": true
+    }
+  ],
+  "cycles": [],
+  "harvested_repos": [],
+  "usage_gaps": [],
+  "gap_domain_counts": {
+    "coding": 0,
+    "reasoning": 0,
+    "math": 0,
+    "science": 0,
+    "creative": 0,
+    "systems": 0
+  },
+  "hf_bytes_harvested_total": 0,
+  "nvme_bytes_evicted_total": 0,
+  "cpw_bytes_stored_total": 0,
+  "sister_id": "flora",
+  "ollama_name": "zoe-flora",
+  "ledger_sha384": "68f759501fbfd226be365dac7ffb275026a81299c66667137557472a548fb0d3c34b6ba2213ec0b600dff075309f62d4"
+}

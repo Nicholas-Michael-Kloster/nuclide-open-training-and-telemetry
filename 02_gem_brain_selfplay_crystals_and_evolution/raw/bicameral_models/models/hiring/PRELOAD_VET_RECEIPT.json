@@ -1,0 +1,161 @@
+{
+  "contract": "gem-frontier-lab-hiring/v1.0",
+  "timestamp_utc": "2026-12-27T23:29:38Z",
+  "directory_load_risk": {
+    "verdict": null,
+    "critical_count": 0,
+    "warn_count": 0,
+    "scanned_files": 0
+  },
+  "candidates": {
+    "pm_phi4_mini": {
+      "role": "pm",
+      "hf_repo": "unsloth/Phi-4-mini-instruct-GGUF",
+      "family": "microsoft_phi",
+      "license": "MIT",
+      "gguf_file": "Phi-4-mini-instruct-Q4_K_M.gguf",
+      "size_bytes": 2491874272,
+      "sha384": "39ec00e530b360c60740ed4a4d548c9a9a2c3d4aa4eb799bd1d28dda99b4e121a76fc7f47b7e5cf67ac507d3608e8cbc",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    "pm_qwen3_4b": {
+      "role": "pm",
+      "hf_repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "family": "alibaba_qwen",
+      "license": "Apache-2.0",
+      "gguf_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "size_bytes": 2497281120,
+      "sha384": "75094af14da5db9638b5e748d7bb1e5c0fb420c43dc9396a3e148bf3521677da8b05e2e90a985eb5ace877ae652beb09",
+      "critical_findings": 0,
+      "total_findings": 1,
+      "verdict": "PASS"
+    },
+    "pm_phi35_prd": {
+      "role": "pm",
+      "hf_repo": "RichardErkhov/tuong-nguyen-prd_-_Phi-3.5-mini-128k-instruct-gguf",
+      "family": "microsoft_phi_prd",
+      "license": "MIT-derived",
+      "gguf_file": "Phi-3.5-mini-128k-instruct.Q4_K_M.gguf",
+      "size_bytes": 2393232384,
+      "sha384": "f01a75d42bbc34dfa38f52e56732cff79d73b0ca5b2a8362925d8acc9f787815253e70ffc3d4cf0140d17c1964fab59d",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    "pm_granite4_micro": {
+      "role": "pm",
+      "hf_repo": "unsloth/granite-4.0-h-micro-GGUF",
+      "family": "ibm_granite",
+      "license": "Apache-2.0",
+      "ollama_tag": "hf.co/unsloth/granite-4.0-h-micro-GGUF:Q4_K_M",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS_CACHED_OLLAMA"
+    },
+    "pmm_smollm3_3b": {
+      "role": "pmm",
+      "hf_repo": "ggml-org/SmolLM3-3B-GGUF",
+      "family": "huggingfacetb_smollm",
+      "license": "Apache-2.0",
+      "gguf_file": "SmolLM3-Q4_K_M.gguf",
+      "size_bytes": 1915305312,
+      "sha384": "f6b9027444df0b9e5e4c910ea133a528c87d9bd6b6129bd4a08a1eca326ce547109c411ca7ba8d03388183e106a70f19",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    "pmm_llama32_3b": {
+      "role": "pmm",
+      "hf_repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "family": "meta_llama",
+      "license": "Llama-3.2",
+      "gguf_file": "Llama-3.2-3B-Instruct-Q4_0.gguf",
+      "size_bytes": 1921909280,
+      "sha384": "00362dd72470544798f734273081461f93fac5c5c9870c0aa4f2fd379e2e56d57999c9652373b6f447f7373e893a0709",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    "pmm_qwen25_15b": {
+      "role": "pmm",
+      "hf_repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "family": "alibaba_qwen",
+      "license": "Apache-2.0",
+      "gguf_file": "Qwen2.5-1.5B-Instruct-Q4_0.gguf",
+      "size_bytes": 937535744,
+      "sha384": "231deedce31e9a46ed48f91a16627c73cc62ef74988c5cefa58178bda5b63505141fa42ba80bc897837309afe7374f37",
+      "critical_findings": 0,
+      "total_findings": 1,
+      "verdict": "PASS"
+    },
+    "pmm_tanpo_mkt": {
+      "role": "pmm",
+      "hf_repo": "d4rkninja/tanpo-marketing-GGUF",
+      "family": "tanpo_marketing",
+      "license": "Other",
+      "gguf_file": "tanpo-marketing.Q4_K_M.gguf",
+      "size_bytes": 730895232,
+      "sha384": "3f67f025eba1e3188a4f730e3ad0dc93fae8b35ea41eb01dcf52f50d4f6cc0966565e75b2c879c00f804e44970990416",
+      "critical_findings": 0,
+      "total_findings": 1,
+      "verdict": "PASS"
+    },
+    "devrel_gemma4_e2b": {
+      "role": "devrel",
+      "hf_repo": "unsloth/gemma-4-E2B-it-GGUF",
+      "family": "google_gemma",
+      "license": "Apache-2.0",
+      "ollama_tag": "hf.co/unsloth/gemma-4-E2B-it-GGUF:Q4_K_M",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS_CACHED_OLLAMA"
+    },
+    "devrel_qwen25_3b": {
+      "role": "devrel",
+      "hf_repo": "bartowski/Qwen2.5-3B-Instruct-GGUF",
+      "family": "alibaba_qwen",
+      "license": "Apache-2.0",
+      "ollama_tag": "hf.co/bartowski/Qwen2.5-3B-Instruct-GGUF:Q4_K_M",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS_CACHED_OLLAMA"
+    },
+    "devrel_smollm2_17b": {
+      "role": "devrel",
+      "hf_repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+      "family": "huggingfacetb_smollm",
+      "license": "Apache-2.0",
+      "gguf_file": "SmolLM2-1.7B-Instruct-Q4_0.gguf",
+      "size_bytes": 993874912,
+      "sha384": "9b6b43cc8029438c261898f829c9724f1b57e9a60d51f2314dc32540f7c6c1c452ecbf6397c3563ab1ea7f094dcc786d",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    "devrel_llama32_codedoc": {
+      "role": "devrel",
+      "hf_repo": "lippa6602/llama-3.2-1b-code-documentation-Q4_K_M-GGUF",
+      "family": "meta_llama",
+      "license": "Llama-3.2-derived",
+      "gguf_file": "llama-3.2-1b-code-documentation-q4_k_m.gguf",
+      "size_bytes": 807690144,
+      "sha384": "534bc702e3616377b7b7dee96b36857d4326ddeb41b0cbc7445372064f04abfebf788b6e9c54414ba5207793e64adc69",
+      "critical_findings": 0,
+      "total_findings": 0,
+      "verdict": "PASS"
+    }
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "d1901711fddb3a7ff84744afb5327ee11f2997d3868f5c7e612eae23a40827b69bebc563f7a30276351ded77f59a6170"
+}

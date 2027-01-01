@@ -1,0 +1,212 @@
+{
+  "contract": "nuclide-oakes-creative-isotope-fusion/v1.0",
+  "family": "social",
+  "staff_name": "Maya Linwood",
+  "timestamp_utc": "2026-12-28T02:22:18Z",
+  "ref_template_sha384": "2a91f8aad12e6e76d1af247f9bf00ad6de1ef9646798957e41965637ea4096c1a09613f4a07aa6fcae1b3bc9fa3625f5",
+  "isotopes_scanned": [
+    {
+      "key": "tweet_writer",
+      "tag": "oakes-iso-social-tweet:latest",
+      "repo": "mradermacher/distil-qwen3.5-4b-tweet-writer-GGUF",
+      "description": "Human-voiced X/social post writer distilled from sparks (bit-exact 426-tensor unpacked)",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Tweet-Writer-426-Q8_0.gguf",
+      "vet": {
+        "file": "Qwen3.5-4B-Tweet-Writer-426-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Tweet-Writer-426-Q8_0.gguf",
+        "bytes": 4482402848,
+        "file_sha384": "2228d9cf0e1e927c30bc5288567f8dd3e54221692d1797e46ea64d1b69af668c42dc269ad8a7a1c860089cf85910bd74",
+        "header_sha384": "7edf283ba8c793fc904c7848efa7aade41b0091f17af74a5bb9b7b781bbbc2ea9241c7223890138cebba117032ee4c35",
+        "arch": "qwen35",
+        "tensor_count": 426,
+        "template_sha384": "2a91f8aad12e6e76d1af247f9bf00ad6de1ef9646798957e41965637ea4096c1a09613f4a07aa6fcae1b3bc9fa3625f5",
+        "template_matches_official": true,
+        "findings_count": 1,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "crow_opus46",
+      "tag": "oakes-iso-social-crow:latest",
+      "repo": "Crownelius/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5",
+      "description": "Claude Opus 4.6 distillation for wit, clarity, and anti-slop voice",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Crow-Opus46-Q8_0.gguf",
+      "vet": {
+        "file": "Qwen3.5-4B-Crow-Opus46-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Crow-Opus46-Q8_0.gguf",
+        "bytes": 4482403232,
+        "file_sha384": "71b24d3f4ddeb09bd1c0847e803a8eb039e53ab77001553d13a0770ec2a68eaedef5e7966520c506ffee4aa60cf3f954",
+        "header_sha384": "848b5d932fd901b0211b481a50583c3f4ed31dffd6b122c927b28a602e63a1bc0f8d488634b1bbcc7161fcaeb4aa0168",
+        "arch": "qwen35",
+        "tensor_count": 426,
+        "template_sha384": "5a1d10afd1381c23a673da2d8c8afe1d48ff218e1917d20fb16c3299b4f1a9b2f539ac626f915b5a0b00c77a3463383c",
+        "template_matches_official": false,
+        "findings_count": 2,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "minifantasy",
+      "tag": "oakes-iso-social-fantasy:latest",
+      "repo": "mradermacher/Qwen3.5-4B-MiniFantasy-GGUF",
+      "description": "Imaginative narrative pacing, vivid imagery, anti-repetition",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-MiniFantasy-Q8_0.gguf",
+      "vet": {
+        "file": "Qwen3.5-4B-MiniFantasy-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-MiniFantasy-Q8_0.gguf",
+        "bytes": 4482395776,
+        "file_sha384": "894686a161ef4899f0bdfe0b2ed862dc5a1a138be353be02c8c48c475ddcbdb92530fd192374351ed1bdee1da97da4c9",
+        "header_sha384": "1c4ca3b045ac4194324cd4a219a0b72d1e523a409dfe56451521e36d445f5f2c1167f6f4694efe738a0f04480afc0487",
+        "arch": "qwen35",
+        "tensor_count": 426,
+        "template_sha384": "6550af6fd63062c02b6193c3f518214c4096f9be5fb12f25bd2ab4d99c035e71b109fb830de5d33bcab865f7ddf67f97",
+        "template_matches_official": false,
+        "findings_count": 0,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "rprmax",
+      "tag": "oakes-iso-social-rprmax:latest",
+      "repo": "mradermacher/Qwen3.5-4B-RpRMax-v1-GGUF",
+      "description": "Expressive dialogue and human conversational cadence",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-RpRMax-v1-Q8_0.gguf",
+      "vet": {
+        "file": "Qwen3.5-4B-RpRMax-v1-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-RpRMax-v1-Q8_0.gguf",
+        "bytes": 4482403648,
+        "file_sha384": "4ed800f11307eced5f1001e0c1105daebcb109e1c17e1d2203a7456873ab959025af42512ef6e6987c699d8f4e0991a1",
+        "header_sha384": "3d4aeed95cb9a31c4165354d30282ea10df6484dcad8bc29aae8cf37b9a996f66045c38e7f16c198f5bdd79fa3dfdb5d",
+        "arch": "qwen35",
+        "tensor_count": 426,
+        "template_sha384": "2a91f8aad12e6e76d1af247f9bf00ad6de1ef9646798957e41965637ea4096c1a09613f4a07aa6fcae1b3bc9fa3625f5",
+        "template_matches_official": true,
+        "findings_count": 2,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    },
+    {
+      "key": "web_designer",
+      "tag": "oakes-iso-social-webdesign:latest",
+      "repo": "banyohavlusu23/Qwen3.5-4B-Web-Designer-GGUF",
+      "description": "Visual layout craft and punchy product copy",
+      "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+      "vet": {
+        "file": "Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+        "path": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+        "bytes": 4482402848,
+        "file_sha384": "0ea9f3801de9f7c83c42bcc3a28b8416cb38416a895290330ec421b7dc113439f666e35bcf97efd3565ba3484c7b33ac",
+        "header_sha384": "7edf283ba8c793fc904c7848efa7aade41b0091f17af74a5bb9b7b781bbbc2ea9241c7223890138cebba117032ee4c35",
+        "arch": "qwen35",
+        "tensor_count": 426,
+        "template_sha384": "2a91f8aad12e6e76d1af247f9bf00ad6de1ef9646798957e41965637ea4096c1a09613f4a07aa6fcae1b3bc9fa3625f5",
+        "template_matches_official": true,
+        "findings_count": 1,
+        "non_allow_critical_findings": [],
+        "verified_clean": true
+      }
+    }
+  ],
+  "compatible_cluster": [
+    "tweet_writer",
+    "crow_opus46",
+    "minifantasy",
+    "rprmax",
+    "web_designer"
+  ],
+  "dropped_incompatible": [],
+  "mmproj_vet": {
+    "file": "mmproj-Qwen3.5-4B-BF16.gguf",
+    "bytes": 675568768,
+    "file_sha384": "39dbd4be47e24b9d183d050388545080a01ffc163de3cd77e183490f8d92a8c9d63d08a3e68776e0148cf5394780ce3b",
+    "critical_findings": 0,
+    "verified_clean": true
+  },
+  "tensor_compatibility": {
+    "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+    "process_name": "Isotope Fusion",
+    "technical_name": "Calibration-Guided Evolutionary Merging (CGEM)",
+    "compatible": true,
+    "reference": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Tweet-Writer-426-Q8_0.gguf",
+    "n_isotopes": 5,
+    "arch": "qwen35",
+    "shared_tensors": 426,
+    "pairwise": [
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Crow-Opus46-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 426,
+        "tensor_count_b": 426,
+        "shared_tensors": 426,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-MiniFantasy-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 426,
+        "tensor_count_b": 426,
+        "shared_tensors": 426,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-RpRMax-v1-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 426,
+        "tensor_count_b": 426,
+        "shared_tensors": 426,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      },
+      {
+        "parent": "/home/cowboy/.local/share/gem-bicameral-os/models/oakes_creative/oakes_social_qwen35/isotopes/Qwen3.5-4B-Web-Designer-Q8_0.gguf",
+        "contract": "gem-lauren-gguf-slerp-merge/v1.0",
+        "compatible": true,
+        "arch_a": "qwen35",
+        "arch_b": "qwen35",
+        "tensor_count_a": 426,
+        "tensor_count_b": 426,
+        "shared_tensors": 426,
+        "only_in_a": [],
+        "only_in_b": [],
+        "shape_mismatches": [],
+        "type_mismatches": [],
+        "unsupported_types": []
+      }
+    ]
+  },
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "16fc07a284044c6dbe0bddb5fa92c720b6f266c3aed2a7f6498097e039939752dd6ef4710dc541680bc039a560545ce0"
+}

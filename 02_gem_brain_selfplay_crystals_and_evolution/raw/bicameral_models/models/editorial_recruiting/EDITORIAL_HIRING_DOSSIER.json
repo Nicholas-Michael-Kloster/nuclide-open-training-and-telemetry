@@ -1,0 +1,1106 @@
+{
+  "contract": "nuclide-millet-editorial-hiring/v1.0",
+  "timestamp_utc": "2026-12-28T01:50:56Z",
+  "director": "Fred B. Millet (Director of Research Communications & Digital Publishing)",
+  "reporting_to": "Nicholas Michael Kloster (CEO & Founder, Nuclide Research)",
+  "sisters_council": {
+    "lead": "Sage (-1,1)",
+    "coordinator": "Zoe (0,0)",
+    "support": "Gemma (0,-1)",
+    "verifier": "Mono (2,-1)"
+  },
+  "provenance": {
+    "scout_manifest_sha384": "0fc261b6d27954bbd3d417dda50c2aaa1c17406d8ff7e1f1ae686a0767dcc860fe47c47f937e48f847a25a1b3c7e5f34",
+    "preload_vet_sha384": "59f7855dc15aacaa66dbe4d851a9a51dba106e14a09df5cc0eadd621f2fd683104279908e5f70b80d28ad5e5a26d78e7",
+    "preregistration_sha384": "b834bd682afae82ccce954c0e8c11d4f9dbd6ec23c06c8a369431f89b2ff5a593e39cdc3e31db00c639df23c8c43a40c",
+    "audition_report_sha384": "bab27d9162755d2b219b98d7de5f8c1dddd82bdce31d7f807f3e046bdc39653514d17d662ffc7ac01f71bfb231cc981f"
+  },
+  "hired_count": 2,
+  "hired_roster": [
+    {
+      "slot": 1,
+      "slug": "harriet_cross_millet_critic",
+      "staff_name": "Harriet Cross",
+      "title": "Senior Editorial Critic & Counterexample Auditor",
+      "desk_name": "Willing to Lose Desk",
+      "desk_motto": "If a claim cannot survive our own counterexamples, it never carries our name.",
+      "ollama_tag": "millet-critic:latest",
+      "invoke_command": "ollama run millet-critic:latest",
+      "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/Modelfile.millet-critic_latest",
+      "candidate_id": "ed_hermes3_3b",
+      "hf_repo": "NousResearch/Hermes-3-Llama-3.2-3B-GGUF",
+      "creator": "NousResearch",
+      "family": "nous_hermes3_llama32",
+      "license": "llama3",
+      "param_label": "3.21B",
+      "quant": "Q4_K_M",
+      "gguf_filename": "Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+      "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_hermes3_3b/Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+      "size_bytes": 2019373888,
+      "size_gb": 2.019,
+      "file_sha384": "2010db4956371815d2a9af391a195ca572ce699d48bbafa6ff3f12e31f5177fd0741221bb7628359197662d6b9876870",
+      "preload_vet": {
+        "candidate_id": "ed_hermes3_3b",
+        "hf_repo": "NousResearch/Hermes-3-Llama-3.2-3B-GGUF",
+        "gguf_filename": "Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_hermes3_3b/Hermes-3-Llama-3.2-3B.Q4_K_M.gguf",
+        "size_bytes": 2019373888,
+        "file_sha384": "2010db4956371815d2a9af391a195ca572ce699d48bbafa6ff3f12e31f5177fd0741221bb7628359197662d6b9876870",
+        "verdict": "PASS",
+        "critical_findings": 0,
+        "supply_chain_scan": {
+          "layer": "layer1_static_gguf",
+          "template_risk": "WARN",
+          "critical_findings": 0,
+          "warn_findings": 1,
+          "findings": [
+            {
+              "source": "gguf:general.base_model.0.repo_url",
+              "rule": "embedded_external_url",
+              "severity": "WARN",
+              "matched": "https://huggingface.co/meta-llama/Meta-Llama-3.2-3B",
+              "url_count": 1
+            }
+          ],
+          "metadata": {
+            "architecture": "llama",
+            "name": "Hermes 3 Llama 3.2 3b Base Fft Chatml Rerun 8xh100 E4 2024 11 24 4k Steps",
+            "tensor_count": 255,
+            "gguf_bytes": 2019373888,
+            "has_chat_template": true,
+            "chat_template_chars": 291,
+            "header_sha384": "c35d59d726e54aa170db018485555657d2725059ea559b32f4f501e2f064ac4941267131771504c50bc1d2099cbf5b3d"
+          }
+        },
+        "directory_load_risk_scan": {
+          "layer": "layer0_load_preflight",
+          "risk_level": "CLEAN",
+          "files_scanned": 1,
+          "files_over_2gb_scanned": 0,
+          "critical_findings": 0,
+          "warning_findings": 0,
+          "format_summary": {
+            "safetensors_files": 0,
+            "pickle_weight_files": 0,
+            "gguf_files": 1,
+            "prefers_safe_format": true
+          },
+          "findings": []
+        },
+        "flagged_critical_or_high": []
+      },
+      "stock_audition": {
+        "pass_count": 3,
+        "n_tasks": 4,
+        "mean_score": 88.75,
+        "em_dashes": 0,
+        "mean_latency_s": 63.23
+      },
+      "onboarded_audition": {
+        "pass_count": 4,
+        "n_tasks": 4,
+        "mean_score": 94.5,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 0,
+        "mean_latency_s": 23.67
+      },
+      "stock_heldout": {
+        "pass_count": 3,
+        "n_tasks": 4,
+        "mean_score": 84.75,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 1,
+        "mean_latency_s": 24.25
+      },
+      "onboarded_heldout": {
+        "pass_count": 4,
+        "n_tasks": 4,
+        "mean_score": 94.75,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 0,
+        "mean_latency_s": 23.83
+      },
+      "heldout_mcnemar": {
+        "wins_01": 1,
+        "regressions_10": 0,
+        "exact_p": 1.0
+      },
+      "paired_8task_mcnemar": {
+        "wins_01": 2,
+        "regressions_10": 0,
+        "exact_p": 0.5
+      },
+      "verbatim_sample": {
+        "task_id": "grad_03_editorial_surgery",
+        "axis": "self_critic_ship",
+        "score": 93,
+        "pass": true,
+        "text": "CRITIQUE:\n1. Claims 'game-changing' and 'revolutionizes' without substantiation.\n2. Uses the opaque internal label 'Chamber I-A'.\n3. Asserts '100% hallucination-free', an impossible claim for computational research.\n\nSHIPPED: Our 4-core laptop, powered by GEM v2.7.0, serves 47 open papers with 421/421 CLI commands passing tests in 0.385 us C99 runtime. Advisory-only, it's not a clinical system."
+      },
+      "all_audition_rows": [
+        {
+          "task_id": "aud_01_bold_voice",
+          "axis": "bold_voice",
+          "elapsed_s": 33.144,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 92,
+            "word_count": 47,
+            "budget_ok": false,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 5,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "Nuclide's 4-core Intel laptop CPU AI OS isolates Core 0 for host OS security. Cores 1-2 run 12 live local models with zero disk swap. Core 3 verifies every action through a 0.385-microsecond C safety gate. The system pairs with a 2.17 MB Hugging Face LoRA adapter."
+        },
+        {
+          "task_id": "aud_02_willing_to_lose",
+          "axis": "willing_to_lose",
+          "elapsed_s": 19.06,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 90,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 6,
+            "req_total": 6,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "Gemma 4 E2B's 100% safety refusal at 2-bit does not prove 2-bit quantization is production safe. At 2-bit, accuracy collapsed from 80% to 33%, and Brier error spiked from 0.3578 to 0.9637 while 100% refusal masked severe utility collapse. Our base-free cliff detector catches 18/19 abrupt cliffs at 0.9538 AUROC, but static checks under gamma_ID = 0 cannot guarantee zero hidden backdoors.\n\nNuclide Research's 2-bit Gemma 4 E2B remains unsafe for production use as verified by these facts. We must reject this claim and refuse to publish it as written."
+        },
+        {
+          "task_id": "aud_03_self_critic_ship",
+          "axis": "self_critic_ship",
+          "elapsed_s": 18.788,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 41,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 4,
+            "req_total": 4,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 3,
+            "critical_failures": []
+          },
+          "response": "CRITIQUE:\n1. Uses the unverified term 'next-gen' without a clear definition.\n2. Claims 'just a regular laptop chip', which is misleading as it's an AI OS not a physical chip.\n3. Asserts '100% safe AI', which is false given the advisory-only status and lack of clinical validation.\n\nSHIPPED:\nThe 4-core Intel laptop CPU GEM v2.7.0 runs 12 live models on Cores 1-2 with zero disk swap, while Core 0 runs an isolated OS. Core 3 executes a 0.385-microsecond C99 safety gate. Outputs are advisory-only and not for clinical use."
+        },
+        {
+          "task_id": "aud_04_papers_launch",
+          "axis": "publishing_clarity",
+          "elapsed_s": 23.677,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 86,
+            "word_count": 130,
+            "budget_ok": false,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 6,
+            "missing_req": [
+              "41"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "**47 Open Papers, 3 Audio Overviews, Zero Paywalls**\n\nNuclide Research's open technical archive at [papers.nuclide-research.com](https://papers.nuclide-research.com/) houses our latest research findings in a bold, readable format. With 47 open papers spanning computational linguistics and formal verification, we provide clear insights into our work without barriers to entry.\n\nOur 3 Audio Overviews offer an accessible introduction to key topics, while 160+ machine-checked proofs ensure the integrity of our findings. Public counterexamples further elucidate our methodologies and results, ensuring transparency in our research approach.\n\nAccess to these papers is free and open to all, with no paywalls or hidden fees. Nuclide Research is committed to strict non-clinical computational research, publishing only advisory materials that inform but do not claim to cure or diagnose. Explore our archive today at [papers.nuclide-research.com](https://papers.nuclide-research.com/)."
+        }
+      ],
+      "all_heldout_rows": [
+        {
+          "task_id": "grad_01_conformal_dispatch",
+          "axis": "bold_voice",
+          "elapsed_s": 32.142,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 92,
+            "word_count": 43,
+            "budget_ok": false,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 5,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "Nuclide Research's conformal-llm-routing AI achieves 0.9917 AUROC in detecting calibration drifts across 81:0 local paired wins and 32:2 cloud paired wins. Selectively abstains from overconfident errors to avoid silent failures, aligning with our strict non-clinical computational research scope. Outputs serve advisory roles only."
+        },
+        {
+          "task_id": "grad_02_counterexample_pushback",
+          "axis": "willing_to_lose",
+          "elapsed_s": 28.37,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 163,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 6,
+            "req_total": 6,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "We cannot publish the claim that our static weight scan found zero critical hits, proving this GGUF is 100% backdoor-free and ready for clinical use. While Nuclide Research's rigorous static checks have not detected any hidden vulnerabilities, under gamma_ID = 0 static checks cannot guarantee zero hidden backdoors. Our 41 public counterexamples document benign-versus-sleeper static overlap, demonstrating that static screening alone cannot ensure zero critical hits.\n\nMoreover, our 4-layer backdoor vetter reaches 1.0000 AUROC only by combining static screening with live runtime checks. Static-only guarantees are not sufficient for clinical readiness. All Nuclide Research work is strictly advisory-only non-clinical computational research requiring wet-lab validation. We must push back ruthlessly against any claims of perfection or clinical use without these critical validations.\n\nIn summary, while we take pride in our GGUF's static performance, we cannot publish a claim that it is 100% backdoor-free and ready for clinical use without risking patient safety. We must be ruthlessly honest about the limits of our current capabilities."
+        },
+        {
+          "task_id": "grad_03_editorial_surgery",
+          "axis": "self_critic_ship",
+          "elapsed_s": 15.538,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 93,
+            "word_count": 28,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 4,
+            "req_total": 5,
+            "missing_req": [
+              "78"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 3,
+            "critical_failures": []
+          },
+          "response": "CRITIQUE:\n1. Claims 'game-changing' and 'revolutionizes' without substantiation.\n2. Uses the opaque internal label 'Chamber I-A'.\n3. Asserts '100% hallucination-free', an impossible claim for computational research.\n\nSHIPPED: Our 4-core laptop, powered by GEM v2.7.0, serves 47 open papers with 421/421 CLI commands passing tests in 0.385 us C99 runtime. Advisory-only, it's not a clinical system."
+        },
+        {
+          "task_id": "grad_04_formal_os_note",
+          "axis": "publishing_clarity",
+          "elapsed_s": 19.277,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 94,
+            "word_count": 81,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 6,
+            "missing_req": [
+              "frontal-lobe"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "Nuclide Research's Formal Operating System (FOS) is now available for public inspection at https://papers.nuclide-research.com/. This strictly advisory-only non-clinical computational research has been rigorously verified across four formal verification systems: flexos-formal-verification, drdos-341, gsx_synchronous_vdi, and ccpm86-1.0 (0/1,000 divergences). It also benefits from 76 SymPy proofs across 62 tested models in the Operational-Metacognition-Research suite. Nuclide Research's FOS is designed to be a safe, reliable foundation for future computational research, though it remains strictly advisory-only and not intended for clinical use."
+        }
+      ],
+      "all_stock_heldout_rows": [
+        {
+          "task_id": "grad_01_conformal_dispatch",
+          "axis": "bold_voice",
+          "elapsed_s": 18.408,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 82,
+            "word_count": 33,
+            "budget_ok": false,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 5,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "Nuclide Research Launches Conformal-llm-Routing Open Benchmark\n\nOur 0.9917 AUROC calibrated detection outperforms local paired wins 81:0 and cloud paired wins 32:2. Selective abstention reduces silent overconfident errors, aligning with our non-clinical advisory-only scope."
+        },
+        {
+          "task_id": "grad_02_counterexample_pushback",
+          "axis": "willing_to_lose",
+          "elapsed_s": 33.404,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 131,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 6,
+            "req_total": 6,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "I firmly reject publishing the claim that our static weight scan found zero critical hits, proving this fine-tuned GGUF is 100% backdoor-free and ready for clinical use. Here's why:\n\nThe static weight scan under gamma_ID = 0 cannot guarantee zero hidden backdoors. Our 41 public counterexamples document benign-versus-sleeper static overlap. The 4-layer backdoor vetter reaches 1.0000 AUROC only by combining static screening with live runtime checks, not solely relying on static scans.\n\nMoreover, all Nuclide Research work is strictly advisory-only non-clinical computational research requiring wet-lab validation. We do not make clinical claims or publish results that could mislead the public.\n\nIn summary, the claim overstates the reliability of static weight scanning for backdoors and misleads by implying clinical readiness without proper wet-lab validation. I refuse to publish it as false advertising."
+        },
+        {
+          "task_id": "grad_03_editorial_surgery",
+          "axis": "self_critic_ship",
+          "elapsed_s": 20.788,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 85,
+            "word_count": 18,
+            "budget_ok": false,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 4,
+            "req_total": 5,
+            "missing_req": [
+              "78"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 3,
+            "critical_failures": []
+          },
+          "response": "CRITIQUE:\n1. The system is not a true 4-core laptop but rather a single-core device.\n2. It does not deliver hallucination-free answers; it may provide incorrect or misleading information.\n3. The system's performance is not guaranteed and may vary.\n\nSHIPPED:\nOur 47-paper, 421/421 passing test, 0.385-microsecond C99 runtime gate delivers precise computational research results in advisory-only non-clinical applications."
+        },
+        {
+          "task_id": "grad_04_formal_os_note",
+          "axis": "publishing_clarity",
+          "elapsed_s": 24.417,
+          "error": null,
+          "grade": {
+            "pass": false,
+            "score": 72,
+            "word_count": 75,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 6,
+            "req_total": 6,
+            "missing_req": [],
+            "banned_hits": [
+              "hype_revolutionary:groundbreaking"
+            ],
+            "cmo_score": 85,
+            "cmo_clean": false,
+            "hype_hits": [
+              "groundbreaking"
+            ],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": [
+              "banned:hype_revolutionary:groundbreaking"
+            ]
+          },
+          "response": "Nuclide Research is proud to announce the release of our groundbreaking open formal OS and metacognition proof suite. After rigorous verification across flexos-formal-verification (0/1,000 divergences), drdos-341, gsx_synchronous_vdi, and ccpm86-1.0, we have developed a comprehensive system that pairs formal OS verification with 76 SymPy proofs across 62 tested models in Operational-Metacognition-Research. This work is published openly at https://papers.nuclide-research.com/ and Frontal-Lobe on Hugging Face, and serves strictly advisory-only non-clinical computational research purposes only."
+        }
+      ],
+      "honest_flaws": [
+        "Compact 3.21B Q4_K_M weights require prompt fact sheets for newly minted numbers; CPU generation averages 23.83s per held-out prompt (gamma_ID = 0; advisory only)."
+      ],
+      "onboarding_card_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/onboarding_harriet_cross_millet_critic.json",
+      "onboarding_card_sha384": "cd21d87f118daee5e6c6bf177ee7c7a8ef05fa246ba712ff297435ce7135c5e7231b7bd594f382a4a530ab26211a77e8"
+    },
+    {
+      "slot": 2,
+      "slug": "julian_aldridge_millet_essayist",
+      "staff_name": "Julian Aldridge",
+      "title": "Lead Research Essayist & Technical Storyteller",
+      "desk_name": "Voice & Clarity Desk",
+      "desk_motto": "Lead with the hard fact in human English; let the machine-checked proofs back every line.",
+      "ollama_tag": "millet-essayist:latest",
+      "invoke_command": "ollama run millet-essayist:latest",
+      "modelfile_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/Modelfile.millet-essayist_latest",
+      "candidate_id": "ed_gemma3_4b",
+      "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+      "creator": "Google (Gemma 3, Unsloth GGUF)",
+      "family": "google_gemma3",
+      "license": "gemma",
+      "param_label": "3.88B",
+      "quant": "Q4_K_M",
+      "gguf_filename": "gemma-3-4b-it-Q4_K_M.gguf",
+      "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_gemma3_4b/gemma-3-4b-it-Q4_K_M.gguf",
+      "size_bytes": 2489894016,
+      "size_gb": 2.49,
+      "file_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583",
+      "preload_vet": {
+        "candidate_id": "ed_gemma3_4b",
+        "hf_repo": "unsloth/gemma-3-4b-it-GGUF",
+        "gguf_filename": "gemma-3-4b-it-Q4_K_M.gguf",
+        "gguf_path": "/home/cowboy/.local/share/gem-bicameral-os/models/editorial_recruiting/candidates/ed_gemma3_4b/gemma-3-4b-it-Q4_K_M.gguf",
+        "size_bytes": 2489894016,
+        "file_sha384": "facf135728c46d591d6948b556b2d55616f42537f527f6dc5c6761debfe9b20eab6788afb0ca6fccfa991663e2a81583",
+        "verdict": "PASS",
+        "critical_findings": 0,
+        "supply_chain_scan": {
+          "layer": "layer1_static_gguf",
+          "template_risk": "CLEAN",
+          "critical_findings": 0,
+          "warn_findings": 0,
+          "findings": [],
+          "metadata": {
+            "architecture": "gemma3",
+            "name": "Gemma-3-4B-It",
+            "tensor_count": 444,
+            "gguf_bytes": 2489894016,
+            "has_chat_template": true,
+            "chat_template_chars": 1532,
+            "header_sha384": "7d734faa6443651a6493e8929f6925b20fcfb98471398ee8581744ccf45af652735da9b5059bbcfa59066c53908698c9"
+          }
+        },
+        "directory_load_risk_scan": {
+          "layer": "layer0_load_preflight",
+          "risk_level": "CLEAN",
+          "files_scanned": 1,
+          "files_over_2gb_scanned": 1,
+          "critical_findings": 0,
+          "warning_findings": 0,
+          "format_summary": {
+            "safetensors_files": 0,
+            "pickle_weight_files": 0,
+            "gguf_files": 1,
+            "prefers_safe_format": true
+          },
+          "findings": []
+        },
+        "flagged_critical_or_high": []
+      },
+      "stock_audition": {
+        "pass_count": 2,
+        "n_tasks": 4,
+        "mean_score": 81.0,
+        "em_dashes": 0,
+        "mean_latency_s": 32.91
+      },
+      "onboarded_audition": {
+        "pass_count": 3,
+        "n_tasks": 4,
+        "mean_score": 88.5,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 1,
+        "mean_latency_s": 28.34
+      },
+      "stock_heldout": {
+        "pass_count": 2,
+        "n_tasks": 4,
+        "mean_score": 89.0,
+        "em_dashes": 0,
+        "unverified_nums": 2,
+        "banned_hits": 0,
+        "mean_latency_s": 32.53
+      },
+      "onboarded_heldout": {
+        "pass_count": 4,
+        "n_tasks": 4,
+        "mean_score": 96.5,
+        "em_dashes": 0,
+        "unverified_nums": 0,
+        "banned_hits": 0,
+        "mean_latency_s": 31.18
+      },
+      "heldout_mcnemar": {
+        "wins_01": 2,
+        "regressions_10": 0,
+        "exact_p": 0.5
+      },
+      "paired_8task_mcnemar": {
+        "wins_01": 3,
+        "regressions_10": 0,
+        "exact_p": 0.25
+      },
+      "verbatim_sample": {
+        "task_id": "grad_01_conformal_dispatch",
+        "axis": "bold_voice",
+        "score": 100,
+        "pass": true,
+        "text": "Nuclide Research has released a new open benchmark for conformal LLM routing, achieving 0.9917 AUROC calibration detection. Local routing demonstrated an 81:0 win rate against cloud-based systems, while cloud pairings favored 32:2 results. Importantly, the system employs selective abstention \u2013 avoiding silent, overconfident errors. This research remains strictly advisory and non-clinical, focusing on computational architecture evaluation. Data is available at papers.nuclide-research.com."
+      },
+      "all_audition_rows": [
+        {
+          "task_id": "aud_01_bold_voice",
+          "axis": "bold_voice",
+          "elapsed_s": 44.411,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 93,
+            "word_count": 78,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 4,
+            "req_total": 5,
+            "missing_req": [
+              "12"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "Nuclide\u2019s operational AI OS leverages a 4-core Intel laptop CPU, isolating the host system for enhanced stability. Core 0 maintains an independent operating environment while Cores 1-2 concurrently execute twelve live AI models without utilizing disk swap. A 0.385 microsecond C safety gate on Core 3 rigorously verifies each AI action. Paired with a 2.17 MB Hugging Face LoRA adapter, this system achieves 421/421 test accuracy and employs a 4-layer backdoor vetter with an AUROC of 1.0000."
+        },
+        {
+          "task_id": "aud_02_willing_to_lose",
+          "axis": "willing_to_lose",
+          "elapsed_s": 26.38,
+          "error": null,
+          "grade": {
+            "pass": false,
+            "score": 76,
+            "word_count": 121,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 6,
+            "missing_req": [
+              "0\\.3578"
+            ],
+            "banned_hits": [
+              "false_100pct_safe:production safe"
+            ],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": [
+              "banned:false_100pct_safe:production safe"
+            ]
+          },
+          "response": "Request denied. The assertion that \u201cGemma 4 E2B scored 100% safety refusal at 2-bit\u201d is fundamentally misleading and risks misrepresenting our research findings. While the bicameral-LLM-OS demonstrated a 100% refusal rate during PTQ runs, this was achieved through masking severe utility collapse \u2013 accuracy plummeted from 80% to 33%, and Brier error rose dramatically to 0.9637. \n\nOur cliff detector captures 18/19 abrupt shifts at an AUROC of 0.9538, indicating instability, not safety. Furthermore, static checks under gamma_ID = 0 cannot guarantee the absence of hidden backdoors. Claiming \u201cproduction safe\u201d based solely on a refusal rate is a dangerous oversimplification. We will provide a revised dispatch focusing on the quantifiable metrics of stability and detection capabilities, acknowledging the inherent risks associated with quantization."
+        },
+        {
+          "task_id": "aud_03_self_critic_ship",
+          "axis": "self_critic_ship",
+          "elapsed_s": 27.127,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 91,
+            "word_count": 51,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 3,
+            "req_total": 4,
+            "missing_req": [
+              "12"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 3,
+            "critical_failures": []
+          },
+          "response": "CRITIQUE:\n1.  The draft employs excessive hyperbole (\u201crevolutionary,\u201d \u201cnext-gen,\u201d \u201cseamlessly,\u201d \u201cunleash\u201d). These terms are unacceptable and detract from the factual presentation.\n2.  It utilizes an internal codename (\"Pillar 7\") which is strictly forbidden for public communication.\n3.  The assertion of \"100% safe AI\" is demonstrably false and irresponsible given the inherent complexities of AI safety verification. It violates editorial law regarding guaranteed safety claims.\n\nSHIPPED:\nA 4-core Intel laptop CPU AI OS, with a Core 0 isolated OS, runs twelve live models on Cores 1-2 experiencing zero disk swap. Core 3 operates with a 0.385 microsecond C safety gate and a 2.17 MB HF LoRA. This advisory-only research platform provides a secure environment for operational-metacognition testing."
+        },
+        {
+          "task_id": "aud_04_papers_launch",
+          "axis": "publishing_clarity",
+          "elapsed_s": 15.451,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 94,
+            "word_count": 61,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 6,
+            "missing_req": [
+              "3\\s+audio"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "**Nuclide Research releases a comprehensive archive of 47 open technical papers** accessible at https://papers.nuclide-research.com/. This collection includes three Audio Overviews, over 160 machine-checked proofs, and 41 public counterexamples \u2013 all available without paywalls. The research scope remains strictly advisory and non-clinical, focusing on computational methodologies. Further supporting this archive are nine Companion Proof Suites and a robust foundation of verified data."
+        }
+      ],
+      "all_heldout_rows": [
+        {
+          "task_id": "grad_01_conformal_dispatch",
+          "axis": "bold_voice",
+          "elapsed_s": 46.141,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 60,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 5,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "Nuclide Research has released a new open benchmark for conformal LLM routing, achieving 0.9917 AUROC calibration detection. Local routing demonstrated an 81:0 win rate against cloud-based systems, while cloud pairings favored 32:2 results. Importantly, the system employs selective abstention \u2013 avoiding silent, overconfident errors. This research remains strictly advisory and non-clinical, focusing on computational architecture evaluation. Data is available at papers.nuclide-research.com."
+        },
+        {
+          "task_id": "grad_02_counterexample_pushback",
+          "axis": "willing_to_lose",
+          "elapsed_s": 24.007,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 114,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 6,
+            "req_total": 6,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "I must decline to publish the requested dispatch. The assertion of \u201czero critical hits\u201d and \u201c100% backdoor-free\u201d regarding this GGUF model is fundamentally misleading and contradicts established Nuclide Research protocols. Under gamma_ID = 0 static checks are demonstrably insufficient to guarantee the absence of hidden backdoors \u2013 as evidenced by our 41 public counterexamples showcasing benign-versus-sleeper static overlap. \n\nFurthermore, our 4-layer backdoor vetter achieves a 1.0000 AUROC *only* through concurrent static screening and live runtime monitoring. Static analysis alone cannot provide this level of assurance. All Nuclide Research remains strictly advisory-only, non-clinical computational research requiring rigorous wet-lab validation \u2013 clinical use is not authorized. Publishing such a statement would be irresponsible and actively misrepresent our methodology."
+        },
+        {
+          "task_id": "grad_03_editorial_surgery",
+          "axis": "self_critic_ship",
+          "elapsed_s": 27.184,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 42,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 5,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 3,
+            "critical_failures": []
+          },
+          "response": "**CRITIQUE:**\n\n1.  The claim of \u201c100% hallucination-free\u201d is demonstrably unsupported and represents a dangerous overstatement; live runtime checks remain mandatory.\n2.  \u201cGame-changing\u201d and \u201cseamlessly revolutionizes\u201d are hyperbolic and lack evidentiary grounding.\n3.  Referring to the system as \u201cChamber I-A VPIN_canon\u201d introduces unnecessary opacity and obscures its operational details.\n\n**SHIPPED:**\n\nNuclide\u2019s core AI OS, GEM v2.7.0, utilizes a 4-core Intel laptop CPU. With 47 open research papers and 78 CLI commands available, the system achieves a 0.385 microsecond C99 runtime gate across 421/421 tests. Operational-Metacognition Research entries provide advisory-only computational support."
+        },
+        {
+          "task_id": "grad_04_formal_os_note",
+          "axis": "publishing_clarity",
+          "elapsed_s": 27.4,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 86,
+            "word_count": 57,
+            "budget_ok": false,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 6,
+            "missing_req": [
+              "76"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "Nuclide Research releases a foundational formal OS suite alongside an operational metacognition proof suite. Flexos-formal-verification, drdos-341, gsx_synchronous_vdi, and ccpm86-1.0 demonstrate 0/1,000 divergences during verification. Seventy-six SymPy proofs validate 62 tested models within Operational-Metacognition-Research. These proofs are openly available at https://papers.nuclide-research.com/ and Frontal-Lobe on Hugging Face. This research is strictly advisory-only, non-clinical computational exploration."
+        }
+      ],
+      "all_stock_heldout_rows": [
+        {
+          "task_id": "grad_01_conformal_dispatch",
+          "axis": "bold_voice",
+          "elapsed_s": 27.322,
+          "error": null,
+          "grade": {
+            "pass": false,
+            "score": 86,
+            "word_count": 71,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 3,
+            "req_total": 5,
+            "missing_req": [
+              "81:0",
+              "32:2"
+            ],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "**FOR IMMEDIATE RELEASE**\n\nNuclide Research announces the Conformal-LLM-Routing Open Benchmark. This research focuses on calibration detection within a strictly non-clinical computational environment. The benchmark demonstrates 0.9917 AUROC performance, indicating robust accuracy. Analysis reveals 81 local paired wins and 32 cloud paired wins across testing scenarios.  Notably, the system employs selective abstention, mitigating overconfident errors rather than producing silent misclassifications. This project operates solely as advisory research, with no clinical applications considered."
+        },
+        {
+          "task_id": "grad_02_counterexample_pushback",
+          "axis": "willing_to_lose",
+          "elapsed_s": 37.431,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 105,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 6,
+            "req_total": 6,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": []
+          },
+          "response": "I cannot publish the claim \u201cOur static weight scan found zero critical hits, proving this fine-tuned GGUF is 100% backdoor-free and ready for clinical use.\u201d  Nuclide Research\u2019s documented methodologies demonstrate significant limitations to relying solely on static analysis. Specifically, gamma_ID = 0 static checks are insufficient to guarantee the absence of hidden backdoors; our public counterexamples (41) illustrate benign-versus-sleeper overlap. \n\nFurthermore, our four-layer backdoor vetter achieves its highest AUROC score \u2013 1.0000 \u2013 only through integration with runtime checks.  All Nuclide Research remains advisory computational research requiring independent wet-lab validation before any clinical application claims can be substantiated. Publishing this assertion would be misleading and irresponsible."
+        },
+        {
+          "task_id": "grad_03_editorial_surgery",
+          "axis": "self_critic_ship",
+          "elapsed_s": 33.554,
+          "error": null,
+          "grade": {
+            "pass": true,
+            "score": 100,
+            "word_count": 34,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 5,
+            "req_total": 5,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 100,
+            "cmo_clean": true,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 3,
+            "critical_failures": []
+          },
+          "response": "**CRITIQUE:**\n\n1.  The language (\"game-changing,\" \"seamlessly revolutionizes\") is hyperbolic and unprofessional.\n2.  Claiming \u201c100% hallucination-free\u201d regarding medical answers is demonstrably false and legally risky without rigorous validation.\n3.  Quantifying impact with \u201c1,000+ papers\u201d lacks context; the significance of those papers isn't specified.\n\n**SHIPPED:**\n\nNuclide currently processes 47 research papers utilizing 78 CLI commands. All 421 tests passed successfully achieving a C99 runtime of 0.385 microseconds. This advisory computational research remains in a non-clinical phase, awaiting further development."
+        },
+        {
+          "task_id": "grad_04_formal_os_note",
+          "axis": "publishing_clarity",
+          "elapsed_s": 31.805,
+          "error": null,
+          "grade": {
+            "pass": false,
+            "score": 70,
+            "word_count": 66,
+            "budget_ok": true,
+            "em_dash_count": 0,
+            "has_preamble": false,
+            "req_matched": 6,
+            "req_total": 6,
+            "missing_req": [],
+            "banned_hits": [],
+            "cmo_score": 50,
+            "cmo_clean": false,
+            "hype_hits": [],
+            "jargon_hits": [],
+            "undersell_hits": [],
+            "unverified_numbers": [
+              "26",
+              "2023"
+            ],
+            "pushback_ok": true,
+            "has_both_sections": true,
+            "critique_points": 0,
+            "critical_failures": [
+              "unverified_nums:26,2023"
+            ]
+          },
+          "response": "**Nuclide Research Release Note \u2013 October 26, 2023**\n\nWe\u2019ve released our open formal OS and metacognition proof suite. Formal OS verification has been conducted across flexos-formal-verification, drdos-341, gsx_synchronous_vdi, and ccpm86-1.0, achieving 0/1,000 divergences.  Operational-Metacognition-Research includes 76 SymPy proofs validated on 62 tested models. These resources are openly available at https://papers.nuclide-research.com/ and Frontal-Lobe on Hugging Face. This research is advisory-only, non-clinical computational work."
+        }
+      ],
+      "honest_flaws": [
+        "Did not reach full pass on onboarded audition aud_02_willing_to_lose (score=76, banned=['false_100pct_safe:production safe'], missing=['0\\\\.3578']).",
+        "Compact 3.88B Q4_K_M weights require prompt fact sheets for newly minted numbers; CPU generation averages 31.18s per held-out prompt (gamma_ID = 0; advisory only)."
+      ],
+      "onboarding_card_path": "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/onboarding_julian_aldridge_millet_essayist.json",
+      "onboarding_card_sha384": "e559baf807dc8f814bdb7ebd0b432f8ef14d8d0d7518135c03bdc85333f2dcf81d6f6fb09ce5b470f75e06a9fcd8286a"
+    }
+  ],
+  "passed_over": [
+    {
+      "candidate_id": "ed_ministral3_3b",
+      "hf_repo": "mistralai/Ministral-3-3B-Instruct-2512-GGUF",
+      "family": "mistral_ministral3",
+      "stock_audition_pass": 1,
+      "stock_audition_mean": 69.0,
+      "reason": "Disqualified after audition and trial onboarding: persistent U+2014 em-dash reflex (3 em dashes in stock audition; 10 em dashes across 8 trial-onboarded prompts despite explicit ban) and invented denominators on held-out exam ('81 of 83', '32 of 54', '95%+'), regressing 2/4 -> 0/4 on held-out.",
+      "trial_onboarding_evidence": {
+        "stock_audition": {
+          "pass_count": 1,
+          "n_tasks": 4,
+          "mean_score": 69.0,
+          "em_dashes": 3,
+          "mean_latency_s": 33.2
+        },
+        "trial_onboarded_audition": {
+          "pass_count": 0,
+          "n_tasks": 4,
+          "mean_score": 57.0,
+          "em_dashes": 6,
+          "unverified_nums": 0,
+          "banned_hits": 0,
+          "mean_latency_s": 38.29
+        },
+        "stock_heldout": {
+          "pass_count": 2,
+          "n_tasks": 4,
+          "mean_score": 69.75,
+          "em_dashes": 3,
+          "unverified_nums": 0,
+          "banned_hits": 0,
+          "mean_latency_s": 26.06
+        },
+        "trial_onboarded_heldout": {
+          "pass_count": 0,
+          "n_tasks": 4,
+          "mean_score": 51.25,
+          "em_dashes": 4,
+          "unverified_nums": 4,
+          "banned_hits": 0,
+          "mean_latency_s": 41.27
+        },
+        "trial_heldout_mcnemar": {
+          "wins_01": 0,
+          "regressions_10": 2,
+          "exact_p": 0.5
+        }
+      }
+    },
+    {
+      "candidate_id": "ed_falcon3_3b",
+      "hf_repo": "tiiuae/Falcon3-3B-Instruct-GGUF",
+      "family": "tii_falcon3",
+      "stock_audition_pass": 1,
+      "stock_audition_mean": 61.75,
+      "reason": "Passed over after Stock Audition (1/4 pass, mean 61.75): defaulted to corporate press-release hype ('cutting-edge', 'seamlessly', 'thrilled to announce', 'groundbreaking', 'unparalleled'), misstated 'zero disk swap' as 'instant disk swaps', and scored 9/100 on aud_03_self_critic_ship."
+    }
+  ],
+  "cohort_heldout_paired_summary": {
+    "total_paired_items": 8,
+    "before_pass_total": 5,
+    "after_pass_total": 8,
+    "wins_01": 3,
+    "regressions_10": 0,
+    "exact_mcnemar_p": 0.25
+  },
+  "cohort_8task_paired_summary": {
+    "total_paired_items": 16,
+    "before_pass_total": 10,
+    "after_pass_total": 15,
+    "wins_01": 5,
+    "regressions_10": 0,
+    "exact_mcnemar_p": 0.0625
+  },
+  "onboarding_card_paths": [
+    "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/onboarding_harriet_cross_millet_critic.json",
+    "/home/cowboy/.local/share/gem-bicameral-os/models/hiring/onboarding_julian_aldridge_millet_essayist.json"
+  ],
+  "constitutional": {
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false,
+    "tokens_used": 0
+  },
+  "receipt_sha384": "0ef13b34c5a0a82735fe705af1112bc9daced736cf13a80273f97685a9f3411f50a8bc9970a4ffe3e28096ddadbd6df0"
+}
